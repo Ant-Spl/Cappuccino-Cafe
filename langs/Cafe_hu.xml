@@ -475,52 +475,52 @@
 		<text id="cookstep_gourmetcheesedish2" name="Sajtos tálat dekorálni" />
 		<text id="cookstep_bluecheesefondue1" name="Sajtot olvasztani" />
 		<text id="cookstep_bluecheesefondue2" name="Fondüt összekeverni" />
-		<text id="cookstep_pumpkinpie1" name="Mixing ingredients" />
-		<text id="cookstep_pumpkinpie2" name="Baking" />
-		<text id="cookstep_pumpkincake1" name="mixing ingredients" />
-		<text id="cookstep_pumpkincake2" name="baking" />
-		<text id="cookstep_sugarglazeroastchicken1" name="seasoning chicken" />
-		<text id="cookstep_sugarglazeroastchicken2" name="glazing" />
-		<text id="cookstep_pumpkinsoup1" name="mixing ingredients" />
-		<text id="cookstep_pumpkinsoup2" name="boiling" />
-		<text id="cookstep_pumpkinfondue1" name="melting cheese" />
-		<text id="cookstep_pumpkinfondue2" name="mixing ingredients" />
-		<text id="cookstep_krabbypatty1" name="frying pineapple patty" />
-		<text id="cookstep_krabbypatty2" name="melting cheese" />
-		<text id="cookstep_pumpkinspicelatte1" name="mixing ingredients" />
-		<text id="cookstep_pumpkinspicelatte2" name="pouring drinks" />
-		<text id="cookstep_spookymousse1" name="haunting chocolate" />
-		<text id="cookstep_spookymousse2" name="mixing spirits" />
-		<text id="cookstep_fallchips1" name="Peeling potatoes" />
-		<text id="cookstep_fallchips2" name="Frying" />
-		<text id="cookstep_orangecompote1" name="Melting oranges" />
-		<text id="cookstep_orangecompote2" name="Stewing" />
-		<text id="cookstep_citruscompote1" name="Melting citrus" />
-		<text id="cookstep_citruscompote2" name="Stewing" />
-		<text id="cookstep_pierogi1" name="prepping dough" />
-		<text id="cookstep_pierogi2" name="folding" />
-		<text id="cookstep_fourcheesepizza1" name="Melting cheese" />
-		<text id="cookstep_fourcheesepizza2" name="Melting more cheese" />
-		<text id="cookstep_superchocolatecake1" name="Mixing ingredients" />
-		<text id="cookstep_superchocolatecake2" name="Baking" />
-		<text id="cookstep_chickencurry1" name="Dissolving spices" />
-		<text id="cookstep_chickencurry2" name="Cooking rice" />
-		<text id="cookstep_spookyfondue1" name="Melting cheese" />
-		<text id="cookstep_spookyfondue2" name="Mixing concoction" />
-		<text id="cookstep_simplefruitsalad1" name="Washing fruit" />
-		<text id="cookstep_simplefruitsalad2" name="Building salads" />
-		<text id="cookstep_whitechocpizza1" name="Melting chocolate" />
-		<text id="cookstep_whitechocpizza2" name="Adding fruit" />
-		<text id="cookstep_icecream1" name="Mixing ingredients" />
-		<text id="cookstep_icecream2" name="Cooling" />
-		<text id="cookstep_cookieswithmilk1" name="Heating milk" />
-		<text id="cookstep_cookieswithmilk2" name="Organizing cookies" />
-		<text id="cookstep_bananasmoothie1" name="Mixing ingredients" />
-		<text id="cookstep_bananasmoothie2" name="Pouring smoothies" />
-		<text id="cookstep_fourseasonspizza1" name="Heating sauce" />
-		<text id="cookstep_fourseasonspizza2" name="Covering pizza" />
-		<text id="cookstep_elegantcake1" name="Mixing ingredients" />
-		<text id="cookstep_elegantcake2" name="Baking" />
+		<text id="cookstep_pumpkinpie1" name="Hozzávalókat összekeverni" />
+		<text id="cookstep_pumpkinpie2" name="Sütni" />
+		<text id="cookstep_pumpkincake1" name="Hozzávalókat összekeverni" />
+		<text id="cookstep_pumpkincake2" name="Sütni" />
+		<text id="cookstep_sugarglazeroastchicken1" name="Csirkét fűszerezni" />
+		<text id="cookstep_sugarglazeroastchicken2" name="Mázolás" />
+		<text id="cookstep_pumpkinsoup1" name="Hozzávalókat összekeverni" />
+		<text id="cookstep_pumpkinsoup2" name="Forralni" />
+		<text id="cookstep_pumpkinfondue1" name="Sajtot olvasztani" />
+		<text id="cookstep_pumpkinfondue2" name="Hozzávalókat összekeverni" />
+		<text id="cookstep_krabbypatty1" name="ananász-hús pogácsát kisütni" />
+		<text id="cookstep_krabbypatty2" name="Sajtot olvasztani" />
+		<text id="cookstep_pumpkinspicelatte1" name="Hozzávalókat összekeverni" />
+		<text id="cookstep_pumpkinspicelatte2" name="Üdítőt önteni" />
+		<text id="cookstep_spookymousse1" name="Csokit ijeszteni" />
+		<text id="cookstep_spookymousse2" name="Lelkeket keverni" />
+		<text id="cookstep_fallchips1" name="Krumplit hámozni" />
+		<text id="cookstep_fallchips2" name="Kisütni" />
+		<text id="cookstep_orangecompote1" name="Narancsot párolni" />
+		<text id="cookstep_orangecompote2" name="Pirítani" />
+		<text id="cookstep_citruscompote1" name="Citrust párolni" />
+		<text id="cookstep_citruscompote2" name="Pirítani" />
+		<text id="cookstep_pierogi1" name="Tésztát előkészíteni" />
+		<text id="cookstep_pierogi2" name="Tésztát összehajtogatni" />
+		<text id="cookstep_fourcheesepizza1" name="Sajtot olvasztani" />
+		<text id="cookstep_fourcheesepizza2" name="Mégtöbb sajtot olvasztani" />
+		<text id="cookstep_superchocolatecake1" name="Hozzávalókat összekeverni" />
+		<text id="cookstep_superchocolatecake2" name="Sütni" />
+		<text id="cookstep_chickencurry1" name="Fűszereket összesütni" />
+		<text id="cookstep_chickencurry2" name="Rizst főzni" />
+		<text id="cookstep_spookyfondue1" name="Sajtot olvasztani" />
+		<text id="cookstep_spookyfondue2" name="Összekeverni a főzetet" />
+		<text id="cookstep_simplefruitsalad1" name="Gyümölcsöt mosni" />
+		<text id="cookstep_simplefruitsalad2" name="Salátát hozzátenni" />
+		<text id="cookstep_whitechocpizza1" name="Csokoládét melegíteni" />
+		<text id="cookstep_whitechocpizza2" name="Gyümölcsöt hozzáadni" />
+		<text id="cookstep_icecream1" name="Hozzávalókat összekeverni" />
+		<text id="cookstep_icecream2" name="Lehűteni" />
+		<text id="cookstep_cookieswithmilk1" name="Tejet melegíteni" />
+		<text id="cookstep_cookieswithmilk2" name="Sütiket elhelyezni" />
+		<text id="cookstep_bananasmoothie1" name="Hozzávalókat összekeverni" />
+		<text id="cookstep_bananasmoothie2" name="Smoothiet kiönteni" />
+		<text id="cookstep_fourseasonspizza1" name="Szószt melegíteni" />
+		<text id="cookstep_fourseasonspizza2" name="Pizzát dekorálni" />
+		<text id="cookstep_elegantcake1" name="Hozzávalókat összekeverni" />
+		<text id="cookstep_elegantcake2" name="Sütni" />
 	</cookstep>
 	<coopmission>
 		<text id="coop_desc_long_1" name="Tartunk egy főzőtanfolyamot, hogy az ételeidet tökéletesíthesd. Részt veszel rajta?" />
@@ -682,42 +682,42 @@
 		<text id="coop_title_54" name="1337" />
 		<text id="coop_desc_short_54" name="Úgy telnek az évek, nem?" />
 		<text id="coop_desc_long_54" name="Séf YunaStellaris nosztalgiát érez a régi Café iránt... Éld át a régi emlékeket vele!" />
-		<text id="coop_title_55" name="IT&apos;S GETTING JUICY" />
-		<text id="coop_desc_short_55" name="Fill the glasses!" />
-		<text id="coop_desc_long_55" name="Chef Joey proposes this mission to you. Are you ready?" />
-		<text id="coop_title_56" name="IT&apos;S GETTING VERY JUICY!" />
-		<text id="coop_desc_short_56" name="Even more juice!" />
-		<text id="coop_desc_long_56" name="Chef YunaStellaris proposes this mission to you. Are you ready?" />
-		<text id="coop_title_57" name="A BUNNY&apos;S BUFFET!" />
-		<text id="coop_desc_short_57" name="Carrots, berries and greens!" />
-		<text id="coop_desc_long_57" name="Chef YunaStellaris proposes this mission to you. Are you ready?" />
-		<text id="coop_title_58" name="DOLLY&apos;S MEMORIES" />
-		<text id="coop_desc_short_58" name="A taste of the past!" />
-		<text id="coop_desc_long_58" name="Chef EarthHunt3r proposes this mission to you. Are you ready?" />
-		<text id="coop_title_59" name="NETFLIX &amp; FISH" />
-		<text id="coop_desc_short_59" name="Fish night is on!" />
-		<text id="coop_desc_long_59" name="Chef Mignon proposes this mission to you. Are you ready?" />
-		<text id="coop_title_60" name="WILD AND CRAZY" />
-		<text id="coop_desc_short_60" name="Are you feeling it now?" />
-		<text id="coop_desc_long_60" name="Chef Celeste proposes this mission to you. Are you ready?" />
-		<text id="coop_title_61" name="SWEET LIKE A STRAWBERRY 2!" />
-		<text id="coop_desc_short_61" name="The harvest got even better!" />
-		<text id="coop_desc_long_61" name="Last time, the strawberry harvest was excellent. Somehow, this year&apos;s crop is even bigger! Chefs Lily_007 and Nightfall need your help turning all those strawberries into delicious dishes." />
-		<text id="coop_title_62" name="HEAVY ROAST &amp; DESSERT" />
-		<text id="coop_desc_short_62" name="A feast worth the wait!" />
-		<text id="coop_desc_long_62" name="It’s a roast-a-thon! Bring on the crackling, pile up the chicken, and save room for something sweet." />
-		<text id="coop_title_63" name="SUNDAY BRUNCH BASH" />
-		<text id="coop_desc_short_63" name="Sunday crowd incoming!" />
-		<text id="coop_desc_long_63" name="Brunch is officially ON! The café is packed, the orders are flying in, and your team has one goal: feed the HUNGRY Sunday crowd!" />
-		<text id="coop_title_64" name="ULTIMATE DESSERT FESTIVAL" />
-		<text id="coop_desc_short_64" name="Save room for dessert!" />
-		<text id="coop_desc_long_64" name="Warning: Serious sweet tooth ahead! The café has been transformed into a dessert lover’s dream, and customers are coming in by the hundreds!" />
-		<text id="coop_title_65" name="VEGGIE WEEKEND" />
-		<text id="coop_desc_short_65" name="Fresh and vegetarian!" />
-		<text id="coop_desc_long_65" name="Fresh, Tasty, 100% Vegetarian. Lets get to work!" />
-		<text id="coop_title_66" name="OMELETTES TO THE MAX - LITE!" />
-		<text id="coop_desc_short_66" name="Not so many eggs, please!" />
-		<text id="coop_desc_long_66" name="Making Omelettes is fun! But, the constant egg-cracking can be tough for starters. Take a glimpse of the massive workload and see if you&apos;re up to the task." />
+		<text id="coop_title_55" name="EZ MOST JUICY" />
+		<text id="coop_desc_short_55" name="Töltsd tele a poharat!" />
+		<text id="coop_desc_long_55" name="Séf Joey új kihívásra hív. Készen állsz?" />
+		<text id="coop_title_56" name="EZ MOST NAGYON JUICY!" />
+		<text id="coop_desc_short_56" name="Még több juice!" />
+		<text id="coop_desc_long_56" name="Séf YunaStellaris új kihívásra hív. Készen állsz?" />
+		<text id="coop_title_57" name="NYÚLBÜFÉ!" />
+		<text id="coop_desc_short_57" name="Répa, bogyó és egyéb zöldség!" />
+		<text id="coop_desc_long_57" name="Séf YunaStellaris új kihívásra hív. Készen állsz?" />
+		<text id="coop_title_58" name="DOLLY EMLÉKEI" />
+		<text id="coop_desc_short_58" name="A múlt íze!" />
+		<text id="coop_desc_long_58" name="Séf EarthHunt3r új kihívásra hív. Készen állsz?" />
+		<text id="coop_title_59" name="NETFLIX ÉS HAL" />
+		<text id="coop_desc_short_59" name="Itt a hal éjszakája!" />
+		<text id="coop_desc_long_59" name="Séf Mignon új kihívásra hív. Készen állsz?" />
+		<text id="coop_title_60" name="BEVADULT ÉS MEGBOLONDULT!" />
+		<text id="coop_desc_short_60" name="Érzed már?" />
+		<text id="coop_desc_long_60" name="Séf Celeste új kihívásra hív. Készen állsz?" />
+		<text id="coop_title_61" name="ÉDES MINT AZ EPER 2!" />
+		<text id="coop_desc_short_61" name="Mégnagyobb aratás volt!" />
+		<text id="coop_desc_long_61" name="Legutóbbi eper-aratás nagyon jó volt. A mostani mégnagyobb lett! Séf Lily_007-nek és Nightfall-nak segítségre lesz szüksége, hogy ebből a sok eperből édességet készítsenek!" />
+		<text id="coop_title_62" name="KÉTSZER-SÜLT ÉS DESSZERT!" />
+		<text id="coop_desc_short_62" name="Nagyvacsora ami megéri a várakozást!" />
+		<text id="coop_desc_long_62" name="Itt a kétszer-sült maraton! Hozd el a sok sült csirkét és hagyj helyet az édességnek is." />
+		<text id="coop_title_63" name="VASÁRNAPI VILLÁSREGGELI" />
+		<text id="coop_desc_short_63" name="Vasárnap van és itt a tömeg!" />
+		<text id="coop_desc_long_63" name="Hivatalosan is itt a villásreggeli! A kávézó tele, tömegesen jönnek a rendelések, a csapatodnak meg egy feladata van: etesd meg az ÉHES vevőket!" />
+		<text id="coop_title_64" name="ÉDESSÉG FESZTIVÁL" />
+		<text id="coop_desc_short_64" name="Itt az idő a nasira!" />
+		<text id="coop_desc_long_64" name="Figyelmeztetés: Édesszájúak figyelem! A kávézó átváltozott egy édesség-imádó álmává!" />
+		<text id="coop_title_65" name="VEGA HÉTVÉGE" />
+		<text id="coop_desc_short_65" name="Friss és vegetáriánus!" />
+		<text id="coop_desc_long_65" name="Friss, Finom, 100% Vega. Munkára fel!" />
+		<text id="coop_title_66" name="MAXIMUM OMLETT - LITE!" />
+		<text id="coop_desc_short_66" name="Nem kell annyi tojás, kérlek!" />
+		<text id="coop_desc_long_66" name="Omlettet készíteni jó! De ennyi tojást törni fárasztó. Láss bele a nehéz munka részébe és segíts csak egy kicsit." />
 		<text id="coop_title_30" name="EGÉR A KONYHÁBAN!" />
 		<text id="coop_desc_short_30" name="Ne hagyd hogy bárki lássa!" />
 		<text id="coop_desc_long_30" name="Egy egér jelent meg a kávézódban, és nagyra értékelt ételt szeretne felszolgálni. Ha nem teheti, akkor tönkreteszi a vállalkozásood! Ismerősen hangzik, nem?" />
@@ -986,9 +986,9 @@
 		<text id="dialogwin_cookbook_sort_portions_desc" name="Adagok: Legtöbbtől legkevesebbig" />
 		<text id="dialogwin_cookbook_sort_xp_desc" name="XP: Legtöbbtől legkevesebbig" />
 		<text id="dialogwin_cookbook_sort_xp_asc" name="XP: Legkevesebbtől legtöbbig" />
-		<text id="dialogwin_coop_daily_remaining" name="{0}/{1} today" />
-		<text id="dialogwin_coop_daily_loading" name="Loading..." />
-		<text id="dialogwin_coop_daily_tooltip" name="Starting or joining a co-op uses one entry. Resets daily at 00:00 UTC!" />
+		<text id="dialogwin_coop_daily_remaining" name="{0}/{1} ma" />
+		<text id="dialogwin_coop_daily_loading" name="Töltődés..." />
+		<text id="dialogwin_coop_daily_tooltip" name="Elkezdeni vagy csatlakozni egy összefogáshoz felhasznál egy lehetőséget. A lehetőség frissül minden nap 00:00 UTC!" />
 	</dialogs>
 	<error_codes>
 		<text id="achievement_error" name="Kitüntetés" />
@@ -1267,7 +1267,7 @@
 		<text id="ingredient_vanilla" name="Vanília" />
 		<text id="ingredient_vegiemix" name="Zöldségkeverék" />
 		<text id="ingredient_passionfruit" name="Passiógyümölcs" />
-		<text id="ingredient_pumpkin" name="Pumpkin" />
+		<text id="ingredient_pumpkin" name="Tök" />
 		<text id="ingredient_eventspice" name="Ünnepi Fűszer" />
 		<text id="ingredient_whitechocolat" name="Fehér csokoládé" />
 	</ingredients>
@@ -1303,19 +1303,19 @@
 		<text id="panelwin_social_welcome_marketplace" name="Üdvözlet! Kattints a fekete táblára, ha munkát keresel!" />
 		<text id="panelwin_social_welcome_mycafe" name="Üdvözlünk!" />
 		<text id="panelwin_social_writeable" name="Csak a regisztrált első szintű játékosok használhatják a csevegést." />
-		<text id="capp_cooking_confirm_cancel" name="Cancel" />
-		<text id="capp_dekoshop_buy_multiple_copy" name="Purchase directly into your furniture inventory." />
-		<text id="capp_dekoshop_buy_multiple_title" name="Buy multiple" />
-		<text id="capp_dekoshop_buy_multiple_tooltip" name="Buy multiple into storage" />
-		<text id="capp_dekoshop_buy_multiple_unavailable_copy" name="Not enough currency or storage capacity for this purchase." />
-		<text id="capp_dekoshop_buy_multiple_unavailable_title" name="Cannot buy more" />
-		<text id="capp_dekoshop_exclusive_tooltip" name="Cappuccino Exclusive Item" />
-		<text id="capp_discarddish_confirm_button" name="Throw away" />
-		<text id="capp_discarddish_confirm_copy" name="Throw away “{0}”? This cannot be undone." />
-		<text id="capp_discarddish_confirm_title" name="Throw this dish away?" />
-		<text id="capp_instantcook_confirm_copy" name="Spend {1} gold to finish cooking “{0}” now?" />
-		<text id="capp_instantcook_confirm_title" name="Instant cooking" />
-		<text id="capp_instantcook_confirm_tooltip" name="Finish cooking now" />
+		<text id="capp_cooking_confirm_cancel" name="Mégse" />
+		<text id="capp_dekoshop_buy_multiple_copy" name="Vegyél több berendezést a raktárba." />
+		<text id="capp_dekoshop_buy_multiple_title" name="Vegyél többet" />
+		<text id="capp_dekoshop_buy_multiple_tooltip" name="Vegyél berendezést raktárhoz" />
+		<text id="capp_dekoshop_buy_multiple_unavailable_copy" name="Nincs elég pénzed vagy kapacitásod ehhez a vásárláshoz." />
+		<text id="capp_dekoshop_buy_multiple_unavailable_title" name="Nem tudsz többet venni" />
+		<text id="capp_dekoshop_exclusive_tooltip" name="Cappuccino Exkluzív" />
+		<text id="capp_discarddish_confirm_button" name="Kidobni" />
+		<text id="capp_discarddish_confirm_copy" name="Kidobod “{0}”? Ez nem visszavonható." />
+		<text id="capp_discarddish_confirm_title" name="Kidobot ezt az ételt?" />
+		<text id="capp_instantcook_confirm_copy" name="Költs {1} aranyat hogy befejezd a “{0}” most?" />
+		<text id="capp_instantcook_confirm_title" name="Azonnal főzés" />
+		<text id="capp_instantcook_confirm_tooltip" name="Főzés befejezése most" />
 		<text id="panelwin_deco_sort_default" name="Válogatás: Alapértelmezett" />
 		<text id="panelwin_deco_sort_newest" name="A legújabbtól" />
 		<text id="panelwin_deco_sort_cash_asc" name="Ár (Dollár): Alacsonytól magasig" />
@@ -2062,120 +2062,120 @@
 		<text id="preparestep_marblecake_cookfest" name="Ünnepi hozzávalókat hozzáadni" />
 		<text id="preparestep_pizzahawaii_cookfest" name="Ünnepi hozzávalókat hozzáadni" />
 		<text id="preparestep_chocolatecheesecake_cookfest" name="Ünnepi hozzávalókat hozzáadni" />
-		<text id="preparestep_pumpkinpie_pumpkin" name="mash pumpkin" />
-		<text id="preparestep_pumpkinpie_sugar" name="add sugar" />
-		<text id="preparestep_pumpkinpie_eggs" name="crack eggs" />
-		<text id="preparestep_pumpkinpie_milk" name="add milk" />
-		<text id="preparestep_pumpkinpie_cream" name="whip cream" />
-		<text id="preparestep_pumpkinpie_cookfest" name="use fast ingredients" />
-		<text id="preparestep_pumpkincake_pumpkin" name="wash pumpkin" />
-		<text id="preparestep_pumpkincake_flour" name="sift flour" />
-		<text id="preparestep_pumpkincake_sugar" name="caramelize sugar" />
-		<text id="preparestep_pumpkincake_eggs" name="crack eggs" />
-		<text id="preparestep_pumpkincake_cream" name="make frosting" />
-		<text id="preparestep_pumpkincake_cookfest" name="use fast ingredients" />
-		<text id="preparestep_sugarglazeroastchicken_chicken" name="defrost chicken" />
-		<text id="preparestep_sugarglazeroastchicken_sugar" name="caramelize sugar" />
-		<text id="preparestep_sugarglazeroastchicken_potato" name="peel potatoes" />
-		<text id="preparestep_sugarglazeroastchicken_onion" name="cut onion" />
-		<text id="preparestep_sugarglazeroastchicken_garlic" name="crush garlic" />
-		<text id="preparestep_sugarglazeroastchicken_cookfest" name="use fast ingredients" />
-		<text id="preparestep_pumpkinsoup_pumpkin" name="mash pumpkin" />
-		<text id="preparestep_pumpkinsoup_tomato" name="peel tomatoes" />
-		<text id="preparestep_pumpkinsoup_onion" name="chop onions" />
-		<text id="preparestep_pumpkinsoup_cream" name="whip cream" />
-		<text id="preparestep_pumpkinsoup_cookfest" name="use fast ingredients" />
-		<text id="preparestep_pumpkinfondue_pumpkin" name="mash pumpkin" />
-		<text id="preparestep_pumpkinfondue_cheese" name="cut cheese" />
-		<text id="preparestep_pumpkinfondue_cookfest" name="use fast ingredients" />
-		<text id="preparestep_krabbypatty_pinapple" name="make patties" />
-		<text id="preparestep_krabbypatty_flour" name="make buns" />
-		<text id="preparestep_krabbypatty_tomato" name="wash tomatoes" />
-		<text id="preparestep_krabbypatty_cheese" name="organize cheese" />
-		<text id="preparestep_krabbypatty_lettuce" name="wash lettuce" />
-		<text id="preparestep_krabbypatty_cookfest" name="use fast ingredients" />
-		<text id="preparestep_pumpkinspicelatte_milk" name="heat milk" />
-		<text id="preparestep_pumpkinspicelatte_pumpkin" name="mash pumpkin" />
-		<text id="preparestep_pumpkinspicelatte_sugar" name="add sugar" />
-		<text id="preparestep_pumpkinspicelatte_cookfest" name="use fast ingredients" />
-		<text id="preparestep_spookymousse_milk" name="pour milk" />
-		<text id="preparestep_spookymousse_whitechocolat" name="melt chocolate" />
-		<text id="preparestep_spookymousse_sugar" name="lure ghost" />
-		<text id="preparestep_spookymousse_cookfest" name="use fast ingredients" />
-		<text id="preparestep_fallchips_pumpkin" name="Mash pumpkin" />
-		<text id="preparestep_fallchips_potato" name="Peel potatoes" />
-		<text id="preparestep_fallchips_oil" name="Heat oil" />
-		<text id="preparestep_fallchips_cookfest" name="Use fast ingredients" />
-		<text id="preparestep_orangecompote_orange" name="Slice oranges" />
-		<text id="preparestep_orangecompote_sugar" name="Caramelize sugar" />
-		<text id="preparestep_orangecompote_cookfest" name="Use fast ingredients" />
-		<text id="preparestep_citruscompote_citrus" name="Slice citrus fruits" />
-		<text id="preparestep_citruscompote_sugar" name="Caramelize sugar" />
-		<text id="preparestep_citruscompote_cookfest" name="Use fast ingredients" />
-		<text id="preparestep_pierogi_potato" name="peel potatoes" />
-		<text id="preparestep_pierogi_flour" name="sift flour" />
-		<text id="preparestep_pierogi_onion" name="chop onion" />
-		<text id="preparestep_pierogi_meat" name="mince meat" />
-		<text id="preparestep_pierogi_cookfest" name="use fast ingredients" />
-		<text id="preparestep_fourcheesepizza_flour" name="sift flour" />
-		<text id="preparestep_fourcheesepizza_cheese" name="cut cheese" />
-		<text id="preparestep_fourcheesepizza_cookfest" name="use fast ingredients" />
-		<text id="preparestep_superchocolatecake_flour" name="sift lots of flour" />
-		<text id="preparestep_superchocolatecake_chocolate" name="melt lots of chocolate" />
-		<text id="preparestep_superchocolatecake_sugar" name="add lots sugar" />
-		<text id="preparestep_superchocolatecake_eggs" name="crack tens of eggs" />
-		<text id="preparestep_superchocolatecake_milk" name="add lots of milk" />
-		<text id="preparestep_superchocolatecake_cookfest" name="use fast ingredients" />
-		<text id="preparestep_chickencurry_chicken" name="cut chicken" />
-		<text id="preparestep_chickencurry_curryspice" name="spread curry" />
-		<text id="preparestep_chickencurry_tomato" name="chop tomatoes" />
-		<text id="preparestep_chickencurry_onion" name="chop onions" />
-		<text id="preparestep_chickencurry_rice" name="cook rice" />
-		<text id="preparestep_chickencurry_cookfest" name="use fast ingredients" />
-		<text id="preparestep_spookyfondue_cheese" name="cut cheese" />
-		<text id="preparestep_spookyfondue_cream" name="whip cream" />
-		<text id="preparestep_spookyfondue_citrus" name="make green dye" />
-		<text id="preparestep_spookyfondue_cookfest" name="use fast ingredients" />
-		<text id="preparestep_simplefruitsalad_banana" name="slice bananas" />
-		<text id="preparestep_simplefruitsalad_apple" name="dice apples" />
-		<text id="preparestep_simplefruitsalad_cherries" name="pit cherries" />
-		<text id="preparestep_simplefruitsalad_citrus" name="slice citrus" />
-		<text id="preparestep_simplefruitsalad_cookfest" name="use fast ingredients" />
-		<text id="preparestep_fruitsalad_cookfest" name="use fast ingredients" />
-		<text id="preparestep_whitechocpizza_banana" name="slice bananas" />
-		<text id="preparestep_whitechocpizza_cherries" name="pit cherries" />
-		<text id="preparestep_whitechocpizza_flour" name="sift flour" />
-		<text id="preparestep_whitechocpizza_whitechocolat" name="melt chocolate" />
-		<text id="preparestep_whitechocpizza_strawberry" name="wash strawberries" />
-		<text id="preparestep_whitechocpizza_cookfest" name="use fast ingredients" />
-		<text id="preparestep_icecream_milk" name="add milk" />
-		<text id="preparestep_icecream_cream" name="whip cream" />
-		<text id="preparestep_icecream_sugar" name="add sugar" />
-		<text id="preparestep_icecream_chocolate" name="melt chocolate" />
-		<text id="preparestep_icecream_cherries" name="wash cherries" />
-		<text id="preparestep_icecream_cookfest" name="use fast ingredients" />
-		<text id="preparestep_bananasplit_cookfest" name="use fast ingredients" />
-		<text id="preparestep_steak_cookfest" name="use fast ingredients" />
-		<text id="preparestep_ricepudding_cookfest" name="use fast ingredients" />
-		<text id="preparestep_maplepancakes_cookfest" name="use fast ingredients" />
-		<text id="preparestep_maplepancakes_maplesyrup" name="taste maple syrup" />
-		<text id="preparestep_cookieswithmilk_milk" name="Heat milk" />
-		<text id="preparestep_cookieswithmilk_cookies" name="Organize cookies" />
-		<text id="preparestep_cookieswithmilk_cookfest" name="use magic ingredients" />
-		<text id="preparestep_bananasmoothie_banana" name="peel bananas" />
-		<text id="preparestep_bananasmoothie_milk" name="add milk" />
-		<text id="preparestep_bananasmoothie_cookfest" name="use fast ingredients" />
-		<text id="preparestep_fourseasonspizza_flour" name="make dough" />
-		<text id="preparestep_fourseasonspizza_cheese" name="grate cheese" />
-		<text id="preparestep_fourseasonspizza_pinapple" name="cut pineapple" />
-		<text id="preparestep_fourseasonspizza_sausages" name="slice sausages" />
-		<text id="preparestep_fourseasonspizza_tomato" name="slice tomatoes" />
-		<text id="preparestep_fourseasonspizza_cookfest" name="use fast ingredients" />
-		<text id="preparestep_elegantcake_goldeneggs" name="separate eggs" />
-		<text id="preparestep_elegantcake_flour" name="sift flour" />
-		<text id="preparestep_elegantcake_milk" name="add milk" />
-		<text id="preparestep_elegantcake_sugar" name="caramelize sugar" />
-		<text id="preparestep_elegantcake_cookfest" name="use fast ingredients" />
+		<text id="preparestep_pumpkinpie_pumpkin" name="Tököt összetörni" />
+		<text id="preparestep_pumpkinpie_sugar" name="Cukrot hozzáadni" />
+		<text id="preparestep_pumpkinpie_eggs" name="Tojást törni" />
+		<text id="preparestep_pumpkinpie_milk" name="Tejet hozzáadni" />
+		<text id="preparestep_pumpkinpie_cream" name="Krémet felverni" />
+		<text id="preparestep_pumpkinpie_cookfest" name="Ünnepi hozzávalókat hozzáadni" />
+		<text id="preparestep_pumpkincake_pumpkin" name="Tököt mosni" />
+		<text id="preparestep_pumpkincake_flour" name="Lisztet szitálni" />
+		<text id="preparestep_pumpkincake_sugar" name="Cukrot karamellizálni" />
+		<text id="preparestep_pumpkincake_eggs" name="Tojást törni" />
+		<text id="preparestep_pumpkincake_cream" name="Krémezni" />
+		<text id="preparestep_pumpkincake_cookfest" name="Ünnepi hozzávalókat hozzáadni" />
+		<text id="preparestep_sugarglazeroastchicken_chicken" name="Csirkét olvasztani" />
+		<text id="preparestep_sugarglazeroastchicken_sugar" name="Cukrot karamellizálni" />
+		<text id="preparestep_sugarglazeroastchicken_potato" name="Krumplit hámozni" />
+		<text id="preparestep_sugarglazeroastchicken_onion" name="Hagymát vágni" />
+		<text id="preparestep_sugarglazeroastchicken_garlic" name="Fokhagymát törni" />
+		<text id="preparestep_sugarglazeroastchicken_cookfest" name="Ünnepi hozzávalókat hozzáadni" />
+		<text id="preparestep_pumpkinsoup_pumpkin" name="Tököt törni" />
+		<text id="preparestep_pumpkinsoup_tomato" name="Paradicsomot hámozni" />
+		<text id="preparestep_pumpkinsoup_onion" name="Hagymát hámozni" />
+		<text id="preparestep_pumpkinsoup_cream" name="Habot verni" />
+		<text id="preparestep_pumpkinsoup_cookfest" name="Ünnepi hozzávalókat hozzáadni" />
+		<text id="preparestep_pumpkinfondue_pumpkin" name="Tököt törni" />
+		<text id="preparestep_pumpkinfondue_cheese" name="Sajtot vágni" />
+		<text id="preparestep_pumpkinfondue_cookfest" name="Ünnepi hozzávalókat hozzáadni" />
+		<text id="preparestep_krabbypatty_pinapple" name="Húspogácsákat készíteni" />
+		<text id="preparestep_krabbypatty_flour" name="Burgereket készíteni" />
+		<text id="preparestep_krabbypatty_tomato" name="Paradicsomot mosni" />
+		<text id="preparestep_krabbypatty_cheese" name="Sajtot elrendezni" />
+		<text id="preparestep_krabbypatty_lettuce" name="Salátát mosni" />
+		<text id="preparestep_krabbypatty_cookfest" name="Ünnepi hozzávalókat hozzáadni" />
+		<text id="preparestep_pumpkinspicelatte_milk" name="Tejet melegíteni" />
+		<text id="preparestep_pumpkinspicelatte_pumpkin" name="Tököt törni" />
+		<text id="preparestep_pumpkinspicelatte_sugar" name="Cukrot hozzáadni" />
+		<text id="preparestep_pumpkinspicelatte_cookfest" name="Ünnepi hozzávalókat hozzáadni" />
+		<text id="preparestep_spookymousse_milk" name="Tejet önteni" />
+		<text id="preparestep_spookymousse_whitechocolat" name="Csokoládét olvasztani" />
+		<text id="preparestep_spookymousse_sugar" name="Szellemet idézni" />
+		<text id="preparestep_spookymousse_cookfest" name="Ünnepi hozzávalókat hozzáadni" />
+		<text id="preparestep_fallchips_pumpkin" name="Tököt törni" />
+		<text id="preparestep_fallchips_potato" name="Krumplit hámozni" />
+		<text id="preparestep_fallchips_oil" name="Olajat melegíteni" />
+		<text id="preparestep_fallchips_cookfest" name="Ünnepi hozzávalókat hozzáadni" />
+		<text id="preparestep_orangecompote_orange" name="Narancsot szeletelni" />
+		<text id="preparestep_orangecompote_sugar" name="Cukrot karamellizálni" />
+		<text id="preparestep_orangecompote_cookfest" name="Ünnepi hozzávalókat hozzáadni" />
+		<text id="preparestep_citruscompote_citrus" name="Citrust szeletelni" />
+		<text id="preparestep_citruscompote_sugar" name="Cukrot karamellizálni" />
+		<text id="preparestep_citruscompote_cookfest" name="Ünnepi hozzávalókat hozzáadni" />
+		<text id="preparestep_pierogi_potato" name="Krumplit hámozni" />
+		<text id="preparestep_pierogi_flour" name="Lisztet szitálni" />
+		<text id="preparestep_pierogi_onion" name="Hagymát vágni" />
+		<text id="preparestep_pierogi_meat" name="Húst darálni" />
+		<text id="preparestep_pierogi_cookfest" name="Ünnepi hozzávalókat hozzáadni" />
+		<text id="preparestep_fourcheesepizza_flour" name="Lisztet szitálni" />
+		<text id="preparestep_fourcheesepizza_cheese" name="Sajtot vágni" />
+		<text id="preparestep_fourcheesepizza_cookfest" name="Ünnepi hozzávalókat hozzáadni" />
+		<text id="preparestep_superchocolatecake_flour" name="Sok lisztet szitálni" />
+		<text id="preparestep_superchocolatecake_chocolate" name="Sok csokoládét olvasztani" />
+		<text id="preparestep_superchocolatecake_sugar" name="Sok cukrot hozzáadni" />
+		<text id="preparestep_superchocolatecake_eggs" name="Sok tojást törni" />
+		<text id="preparestep_superchocolatecake_milk" name="Sok tejet hozzáadni" />
+		<text id="preparestep_superchocolatecake_cookfest" name="Ünnepi hozzávalókat hozzáadni" />
+		<text id="preparestep_chickencurry_chicken" name="Csirkét vágni" />
+		<text id="preparestep_chickencurry_curryspice" name="Curryt elkeverni" />
+		<text id="preparestep_chickencurry_tomato" name="Paradicsomot vágni" />
+		<text id="preparestep_chickencurry_onion" name="Hagymát vágni" />
+		<text id="preparestep_chickencurry_rice" name="Rizst főzni" />
+		<text id="preparestep_chickencurry_cookfest" name="Ünnepi hozzávalókat hozzáadni" />
+		<text id="preparestep_spookyfondue_cheese" name="Sajtot vágni" />
+		<text id="preparestep_spookyfondue_cream" name="Habot felverni" />
+		<text id="preparestep_spookyfondue_citrus" name="Zöld festéket készíteni" />
+		<text id="preparestep_spookyfondue_cookfest" name="Ünnepi hozzávalókat hozzáadni" />
+		<text id="preparestep_simplefruitsalad_banana" name="Banánt szeletelni" />
+		<text id="preparestep_simplefruitsalad_apple" name="Almát kockázni" />
+		<text id="preparestep_simplefruitsalad_cherries" name="Cseresznyét magozni" />
+		<text id="preparestep_simplefruitsalad_citrus" name="Citrust szeletelni" />
+		<text id="preparestep_simplefruitsalad_cookfest" name="Ünnepi hozzávalókat hozzáadni" />
+		<text id="preparestep_fruitsalad_cookfest" name="Ünnepi hozzávalókat hozzáadni" />
+		<text id="preparestep_whitechocpizza_banana" name="Banánt szeletelni" />
+		<text id="preparestep_whitechocpizza_cherries" name="Cseresznyét magozni" />
+		<text id="preparestep_whitechocpizza_flour" name="Lisztet szitálni" />
+		<text id="preparestep_whitechocpizza_whitechocolat" name="Csokoládét melegíteni" />
+		<text id="preparestep_whitechocpizza_strawberry" name="Epret mosni" />
+		<text id="preparestep_whitechocpizza_cookfest" name="Ünnepi hozzávalókat hozzáadni" />
+		<text id="preparestep_icecream_milk" name="Tejet hozzáadni" />
+		<text id="preparestep_icecream_cream" name="Habot felverni" />
+		<text id="preparestep_icecream_sugar" name="Cukrot hozzáadni" />
+		<text id="preparestep_icecream_chocolate" name="Csokoládét melegíteni" />
+		<text id="preparestep_icecream_cherries" name="Cseresznyét mosni" />
+		<text id="preparestep_icecream_cookfest" name="Ünnepi hozzávalókat hozzáadni" />
+		<text id="preparestep_bananasplit_cookfest" name="Ünnepi hozzávalókat hozzáadni" />
+		<text id="preparestep_steak_cookfest" name="Ünnepi hozzávalókat hozzáadni" />
+		<text id="preparestep_ricepudding_cookfest" name="Ünnepi hozzávalókat hozzáadni" />
+		<text id="preparestep_maplepancakes_cookfest" name="Ünnepi hozzávalókat hozzáadni" />
+		<text id="preparestep_maplepancakes_maplesyrup" name="Juharszirupot megkóstolni" />
+		<text id="preparestep_cookieswithmilk_milk" name="Tejet melegíteni" />
+		<text id="preparestep_cookieswithmilk_cookies" name="Sütiket elrendezni" />
+		<text id="preparestep_cookieswithmilk_cookfest" name="Ünnepi hozzávalókat hozzáadni" />
+		<text id="preparestep_bananasmoothie_banana" name="Banánt hámozni" />
+		<text id="preparestep_bananasmoothie_milk" name="Tejet hozzáadni" />
+		<text id="preparestep_bananasmoothie_cookfest" name="Ünnepi hozzávalókat hozzáadni" />
+		<text id="preparestep_fourseasonspizza_flour" name="Tésztát készíteni" />
+		<text id="preparestep_fourseasonspizza_cheese" name="Sajtot reszelni" />
+		<text id="preparestep_fourseasonspizza_pinapple" name="Ananászt vágni" />
+		<text id="preparestep_fourseasonspizza_sausages" name="Virslit vágni" />
+		<text id="preparestep_fourseasonspizza_tomato" name="Paradicsomot szeletelni" />
+		<text id="preparestep_fourseasonspizza_cookfest" name="Ünnepi hozzávalókat hozzáadni" />
+		<text id="preparestep_elegantcake_goldeneggs" name="Tojást elválasztani" />
+		<text id="preparestep_elegantcake_flour" name="Lisztet szitálni" />
+		<text id="preparestep_elegantcake_milk" name="Tejet hozzáadni" />
+		<text id="preparestep_elegantcake_sugar" name="Cukrot karamellizálni" />
+		<text id="preparestep_elegantcake_cookfest" name="Ünnepi hozzávalókat hozzáadni" />
 	</preparestep>
 	<preparestep_fancy>
 		<text id="preparestep_duckalcitrus_cinnamon" name="Fahéjat szórni" />
@@ -2270,7 +2270,7 @@
 		<text id="preparestep_nasigoreng_chili" name="Chilit felvágni" />
 		<text id="preparestep_newyorkcheesecake_vanilla" name="Vanília belsejét kikapargatni" />
 		<text id="preparestep_noodlesalad_parsley" name="Petrezselymet felvágni" />
-		<text id="preparestep_goldenomelette_nutmeg" name="Grate nutmeg" />
+		<text id="preparestep_goldenomelette_nutmeg" name="Szerecsendiót reszelni" />
 		<text id="preparestep_omelette_chili" name="Chilit vágni" />
 		<text id="preparestep_onionsoup_chili" name="Chilit felvágni" />
 		<text id="preparestep_peasoup_parsley" name="Petrezselymet felvágni" />
@@ -2451,58 +2451,58 @@
 		<text id="preparestep_marblecake_eventspice" name="Ünnepi fűszert szórni" />
 		<text id="preparestep_pizzahawaii_eventspice" name="Ünnepi fűszert szórni" />
 		<text id="preparestep_chocolatecheesecake_eventspice" name="Ünnepi fűszert szórni" />
-		<text id="preparestep_pumpkinpie_nutmeg" name="grate nutmeg" />
-		<text id="preparestep_pumpkinpie_eventspice" name="spread event spice" />
-		<text id="preparestep_pumpkincake_cinnamon" name="grate cinnamon" />
-		<text id="preparestep_pumpkincake_eventspice" name="spread event spice" />
-		<text id="preparestep_sugarglazeroastchicken_parsley" name="chop parsley" />
-		<text id="preparestep_sugarglazeroastchicken_eventspice" name="spread event spice" />
-		<text id="preparestep_pumpkinsoup_chili" name="chop chili" />
-		<text id="preparestep_pumpkinsoup_eventspice" name="spread event spice" />
-		<text id="preparestep_pumpkinfondue_chili" name="chop chili" />
-		<text id="preparestep_pumpkinfondue_eventspice" name="spread event spice" />
-		<text id="preparestep_krabbypatty_chili" name="make hot sauce" />
-		<text id="preparestep_krabbypatty_eventspice" name="spread event spice" />
-		<text id="preparestep_pumpkinspicelatte_cinnamon" name="grate cinnamon" />
-		<text id="preparestep_pumpkinspicelatte_eventspice" name="spread event spice" />
-		<text id="preparestep_spookymousse_nutmeg" name="grate nutmeg" />
-		<text id="preparestep_spookymousse_eventspice" name="spread event spice" />
-		<text id="preparestep_fallchips_rosemary" name="Add rosemary" />
-		<text id="preparestep_fallchips_eventspice" name="Use event spice" />
-		<text id="preparestep_orangecompote_vanilla" name="Scrap vanilla" />
-		<text id="preparestep_orangecompote_eventspice" name="Spread event spice" />
-		<text id="preparestep_citruscompote_vanilla" name="Scrap vanilla" />
-		<text id="preparestep_citruscompote_eventspice" name="Spread event spice" />
-		<text id="preparestep_pierogi_parsley" name="chop parsley" />
-		<text id="preparestep_pierogi_eventspice" name="spread event spice" />
-		<text id="preparestep_fourcheesepizza_parsley" name="chop parsley" />
-		<text id="preparestep_fourcheesepizza_eventspice" name="spread event spice" />
-		<text id="preparestep_superchocolatecake_cinnamon" name="grate cinnamon" />
-		<text id="preparestep_superchocolatecake_eventspice" name="spread event spice" />
-		<text id="preparestep_chickencurry_coriander" name="add coriander" />
-		<text id="preparestep_chickencurry_eventspice" name="spread event spice" />
-		<text id="preparestep_spookyfondue_horseradish" name="add magical ingredient" />
-		<text id="preparestep_spookyfondue_eventspice" name="spread event spice spookily" />
-		<text id="preparestep_sweetpizza_eventspice" name="spread event spice" />
-		<text id="preparestep_simplefruitsalad_vanilla" name="scrape out vanilla" />
-		<text id="preparestep_simplefruitsalad_eventspice" name="spread event spice" />
-		<text id="preparestep_fruitsalad_eventspice" name="spread event spice" />
-		<text id="preparestep_whitechocpizza_nutmeg" name="ground nutmeg" />
-		<text id="preparestep_whitechocpizza_eventspice" name="spread event spice" />
-		<text id="preparestep_icecream_vanilla" name="make vanilla extract" />
-		<text id="preparestep_icecream_eventspice" name="spread event spice" />
-		<text id="preparestep_bananasplit_eventspice" name="spread event spice" />
-		<text id="preparestep_steak_eventspice" name="spread event spice" />
-		<text id="preparestep_ricepudding_eventspice" name="spread event spice" />
-		<text id="preparestep_maplepancakes_eventspice" name="spread event spice" />
-		<text id="preparestep_cookieswithmilk_cinnamon" name="Sprinkle cinnamon" />
-		<text id="preparestep_cookieswithmilk_eventspice" name="spread event spice" />
-		<text id="preparestep_bananasmoothie_vanilla" name="add vanilla extract" />
-		<text id="preparestep_bananasmoothie_eventspice" name="spread event spice" />
-		<text id="preparestep_fourseasonspizza_chili" name="chop chili" />
-		<text id="preparestep_fourseasonspizza_eventspice" name="spread event spice" />
-		<text id="preparestep_elegantcake_nutmeg" name="grate nutmeg" />
-		<text id="preparestep_elegantcake_eventspice" name="spread event spice" />
+		<text id="preparestep_pumpkinpie_nutmeg" name="Szerecsendiót reszelni" />
+		<text id="preparestep_pumpkinpie_eventspice" name="Ünnepi fűszert szórni" />
+		<text id="preparestep_pumpkincake_cinnamon" name="Fahéjat reszelni" />
+		<text id="preparestep_pumpkincake_eventspice" name="Ünnepi fűszert szórni" />
+		<text id="preparestep_sugarglazeroastchicken_parsley" name="Petrezselymet felvágni" />
+		<text id="preparestep_sugarglazeroastchicken_eventspice" name="Ünnepi fűszert szórni" />
+		<text id="preparestep_pumpkinsoup_chili" name="Chilit felvágni" />
+		<text id="preparestep_pumpkinsoup_eventspice" name="Ünnepi fűszert szórni" />
+		<text id="preparestep_pumpkinfondue_chili" name="Chilit felvágni" />
+		<text id="preparestep_pumpkinfondue_eventspice" name="Ünnepi fűszert szórni" />
+		<text id="preparestep_krabbypatty_chili" name="Csípős szószt készíteni" />
+		<text id="preparestep_krabbypatty_eventspice" name="Ünnepi fűszert szórni" />
+		<text id="preparestep_pumpkinspicelatte_cinnamon" name="Fahéjat reszelni" />
+		<text id="preparestep_pumpkinspicelatte_eventspice" name="Ünnepi fűszert szórni" />
+		<text id="preparestep_spookymousse_nutmeg" name="Szerecsendiót reszelni" />
+		<text id="preparestep_spookymousse_eventspice" name="Ünnepi fűszert szórni" />
+		<text id="preparestep_fallchips_rosemary" name="Rozmaringot hozzáadni" />
+		<text id="preparestep_fallchips_eventspice" name="Ünnepi fűszert szórni" />
+		<text id="preparestep_orangecompote_vanilla" name="Vaníliát kikapargatni" />
+		<text id="preparestep_orangecompote_eventspice" name="Ünnepi fűszert szórni" />
+		<text id="preparestep_citruscompote_vanilla" name="Vaníliát kikapargatni" />
+		<text id="preparestep_citruscompote_eventspice" name="Ünnepi fűszert szórni" />
+		<text id="preparestep_pierogi_parsley" name="Petrezselymet vágni" />
+		<text id="preparestep_pierogi_eventspice" name="Ünnepi fűszert szórni" />
+		<text id="preparestep_fourcheesepizza_parsley" name="Petrezselymet vágni" />
+		<text id="preparestep_fourcheesepizza_eventspice" name="Ünnepi fűszert szórni" />
+		<text id="preparestep_superchocolatecake_cinnamon" name="Fahéjat reszelni" />
+		<text id="preparestep_superchocolatecake_eventspice" name="Ünnepi fűszert szórni" />
+		<text id="preparestep_chickencurry_coriander" name="Koriandert hozzáadni" />
+		<text id="preparestep_chickencurry_eventspice" name="Ünnepi fűszert szórni" />
+		<text id="preparestep_spookyfondue_horseradish" name="Tormát hozzáadni" />
+		<text id="preparestep_spookyfondue_eventspice" name="Ünnepi fűszert szórni ijesztően" />
+		<text id="preparestep_sweetpizza_eventspice" name="Ünnepi fűszert szórni" />
+		<text id="preparestep_simplefruitsalad_vanilla" name="Vaníliát kikapargatni" />
+		<text id="preparestep_simplefruitsalad_eventspice" name="Ünnepi fűszert szórni" />
+		<text id="preparestep_fruitsalad_eventspice" name="Ünnepi fűszert szórni" />
+		<text id="preparestep_whitechocpizza_nutmeg" name="Szerecsendiót darálni" />
+		<text id="preparestep_whitechocpizza_eventspice" name="Ünnepi fűszert szórni" />
+		<text id="preparestep_icecream_vanilla" name="Vaníliakivonatot készíteni" />
+		<text id="preparestep_icecream_eventspice" name="Ünnepi fűszert szórni" />
+		<text id="preparestep_bananasplit_eventspice" name="Ünnepi fűszert szórni" />
+		<text id="preparestep_steak_eventspice" name="Ünnepi fűszert szórni" />
+		<text id="preparestep_ricepudding_eventspice" name="Ünnepi fűszert szórni" />
+		<text id="preparestep_maplepancakes_eventspice" name="Ünnepi fűszert szórni" />
+		<text id="preparestep_cookieswithmilk_cinnamon" name="Fahéjat szórni" />
+		<text id="preparestep_cookieswithmilk_eventspice" name="Ünnepi fűszert szórni" />
+		<text id="preparestep_bananasmoothie_vanilla" name="Vaníliakivonatot hozzáadni" />
+		<text id="preparestep_bananasmoothie_eventspice" name="Ünnepi fűszert szórni" />
+		<text id="preparestep_fourseasonspizza_chili" name="Chilit felvágni" />
+		<text id="preparestep_fourseasonspizza_eventspice" name="Ünnepi fűszert szórni" />
+		<text id="preparestep_elegantcake_nutmeg" name="Szerecsendiót reszelni" />
+		<text id="preparestep_elegantcake_eventspice" name="Ünnepi fűszert szórni" />
 		<text id="preparestep_whitechocmousse_vanilla" name="Vaníliát kivájni" />
 	</preparestep_fancy>
 	<recipe>
@@ -2664,29 +2664,29 @@
 		<text id="recipe_meatstuffedpeppers" name="Hússal töltött paprika" />
 		<text id="recipe_gourmetcheesedish" name="Gourmet Sajttál" />
 		<text id="recipe_bluecheesefondue" name="Kéksajt fondü" />
-		<text id="recipe_pumpkinpie" name="Pumpkin Pie" />
-		<text id="recipe_pumpkincake" name="Pumpkin Cake" />
-		<text id="recipe_sugarglazeroastchicken" name="Sugar Glaze R. Chicken" />
-		<text id="recipe_pumpkinsoup" name="Pumpkin Soup" />
-		<text id="recipe_pumpkinfondue" name="Pumpkin Fondue" />
-		<text id="recipe_krabbypatty" name="Krabby Patty" />
-		<text id="recipe_pumpkinspicelatte" name="Pumpkin Spice Latte" />
-		<text id="recipe_spookymousse" name="Spooky Mousse" />
-		<text id="recipe_fallchips" name="Fall Chips" />
-		<text id="recipe_orangecompote" name="Orange Compote" />
-		<text id="recipe_citruscompote" name="Citrus Compote" />
+		<text id="recipe_pumpkinpie" name="Tök Pite" />
+		<text id="recipe_pumpkincake" name="Tök Torta" />
+		<text id="recipe_sugarglazeroastchicken" name="Karamellás Roast Csirke" />
+		<text id="recipe_pumpkinsoup" name="Tök Leves" />
+		<text id="recipe_pumpkinfondue" name="Tök Fondü" />
+		<text id="recipe_krabbypatty" name="Herkentyűburger" />
+		<text id="recipe_pumpkinspicelatte" name="Fűszeres Sütőtökös Latte" />
+		<text id="recipe_spookymousse" name="Ijesztő Mousse" />
+		<text id="recipe_fallchips" name="Őszi Csipsz" />
+		<text id="recipe_orangecompote" name="Narancs Kompót" />
+		<text id="recipe_citruscompote" name="Citrus Kompót" />
 		<text id="recipe_pierogi" name="Pierogi" />
-		<text id="recipe_fourcheesepizza" name="Four Cheese Pizza" />
-		<text id="recipe_superchocolatecake" name="Super Chocolate Cake" />
-		<text id="recipe_chickencurry" name="Chicken Curry" />
-		<text id="recipe_spookyfondue" name="Spooky Fondue" />
-		<text id="recipe_simplefruitsalad" name="Simple Fruit Salad" />
-		<text id="recipe_whitechocpizza" name="White Choc Pizza" />
-		<text id="recipe_icecream" name="Ice Cream" />
-		<text id="recipe_cookieswithmilk" name="Cookies with Milk" />
-		<text id="recipe_bananasmoothie" name="Banana Smoothie" />
-		<text id="recipe_fourseasonspizza" name="4 Seasons Pizza" />
-		<text id="recipe_elegantcake" name="Elegant Cake" />
+		<text id="recipe_fourcheesepizza" name="Négysajtos Pizza" />
+		<text id="recipe_superchocolatecake" name="Szuper Csokoládés Torta" />
+		<text id="recipe_chickencurry" name="Csirke Curry" />
+		<text id="recipe_spookyfondue" name="Ijesztő Fondü" />
+		<text id="recipe_simplefruitsalad" name="Egyszerű Gyümölcssaláta" />
+		<text id="recipe_whitechocpizza" name="Fehércsokoládés Pizza" />
+		<text id="recipe_icecream" name="Jégkrém" />
+		<text id="recipe_cookieswithmilk" name="Süti Tejjel" />
+		<text id="recipe_bananasmoothie" name="Banán Smoothie" />
+		<text id="recipe_fourseasonspizza" name="Négy Évszak Pizza" />
+		<text id="recipe_elegantcake" name="Elegáns Torta" />
 	</recipe>
 	<recipes_fastfood>
 		<text id="recipe_smoothiemaker_greensmoothie" name="Zöld smoothie" />
@@ -2783,7 +2783,7 @@
 		<text id="tt_CafeClearStoveDialog_btn_instantcook" name="Azonnal kész" />
 		<text id="tt_CafeClearStoveDialog_btn_instantcook_na" name="Ma már nem használhatod többet az &apos;Azonnal kész&apos; funkciót" />
 		<text id="tt_CafeClearStoveDialog_instantButton" name="Azonnal kész" />
-		<text id="tt_CafeIngredientShopDialog_btn_bulkCappuccino" name="Bulk purchase" />
+		<text id="tt_CafeIngredientShopDialog_btn_bulkCappuccino" name="Nagy Vásárlás" />
 		<text id="tt_CafeCookBookDialog_0" name="Édességek" />
 		<text id="tt_CafeCookBookDialog_1" name="Főételek" />
 		<text id="tt_CafeCookBookDialog_2" name="Leveles" />
