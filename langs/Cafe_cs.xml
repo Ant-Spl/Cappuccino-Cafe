@@ -47,7 +47,7 @@
 		<text id="alert_changePasswordFaild_copy" name="Tvé nové heslo musí být delší než 2 znaky a staré heslo musí být správně zadáno!" />
 		<text id="alert_changePasswordFaild_title" name="Zadání hesla" />
 		<text id="alert_clearstove_cancelButton" name="Ponechat" />
-		<text id="alert_clearstove_okButton" name="Odstranit" />
+		<text id="alert_clearstove_okButton" name="Vyhodit" />
 		<text id="alert_clearstove_title" name="Na tomto pultu se právě servíruje jídlo. Chceš si ponechat jídlo?" />
 		<text id="alert_counter_outofreach_copy" name="Pult není dostupný. Zkus něco přemístit!" />
 		<text id="alert_counter_outofreach_title" name="Pozor!" />
@@ -55,10 +55,10 @@
 		<text id="alert_dekoshop_humanwaiter_title" name="Nejde to!" />
 		<text id="alert_dekoshop_kickplayer_copy" name="U tebe v kavárně jsou i jiní hráči. Chceš je vyhodit a přepnout do režimu Přestavba?" />
 		<text id="alert_dekoshop_kickplayer_title" name="Pozor!" />
-		<text id="alert_FancyCooking_copy" name="Chceš okořenit jídlo zábavnou přísadou a získat tak {0} XP a {1} porcí navíc?" />
-		<text id="alert_FancyCooking_title" name="Zábavné přísady" />
-		<text id="alert_fancyinfo_copy" name="Jestli okořeníš jídlo odpovídající zábavnou přísadou, můžeš dostat až o 20 % víc XP a porcí! Zábavné přísady navíc nezabírají žádný prostor v lednici!" />
-		<text id="alert_fancyinfo_title" name="Zábavné přísady!" />
+		<text id="alert_FancyCooking_copy" name="Chceš okořenit jídlo speciální přísadou a získat tak {0} XP a {1} porcí navíc?" />
+		<text id="alert_FancyCooking_title" name="Speciální přísady" />
+		<text id="alert_fancyinfo_copy" name="Jestli okořeníš jídlo odpovídající speciální přísadou, můžeš dostat až o 20 % víc XP a porcí! Speciální přísady navíc nezabírají žádný prostor v lednici!" />
+		<text id="alert_fancyinfo_title" name="Speciální přísady!" />
 		<text id="alert_giftboxfull_copy" name="Tvoje schránka na dárky je plná! Nemůžeš přijmout žádné další dárky od přátel!" />
 		<text id="alert_giftboxfull_title" name="Už nemáš místo!" />
 		<text id="alert_guestchangepassword_copy" name="Heslo si může změnit pouze registrovaný hráč!" />
@@ -116,9 +116,9 @@
 		<text id="alert_selldeco_title" name="Prodat?" />
 		<text id="alert_sellitem_copy" name="Opravdu chceš tento předmět prodat za {0} za kus?" />
 		<text id="alert_sellitem_title" name="Prodat?" />
-		<text id="alert_smoothiemaker_full_copy" name="Ve Tvém výrobníku ledové tříště jsou ještě drinky! Podávej je hostům, pak můžeš namíchat nové!" />
-		<text id="alert_smoothiemaker_outofreach_copy" name="Tvůj výrobník ledové tříště není k dispozici. Zkus něco přestavět!" />
-		<text id="alert_smoothiemaker_storage_copy" name="Ve Tvém výrobníku ledové tříště jsou ještě drinky! Jestli ho uskladníš, zbylé porce zmizí!" />
+		<text id="alert_smoothiemaker_full_copy" name="Ve tvém Frosty jsou ještě nápoje! Podávej je hostům, pak můžeš namíchat nové!" />
+		<text id="alert_smoothiemaker_outofreach_copy" name="Tvůj Frosty není k dispozici. Zkus něco přestavět!" />
+		<text id="alert_smoothiemaker_storage_copy" name="Ve tvém Frosty jsou ještě nápoje! Pokud ho uskladníš, zbylé porce zmizí!" />
 		<text id="alert_stafffire_copy" name="Chceš svého věrného číšníka opravdu propustit?" />
 		<text id="alert_stafffire_title" name="Propustit číšníka?" />
 		<text id="alert_staffhire_copy" name="Dej svému novému číšníkovi jméno." />
@@ -513,14 +513,14 @@
 		<text id="cookstep_whitechocpizza2" name="Přidávání ovoce" />
 		<text id="cookstep_icecream1" name="Míchání přísad" />
 		<text id="cookstep_icecream2" name="Chlazení" />
-		<text id="cookstep_cookieswithmilk1" name="Heating milk" />
-		<text id="cookstep_cookieswithmilk2" name="Organizing cookies" />
-		<text id="cookstep_bananasmoothie1" name="Mixing ingredients" />
-		<text id="cookstep_bananasmoothie2" name="Pouring smoothies" />
-		<text id="cookstep_fourseasonspizza1" name="Heating sauce" />
-		<text id="cookstep_fourseasonspizza2" name="Covering pizza" />
-		<text id="cookstep_elegantcake1" name="Mixing ingredients" />
-		<text id="cookstep_elegantcake2" name="Baking" />
+		<text id="cookstep_cookieswithmilk1" name="Ohřívání mléka" />
+		<text id="cookstep_cookieswithmilk2" name="Skládání sušenek" />
+		<text id="cookstep_bananasmoothie1" name="Míchání přísad" />
+		<text id="cookstep_bananasmoothie2" name="Nalévání smoothie" />
+		<text id="cookstep_fourseasonspizza1" name="Ohřívání omáčky" />
+		<text id="cookstep_fourseasonspizza2" name="Obkládání pizzy" />
+		<text id="cookstep_elegantcake1" name="Míchání přísad" />
+		<text id="cookstep_elegantcake2" name="Pečení" />
 		<text id="cookstep_leolavacake1" name="Melting chocolate" />
 		<text id="cookstep_leolavacake2" name="Baking cake" />
 		<text id="cookstep_chocolatemilkshake1" name="Blending ingredients" />
@@ -544,12 +544,12 @@
 	</cookstep>
 	<coopmission>
 		<text id="coop_desc_long_1" name="Pořádáme kurz vaření, kde se naučíš připravit ještě lepší jídlo. Chceš se zapojit?" />
-		<text id="coop_desc_long_10" name="Tvoje rodina přijede na návštěvu a Ty máš čestnou úlohu připravit vánoční večeři. Nechte si chutnat!" />
-		<text id="coop_desc_long_11" name="Kuchařská bitva je naplánovaná a my potřebujeme velké množství koláčů! Upeč pro nás tolik koláčů, kolik jen můžeš..." />
+		<text id="coop_desc_long_10" name="Tvoje rodina přijede na návštěvu a ty máš čestnou úlohu připravit vánoční večeři. Nechte si chutnat!" />
+		<text id="coop_desc_long_11" name="Chystá se dortová bitva a potřebujeme spoustu dortů! Upeč jich, kolik jen můžeš..." />
 		<text id="coop_desc_long_12" name="Pro městskou jídelnu potřebujeme pár druhů polévek. Můžeš jich uvařit několik takových, které budou chutnat všem?" />
-		<text id="coop_desc_long_13" name="Pro asijský tématický večer potřebujeme ještě pár typických asijských jídel. Umíš pár receptů?" />
+		<text id="coop_desc_long_13" name="Pro asijský tematický večer potřebujeme ještě pár typických asijských jídel. Umíš pár receptů?" />
 		<text id="coop_desc_long_14" name="Pro národní shromáždění stavebních dělníků potřebujeme ještě pár opravdu vydatných jídel. Můžeš pomoct?" />
-		<text id="coop_desc_long_15" name="Je tady návšteva z Londýna, ktérá si přeje několik chutných pokrmů ze svého domova. Můžeš pro ně něco vykouzlit?" />
+		<text id="coop_desc_long_15" name="Je tady návštěva z Londýna, která si přeje několik chutných pokrmů ze svého domova. Můžeš pro ně něco vykouzlit?" />
 		<text id="coop_desc_long_2" name="Plánuji párty v mexickém stylu a potřebuji k tomu i mexické jídlo. Můžeš mi s tím pomoct?" />
 		<text id="coop_desc_long_3" name="Čekám návštěvu sportovního družstva z Hamburku a chci, aby se měli jako doma. Proto potřebuji někoho, kdo umí vařit jídla jako z Hamburku. Pomůžeš?" />
 		<text id="coop_desc_long_4" name="Pořádám velkou párty a potřebuji ještě hodně jídla, aby byli hosté spokojení. Slyšel jsem, že tvůj catering je skvělý. Můžeš mi pomoct?" />
@@ -568,14 +568,14 @@
 		<text id="coop_desc_short_2" name="Mexická fiesta se vším, co k tomu patří!" />
 		<text id="coop_desc_short_3" name="Labskaus pro hosty z Hamburku!" />
 		<text id="coop_desc_short_4" name="Toast Hawaii na zahradní oslavu!" />
-		<text id="coop_desc_short_5" name="Skvělá čokoláda a sýr!" />
+		<text id="coop_desc_short_5" name="S čokoládou až na sýrový vrchol!" />
 		<text id="coop_desc_short_6" name="Nejlepší čokoládová pěna!" />
 		<text id="coop_desc_short_7" name="S plným žaludkem se studuje líp!" />
-		<text id="coop_desc_short_8" name="Upeč pizzu a spolupracuj na oslavě narozenin!" />
-		<text id="coop_desc_short_9" name="Pizza a těstoviny!" />
+		<text id="coop_desc_short_8" name="Upeč pizzu a další dobroty na oslavu narozenin!" />
+		<text id="coop_desc_short_9" name="Pizza! Pasta! Basta!" />
 		<text id="coop_title_1" name="KURZ VAŘENÍ" />
 		<text id="coop_title_10" name="JSOU VÁNOCE!" />
-		<text id="coop_title_11" name="KUCHAŘSKÁ BITVA!" />
+		<text id="coop_title_11" name="DORTOVÁ BITVA!" />
 		<text id="coop_title_12" name="POLÉVKOVÉ VARIACE" />
 		<text id="coop_title_13" name="VŠECHNO ASIJSKÉ" />
 		<text id="coop_title_14" name="BUDE TO OPRAVDU VYDATNÉ!" />
@@ -755,77 +755,77 @@
 		<text id="coop_desc_long_30" name="V kavárně se objevila myš a dožaduje se luxusního jídla, jinak ti zruinuje podnik! Proč je mi to nějak povědomé?" />
 	</coopmission>
 	<dialogs>
-		<text id="dialogwin_achievement_title" name="vyznamenání" />
+		<text id="dialogwin_achievement_title" name="Vyznamenání" />
 		<text id="dialogwin_avatarcreate_man" />
-		<text id="dialogwin_avatarcreate_random" name="změnit výzor" />
+		<text id="dialogwin_avatarcreate_random" name="Změnit vzhled" />
 		<text id="dialogwin_avatarcreate_txt_avatar_name" name="Jméno:" />
-		<text id="dialogwin_avatarcreate_txt_avatar_title" name="vytvoř si postavu" />
+		<text id="dialogwin_avatarcreate_txt_avatar_title" name="Vytvoř si postavu" />
 		<text id="dialogwin_avatarcreate_woman" />
-		<text id="dialogwin_avatarnameselect_copy" name="Jméno už bylo použité. Návrhy jmen:" />
+		<text id="dialogwin_avatarnameselect_copy" name="Toto jméno už někdo používá. Co třeba:" />
 		<text id="dialogwin_avatarnameselect_title" name="Ups!" />
 		<text id="dialogwin_avatar_btn_random" name="Náhoda" />
-		<text id="dialogwin_bonus_copy_achievement" name="Dosáhl jsi stupeň {0} vyznamenání! Srdečné blahopřání!" />
+		<text id="dialogwin_bonus_copy_achievement" name="Dosáhl jsi stupně {0} vyznamenání! Srdečné blahopřání!" />
 		<text id="dialogwin_bonus_copy_counter" name="Teď si můžeš koupit další pult." />
 		<text id="dialogwin_bonus_copy_dish" name="Máš přístup k novým receptům:" />
-		<text id="dialogwin_bonus_copy_expand" name="Rozšířila se kavárna! Teď máš víc místa pro tvé hosty, dekorace a mnoho jiného!" />
+		<text id="dialogwin_bonus_copy_expand" name="Rozšířil jsi svou kavárnu! Teď máš víc místa pro své hosty, dekorace a mnoho dalšího!" />
 		<text id="dialogwin_bonus_copy_fridge" name="Teď si můžeš koupit další lednici." />
-		<text id="dialogwin_bonus_copy_instant" name="Jednou tak rychle vařit. Jednou klikni a jídlo bude připraveno k servírování." />
-		<text id="dialogwin_bonus_copy_level2" name="Už jsi to viděl? Svojí kavárnu můžeš rozšířit a mít tak víc míst pro své hosty!" />
-		<text id="dialogwin_bonus_copy_login" name="Co se stalo, když jsi nebyl v kavárně:" />
-		<text id="dialogwin_bonus_copy_newwaiter" name="Teď máš ve své kavárně nového spolupracovníka! Hosté mohou přijít!" />
-		<text id="dialogwin_bonus_copy_stove" name="Teď si můžeš koupit nový sporák." />
+		<text id="dialogwin_bonus_copy_instant" name="Další okamžité uvaření! Jedním kliknutím je jídlo hotové." />
+		<text id="dialogwin_bonus_copy_level2" name="No podívejme! Svou kavárnu můžeš rozšířit a mít tak víc místa pro své hosty!" />
+		<text id="dialogwin_bonus_copy_login" name="Toto se stalo, zatímco jsi byl pryč:" />
+		<text id="dialogwin_bonus_copy_newwaiter" name="Teď máš nového spolupracovníka! Hosté mohou přijít!" />
+		<text id="dialogwin_bonus_copy_stove" name="Teď si můžeš koupit další sporák." />
 		<text id="dialogwin_bonus_copy_waiter" name="Teď můžeš přijmout dalšího číšníka." />
-		<text id="dialogwin_bonus_title_achievement" name="nové vyznamenání" />
-		<text id="dialogwin_bonus_title_counter" name="nový pult" />
-		<text id="dialogwin_bonus_title_dish" name="nové recepty" />
+		<text id="dialogwin_bonus_title_achievement" name="Nové vyznamenání" />
+		<text id="dialogwin_bonus_title_counter" name="Nový pult" />
+		<text id="dialogwin_bonus_title_dish" name="Nové recepty" />
 		<text id="dialogwin_bonus_title_expand" name="Hurá!" />
-		<text id="dialogwin_bonus_title_fridge" name="nová lednice" />
-		<text id="dialogwin_bonus_title_instant" name="častější instatní vaření" />
+		<text id="dialogwin_bonus_title_fridge" name="Nová lednice" />
+		<text id="dialogwin_bonus_title_instant" name="Častější okamžité uvaření" />
 		<text id="dialogwin_bonus_title_level2" name="Rozšířit!" />
-		<text id="dialogwin_bonus_title_login" name="Opět zde!" />
-		<text id="dialogwin_bonus_title_newwaiter" name="gratulace" />
-		<text id="dialogwin_bonus_title_stove" name="nový sporák" />
-		<text id="dialogwin_bonus_title_waiter" name="víc personálu" />
+		<text id="dialogwin_bonus_title_login" name="Vítej zpět, šéfkuchaři!" />
+		<text id="dialogwin_bonus_title_newwaiter" name="Gratulace" />
+		<text id="dialogwin_bonus_title_stove" name="Nový sporák" />
+		<text id="dialogwin_bonus_title_waiter" name="Více personálu" />
 		<text id="dialogwin_buytile_copy" name="Chceš koupit {0} obkládaček za {1}?" />
 		<text id="dialogwin_buytile_title" name="Koupit obkládačky?" />
 		<text id="dialogwin_changepassword_copy_newpass" name="Nové heslo:" />
 		<text id="dialogwin_changepassword_copy_oldpass" name="Staré heslo:" />
-		<text id="dialogwin_changepassword_title" name="změnit heslo" />
-		<text id="dialogwin_clearcounter_cancelButton" name="ponechat" />
-		<text id="dialogwin_clearcounter_okButton" name="zahodit" />
+		<text id="dialogwin_changepassword_title" name="Změnit heslo" />
+		<text id="dialogwin_clearcounter_cancelButton" name="Ponechat" />
+		<text id="dialogwin_clearcounter_okButton" name="Vyhodit" />
 		<text id="dialogwin_clearcounter_title" name="Na tomto pultu se právě servíruje jídlo. Co s ním chceš udělat?" />
-		<text id="dialogwin_clearstove_btn_cancel" name="ponechat" />
-		<text id="dialogwin_clearstove_btn_ok" name="zahodit" />
-		<text id="dialogwin_clearstove_copy" name="Dnes ještě můžeš {0}krát použít &apos;ihned uvařit&apos;." />
-		<text id="dialogwin_clearstove_title" name="Na tomto sporáku se právě uvařilo jídlo. Co s ním chceš udělat?" />
-		<text id="dialogwin_cookbook_income" name="{0} na porci" />
+		<text id="dialogwin_clearstove_btn_cancel" name="Ponechat" />
+		<text id="dialogwin_clearstove_btn_ok" name="Vyhodit" />
+		<text id="dialogwin_clearstove_copy" name="Dnes ještě můžeš {0}krát použít „Okamžité uvaření“." />
+		<text id="dialogwin_clearstove_title" name="Na tomto sporáku se právě vaří jídlo. Co s ním chceš udělat?" />
+		<text id="dialogwin_cookbook_income" name="{0} za porci" />
 		<text id="dialogwin_cookbook_readyin" name="Hotovo za: {0}" />
 		<text id="dialogwin_cookbook_servings" name="Porce: {0}" />
 		<text id="dialogwin_coopextend_nomoney" name="Nemáš dostatek zlata na prodloužení spolupráce!" />
-		<text id="dialogwin_coopreward_finish_0" name="zlato" />
-		<text id="dialogwin_coopreward_finish_1" name="stříbro" />
-		<text id="dialogwin_coopreward_finish_2" name="bronz" />
+		<text id="dialogwin_coopreward_finish_0" name="Zlato" />
+		<text id="dialogwin_coopreward_finish_1" name="Stříbro" />
+		<text id="dialogwin_coopreward_finish_2" name="Bronz" />
 		<text id="dialogwin_coopreward_title_fail" name="Spolupráce se nezdařila!" />
-		<text id="dialogwin_coopreward_title_success" name="spolupráce s {0} se zdařila" />
-		<text id="dialogwin_coopshelp_copy" name="Tady můžeš spolu s přitely plnit zakázky a vydělat tak XP a kavárenské dolary navíc.\n Čím rychleji splníte zakázku, tím lepší bude odměna!\n Jesti nebude stačit čas, je možné ho kdykoliv prodloužit!\n Ale mysli na to, že odměnu dostaneš jenom jestli budeš taky spolupracovat!" />
+		<text id="dialogwin_coopreward_title_success" name="Spolupráce se zdařila na {0}" />
+		<text id="dialogwin_coopshelp_copy" name="Tady můžeš spolu s přáteli plnit zakázky a vydělat tak XP a kavárenské dolary navíc.\n Čím rychleji splníte zakázku, tím lepší bude odměna!\n Pokud nebude stačit čas, je možné ho kdykoliv prodloužit!\n Mysli však na to, že odměnu dostaneš pouze pokud budeš taky spolupracovat!" />
 		<text id="dialogwin_coopshelp_title" name="Co je to spolupráce?" />
-		<text id="dialogwin_coop_btn_action" name="detaily" />
-		<text id="dialogwin_coop_btn_activecoops" name="aktivní" />
-		<text id="dialogwin_coop_btn_join" name="připojit se k spolupráci" />
-		<text id="dialogwin_coop_btn_newcoop" name="SPUSTI SPOLUPRÁCI" />
-		<text id="dialogwin_coop_btn_quit" name="přerušit spolupráci" />
-		<text id="dialogwin_coop_extendtime_copy" name="Chceč prodloužit spolupráci za {0} zlata? Zlatý čas: {1} hodin Stříbrný čas: {2} hodin Bronzový čas: {3} hodin" />
-		<text id="dialogwin_coop_extendtime_title" name="Víc času?" />
-		<text id="dialogwin_coop_maxdone" name="Dnes už máš jednu spolupráci! S další můžeš začít až zítra!" />
+		<text id="dialogwin_coop_btn_action" name="Detaily" />
+		<text id="dialogwin_coop_btn_activecoops" name="AKTIVNÍ" />
+		<text id="dialogwin_coop_btn_join" name="Připojit se" />
+		<text id="dialogwin_coop_btn_newcoop" name="SPUSTIT SPOLUPRÁCI" />
+		<text id="dialogwin_coop_btn_quit" name="Přerušit spolupráci" />
+		<text id="dialogwin_coop_extendtime_copy" name="Chceš prodloužit spolupráci za {0} zlata? Zlatý čas: {1} hodin Stříbrný čas: {2} hodin Bronzový čas: {3} hodin" />
+		<text id="dialogwin_coop_extendtime_title" name="Potřebuješ víc času?" />
+		<text id="dialogwin_coop_maxdone" name="Pro dnešek jsi vyčerpal všechny pokusy! Další spolupráci můžeš začít až zítra!" />
 		<text id="dialogwin_coop_maxuser" name="Maximální počet účastníků: {0}" />
 		<text id="dialogwin_coop_member" name="Účastníci spolupráce:" />
-		<text id="dialogwin_coop_minlevel" name="Minimální level účasti: {0}" />
-		<text id="dialogwin_coop_quit_copy" name="Opravdu chceš přerušit tento typ spolupráce?" />
+		<text id="dialogwin_coop_minlevel" name="Minimální úroveň pro účast: {0}" />
+		<text id="dialogwin_coop_quit_copy" name="Opravdu chceš přerušit tuto spolupráci?" />
 		<text id="dialogwin_coop_subtitle" name="Tohle musíte uvařit:" />
-		<text id="dialogwin_coop_timeInfo" name="V čase:" />
+		<text id="dialogwin_coop_timeInfo" name="Splň za:" />
 		<text id="dialogwin_coop_timeleft" name="Zbývající čas:" />
-		<text id="dialogwin_coop_txt_noactive" name="Momentálně nejsou aktivní žádné spolupráce.\nZačni spolupráci!" />
-		<text id="dialogwin_coop_txt_title" name="spolupráce" />
+		<text id="dialogwin_coop_txt_noactive" name="Momentálně nejsou aktivní žádné spolupráce. Proč jednu nezačít?" />
+		<text id="dialogwin_coop_txt_title" name="Spolupráce" />
 		<text id="dialogwin_coop_tab_progress" name="PROGRESS" />
 		<text id="dialogwin_coop_tab_chat" name="CHAT" />
 		<text id="dialogwin_coop_owner" name="Co-op owner" />
@@ -837,201 +837,201 @@
 		<text id="coop_msg_3" name="{0} would like to cook {1} {2} times." />
 		<text id="coop_msg_4" name="{0} cooked {2}x {1}." />
 		<text id="coop_msg_5" name="{0} extended the Co-Op." />
-		<text id="dialogwin_decoshophelp_copy" name="Jestli svůj nábytek nebo dekorace přesuneš na lištu a ne na pokladnu, budou uloženy. Když je potom znova přesuneš do kavárny, nebude Tě to nic stát. Počet kusů jednotlivých věcí uvidíš v červeném políčku." />
-		<text id="dialogwin_decoshophelp_copy_1" name="Nábytek a dekorace, které mají vysokou úroveň určitě zvíší i úroveň kavárny! Jak luxusní je tvoje kavárna?" />
-		<text id="dialogwin_decoshophelp_title" name="Uložit nábytek/dekorace?" />
+		<text id="dialogwin_decoshophelp_copy" name="Pokud svůj nábytek nebo dekorace přesuneš na lištu a ne na pokladnu, budou uskladněny. Poté je můžeš znovu přesunout do kavárny. Přesun ze skladu tě nic stát nebude. Počet uskladněných kusů vidíš v červeném políčku." />
+		<text id="dialogwin_decoshophelp_copy_1" name="Nábytek a dekorace mají úroveň luxusu. V součtu to zvýší úroveň tvé kavárny! Jak luxusní je tvoje kavárna?" />
+		<text id="dialogwin_decoshophelp_title" name="Uskladnit nábytek/dekorace?" />
 		<text id="dialogwin_decoshophelp_title_1" name="Úroveň luxusu?" />
-		<text id="dialogwin_dishmastery_copy_0" name="Za {0} jsi obdržel jednu hvězičku!" />
-		<text id="dialogwin_dishmastery_copy_1" name="Dej svým přátelům pár porci navíc!" />
-		<text id="dialogwin_dishmastery_info" name="S každou hvězdičkou bude tvůj pokrm ziskovější!" />
+		<text id="dialogwin_dishmastery_copy_0" name="Za {0} jsi obdržel hvězdičku!" />
+		<text id="dialogwin_dishmastery_copy_1" name="Dej svým přátelům pár porcí navíc!" />
+		<text id="dialogwin_dishmastery_info" name="S každou hvězdičkou bude tvůj pokrm lepší!" />
 		<text id="dialogwin_dishmastery_title" name="Nová hvězdička!" />
-		<text id="dialogwin_fancycooking_title" name="Chceš okořenit jídlo pomoci {0}?" />
-		<text id="dialogwin_featureUnlocked_coop" name="Jdi do spolupráce se svými přáteli!" />
-		<text id="dialogwin_featureUnlocked_decoration" name="Nové dekorace odblokované pro Tebe!" />
-		<text id="dialogwin_featureUnlocked_fancy" name="Dodej pokrmům extra koření pomocí zábavných přísad!" />
-		<text id="dialogwin_featureUnlocked_frosty" name="Objev Frosty a uhaš žízen hostů!" />
-		<text id="dialogwin_featureUnlocked_marketplace" name="Najdi nové přátelé na trhu!" />
-		<text id="dialogwin_featureUnlocked_muffinman" name="Zkus svoje štěstí v Muffin Man!" />
-		<text id="dialogwin_featureUnlocked_ranking" name="Navštiv jiné hráče pomocí žebříčku pořadí!" />
-		<text id="dialogwin_featureUnlocked_staff" name="Najmi nového číšníka, aby obsloužil Tvé hosty!" />
-		<text id="dialogwin_featureUnlocked_wheeloffortune" name="Zkus svoje štěstí v kole štěstí!" />
-		<text id="dialogwin_FriendShop_copy" name="Potřebuješ ještě {0} síťových přátel, kteří ti pomohou při budování tvé kavárny! Ale můžes si taky najmout řemeslníka za {1} zlata!" />
-		<text id="dialogwin_FriendShop_title" name="noví přátelé" />
-		<text id="dialogwin_giftbox_close" name="zavřít" />
-		<text id="dialogwin_giftbox_friendlist_empty" name="Každému síťovému příteli můžeš poslat jenom jeden dárek denně." />
-		<text id="dialogwin_giftbox_friendlist_notavailable" name="Dárky pro přátele můžeš posílat až o zítra!" />
-		<text id="dialogwin_giftbox_ggsgifts_empty" name="Žádné dárky! S denním bonusem můžeš dostat nové dárky!" />
+		<text id="dialogwin_fancycooking_title" name="Chceš toto jídlo okořenit přísadou {0}?" />
+		<text id="dialogwin_featureUnlocked_coop" name="Začni spolupráci se svými přáteli!" />
+		<text id="dialogwin_featureUnlocked_decoration" name="Nyní máš přístup k novým dekoracím!" />
+		<text id="dialogwin_featureUnlocked_fancy" name="Dodej pokrmům extra koření pomocí speciálních přísad!" />
+		<text id="dialogwin_featureUnlocked_frosty" name="Objev Frosty a uhas žízeň hostů!" />
+		<text id="dialogwin_featureUnlocked_marketplace" name="Najdi si nové přátele na trhu!" />
+		<text id="dialogwin_featureUnlocked_muffinman" name="Zkus své štěstí v pekárně muffinů!" />
+		<text id="dialogwin_featureUnlocked_ranking" name="Navštiv ostatní hráče v žebříčku!" />
+		<text id="dialogwin_featureUnlocked_staff" name="Najmi nového číšníka, aby obsloužil tvé hosty!" />
+		<text id="dialogwin_featureUnlocked_wheeloffortune" name="Zkus své štěstí v kole štěstí!" />
+		<text id="dialogwin_FriendShop_copy" name="Potřebuješ ještě {0} přátel, kteří ti pomohou při budování tvé kavárny! Můžeš si však také najmout řemeslníka za {1} zlata!" />
+		<text id="dialogwin_FriendShop_title" name="Noví přátelé" />
+		<text id="dialogwin_giftbox_close" name="Zavřít" />
+		<text id="dialogwin_giftbox_friendlist_empty" name="Každému příteli můžeš poslat jen jeden dárek denně." />
+		<text id="dialogwin_giftbox_friendlist_notavailable" name="Dárky pro přátele můžeš posílat až zase zítra!" />
+		<text id="dialogwin_giftbox_ggsgifts_empty" name="Žádné dárky! Nové dárky získáš v bonusu za přihlášení!" />
 		<text id="dialogwin_giftbox_mygifts_empty" name="Nedostal jsi žádné dárky. Pošli nějaké přátelům, možná ti taky něco pošlou." />
-		<text id="dialogwin_giftbox_remove" name="dát pryč" />
-		<text id="dialogwin_giftbox_send" name="darovat" />
-		<text id="dialogwin_giftbox_sendablegifts_empty" name="Dnes bohužel nejsou žádné dárky." />
+		<text id="dialogwin_giftbox_remove" name="Vyhodit" />
+		<text id="dialogwin_giftbox_send" name="Darovat" />
+		<text id="dialogwin_giftbox_sendablegifts_empty" name="Dnes bohužel nemáš žádné dárky." />
 		<text id="dialogwin_giftbox_title" name="Dárky!" />
-		<text id="dialogwin_giftbox_use" name="použít" />
-		<text id="dialogwin_highscore_luxury" name="luxus" />
-		<text id="dialogwin_highscore_name" name="jméno" />
-		<text id="dialogwin_highscore_rank" name="pořadí" />
-		<text id="dialogwin_highscore_searchtext" name="hledat jméno/pořadí" />
-		<text id="dialogwin_highscore_title" name="žebříček" />
+		<text id="dialogwin_giftbox_use" name="Použít" />
+		<text id="dialogwin_highscore_luxury" name="Luxus" />
+		<text id="dialogwin_highscore_name" name="Jméno" />
+		<text id="dialogwin_highscore_rank" name="Pořadí" />
+		<text id="dialogwin_highscore_searchtext" name="Hledat jméno/pořadí" />
+		<text id="dialogwin_highscore_title" name="Žebříček" />
 		<text id="dialogwin_ingamehelp_1_1" name="Jak uvařím jídlo?" />
-		<text id="dialogwin_ingamehelp_1_2" name="Na sporáku připravuješ jídla pro své hosty. Proto si musíš vybrat recept a připravit ho pomocí více kliknutí." />
+		<text id="dialogwin_ingamehelp_1_2" name="Na sporáku připravuješ jídla pro své hosty. K tomu si musíš vybrat recept a připravit ho pomocí více kliknutí." />
 		<text id="dialogwin_ingamehelp_1_3" name="V kuchařské knize najdeš přehled receptů a seznam potřebných přísad." />
 		<text id="dialogwin_ingamehelp_1_4" name="Přísady potřebné na recept najdeš v obchodě s přísadami." />
-		<text id="dialogwin_ingamehelp_1_5" name="Když už máš všechny přísady, klikni na „uvařit“ a připrav tak jídlo." />
-		<text id="dialogwin_ingamehelp_1_6" name="Jestli je jídlo hotové po stanoveném čase, můžeš ho položit na pult a připravit ho k servírování." />
-		<text id="dialogwin_ingamehelp_1_7" name="Použité nadobí je špinavé a před dalším použitím ho musíš umýt." />
+		<text id="dialogwin_ingamehelp_1_5" name="Jakmile máš všechny přísady, klikni na „Uvařit“ a připrav tak jídlo." />
+		<text id="dialogwin_ingamehelp_1_6" name="Jídlo je po stanoveném čase hotové. Poté jej můžeš položit na pult a připravit k servírování." />
+		<text id="dialogwin_ingamehelp_1_7" name="Sporák je špinavý, před dalším použitím jej musíš vyčistit." />
 		<text id="dialogwin_ingamehelp_2_1" name="Co musím vědět o přísadách?" />
-		<text id="dialogwin_ingamehelp_2_2" name="Sem uložíš zakoupené přísady. Každá lednice má omezenou kapacitu. Nemůžeš nakupovat do zásoby." />
-		<text id="dialogwin_ingamehelp_2_3" name="Zábavné přísady slouží jako koření pro Tvé jídla. Když je použiješ, získáš víc porcií a XP. Kromě toho nezabírají žádné místo v lednici." />
-		<text id="dialogwin_ingamehelp_2_4" name="Některé přísady občas nejsou k dispozici. Proto Ti může pomoct kurýr. Za malou odměnu budeš mít vždy všechno poruce." />
+		<text id="dialogwin_ingamehelp_2_2" name="Zde se uloží zakoupené přísady. Každá lednice má omezenou kapacitu, ale vždy je dobré nakoupit do zásoby." />
+		<text id="dialogwin_ingamehelp_2_3" name="Speciální přísady slouží jako koření pro tvá jídla. Když je použiješ, získáš víc porcí a XP. Kromě toho nezabírají žádné místo v lednici." />
+		<text id="dialogwin_ingamehelp_2_4" name="Některé přísady občas nejsou k dispozici - s tím ti může pomoct kurýr. Za malou odměnu budeš mít vždy všechno po ruce." />
 		<text id="dialogwin_ingamehelp_2_5" name="Tyto přísady jsou pořád k dispozici:" />
-		<text id="dialogwin_ingamehelp_3_1" name="Cena a hodnota" />
-		<text id="dialogwin_ingamehelp_3_2" name="Body za zkušenosti  dostaneš za servírování jídel. Další možnosti jsou: práce jako číšník, úspěšná spolupráce, vyznamenání nebo servírování nápojů." />
-		<text id="dialogwin_ingamehelp_3_3" name="Tvoje oblíbenost určuje kolik hostí Tě navštíví. Tvoje oblíbenost stoupá, když odcházejí spokojení. Ale může i klesat, když jsou hosté nespokojení. Hosté jsou spokojení, když dostanou něco k jídlu." />
-		<text id="dialogwin_ingamehelp_3_4" name="Kavárenské dolary vyděláš prodejem jídel. Další možnosti jsou: pracovat jako číšník, úspěšné spolupráce nebo vyznamenání." />
-		<text id="dialogwin_ingamehelp_3_5" name="Každý předmět v menu přestavby má luxusní hodnotu. To se ukáže na oblíbenosti kavárny. Čím luxusnější, tím vyšší oblíbenost..." />
+		<text id="dialogwin_ingamehelp_3_1" name="Hodnoty a spol." />
+		<text id="dialogwin_ingamehelp_3_2" name="Body zkušeností dostaneš za servírování jídel. Další možnosti jsou: práce jako číšník, úspěšná spolupráce, vyznamenání nebo servírování nápojů." />
+		<text id="dialogwin_ingamehelp_3_3" name="Tvá oblíbenost určuje, kolik hostů tě navštíví. Tvá oblíbenost stoupá, když odcházejí spokojení, ale může i klesat, když jsou nespokojení. Hosté jsou spokojení, když dostanou něco k jídlu." />
+		<text id="dialogwin_ingamehelp_3_4" name="Kavárenské dolary vyděláš prodejem jídel. Další možnosti jsou: pracovat jako číšník, úspěšná spolupráce nebo vyznamenání." />
+		<text id="dialogwin_ingamehelp_3_5" name="Každý předmět v menu přestavby má úroveň luxusu. To se ukáže na oblíbenosti kavárny. Čím luxusnější, tím lépe..." />
 		<text id="dialogwin_ingamehelp_3_6" name="V menu přestavby najdeš sporáky, pulty, stoly a mnoho jiných předmětů. Buď kreativní!" />
-		<text id="dialogwin_ingamehelp_3_7" name="Jestli je Tvá kavárna malá, máš možnost přestavět jí a získat tak víc místa pro hosty." />
-		<text id="dialogwin_ingamehelp_4_1" name="Co bych ještě měl vědět?" />
-		<text id="dialogwin_ingamehelp_4_2" name="Na trhu poznáš nové přátelé, můžeš najít novou práci nebo chatovat s jinými hráči." />
-		<text id="dialogwin_ingamehelp_4_3" name="Vyznamenání dostaneš za různé akce, jsou doplňkovým zdrojem XP a kavárenských dolarů." />
-		<text id="dialogwin_ingamehelp_4_4" name="Na trhu můžeš najmout jiné hráče jako číšniky do své kavárny nebo se nechat sám najmout jako číšník." />
-		<text id="dialogwin_ingamehelp_4_5" name="Spolupráce je společný projekt, který můžeš hrát se svými přáteli. V případě úspěchu získaš odměnu." />
-		<text id="dialogwin_ingamehelp_4_6" name="Tvoji číšníci servírují čekajícím hostům hotové jídla a odnášejí špinavé nádobí ze stolů." />
-		<text id="dialogwin_ingamehelp_4_7" name="Uvařené jídla, které se na pult nedostanou včas se zkazí." />
+		<text id="dialogwin_ingamehelp_3_7" name="Pokud je tvá kavárna malá, máš možnost ji zvětšit a získat tak více místa pro hosty." />
+		<text id="dialogwin_ingamehelp_4_1" name="Co bych měl ještě vědět?" />
+		<text id="dialogwin_ingamehelp_4_2" name="Na trhu poznáš nové přátele, můžeš najít novou práci nebo chatovat s ostatními hráči." />
+		<text id="dialogwin_ingamehelp_4_3" name="Vyznamenání dostaneš za všemožné akce, jsou doplňkovým zdrojem XP a kavárenských dolarů." />
+		<text id="dialogwin_ingamehelp_4_4" name="Na trhu můžeš najmout ostatní hráče jako číšníky do své kavárny nebo se nechat sám jako číšník najmout." />
+		<text id="dialogwin_ingamehelp_4_5" name="Spolupráce je společný projekt, na kterém můžeš pracovat se svými přáteli. V případě úspěchu získáš odměnu." />
+		<text id="dialogwin_ingamehelp_4_6" name="Tví číšníci servírují čekajícím hostům hotová jídla a odnášejí špinavé nádobí ze stolů." />
+		<text id="dialogwin_ingamehelp_4_7" name="Uvařená jídla, která se na pult nedostanou včas, se zkazí." />
 		<text id="dialogwin_ingamehelp_ingredients" name="Přísady" />
-		<text id="dialogwin_ingredient_all" name="všechno" />
-		<text id="dialogwin_ingredient_emptyfridge" name="Škoda, tvá lednice je prázdná! Aby jsi mohl uvařit něco nové, musíš v obchodě s přísadami koupit přísady." />
-		<text id="dialogwin_ingredient_fancy" name="speciální přísady" />
-		<text id="dialogwin_ingredient_fruits" name="plodiny" />
-		<text id="dialogwin_ingredient_instore" name="x sklad" />
-		<text id="dialogwin_ingredient_meat" name="maso" />
-		<text id="dialogwin_ingredient_notinstock" name="Dnes není!" />
-		<text id="dialogwin_ingredient_shoplayer" name="obchod s přísadami" />
-		<text id="dialogwin_ingredient_storecapacity" name="kapacita:" />
-		<text id="dialogwin_ingredient_storeinused" name="v lednici:" />
-		<text id="dialogwin_ingredient_storelayer" name="lednice" />
-		<text id="dialogwin_ingredient_vegatable" name="vegetariánske" />
-		<text id="dialogwin_instantcooking_copy" name="Chceš Ihned uvařit? Možné ještě {0} krát!" />
-		<text id="dialogwin_instantcooking_title" name="Chceš\n&apos;ihned uvařit&apos;?" />
-		<text id="dialogwin_jobpaycheck_copy" name="Usilovní číšníci budou oceněni! Kromě spropitného můžeš sbírat i zkušenosti." />
-		<text id="dialogwin_jobpaycheck_title" name="účet" />
-		<text id="dialogwin_levelup_copy" name="Dostal jsi se do levelu {0}!" />
-		<text id="dialogwin_levelup_copy_1" name="Tvoje odměna:" />
-		<text id="dialogwin_levelup_copy_2" name="Odblokováno pro Tebe:" />
-		<text id="dialogwin_levelup_title" name="LEVEL UP" />
-		<text id="dialogwin_lonelyingredient_copy" name="Tvůj číšník našel bednu s tajemnou přísadou!\n\Dej ji přátelům!" />
+		<text id="dialogwin_ingredient_all" name="Vše" />
+		<text id="dialogwin_ingredient_emptyfridge" name="Škoda, tvá lednice je prázdná! Abys mohl něco uvařit, musíš v obchodě s přísadami koupit přísady." />
+		<text id="dialogwin_ingredient_fancy" name="Speciální přísady" />
+		<text id="dialogwin_ingredient_fruits" name="Ovoce" />
+		<text id="dialogwin_ingredient_instore" name="x na skladě" />
+		<text id="dialogwin_ingredient_meat" name="Maso" />
+		<text id="dialogwin_ingredient_notinstock" name="Dnes vyprodáno!" />
+		<text id="dialogwin_ingredient_shoplayer" name="Obchod s přísadami" />
+		<text id="dialogwin_ingredient_storecapacity" name="Kapacita:" />
+		<text id="dialogwin_ingredient_storeinused" name="V lednici:" />
+		<text id="dialogwin_ingredient_storelayer" name="Lednice" />
+		<text id="dialogwin_ingredient_vegatable" name="Vegetariánské" />
+		<text id="dialogwin_instantcooking_copy" name="Chceš použít Okamžité uvaření? Možné ještě {0}krát!" />
+		<text id="dialogwin_instantcooking_title" name="Chceš použít\n„Okamžité uvaření“?" />
+		<text id="dialogwin_jobpaycheck_copy" name="Usilovní číšníci budou náležitě oceněni! Kromě spropitného můžeš sbírat i zkušenosti." />
+		<text id="dialogwin_jobpaycheck_title" name="Účet" />
+		<text id="dialogwin_levelup_copy" name="Dosáhl jsi úrovně {0}!" />
+		<text id="dialogwin_levelup_copy_1" name="Tvá odměna:" />
+		<text id="dialogwin_levelup_copy_2" name="Odemklo se ti:" />
+		<text id="dialogwin_levelup_title" name="NOVÁ ÚROVEŇ" />
+		<text id="dialogwin_lonelyingredient_copy" name="Tvůj číšník našel bednu s tajemnou přísadou!\n\nDej ji přátelům!" />
 		<text id="dialogwin_lonelyingredient_title" name="Překvapení!" />
-		<text id="dialogwin_lonelytip_copy" name="Jeden host ti dal obrovské dýško!\n\nDej část z něho přatelům!" />
+		<text id="dialogwin_lonelytip_copy" name="Jeden host ti dal obrovské dýško!\n\nDej část z něj přátelům!" />
 		<text id="dialogwin_lonelytip_title" name="Hurá!" />
-		<text id="dialogwin_muffinman_beforebet" name="Zvol si svůj vklad. Jestli vyhraješ, dostaneš dvojnásobek zpátky!" />
+		<text id="dialogwin_muffinman_beforebet" name="Zadej svou sázku. Pokud vyhraješ, dostaneš dvojnásobek zpátky!" />
 		<text id="dialogwin_muffinman_btn_again" name="Ještě jednou!" />
 		<text id="dialogwin_muffinman_btn_go" name="Do toho!" />
-		<text id="dialogwin_muffinman_header" name="Hrát Najdi nádívku!" />
-		<text id="dialogwin_muffinman_lostbet" name="Škoda. Nejde pořád vyhrávat! Možná příště..." />
-		<text id="dialogwin_muffinman_nomoney" name="Na tento zásah nemáš dostatek kavárenských dolarů/zlata!" />
-		<text id="dialogwin_muffinman_nopayment" name="O zlato můžeš hrát jenom jestli jsi už alespoň jednou nějaké koupil!" />
-		<text id="dialogwin_muffinman_noregister" name="&quot;Najdi nádivku&quot; můžeš hrát jen jako registrovaný hráč!" />
+		<text id="dialogwin_muffinman_header" name="Najdi náplň!" />
+		<text id="dialogwin_muffinman_lostbet" name="Škoda. Nejde pořád jen vyhrávat! Možná příště..." />
+		<text id="dialogwin_muffinman_nomoney" name="Na tuto sázku nemáš dostatek kavárenských dolarů/zlata!" />
+		<text id="dialogwin_muffinman_nopayment" name="O zlato můžeš hrát až od úrovně 10!" />
+		<text id="dialogwin_muffinman_noregister" name="„Najdi náplň“ můžeš hrát jen jako registrovaný hráč!" />
 		<text id="dialogwin_muffinman_nosale" name="Pekárnu muffinů nemůžeš prodat!" />
 		<text id="dialogwin_muffinman_onlyonebuy" name="Do své kavárny můžeš umístit jenom jednu pekárnu muffinů!" />
-		<text id="dialogwin_muffinman_placedbet" name="Velmi dobře! Ve kterém muffinu se nachází nádivka?" />
-		<text id="dialogwin_muffinman_toohighbet" name="Tak moc nemůžeš stavit! Maximální částka činí {0} zlata a {1} kavárenských dolarů!" />
-		<text id="dialogwin_muffinman_wonbet" name="Hmm, chutné! Našel jsi nádivku! Zkus to hned ještě jednou." />
-		<text id="dialogwin_nomoney_avatarchange" name="Nemáš dostatek zlata na převlíknutí!" />
-		<text id="dialogwin_nomoney_clean_copy" name="Na čištění sporáku nemáš dost kavárenských dolarů." />
-		<text id="dialogwin_nomoney_copy" name="Ups, bohužel nemáš dost kavárenských dolarů/zlata ke koupě tohoto předmětu!" />
-		<text id="dialogwin_nomoney_courier" name="Nemáš dostatek kávárenských dolarů/zlata k zaplacení kurýra!" />
-		<text id="dialogwin_nomoney_instantcook_copy" name="Nemáš dostatek kavárenských dolarů k použití ihned uvařit." />
-		<text id="dialogwin_nomoney_moregold" name="koupit kavárenský dolar/zlato" />
+		<text id="dialogwin_muffinman_placedbet" name="Velmi dobře! Ve kterém muffinu se nachází náplň?" />
+		<text id="dialogwin_muffinman_toohighbet" name="Tak moc vsadit nemůžeš! Tvá maximální sázka může být {0} zlata a {1} kavárenských dolarů!" />
+		<text id="dialogwin_muffinman_wonbet" name="Hmm, chutné! Našel jsi náplň! Zkus to ještě jednou." />
+		<text id="dialogwin_nomoney_avatarchange" name="Nemáš dostatek zlata na převléknutí!" />
+		<text id="dialogwin_nomoney_clean_copy" name="Na čištění sporáku nemáš dost kavárenských dolarů. Čištění stojí 1 kavárenský dolar!" />
+		<text id="dialogwin_nomoney_copy" name="Ups, bohužel nemáš dost kavárenských dolarů/zlata ke koupi tohoto předmětu!" />
+		<text id="dialogwin_nomoney_courier" name="Nemáš dostatek kavárenských dolarů/zlata k zaplacení kurýra!" />
+		<text id="dialogwin_nomoney_instantcook_copy" name="Nemáš dostatek zlata k použití okamžitého uvaření." />
+		<text id="dialogwin_nomoney_moregold" name="Koupit kavárenské dolary/zlato" />
 		<text id="dialogwin_nomoney_npchire" name="Nemáš dostatek zlata k přijmutí nového číšníka!" />
 		<text id="dialogwin_nomoney_ok" name="OK" />
-		<text id="dialogwin_nomoney_title" name="nedostatek kavárenských dolarů/zlata" />
+		<text id="dialogwin_nomoney_title" name="Nedostatek kavárenských dolarů/zlata" />
 		<text id="dialogwin_noreward_copy" name="Odměnu si už bohužel vyzvedl jiný hráč!" />
 		<text id="dialogwin_noreward_title" name="Škoda!" />
-		<text id="dialogwin_perfectdish_copy" name="Dnes si {0} výborně vařil!\nDej přátelům pár porcí navíc!" />
-		<text id="dialogwin_perfectdish_title" name="Skvelé!" />
-		<text id="dialogwin_presentreceived_copy" name="Tvůj dárek na uvítanou v hodnotě {0} zlata byl připsaný na Tvé konto." />
-		<text id="dialogwin_presentreceived_title" name="Obdržet dárek!" />
+		<text id="dialogwin_perfectdish_copy" name="Dokonale uvařeno: {0}!\nDej přátelům pár porcí navíc!" />
+		<text id="dialogwin_perfectdish_title" name="Skvělé!" />
+		<text id="dialogwin_presentreceived_copy" name="Tvůj dárek na uvítanou v hodnotě {0} zlata byl připsaný na tvůj účet." />
+		<text id="dialogwin_presentreceived_title" name="Dostal jsi dárek!" />
 		<text id="dialogwin_presentreminder_btn_send" name="Odeslat" />
-		<text id="dialogwin_presentreminder_copy1" name="Jednoduše klikni na zlatý link v e-mailu a získej {0} zlata!" />
-		<text id="dialogwin_presentreminder_copy2" name="Ano, odeslat {0} zlata na mojí e-mailovou adresu:" />
-		<text id="dialogwin_presentreminder_title" name="{0} zlata pro Tebe!" />
-		<text id="dialogwin_receiveitem_copy" name="Odměna je v dárkovém boxu!" />
+		<text id="dialogwin_presentreminder_copy1" name="Jednoduše klikni na zlatý odkaz v e-mailu a získej {0} zlata!" />
+		<text id="dialogwin_presentreminder_copy2" name="Ano, odeslat {0} zlata na moji e-mailovou adresu:" />
+		<text id="dialogwin_presentreminder_title" name="{0} zlata pro tebe!" />
+		<text id="dialogwin_receiveitem_copy" name="Tvá odměna je v dárkovém boxu!" />
 		<text id="dialogwin_receiveitem_title" name="Hurá!" />
-		<text id="dialogwin_receivemoney_copy" name="Odměna ti byla právě připsána!" />
+		<text id="dialogwin_receivemoney_copy" name="Odměna ti byla připsána!" />
 		<text id="dialogwin_receivemoney_title" name="Gratulace!" />
-		<text id="dialogwin_refreshfood_btn_clean" name="očistit" />
-		<text id="dialogwin_refreshfood_btn_refresh" name="zachránit jídlo" />
-		<text id="dialogwin_refreshfood_title" name="Chceš občerstvit Tvoje jídlo?" />
-		<text id="dialogwin_register_agbs" name="akceptovat Všeobecné\nobchodní podmínky" />
-		<text id="dialogwin_register_mail" name="e-mail" />
-		<text id="dialogwin_register_password" name="heslo" />
-		<text id="dialogwin_register_title" name="registrovat se" />
-		<text id="dialogwin_sendgift_send" name="darovat" />
-		<text id="dialogwin_sendgift_titel" name="darovat..." />
+		<text id="dialogwin_refreshfood_btn_clean" name="Očistit" />
+		<text id="dialogwin_refreshfood_btn_refresh" name="Zachránit jídlo" />
+		<text id="dialogwin_refreshfood_title" name="Chceš zachránit své jídlo?" />
+		<text id="dialogwin_register_agbs" name="Akceptovat Všeobecné obchodní podmínky" />
+		<text id="dialogwin_register_mail" name="E-mail" />
+		<text id="dialogwin_register_password" name="Heslo" />
+		<text id="dialogwin_register_title" name="Registrovat se" />
+		<text id="dialogwin_sendgift_send" name="Darovat" />
+		<text id="dialogwin_sendgift_titel" name="Darovat..." />
 		<text id="dialogwin_settings_email" name="Zablokovat příjem e-mailů" />
-		<text id="dialogwin_settings_general" name="Obecně" />
-		<text id="dialogwin_settings_high" name="Velké" />
-		<text id="dialogwin_settings_low" name="Malé" />
-		<text id="dialogwin_settings_medium" name="Středné" />
+		<text id="dialogwin_settings_general" name="Obecné" />
+		<text id="dialogwin_settings_high" name="Vysoká" />
+		<text id="dialogwin_settings_low" name="Nízká" />
+		<text id="dialogwin_settings_medium" name="Střední" />
 		<text id="dialogwin_settings_quality" name="Kvalita" />
-		<text id="dialogwin_settings_cappFancy" name="Skip Fancy Ingredients" />
-		<text id="dialogwin_shippingconfirmation_copy1" name="Klikni na link v e-mailu a vyzvedni si tak zlato." />
-		<text id="dialogwin_shippingconfirmation_copy2" name="Jěště si nedostal e-mail? Může to trvat pár minut. Když pak není ani v části pro spam, pomůže Ti náš support." />
+		<text id="dialogwin_settings_cappFancy" name="Přeskočit speciální přísady" />
+		<text id="dialogwin_shippingconfirmation_copy1" name="Klikni na odkaz v e-mailu a vyzvedni si tak zlato." />
+		<text id="dialogwin_shippingconfirmation_copy2" name="Ještě jsi nedostal e-mail? Může to trvat pár minut. Pokud jej nenajdeš ani ve složce spam, pomůže ti naše podpora." />
 		<text id="dialogwin_shippingconfirmation_title" name="Zlatý e-mail je venku!" />
-		<text id="dialogwin_smoothiemakerhelp_copy" name="Tady můžeš míchat nápoje a podávat je hostům.  Zvol si nápoj a klikni na &quot;Namíchat&quot;.  Jestli chceš podávat drink, jednoduše klikni na &quot;žíznivé&quot; hosty než najdou místo. &quot;Žíznivé&quot; hosty poznáš podle ikonky nad hlavou." />
-		<text id="dialogwin_smoothiemakerhelp_title" name="Jak prodávám drinky?" />
-		<text id="dialogwin_smoothiemaker_allserved_copy" name="Naservíroval si všechny porce! Počkej než bude Frosty prázdný a připrav nové nápoje!" />
-		<text id="dialogwin_smoothiemaker_nofrosty_btn_toshop" name="Do prodejny" />
-		<text id="dialogwin_smoothiemaker_nofrosty_copy" name="Jestli chceš připravovat nápoje, musíš si nejdřív koupit Frosty!" />
-		<text id="dialogwin_smoothiemaker_nomoney_copy" name="Nemáš dostatek kavárenských dolarů/zlata na tento drink!" />
-		<text id="dialogwin_smoothiemaker_noservings_copy" name="Už nemáš žádné drinky! Namixuj něco nové!" />
-		<text id="dialogwin_smoothiemaker_onlyonebuy" name="Do své kavárny můžeš umístnit jenom jeden Frosty!" />
+		<text id="dialogwin_smoothiemakerhelp_copy" name="Tady můžeš míchat nápoje a podávat je hostům. Vyber si nápoj a klikni na „Namíchat“. Pro podání nápoje jednoduše klikni na „žíznivé“ hosty, než najdou místo. „Žíznivé“ hosty poznáš podle ikonky nad hlavou." />
+		<text id="dialogwin_smoothiemakerhelp_title" name="Jak prodám nápoje?" />
+		<text id="dialogwin_smoothiemaker_allserved_copy" name="Naservíroval jsi všechny porce! Počkej, až bude Frosty prázdný, a připrav nové nápoje!" />
+		<text id="dialogwin_smoothiemaker_nofrosty_btn_toshop" name="Do obchodu" />
+		<text id="dialogwin_smoothiemaker_nofrosty_copy" name="Pokud chceš připravovat nápoje, musíš si nejdřív koupit Frosty!" />
+		<text id="dialogwin_smoothiemaker_nomoney_copy" name="Nemáš dostatek kavárenských dolarů/zlata na namíchání tohoto nápoje!" />
+		<text id="dialogwin_smoothiemaker_noservings_copy" name="Už nemáš žádné nápoje! Namíchej něco nového!" />
+		<text id="dialogwin_smoothiemaker_onlyonebuy" name="Do své kavárny můžeš umístit jen jeden Frosty!" />
 		<text id="dialogwin_smoothiemaker_txt_title" name="FROSTY" />
-		<text id="dialogwin_staffmanagement_btn_fire" name="vyhodit" />
-		<text id="dialogwin_staffmanagement_favorite" name="Činnost?" />
-		<text id="dialogwin_staffmanagement_favorite0" name="odklízet" />
-		<text id="dialogwin_staffmanagement_favorite100" name="servírovat" />
-		<text id="dialogwin_staffmanagement_fire" name="Opustit?" />
+		<text id="dialogwin_staffmanagement_btn_fire" name="Propustit" />
+		<text id="dialogwin_staffmanagement_favorite" name="Činnost" />
+		<text id="dialogwin_staffmanagement_favorite0" name="Odklízet" />
+		<text id="dialogwin_staffmanagement_favorite100" name="Servírovat" />
+		<text id="dialogwin_staffmanagement_fire" name="Propuštění" />
 		<text id="dialogwin_staffmanagement_renamecopy" name="Dej svému číšníkovi nové jméno:" />
-		<text id="dialogwin_staffmanagement_renametitle" name="přejmenovat" />
-		<text id="dialogwin_staff_hire" name="přijmout" />
-		<text id="dialogwin_staff_management" name="spravovat" />
-		<text id="dialogwin_staff_new" name="nový číšník" />
-		<text id="dialogwin_staff_title" name="tvoji číšníci" />
+		<text id="dialogwin_staffmanagement_renametitle" name="Přejmenování" />
+		<text id="dialogwin_staff_hire" name="Přijmout" />
+		<text id="dialogwin_staff_management" name="Spravovat" />
+		<text id="dialogwin_staff_new" name="Nový číšník" />
+		<text id="dialogwin_staff_title" name="Tví číšníci" />
 		<text id="dialogwin_welcomeback_text" name="Jako dárek dostaneš: {0} zlata" />
-		<text id="dialogwin_welcomeback_text2" name="Jako dárek dostaneš:{0} zlata a 3 skvělé zábavné přísady." />
+		<text id="dialogwin_welcomeback_text2" name="Jako dárek dostaneš: {0} zlata a 3 skvělé speciální přísady." />
 		<text id="dialogwin_welcomeback_text3" name="" />
-		<text id="dialogwin_welcomeback_title" name="Vítej zpátky {0}!" />
-		<text id="dialogwin_wheeloffortune_beforespin" name="Otoč kolem štěstí a vyhrej skvělé ceny!" />
+		<text id="dialogwin_welcomeback_title" name="Vítej zpět, {0}!" />
+		<text id="dialogwin_wheeloffortune_beforespin" name="Roztoč kolo štěstí a vyhraj skvělé ceny!" />
 		<text id="dialogwin_wheeloffortune_btn_go" name="Roztočit!" />
-		<text id="dialogwin_wheeloffortune_btn_towheel" name="Na kolo štěstí" />
+		<text id="dialogwin_wheeloffortune_btn_towheel" name="Ke kolu štěstí" />
 		<text id="dialogwin_wheeloffortune_copy1" name="Roztočil jsi už dnes kolo štěstí?" />
 		<text id="dialogwin_wheeloffortune_header" name="KOLO ŠTĚSTÍ!" />
-		<text id="dialogwin_wheeloffortune_info" name="První otočení je zdarma!" />
+		<text id="dialogwin_wheeloffortune_info" name="První roztočení je zdarma!" />
 		<text id="dialogwin_wheeloffortune_info1" name="Každé další roztočení stojí jedno zlato!" />
 		<text id="dialogwin_wheeloffortune_nomoney" name="Na roztočení kola štěstí nemáš dostatek zlata!" />
-		<text id="dialogwin_wheeloffortune_noregister" name="Roztočit kolo štěstí můžeš jenom jako registrovaný hráč!" />
-		<text id="dialogwin_wheeloffortune_nospace" name="V boxu na dárky nemáš místo na své výhry! Získej místo a pak můžeš točit kolem štěstí!" />
+		<text id="dialogwin_wheeloffortune_noregister" name="Roztočit kolo štěstí může pouze registrovaný hráč!" />
+		<text id="dialogwin_wheeloffortune_nospace" name="V boxu na dárky nemáš místo na své výhry! Udělej v něm místo a pak můžeš zase točit kolem štěstí!" />
 		<text id="dialogwin_wheeloffortune_title" name="Kolo štěstí!" />
-		<text id="dialogwin_wheeloffortune_tryagain" name="Zkus to rovnou ještě jednou!" />
-		<text id="dialogwin_wheeloffortune_wonbet" name="Gratulujeme! Tvoje výhra:" />
-		<text id="dialogwin_wheeloffortune_woncash" name="Gratulujeme! Tvoje cena Ti byla připsáná k dobru!" />
-		<text id="dialogwin_wheeloffortune_wonfood" name="Gratulujeme!  Tvoje cena se nachází ve Tvém boxu na dárky!" />
+		<text id="dialogwin_wheeloffortune_tryagain" name="Zkus to ještě jednou!" />
+		<text id="dialogwin_wheeloffortune_wonbet" name="Gratulujeme! Tvá výhra:" />
+		<text id="dialogwin_wheeloffortune_woncash" name="Gratulujeme! Tvá výhra ti byla připsána na účet!" />
+		<text id="dialogwin_wheeloffortune_wonfood" name="Gratulujeme! Tvá výhra se nachází ve tvém boxu na dárky!" />
 		<text id="dialogwin_wheeloffortune_wongold" name="Vyhrál jsi zlatý hrnec!" />
-		<text id="dialogwin_wheeloffortune_wonitem" name="Gratulujeme! Tvoje cena se nachází ve Tvém skladu!" />
-		<text id="dialogwin_cookbook_sort_default" name="Sort: Default" />
-		<text id="dialogwin_cookbook_sort_notmastered" name="Not mastered first" />
-		<text id="dialogwin_cookbook_sort_mastered" name="Mastered first" />
-		<text id="dialogwin_cookbook_sort_alphabetical" name="Name: A-Z" />
-		<text id="dialogwin_cookbook_sort_time_asc" name="Time: short to long" />
-		<text id="dialogwin_cookbook_sort_time_desc" name="Time: long to short" />
-		<text id="dialogwin_cookbook_sort_portions_asc" name="Portions: least to most" />
-		<text id="dialogwin_cookbook_sort_portions_desc" name="Portions: most to least" />
-		<text id="dialogwin_cookbook_sort_xp_desc" name="XP: most to least" />
-		<text id="dialogwin_cookbook_sort_xp_asc" name="XP: least to most" />
-		<text id="dialogwin_coop_daily_remaining" name="{0}/{1} today" />
-		<text id="dialogwin_coop_daily_loading" name="Loading..." />
-		<text id="dialogwin_coop_daily_tooltip" name="Starting or joining a co-op uses one entry. Resets daily at 00:00 UTC!" />
+		<text id="dialogwin_wheeloffortune_wonitem" name="Gratulujeme! Tvá výhra se nachází ve tvém skladu!" />
+		<text id="dialogwin_cookbook_sort_default" name="Řazení: Výchozí" />
+		<text id="dialogwin_cookbook_sort_notmastered" name="Nejdřív nezvládnuté" />
+		<text id="dialogwin_cookbook_sort_mastered" name="Nejdřív zvládnuté" />
+		<text id="dialogwin_cookbook_sort_alphabetical" name="Název: A-Z" />
+		<text id="dialogwin_cookbook_sort_time_asc" name="Čas: od nejkratšího" />
+		<text id="dialogwin_cookbook_sort_time_desc" name="Čas: od nejdelšího" />
+		<text id="dialogwin_cookbook_sort_portions_asc" name="Porce: od nejméně" />
+		<text id="dialogwin_cookbook_sort_portions_desc" name="Porce: od nejvíce" />
+		<text id="dialogwin_cookbook_sort_xp_desc" name="XP: od nejvíce" />
+		<text id="dialogwin_cookbook_sort_xp_asc" name="XP: od nejméně" />
+		<text id="dialogwin_coop_daily_remaining" name="{0}/{1} dnes" />
+		<text id="dialogwin_coop_daily_loading" name="Načítání..." />
+		<text id="dialogwin_coop_daily_tooltip" name="Spuštění spolupráce nebo připojení k ní spotřebuje jeden pokus. Pokusy se obnovují denně v 00:00 UTC!" />
 	</dialogs>
 	<error_codes>
 		<text id="achievement_error" name="vyznamenání" />
@@ -1180,9 +1180,9 @@
 		<text id="featureDialog_2_text_0" name="Potkej se a chatuj s dalšími hráči!" />
 		<text id="featureDialog_2_text_1" name="Nová úprava poledního menu!" />
 		<text id="featureDialog_2_text_2" name="Buduj svoji kavárnu dál!" />
-		<text id="featureDialog_30_text_0" name="Víc místa v Tvojí lednici! Od teď se zábavné přísady nepočítají do kapacity lednice. Můžeš jich skladovat kolik chceš." />
+		<text id="featureDialog_30_text_0" name="Víc místa v Tvojí lednici! Od teď se speciální přísady nepočítají do kapacity lednice. Můžeš jich skladovat kolik chceš." />
 		<text id="featureDialog_30_text_1" name="Od teď můžeš nakupovat rozšíření i za kavárenské dolary!" />
-		<text id="featureDialog_31_text_0" name="Víc místa v Tvojí lednici! Od teď se zábavné přísady nepočítají do kapacity lednice. Můžeš jich skladovat kolik chceš." />
+		<text id="featureDialog_31_text_0" name="Víc místa v Tvojí lednici! Od teď se speciální přísady nepočítají do kapacity lednice. Můžeš jich skladovat kolik chceš." />
 		<text id="featureDialog_31_text_1" name="Od teď jsou rozšíření zdarma, jestli budeš mít dostatek přátel!" />
 		<text id="featureDialog_32_text_0" name="Hosté mají žízeň? Tak si rychle vyzvedni Frosty a osvěž hosty!" />
 		<text id="featureDialog_33_text_0" name="Objev omeletu! Nové a velmi rychlé jídlo ve Tvé kuchařské knižce!" />
@@ -1190,7 +1190,7 @@
 		<text id="featureDialog_3_text_1" name="Nová chutná jídla, která nadchnou hosty." />
 		<text id="featureDialog_4_text_0" name="Poznej na trhu nové přátely!" />
 		<text id="featureDialog_4_text_1" name="Nové polední dekorace! Tvoje kavárna bude ještě originálnější!" />
-		<text id="featureDialog_5_text_0" name="Zvětši svoji výhru a XP tvých jídel pomoci nových zábavných přísad!" />
+		<text id="featureDialog_5_text_0" name="Zvětši svoji výhru a XP tvých jídel pomoci nových speciálních přísad!" />
 		<text id="featureDialog_6_text_0" name="Dostávej a posílej dárky pomoci nového dárkového boxu!" />
 		<text id="featureDialog_6_text_1" name="Zvětši svoji výhru a XP tvých jídel pomoci nových zabavných přísad!" />
 		<text id="featureDialog_7_text_0" name="Přines do Kavárny kousek divokého západu pomoci nových salonních úprav!" />
@@ -1346,7 +1346,7 @@
 		<text id="panelwin_social_welcome_marketplace" name="Vítej! Klikni na černou tabuli, jestli hledáš práci!" />
 		<text id="panelwin_social_welcome_mycafe" name="vítejte" />
 		<text id="panelwin_social_writeable" name="Jenom registrovaní hráči od levelu 1 mohou používat chat." />
-		<text id="capp_cooking_confirm_cancel" name="Cancel" />
+		<text id="capp_cooking_confirm_cancel" name="Zrušit" />
 		<text id="capp_dekoshop_buy_multiple_copy" name="Purchase directly into your furniture inventory." />
 		<text id="capp_dekoshop_buy_multiple_title" name="Buy multiple" />
 		<text id="capp_dekoshop_buy_multiple_tooltip" name="Buy multiple into storage" />
@@ -2841,17 +2841,17 @@
 		</misc>
 	</server>
 	<std_buttons>
-		<text id="btn_text_accept" name="přijmout" />
-		<text id="btn_text_cancle" name="přerušit" />
-		<text id="btn_text_goback" name="zpět" />
-		<text id="btn_text_no" name="ne" />
-		<text id="btn_text_notaccept" name="odmítnout" />
+		<text id="btn_text_accept" name="Přijmout" />
+		<text id="btn_text_cancle" name="Zrušit" />
+		<text id="btn_text_goback" name="Zpět" />
+		<text id="btn_text_no" name="Ne" />
+		<text id="btn_text_notaccept" name="Odmítnout" />
 		<text id="btn_text_okay" name="OK" />
-		<text id="btn_text_payment" name="koupit zlato/ kavárenské dolary" />
+		<text id="btn_text_payment" name="Koupit zlato/kavárenské dolary" />
 		<text id="btn_text_share" name="Sděl to svým přátelům!" />
-		<text id="btn_text_srchips" name="vydělat kavárenské dolary" />
-		<text id="btn_text_srgold" name="vydělat zlato" />
-		<text id="btn_text_yes" name="ano" />
+		<text id="btn_text_srchips" name="Vydělat kavárenské dolary" />
+		<text id="btn_text_srgold" name="Vydělat zlato" />
+		<text id="btn_text_yes" name="Ano" />
 	</std_buttons>
 	<tooltips>
 		<text id="tt_Basic_Achievement_Boughtdeco" name="počet koupených dekorací" />
@@ -2862,7 +2862,7 @@
 		<text id="tt_Basic_Achievement_Curiercount" name="počet objednání kurýra" />
 		<text id="tt_Basic_Achievement_Differentdishes" name="počet uvařených pokrmů" />
 		<text id="tt_Basic_Achievement_Earnedchips" name="vydělané kavárenské dolary" />
-		<text id="tt_Basic_Achievement_Fancycount" name="počet použitých zábavních přísad" />
+		<text id="tt_Basic_Achievement_Fancycount" name="počet použitých speciálních přísad" />
 		<text id="tt_Basic_Achievement_Firenpc" name="počet propuštených číšníků" />
 		<text id="tt_Basic_Achievement_Instantcount" name="počet ihned rychle uvařených pokrmů" />
 		<text id="tt_Basic_Achievement_Jobclean" name="talíř odklizen" />
@@ -2940,10 +2940,10 @@
 		<text id="tt_CafeIngredientShopDialog_btn_cat1" name="syrové" />
 		<text id="tt_CafeIngredientShopDialog_btn_cat2" name="zelenina" />
 		<text id="tt_CafeIngredientShopDialog_btn_cat3" name="ovoce" />
-		<text id="tt_CafeIngredientShopDialog_btn_cat4" name="zábavné přísady" />
+		<text id="tt_CafeIngredientShopDialog_btn_cat4" name="speciální přísady" />
 		<text id="tt_CafeIngredientShopDialog_btn_cat5" name="ostatní" />
 		<text id="tt_CafeIngredientShopDialog_btn_fridge" name="lednice" />
-		<text id="tt_CafeIngredientShopDialog_btn_help" name="Co jsou zábavné přísady?" />
+		<text id="tt_CafeIngredientShopDialog_btn_help" name="Co jsou speciální přísady?" />
 		<text id="tt_CafeIngredientShopDialog_btn_sell" name="prodat" />
 		<text id="tt_CafeIngredientShopDialog_btn_shop" name="obchod s přísadami" />
 		<text id="tt_CafeIngredientShopDialog_btn_unlock" name="kurýr" />
@@ -3042,7 +3042,7 @@
 		</alert>
 		<button>
 			<text id="generic_btn_accept" name="Přijmout" />
-			<text id="generic_btn_cancel" name="Přerušit" />
+			<text id="generic_btn_cancel" name="Zrušit" />
 			<text id="generic_btn_close" name="Zavřít" />
 			<text id="generic_btn_continue" name="Dále" />
 			<text id="generic_btn_end" name="Ukončit" />
