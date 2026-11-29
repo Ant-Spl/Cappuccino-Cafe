@@ -2123,6 +2123,7 @@
 		<text id="preparestep_superchocolatecake_flour" name="Sok lisztet szitálni" />
 		<text id="preparestep_superchocolatecake_chocolate" name="Sok csokoládét olvasztani" />
 		<text id="preparestep_superchocolatecake_sugar" name="Sok cukrot hozzáadni" />
+		<text id="preparestep_superchocolatecake_goldeneggs" name="crack golden eggs" />
 		<text id="preparestep_superchocolatecake_eggs" name="Sok tojást törni" />
 		<text id="preparestep_superchocolatecake_milk" name="Sok tejet hozzáadni" />
 		<text id="preparestep_superchocolatecake_cookfest" name="Ünnepi hozzávalókat hozzáadni" />
