@@ -1175,4 +1175,6 @@
 	<wod id="2322" n="Basic" g="Dish" t="Bananasmoothie" events="0" xp="30" incomePerServing="11" servings="145" duration="6" level="44" dishcategory="0" requirements="1353+1#1330+1#1408+1" />
 	<wod id="2323" n="Basic" g="Dish" t="Fourseasonspizza" events="0" xp="13248" incomePerServing="1" servings="36700" duration="5760" level="33" dishcategory="5" requirements="1312+12#1305+12#1321+12#1344+12#1327+12#1402+1" />
 	<wod id="2324" n="Basic" g="Dish" t="Elegantcake" events="0" xp="6912" incomePerServing="1" servings="20000" duration="1440" level="41" dishcategory="0" requirements="1350+1#1312+1#1330+1#1325+1#1404+1" />
+	<wod id="2325" n="Basic" g="Dish" t="Leolavacake" events="0" xp="1364" incomePerServing="2" servings="1425" duration="720" level="11" dishcategory="0" requirements="1312+1#1311+1#1307+1#1330+1#1325+1#1402+1" />
+	<wod id="4259" n="Basic" g="Table" t="Springwickerpink" walkable="0" rotatetype="1" cash="5000" gold="0" friends="0" goldNoFriends="0" releaseDate="1796007600" world="0" events="0" xp="0" level="10" isCappEx="1" />
 </wodIds>

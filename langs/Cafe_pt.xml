@@ -523,6 +523,8 @@ Se você estocá-la, as porções existentes serão perdidas!" />
 		<text id="cookstep_fourseasonspizza2" name="Cobrindo pizza" />
 		<text id="cookstep_elegantcake1" name="Misturando ingredientes" />
 		<text id="cookstep_elegantcake2" name="Assando" />
+		<text id="cookstep_leolavacake1" name="Derretendo chocolate" />
+		<text id="cookstep_leolavacake2" name="Assando bolo" />
 	</cookstep>
 	<coopmission>
 		<text id="coop_desc_long_1" name="Nós oferemos um curso de culinária para aperfeiçoar alguns pratos. Você gostaria de participar?" />
@@ -2144,7 +2146,7 @@ Apenas disponível por tempo limitado!" />
 		<text id="preparestep_superchocolatecake_flour" name="peneirar muita farinha" />
 		<text id="preparestep_superchocolatecake_chocolate" name="derreter muito chocolate" />
 		<text id="preparestep_superchocolatecake_sugar" name="adicionar muito açúcar" />
-		<text id="preparestep_superchocolatecake_goldeneggs" name="quebrar ovos dourados" />
+		<text id="preparestep_superchocolatecake_goldeneggs" name="quebrar ovo dourado" />
 		<text id="preparestep_superchocolatecake_milk" name="adicionar muito leite" />
 		<text id="preparestep_superchocolatecake_cookfest" name="usar ingredientes rápidos" />
 		<text id="preparestep_chickencurry_chicken" name="cortar frango" />
@@ -2197,6 +2199,12 @@ Apenas disponível por tempo limitado!" />
 		<text id="preparestep_elegantcake_milk" name="adicionar leite" />
 		<text id="preparestep_elegantcake_sugar" name="caramelizar açúcar" />
 		<text id="preparestep_elegantcake_cookfest" name="usar ingredientes rápidos" />
+		<text id="preparestep_leolavacake_flour" name="peneirar farinha" />
+		<text id="preparestep_leolavacake_eggs" name="quebrar ovos" />
+		<text id="preparestep_leolavacake_chocolate" name="derreter chocolate" />
+		<text id="preparestep_leolavacake_milk" name="aquecer leite" />
+		<text id="preparestep_leolavacake_sugar" name="caramelizar açúcar" />
+		<text id="preparestep_leolavacake_cookfest" name="usar ingredientes rápidos" />
 	</preparestep>
 	<preparestep_fancy>
 		<text id="preparestep_duckalcitrus_cinnamon" name="moer canela" />
@@ -2525,6 +2533,8 @@ Apenas disponível por tempo limitado!" />
 		<text id="preparestep_fourseasonspizza_eventspice" name="espalhar tempero de evento" />
 		<text id="preparestep_elegantcake_nutmeg" name="ralar noz moscada" />
 		<text id="preparestep_elegantcake_eventspice" name="espalhar tempero de evento" />
+		<text id="preparestep_leolavacake_chili" name="picar pimenta finamente" />
+		<text id="preparestep_leolavacake_eventspice" name="espalhar tempero de evento" />
 	</preparestep_fancy>
 	<recipe>
 		<text id="recipe_bananasplit" name="Banana Split" />
@@ -2708,6 +2718,7 @@ Apenas disponível por tempo limitado!" />
 		<text id="recipe_bananasmoothie" name="Vitamina de Banana" />
 		<text id="recipe_fourseasonspizza" name="Pizza 4 Estações" />
 		<text id="recipe_elegantcake" name="Bolo Elegante" />
+		<text id="recipe_leolavacake" name="Bolo Vulcão de Leão" />
 	</recipe>
 	<recipes_fastfood>
 		<text id="recipe_smoothiemaker_greensmoothie" name="Batida Verde" />
