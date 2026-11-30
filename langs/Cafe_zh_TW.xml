@@ -525,6 +525,8 @@
 		<text id="cookstep_elegantcake2" name="Baking" />
 		<text id="cookstep_leolavacake1" name="Melting chocolate" />
 		<text id="cookstep_leolavacake2" name="Baking cake" />
+		<text id="cookstep_chocolatemilkshake1" name="Blending ingredients" />
+		<text id="cookstep_chocolatemilkshake2" name="Cooling shake" />
 	</cookstep>
 	<coopmission>
 		<text id="coop_desc_long_1" name="爲了使部份菜餚更完美,我們開了一個烹飪課程,你想參加嗎?" />
@@ -2192,6 +2194,10 @@
 		<text id="preparestep_leolavacake_milk" name="heat milk" />
 		<text id="preparestep_leolavacake_sugar" name="caramelize sugar" />
 		<text id="preparestep_leolavacake_cookfest" name="use fast ingredients" />
+		<text id="preparestep_chocolatemilkshake_chocolate" name="melt chocolate" />
+		<text id="preparestep_chocolatemilkshake_milk" name="add milk" />
+		<text id="preparestep_chocolatemilkshake_cookies" name="crumble cookies" />
+		<text id="preparestep_chocolatemilkshake_cookfest" name="use fast ingredients" />
 		<text id="preparestep_elegantcake_cookfest" name="use fast ingredients" />
 	</preparestep>
 	<preparestep_fancy>
@@ -2522,6 +2528,8 @@
 		<text id="preparestep_elegantcake_eventspice" name="spread event spice" />
 		<text id="preparestep_leolavacake_chili" name="chop chili finely" />
 		<text id="preparestep_leolavacake_eventspice" name="spread event spice" />
+		<text id="preparestep_chocolatemilkshake_vanilla" name="add vanilla extract" />
+		<text id="preparestep_chocolatemilkshake_eventspice" name="spread event spice" />
 		<text id="preparestep_whitechocmousse_vanilla" name="香草切成碎片" />
 	</preparestep_fancy>
 	<recipe>
@@ -2707,6 +2715,7 @@
 		<text id="recipe_fourseasonspizza" name="4 Seasons Pizza" />
 		<text id="recipe_elegantcake" name="Elegant Cake" />
 		<text id="recipe_leolavacake" name="Spicy Leo Lava Cake" />
+		<text id="recipe_chocolatemilkshake" name="Chocolate Milkshake" />
 	</recipe>
 	<recipes_fastfood>
 		<text id="recipe_smoothiemaker_greensmoothie" name="光合蔬果昔" />
