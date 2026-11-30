@@ -524,6 +524,8 @@
 		<text id="cookstep_fourseasonspizza2" name="Covering pizza" />
 		<text id="cookstep_elegantcake1" name="Mixing ingredients" />
 		<text id="cookstep_elegantcake2" name="Baking" />
+		<text id="cookstep_leolavacake1" name="Melting chocolate" />
+		<text id="cookstep_leolavacake2" name="Baking cake" />
 	</cookstep>
 	<coopmission>
 		<text id="coop_desc_long_1" name="我们正筹备开设一个厨师课程来让我们的菜式更加完美。您想来加入么？" />
@@ -2205,6 +2207,12 @@
 		<text id="preparestep_elegantcake_flour" name="sift flour" />
 		<text id="preparestep_elegantcake_milk" name="add milk" />
 		<text id="preparestep_elegantcake_sugar" name="caramelize sugar" />
+		<text id="preparestep_leolavacake_flour" name="sift flour" />
+		<text id="preparestep_leolavacake_eggs" name="crack eggs" />
+		<text id="preparestep_leolavacake_chocolate" name="melt chocolate" />
+		<text id="preparestep_leolavacake_milk" name="heat milk" />
+		<text id="preparestep_leolavacake_sugar" name="caramelize sugar" />
+		<text id="preparestep_leolavacake_cookfest" name="use fast ingredients" />
 		<text id="preparestep_elegantcake_cookfest" name="use fast ingredients" />
 	</preparestep>
 	<preparestep_fancy>
@@ -2533,6 +2541,8 @@
 		<text id="preparestep_fourseasonspizza_eventspice" name="spread event spice" />
 		<text id="preparestep_elegantcake_nutmeg" name="grate nutmeg" />
 		<text id="preparestep_elegantcake_eventspice" name="spread event spice" />
+		<text id="preparestep_leolavacake_chili" name="chop chili finely" />
+		<text id="preparestep_leolavacake_eventspice" name="spread event spice" />
 		<text id="preparestep_whitechocmousse_vanilla" name="刮香草夹" />
 	</preparestep_fancy>
 	<recipe>
@@ -2717,6 +2727,7 @@
 		<text id="recipe_bananasmoothie" name="Banana Smoothie" />
 		<text id="recipe_fourseasonspizza" name="4 Seasons Pizza" />
 		<text id="recipe_elegantcake" name="Elegant Cake" />
+		<text id="recipe_leolavacake" name="Spicy Leo Lava Cake" />
 	</recipe>
 	<recipes_fastfood>
 		<text id="recipe_smoothiemaker_greensmoothie" name="绿色 Smoothie" />

@@ -521,6 +521,8 @@
 		<text id="cookstep_fourseasonspizza2" name="Montando la pizza" />
 		<text id="cookstep_elegantcake1" name="Mezclando ingredientes" />
 		<text id="cookstep_elegantcake2" name="Horneando" />
+		<text id="cookstep_leolavacake1" name="Melting chocolate" />
+		<text id="cookstep_leolavacake2" name="Baking cake" />
 	</cookstep>
 	<coopmission>
 		<text id="coop_desc_long_1" name="Comenzaremos una clase de cocina para perfeccionar nuestros platos. ¿Quieres unirte?" />
@@ -2176,6 +2178,12 @@
 		<text id="preparestep_elegantcake_flour" name="tamizar la harina" />
 		<text id="preparestep_elegantcake_milk" name="añadir la leche" />
 		<text id="preparestep_elegantcake_sugar" name="caramelizar el azúcar" />
+		<text id="preparestep_leolavacake_flour" name="sift flour" />
+		<text id="preparestep_leolavacake_eggs" name="crack eggs" />
+		<text id="preparestep_leolavacake_chocolate" name="melt chocolate" />
+		<text id="preparestep_leolavacake_milk" name="heat milk" />
+		<text id="preparestep_leolavacake_sugar" name="caramelize sugar" />
+		<text id="preparestep_leolavacake_cookfest" name="use fast ingredients" />
 		<text id="preparestep_elegantcake_cookfest" name="utilizar ingredientes rápidos" />
 	</preparestep>
 	<preparestep_fancy>
@@ -2504,6 +2512,8 @@
 		<text id="preparestep_fourseasonspizza_eventspice" name="añadir especias de evento" />
 		<text id="preparestep_elegantcake_nutmeg" name="moler nuez moscada" />
 		<text id="preparestep_elegantcake_eventspice" name="añadir especias de evento" />
+		<text id="preparestep_leolavacake_chili" name="chop chili finely" />
+		<text id="preparestep_leolavacake_eventspice" name="spread event spice" />
 		<text id="preparestep_matildacake_vanilla" name="raspar vainilla" />
 	</preparestep_fancy>
 	<recipe>
@@ -2688,6 +2698,7 @@
 		<text id="recipe_bananasmoothie" name="Smoothie de plátano" />
 		<text id="recipe_fourseasonspizza" name="Pizza de las 4 estaciones" />
 		<text id="recipe_elegantcake" name="Tarta elegante" />
+		<text id="recipe_leolavacake" name="Spicy Leo Lava Cake" />
 	</recipe>
 	<recipes_fastfood>
 		<text id="recipe_smoothiemaker_greensmoothie" name="Smoothie verde" />
