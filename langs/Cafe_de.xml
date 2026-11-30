@@ -519,12 +519,12 @@
 		<text id="cookstep_bananasmoothie2" name="Smoothies verteilen" />
 		<text id="cookstep_fourseasonspizza1" name="Soße erhitzen" />
 		<text id="cookstep_fourseasonspizza2" name="Pizza belegen" />
-		<text id="cookstep_elegantcake1" name="Mixing ingredients" />
-		<text id="cookstep_elegantcake2" name="Baking" />
-		<text id="cookstep_leolavacake1" name="Melting chocolate" />
-		<text id="cookstep_leolavacake2" name="Baking cake" />
-		<text id="cookstep_chocolatemilkshake1" name="Blending ingredients" />
-		<text id="cookstep_chocolatemilkshake2" name="Cooling shake" />
+		<text id="cookstep_elegantcake1" name="Zutaten mischen" />
+		<text id="cookstep_elegantcake2" name="Backen" />
+		<text id="cookstep_leolavacake1" name="Schokolade schmelzen" />
+		<text id="cookstep_leolavacake2" name="Kuchen backen" />
+		<text id="cookstep_chocolatemilkshake1" name="Zutaten vermischen" />
+		<text id="cookstep_chocolatemilkshake2" name="Shake kühlen" />
 	</cookstep>
 	<coopmission>
 		<text id="coop_desc_long_1" name="Wir veranstalten einen Kochkurs, um einige Gerichte zu perfektionieren. Möchtest du mitmachen?" />
@@ -2016,6 +2016,18 @@
 		<text id="preparestep_fourseasonspizza_pinapple" name="Ananas schneiden" />
 		<text id="preparestep_fourseasonspizza_sausages" name="Würstchen schneiden" />
 		<text id="preparestep_fourseasonspizza_tomato" name="Tomaten schneiden" />
+		<text id="preparestep_elegantcake_goldeneggs" name="Eier trennen" />
+		<text id="preparestep_elegantcake_flour" name="Mehl sieben" />
+		<text id="preparestep_elegantcake_milk" name="Milch hinzufügen" />
+		<text id="preparestep_elegantcake_sugar" name="Zucker karamelisieren" />
+		<text id="preparestep_leolavacake_flour" name="Mehl sieben" />
+		<text id="preparestep_leolavacake_eggs" name="Eier aufschlagen" />
+		<text id="preparestep_leolavacake_chocolate" name="Schokolade schmelzen" />
+		<text id="preparestep_leolavacake_milk" name="Milch erhitzen" />
+		<text id="preparestep_leolavacake_sugar" name="Zucker karamelisieren" />
+		<text id="preparestep_chocolatemilkshake_chocolate" name="Schokolade schmelzen" />
+		<text id="preparestep_chocolatemilkshake_milk" name="Milch hinzufügen" />
+		<text id="preparestep_chocolatemilkshake_cookies" name="Cookies zerkrümeln" />
 		<text id="preparestep_greensalad_cookfest" name="schnelle Zutaten benutzen" />
 		<text id="preparestep_omelette_cookfest" name="schnelle Zutaten benutzen" />
 		<text id="preparestep_tomatosoup_cookfest" name="schnelle Zutaten benutzen" />
@@ -2176,21 +2188,9 @@
 		<text id="preparestep_cookieswithmilk_cookfest" name="magische Zutat benutzen" />
 		<text id="preparestep_bananasmoothie_cookfest" name="schnelle Zutaten benutzen" />
 		<text id="preparestep_fourseasonspizza_cookfest" name="schnelle Zutaten benutzen" />
-		<text id="preparestep_elegantcake_goldeneggs" name="separate eggs" />
-		<text id="preparestep_elegantcake_flour" name="sift flour" />
-		<text id="preparestep_elegantcake_milk" name="add milk" />
-		<text id="preparestep_elegantcake_sugar" name="caramelize sugar" />
-		<text id="preparestep_leolavacake_flour" name="sift flour" />
-		<text id="preparestep_leolavacake_eggs" name="crack eggs" />
-		<text id="preparestep_leolavacake_chocolate" name="melt chocolate" />
-		<text id="preparestep_leolavacake_milk" name="heat milk" />
-		<text id="preparestep_leolavacake_sugar" name="caramelize sugar" />
-		<text id="preparestep_leolavacake_cookfest" name="use fast ingredients" />
-		<text id="preparestep_chocolatemilkshake_chocolate" name="melt chocolate" />
-		<text id="preparestep_chocolatemilkshake_milk" name="add milk" />
-		<text id="preparestep_chocolatemilkshake_cookies" name="crumble cookies" />
-		<text id="preparestep_chocolatemilkshake_cookfest" name="use fast ingredients" />
-		<text id="preparestep_elegantcake_cookfest" name="use fast ingredients" />
+		<text id="preparestep_leolavacake_cookfest" name="schnelle Zutaten benutzen" />
+		<text id="preparestep_chocolatemilkshake_cookfest" name="schnelle Zutaten benutzen" />
+		<text id="preparestep_elegantcake_cookfest" name="schnelle Zutaten benutzen" />
 	</preparestep>
 	<preparestep_fancy>
 		<text id="preparestep_duckalcitrus_cinnamon" name="Zimt aufstreuen" />
@@ -2357,6 +2357,9 @@
 		<text id="preparestep_cookieswithmilk_cinnamon" name="Zimt verteilen" />
 		<text id="preparestep_bananasmoothie_vanilla" name="Vanille hinzufügen" />
 		<text id="preparestep_fourseasonspizza_chili" name="Chili schneiden" />
+		<text id="preparestep_elegantcake_nutmeg" name="Muskatnuss hobeln" />
+		<text id="preparestep_leolavacake_chili" name="Chili fein schneiden" />
+		<text id="preparestep_chocolatemilkshake_vanilla" name="Vanilleextrakt hinzufügen" />
 		<text id="preparestep_greensalad_eventspice" name="Event Gewürz verteilen" />
 		<text id="preparestep_omelette_eventspice" name="Event Gewürz verteilen" />
 		<text id="preparestep_tomatosoup_eventspice" name="Event Gewürz verteilen" />
@@ -2516,12 +2519,9 @@
 		<text id="preparestep_cookieswithmilk_eventspice" name="Event Gewürz verteilen" />
 		<text id="preparestep_bananasmoothie_eventspice" name="Event Gewürz verteilen" />
 		<text id="preparestep_fourseasonspizza_eventspice" name="Event Gewürz verteilen" />
-		<text id="preparestep_elegantcake_nutmeg" name="grate nutmeg" />
-		<text id="preparestep_elegantcake_eventspice" name="spread event spice" />
-		<text id="preparestep_leolavacake_chili" name="chop chili finely" />
-		<text id="preparestep_leolavacake_eventspice" name="spread event spice" />
-		<text id="preparestep_chocolatemilkshake_vanilla" name="add vanilla extract" />
-		<text id="preparestep_chocolatemilkshake_eventspice" name="spread event spice" />
+		<text id="preparestep_elegantcake_eventspice" name="Event Gewürz verteilen" />
+		<text id="preparestep_leolavacake_eventspice" name="Event Gewürz verteilen" />
+		<text id="preparestep_chocolatemilkshake_eventspice" name="Event Gewürz verteilen" />
 		<text id="preparestep_spookyfondue_eventspice" name="Event Gewürz erschreckend verteilen" />
 	</preparestep_fancy>
 	<recipe>
@@ -2705,9 +2705,9 @@
 		<text id="recipe_cookieswithmilk" name="Kekse mit Milch" />
 		<text id="recipe_bananasmoothie" name="Bananen Smoothie" />
 		<text id="recipe_fourseasonspizza" name="Pizza 4 Jahreszeiten" />
-		<text id="recipe_elegantcake" name="Elegant Cake" />
-		<text id="recipe_leolavacake" name="Spicy Leo Lava Cake" />
-		<text id="recipe_chocolatemilkshake" name="Chocolate Milkshake" />
+		<text id="recipe_elegantcake" name="Eleganter Kuchen" />
+		<text id="recipe_leolavacake" name="Schoko-Chili Kuchen" />
+		<text id="recipe_chocolatemilkshake" name="Schokoladenmilchshake" />
 	</recipe>
 	<recipes_fastfood>
 		<text id="recipe_smoothiemaker_greensmoothie" name="Grüner Smoothie" />
