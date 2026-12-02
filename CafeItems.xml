@@ -1178,4 +1178,12 @@
 	<wod id="2325" n="Basic" g="Dish" t="Leolavacake" events="0" xp="1364" incomePerServing="2" servings="1425" duration="720" level="11" dishcategory="0" requirements="1312+1#1311+1#1307+1#1330+1#1325+1#1402+1" />
 	<wod id="2326" n="Basic" g="Dish" t="Chocolatemilkshake" events="0" xp="100" incomePerServing="7" servings="140" duration="60" level="1" dishcategory="0" requirements="1307+1#1331+1#1330+1#1408+1" />
 	<wod id="4259" n="Basic" g="Table" t="Springwickerpink" walkable="0" rotatetype="1" cash="5000" gold="0" friends="0" goldNoFriends="0" releaseDate="1796007600" world="0" events="0" xp="0" level="10" isCappEx="1" />
+	<wod id="4260" n="Static" g="Tile" t="Xmasgreen" walkable="1" rotatetype="1" cash="1500" gold="0" friends="0" goldNoFriends="0" releaseDate="1796180400" world="0" events="3" xp="0" level="1" isCappEx="1" />
+	<wod id="4261" n="Basic" g="Table" t="Xmasgreen2" walkable="0" rotatetype="1" cash="8000" gold="0" friends="0" goldNoFriends="0" releaseDate="1796180400" world="0" events="3" xp="0" level="1" isCappEx="1" />
+	<wod id="4262" n="Basic" g="Table" t="Xmasred2" walkable="0" rotatetype="1" cash="8000" gold="0" friends="0" goldNoFriends="0" releaseDate="1796180400" world="0" events="3" xp="0" level="1" isCappEx="1" />
+	<wod id="4263" n="Basic" g="Counter" t="Xmasred" walkable="0" rotatetype="3" cash="10000" gold="0" friends="0" goldNoFriends="0" releaseDate="1796180400" world="0" events="3" xp="0" level="1" isCappEx="1" />
+	<wod id="4264" n="Static" g="Wall" t="Xmasgreenflakes" cash="2500" gold="0" friends="0" goldNoFriends="0" releaseDate="1796180400" world="0" events="3" xp="0" level="1" isCappEx="1" />
+	<wod id="4265" n="Basic" g="Stove" t="Xmasgreen" walkable="0" rotatetype="3" cash="0" gold="3" friends="0" goldNoFriends="0" releaseDate="1796180400" world="0" events="3" xp="0" level="1" isCappEx="1" />
+	<wod id="4266" n="Basic" g="Fridge" t="Xmasgreen" walkable="0" rotatetype="3" cash="0" gold="4" friends="0" goldNoFriends="0" releaseDate="1796180400" world="0" events="3" xp="0" level="1" inventorySize="300" isCappEx="1" />
+	<wod id="4267" n="Static" g="Wall" t="Xmasgreengreen" cash="1500" gold="0" friends="0" goldNoFriends="0" releaseDate="1796180400" world="0" events="3" xp="0" level="1" isCappEx="1" />
 </wodIds>
