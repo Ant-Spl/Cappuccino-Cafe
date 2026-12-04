@@ -525,6 +525,16 @@
 		<text id="cookstep_leolavacake2" name="Kuchen backen" />
 		<text id="cookstep_chocolatemilkshake1" name="Zutaten vermischen" />
 		<text id="cookstep_chocolatemilkshake2" name="Shake kühlen" />
+		<text id="cookstep_beefstew1" name="Browning meat" />
+		<text id="cookstep_beefstew2" name="Stewing" />
+		<text id="cookstep_coconutmilkshake1" name="Blending ingredients" />
+		<text id="cookstep_coconutmilkshake2" name="Cooling shake" />
+		<text id="cookstep_strawberrymilkshake1" name="Blending ingredients" />
+		<text id="cookstep_strawberrymilkshake2" name="Cooling shake" />
+		<text id="cookstep_neapolitanmilkshake1" name="Blending ingredients" />
+		<text id="cookstep_neapolitanmilkshake2" name="Cooling shake" />
+		<text id="cookstep_bluemoonmilkshake1" name="Blending ingredients" />
+		<text id="cookstep_bluemoonmilkshake2" name="Cooling shake" />
 	</cookstep>
 	<coopmission>
 		<text id="coop_desc_long_1" name="Wir veranstalten einen Kochkurs, um einige Gerichte zu perfektionieren. Möchtest du mitmachen?" />
@@ -722,6 +732,9 @@
 		<text id="coop_title_66" name="OMELETTES TO THE MAX - LITE!" />
 		<text id="coop_desc_short_66" name="Not so many eggs, please!" />
 		<text id="coop_desc_long_66" name="Making Omelettes is fun! But, the constant egg-cracking can be tough for starters. Take a glimpse of the massive workload and see if you&apos;re up to the task." />
+		<text id="coop_title_67" name="CHRISTMAS IS HERE 2!" />
+		<text id="coop_desc_short_67" name="A bigger meal is needed!" />
+		<text id="coop_desc_long_67" name="Your family told everyone about your culinary skills. Now you have to deliver even more to show your abilities!" />
 		<text id="coop_title_30" name="EINE MAUS IN DER KÜCHE!" />
 		<text id="coop_desc_short_30" name="Lass sie von niemanden sehen!" />
 		<text id="coop_desc_long_30" name="Eine Maus wurde in deinem Café gesehen und sie verlangt, dass ausgefallenes Essen serviert wird, oder sie wird dein Geschäft ruinieren! Wieso fühlt sich das so bekannt an?" />
@@ -2197,6 +2210,27 @@
 		<text id="preparestep_fourseasonspizza_cookfest" name="schnelle Zutaten benutzen" />
 		<text id="preparestep_leolavacake_cookfest" name="schnelle Zutaten benutzen" />
 		<text id="preparestep_chocolatemilkshake_cookfest" name="schnelle Zutaten benutzen" />
+		<text id="preparestep_beefstew_meat" name="cut meat" />
+		<text id="preparestep_beefstew_oil" name="heat up oil" />
+		<text id="preparestep_beefstew_onion" name="chop onions" />
+		<text id="preparestep_beefstew_cookfest" name="use fast ingredients" />
+		<text id="preparestep_gumbo_cookfest" name="use fast ingredients" />
+		<text id="preparestep_coconutmilkshake_coconut" name="crack coconuts" />
+		<text id="preparestep_coconutmilkshake_chocolate" name="melt chocolate" />
+		<text id="preparestep_coconutmilkshake_milk" name="add milk" />
+		<text id="preparestep_coconutmilkshake_cookfest" name="use fast ingredients" />
+		<text id="preparestep_strawberrymilkshake_strawberry" name="wash strawberries" />
+		<text id="preparestep_strawberrymilkshake_milk" name="add milk" />
+		<text id="preparestep_strawberrymilkshake_sugar" name="add sugar" />
+		<text id="preparestep_strawberrymilkshake_cookfest" name="use fast ingredients" />
+		<text id="preparestep_neapolitanmilkshake_chocolate" name="melt chocolate" />
+		<text id="preparestep_neapolitanmilkshake_whitechocolat" name="melt white chocolate" />
+		<text id="preparestep_neapolitanmilkshake_strawberry" name="wash strawberries" />
+		<text id="preparestep_neapolitanmilkshake_milk" name="add milk" />
+		<text id="preparestep_neapolitanmilkshake_cookfest" name="use fast ingredients" />
+		<text id="preparestep_bluemoonmilkshake_sugar" name="add sugar" />
+		<text id="preparestep_bluemoonmilkshake_milk" name="add milk" />
+		<text id="preparestep_bluemoonmilkshake_cookfest" name="use fast ingredients" />
 		<text id="preparestep_elegantcake_cookfest" name="schnelle Zutaten benutzen" />
 	</preparestep>
 	<preparestep_fancy>
@@ -2529,6 +2563,17 @@
 		<text id="preparestep_elegantcake_eventspice" name="Event Gewürz verteilen" />
 		<text id="preparestep_leolavacake_eventspice" name="Event Gewürz verteilen" />
 		<text id="preparestep_chocolatemilkshake_eventspice" name="Event Gewürz verteilen" />
+		<text id="preparestep_beefstew_chili" name="cut chili" />
+		<text id="preparestep_beefstew_eventspice" name="spread event spice" />
+		<text id="preparestep_gumbo_eventspice" name="spread event spice" />
+		<text id="preparestep_coconutmilkshake_vanilla" name="add vanilla extract" />
+		<text id="preparestep_coconutmilkshake_eventspice" name="spread event spice" />
+		<text id="preparestep_strawberrymilkshake_vanilla" name="add vanilla extract" />
+		<text id="preparestep_strawberrymilkshake_eventspice" name="spread event spice" />
+		<text id="preparestep_neapolitanmilkshake_vanilla" name="add vanilla extract" />
+		<text id="preparestep_neapolitanmilkshake_eventspice" name="spread event spice" />
+		<text id="preparestep_bluemoonmilkshake_vanilla" name="add vanilla extract" />
+		<text id="preparestep_bluemoonmilkshake_eventspice" name="spread event spice" />
 		<text id="preparestep_spookyfondue_eventspice" name="Event Gewürz erschreckend verteilen" />
 	</preparestep_fancy>
 	<recipe>
@@ -2715,6 +2760,10 @@
 		<text id="recipe_elegantcake" name="Eleganter Kuchen" />
 		<text id="recipe_leolavacake" name="Schoko-Chili Kuchen" />
 		<text id="recipe_chocolatemilkshake" name="Schokoladenmilchshake" />
+		<text id="recipe_coconutmilkshake" name="Coconut Milkshake" />
+		<text id="recipe_strawberrymilkshake" name="Strawberry Milkshake" />
+		<text id="recipe_neapolitanmilkshake" name="Neapolitan Milkshake" />
+		<text id="recipe_bluemoonmilkshake" name="Blue Moon Milkshake" />
 	</recipe>
 	<recipes_fastfood>
 		<text id="recipe_smoothiemaker_greensmoothie" name="Grüner Smoothie" />
