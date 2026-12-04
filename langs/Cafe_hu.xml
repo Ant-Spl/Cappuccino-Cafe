@@ -1320,6 +1320,13 @@
 		<text id="capp_instantcook_confirm_copy" name="Költs {1} aranyat hogy befejezd a “{0}” most?" />
 		<text id="capp_instantcook_confirm_title" name="Azonnal főzés" />
 		<text id="capp_instantcook_confirm_tooltip" name="Főzés befejezése most" />
+		<text id="capp_wheelx10_confirm_title" name="Wheel of Fortune" />
+		<text id="capp_wheelx10_confirm_copy" name="Sure to spin the wheel 10 times?" />
+		<text id="capp_wheelx10_confirm_note" name="(This will only appear once per session, and it&apos;s meant to prevent misclicks.)" />
+		<text id="capp_wheelx10_confirm_button" name="Spin x10" />
+		<text id="capp_wheelx10_confirm_cancel" name="Cancel" />
+		<text id="capp_wheelx10_needgold" name="You need {0} gold to spin x10" />
+		<text id="capp_mastery_cooked" name="Cooked: {0}" />
 		<text id="panelwin_deco_sort_default" name="Válogatás: Alapértelmezett" />
 		<text id="panelwin_deco_sort_newest" name="A legújabbtól" />
 		<text id="panelwin_deco_sort_cash_asc" name="Ár (Dollár): Alacsonytól magasig" />
