@@ -1341,6 +1341,13 @@ Apenas disponível por tempo limitado!" />
 		<text id="capp_instantcook_confirm_copy" name="Gastar {1} ouro para concluir o preparo de “{0}” agora?" />
 		<text id="capp_instantcook_confirm_title" name="Preparo instantâneo?" />
 		<text id="capp_instantcook_confirm_tooltip" name="Concluir o preparo agora!" />
+		<text id="capp_wheelx10_confirm_title" name="Roda da Fortuna" />
+		<text id="capp_wheelx10_confirm_copy" name="Quer mesmo girar 10 vezes?" />
+		<text id="capp_wheelx10_confirm_note" name="(Essa confirmação vai aparecer apenas uma vez por sessão, para evitar cliques acidentais.)" />
+		<text id="capp_wheelx10_confirm_button" name="Girar x10!" />
+		<text id="capp_wheelx10_confirm_cancel" name="Cancelar" />
+		<text id="capp_wheelx10_needgold" name="Você precisa de {0} ouro para girar 10x!" />
+		<text id="capp_mastery_cooked" name="Cozinhados até agora: {0}" />
 		<text id="panelwin_deco_sort_default" name="Ordenar: Padrão" />
 		<text id="panelwin_deco_sort_newest" name="Itens recentes" />
 		<text id="panelwin_deco_sort_cash_asc" name="Preço (Dinheiro): menor para maior" />
