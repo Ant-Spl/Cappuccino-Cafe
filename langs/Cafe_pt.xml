@@ -527,6 +527,16 @@ Se você estocá-la, as porções existentes serão perdidas!" />
 		<text id="cookstep_leolavacake2" name="Assando bolo" />
 		<text id="cookstep_chocolatemilkshake1" name="Batendo ingredientes" />
 		<text id="cookstep_chocolatemilkshake2" name="Resfriando milkshake" />
+		<text id="cookstep_beefstew1" name="Fritando carne" />
+		<text id="cookstep_beefstew2" name="Cozinhando" />
+		<text id="cookstep_coconutmilkshake1" name="Batendo ingredientes" />
+		<text id="cookstep_coconutmilkshake2" name="Resfriando milkshake" />
+		<text id="cookstep_strawberrymilkshake1" name="Batendo ingredientes" />
+		<text id="cookstep_strawberrymilkshake2" name="Resfriando milkshake" />
+		<text id="cookstep_neapolitanmilkshake1" name="Batendo ingredientes" />
+		<text id="cookstep_neapolitanmilkshake2" name="Resfriando milkshake" />
+		<text id="cookstep_bluemoonmilkshake1" name="Batendo ingredientes" />
+		<text id="cookstep_bluemoonmilkshake2" name="Resfriando milkshake" />
 	</cookstep>
 	<coopmission>
 		<text id="coop_desc_long_1" name="Nós oferemos um curso de culinária para aperfeiçoar alguns pratos. Você gostaria de participar?" />
@@ -724,6 +734,9 @@ Se você estocá-la, as porções existentes serão perdidas!" />
 		<text id="coop_title_66" name="OMELETES SEM FIM - LITE!" />
 		<text id="coop_desc_short_66" name="Não precisa de tantos ovos, por favor!" />
 		<text id="coop_desc_long_66" name="Fazer omeletes é divertido! Mas, quebrar ovos sem parar pode ser difícil para iniciantes. Teste um pouco da grande carga de trabalho e veja se você está preparado(a)." />
+		<text id="coop_title_67" name="É NATAL 2!" />
+		<text id="coop_desc_short_67" name="Precisamos de uma ceia ainda maior!" />
+		<text id="coop_desc_long_67" name="Sua família contou a todos sobre suas habilidades culinárias. Agora você precisa preparar ainda mais comida para mostrar do que é capaz!" />
 	</coopmission>
 	<dialogs>
 		<text id="dialogwin_achievement_title" name="Conquistas" />
@@ -2218,6 +2231,27 @@ Apenas disponível por tempo limitado!" />
 		<text id="preparestep_chocolatemilkshake_milk" name="adicionar leite" />
 		<text id="preparestep_chocolatemilkshake_cookies" name="esfarelar biscoitos" />
 		<text id="preparestep_chocolatemilkshake_cookfest" name="usar ingredientes rápidos" />
+		<text id="preparestep_beefstew_meat" name="cortar carne" />
+		<text id="preparestep_beefstew_oil" name="aquecer óleo" />
+		<text id="preparestep_beefstew_onion" name="picar cebola" />
+		<text id="preparestep_beefstew_cookfest" name="usar ingredientes rápidos" />
+		<text id="preparestep_gumbo_cookfest" name="usar ingredientes rápidos" />
+		<text id="preparestep_coconutmilkshake_coconut" name="abrir coco" />
+		<text id="preparestep_coconutmilkshake_chocolate" name="derreter chocolate" />
+		<text id="preparestep_coconutmilkshake_milk" name="adicionar leite" />
+		<text id="preparestep_coconutmilkshake_cookfest" name="usar ingredientes rápidos" />
+		<text id="preparestep_strawberrymilkshake_strawberry" name="lavar morangos" />
+		<text id="preparestep_strawberrymilkshake_milk" name="adicionar leite" />
+		<text id="preparestep_strawberrymilkshake_sugar" name="adicionar açúcar" />
+		<text id="preparestep_strawberrymilkshake_cookfest" name="usar ingredientes rápidos" />
+		<text id="preparestep_neapolitanmilkshake_chocolate" name="derreter chocolate" />
+		<text id="preparestep_neapolitanmilkshake_whitechocolat" name="derreter chocolate branco" />
+		<text id="preparestep_neapolitanmilkshake_strawberry" name="lavar morangos" />
+		<text id="preparestep_neapolitanmilkshake_milk" name="adicionar leite" />
+		<text id="preparestep_neapolitanmilkshake_cookfest" name="usar ingredientes rápidos" />
+		<text id="preparestep_bluemoonmilkshake_sugar" name="adicionar açúcar" />
+		<text id="preparestep_bluemoonmilkshake_milk" name="adicionar leite" />
+		<text id="preparestep_bluemoonmilkshake_cookfest" name="usar ingredientes rápidos" />
 	</preparestep>
 	<preparestep_fancy>
 		<text id="preparestep_duckalcitrus_cinnamon" name="moer canela" />
@@ -2550,6 +2584,17 @@ Apenas disponível por tempo limitado!" />
 		<text id="preparestep_leolavacake_eventspice" name="espalhar tempero de evento" />
 		<text id="preparestep_chocolatemilkshake_vanilla" name="adicionar extrato de baunilha" />
 		<text id="preparestep_chocolatemilkshake_eventspice" name="espalhar tempero de evento" />
+		<text id="preparestep_beefstew_chili" name="cortar Chili" />
+		<text id="preparestep_beefstew_eventspice" name="espalhar tempero de evento" />
+		<text id="preparestep_gumbo_eventspice" name="espalhar tempero de evento" />
+		<text id="preparestep_coconutmilkshake_vanilla" name="adicionar extrato de baunilha" />
+		<text id="preparestep_coconutmilkshake_eventspice" name="espalhar tempero de evento" />
+		<text id="preparestep_strawberrymilkshake_vanilla" name="adicionar extrato de baunilha" />
+		<text id="preparestep_strawberrymilkshake_eventspice" name="espalhar tempero de evento" />
+		<text id="preparestep_neapolitanmilkshake_vanilla" name="adicionar extrato de baunilha" />
+		<text id="preparestep_neapolitanmilkshake_eventspice" name="espalhar tempero de evento" />
+		<text id="preparestep_bluemoonmilkshake_vanilla" name="adicionar extrato de baunilha" />
+		<text id="preparestep_bluemoonmilkshake_eventspice" name="espalhar tempero de evento" />
 	</preparestep_fancy>
 	<recipe>
 		<text id="recipe_bananasplit" name="Banana Split" />
@@ -2647,7 +2692,7 @@ Apenas disponível por tempo limitado!" />
 		<text id="recipe_fruitpudding" name="Bolo de Frutas" />
 		<text id="recipe_fruitsalad" name="Salada de Frutas" />
 		<text id="recipe_greensalad" name="Salada Jardineira" />
-		<text id="recipe_gumbo" name="Sopa de Frutos do Mar e Carne" />
+		<text id="recipe_gumbo" name="Gumbo" />
 		<text id="recipe_hamburger" name="Hamburger" />
 		<text id="recipe_hotcherrywaffles" name="Waffles com Calda de Cerejas Quentes" />
 		<text id="recipe_jamspongepudding" name="Pudim com Geléia" />
@@ -2735,6 +2780,10 @@ Apenas disponível por tempo limitado!" />
 		<text id="recipe_elegantcake" name="Bolo Elegante" />
 		<text id="recipe_leolavacake" name="Bolo Vulcão de Leão" />
 		<text id="recipe_chocolatemilkshake" name="Milkshake de Chocolate" />
+		<text id="recipe_coconutmilkshake" name="Milkshake de Coco" />
+		<text id="recipe_strawberrymilkshake" name="Milkshake de Morango" />
+		<text id="recipe_neapolitanmilkshake" name="Milkshake Napolitano" />
+		<text id="recipe_bluemoonmilkshake" name="Milkshake Lua Azul" />
 	</recipe>
 	<recipes_fastfood>
 		<text id="recipe_smoothiemaker_greensmoothie" name="Batida Verde" />
