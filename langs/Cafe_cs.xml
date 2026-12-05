@@ -41,7 +41,7 @@
 		<text id="alert_addFriend_title" name="Žádost o přátelství" />
 		<text id="alert_addgold_copy" name="Abys tady mohl nakupovat, musíš se nejdřív zaregistrovat!" />
 		<text id="alert_addgold_title" name="Registrovat" />
-		<text id="alert_avatarcustom_copy" name="Počas práce se nemůžeš převlékat!" />
+		<text id="alert_avatarcustom_copy" name="Během práce se nemůžeš převlékat!" />
 		<text id="alert_buytiles_copy" name="1. Vyber si jednu dlaždici z\n\n2. Kliknutím na tlačítko myši si vyber požadovaný předmět do kavárny.\n\n3. Pustit" />
 		<text id="alert_buytiles_title" name="Umístit dlaždice?" />
 		<text id="alert_changePasswordFaild_copy" name="Tvé nové heslo musí být delší než 2 znaky a staré heslo musí být správně zadáno!" />
@@ -1034,116 +1034,116 @@
 		<text id="dialogwin_coop_daily_tooltip" name="Spuštění spolupráce nebo připojení k ní spotřebuje jeden pokus. Pokusy se obnovují denně v 00:00 UTC!" />
 	</dialogs>
 	<error_codes>
-		<text id="achievement_error" name="vyznamenání" />
-		<text id="achievement_errorcode_1" name="chyba" />
-		<text id="cafechat_errorcode_23" name="Administrátor dočasně deaktivoval funkci chat." />
-		<text id="cafechat_errorcode_24" name="Prosím nespamuj na chatu!" />
+		<text id="achievement_error" name="Vyznamenání" />
+		<text id="achievement_errorcode_1" name="Chyba" />
+		<text id="cafechat_errorcode_23" name="Administrátor ti dočasně deaktivoval funkci chat." />
+		<text id="cafechat_errorcode_24" name="Prosím, nespamuj na chatu!" />
 		<text id="cafewalk_errorcode_1" name="Pozor!" />
-		<text id="cafewalk_errorcode_23" name="Na tohle místo nemůžeš běžet." />
+		<text id="cafewalk_errorcode_23" name="Sem se nedostaneš." />
 		<text id="cafe_error" name="Pozor!" />
-		<text id="changepassword_error" name="změna hesla" />
-		<text id="changepassword_errorcode_0" name="Heslo bylo uspěšně změněno!" />
-		<text id="changepassword_errorcode_1" name="chyba" />
+		<text id="changepassword_error" name="Změna hesla" />
+		<text id="changepassword_errorcode_0" name="Heslo bylo úspěšně změněno!" />
+		<text id="changepassword_errorcode_1" name="Chyba" />
 		<text id="changepassword_errorcode_10" name="Je nám líto, ale tohle není tvé staré heslo." />
-		<text id="coop_errorcode_3" name="V tvém levelu není tento typ spolupráce jěště možný.\nMusíš vydat minimálně jedno jídlo." />
-		<text id="coop_errorcode_7" name="Tento typ spolupráce je možný jen do levelu {0}." />
-		<text id="coop_errorcode_85" name="Tato spolupráce je již plně obsazená." />
-		<text id="courier_error" name="problémy s doručením" />
-		<text id="courier_errorcode_40" name="Kapacita tvého skladu je nedostačující!" />
+		<text id="coop_errorcode_3" name="Pro tuto spolupráci máš příliš nízkou úroveň.\nMusíš si odemknout alespoň jeden recept." />
+		<text id="coop_errorcode_7" name="Této spolupráce se můžeš účastnit pouze do úrovně {0}." />
+		<text id="coop_errorcode_85" name="Tato spolupráce je už plně obsazená." />
+		<text id="courier_error" name="Problémy s doručením" />
+		<text id="courier_errorcode_40" name="Ve tvém skladu není místo!" />
 		<text id="courier_errorcode_42" name="Přísada je už k dostání i v běžném obchodu, rychle se podívej!" />
-		<text id="courier_errorcode_43" name="Kurýr je přetížen a nemůže doručit tvůj tovar." />
+		<text id="courier_errorcode_43" name="Kurýr je přetížen a nemůže doručit tvé zboží." />
 		<text id="createavatar_error" name="Pozor!" />
-		<text id="createavatar_errorcode_12" name="Jméno je již zadáno." />
-		<text id="createavatar_errorcode_15" name="Uživatel již má avatara." />
+		<text id="createavatar_errorcode_12" name="Toto jméno je už obsazeno." />
+		<text id="createavatar_errorcode_15" name="Tento uživatel už má postavu." />
 		<text id="createavatar_errorcode_18" name="Zadané jméno je neplatné." />
-		<text id="createavatar_error_invalide" name="Tvé uživatelské jméno nesmí být prázdné a nesmí obsahovat zvláštní znaky." />
-		<text id="createavatar_error_nogender" name="Vyber si jednu postavu!" />
+		<text id="createavatar_error_invalide" name="Tvé uživatelské jméno nesmí být prázdné ani obsahovat speciální znaky." />
+		<text id="createavatar_error_nogender" name="Vyber si prosím postavu!" />
 		<text id="editbuy_errorcode_1" name="Pozor!" />
-		<text id="editbuy_errorcode_3" name="Ještě jsi nedosáhl nejnižší možný level pro koupi tohoto zboží!" />
-		<text id="editbuy_errorcode_38" name="Svou kavárnu můžeš měnit jenom v režimu přestavba." />
-		<text id="editbuy_errorcode_39" name="Pozice je neplatná, přesuň objekt na volné místo v tvé kavárně." />
+		<text id="editbuy_errorcode_3" name="Pro koupi tohoto předmětu prozatím nemáš dostatečnou úroveň!" />
+		<text id="editbuy_errorcode_38" name="Svou kavárnu můžeš měnit pouze v režimu Přestavba." />
+		<text id="editbuy_errorcode_39" name="Pozice je neplatná, přesuň předmět na volné místo ve své kavárně." />
 		<text id="editextend_errorcode_1" name="Pozor!" />
-		<text id="editextend_errorcode_38" name="Svou kavárnu můžeš měnit jenom v režimu přestavba." />
-		<text id="editextend_errorcode_53" name="Tohle rozšíření už máš." />
-		<text id="editextend_errorcode_54" name="Tohle rozšíření nemůžeš koupit." />
+		<text id="editextend_errorcode_38" name="Svou kavárnu můžeš měnit pouze v režimu Přestavba." />
+		<text id="editextend_errorcode_53" name="Tohle rozšíření už máš koupené." />
+		<text id="editextend_errorcode_54" name="Tohle rozšíření zatím nemůžeš koupit." />
 		<text id="editmode_errorcode_1" name="Pozor!" />
 		<text id="editmoveobj_errorcode_1" name="Pozor!" />
-		<text id="editmoveobj_errorcode_38" name="Svou kavárnu můžeš měnit jenom v režimu přestavba." />
+		<text id="editmoveobj_errorcode_38" name="Svou kavárnu můžeš měnit pouze v režimu Přestavba." />
 		<text id="editmoveobj_errorcode_39" name="Pozice je neplatná, přesuň předmět na volné místo v kavárně." />
 		<text id="editrotateobj_errorcode_1" name="Pozor!" />
-		<text id="editrotateobj_errorcode_38" name="Svou kavárnu můžeš měnit jenom v režimu přestavba." />
+		<text id="editrotateobj_errorcode_38" name="Svou kavárnu můžeš měnit pouze v režimu Přestavba." />
 		<text id="editrotateobj_errorcode_39" name="Pozice je neplatná, přesuň předmět na volné místo v kavárně." />
 		<text id="editsell_errorcode_1" name="Pozor!" />
-		<text id="editsell_errorcode_32" name="Toto zboží ve skladu není." />
-		<text id="editsell_errorcode_38" name="Svou kavárnu můžeš měnit jenom v režimu přestavba." />
+		<text id="editsell_errorcode_32" name="Tento předmět není ve skladu." />
+		<text id="editsell_errorcode_38" name="Svou kavárnu můžeš měnit pouze v režimu Přestavba." />
 		<text id="editsell_errorcode_39" name="Pozice je neplatná, přesuň předmět na volné místo v kavárně." />
 		<text id="editstoreobj_errorcode_1" name="Pozor!" />
-		<text id="editstoreobj_errorcode_37" name="Ještě je tady jídlo!" />
-		<text id="editstoreobj_errorcode_38" name="Svou kavárnu můžeš měnit jenom v režimu přestavba." />
+		<text id="editstoreobj_errorcode_37" name="Na tomto předmětu je ještě jídlo!" />
+		<text id="editstoreobj_errorcode_38" name="Svou kavárnu můžeš měnit pouze v režimu Přestavba." />
 		<text id="editstoreobj_errorcode_39" name="Pozice je neplatná, přesuň předmět na volné místo v kavárně." />
-		<text id="editstoreobj_errorcode_51" name="Pole je prázdné, není tady nic na prodej." />
-		<text id="editstoreobj_removefailmin_counter" name="Musíš mít minimálně jeden pult." />
-		<text id="editstoreobj_removefailmin_fridge" name="Musíš mít minimálně jednu lednici." />
-		<text id="editstoreobj_removefailmin_stove" name="Musíš mít minimálně jeden sporák." />
+		<text id="editstoreobj_errorcode_51" name="Pole je prázdné, není tu nic na prodej." />
+		<text id="editstoreobj_removefailmin_counter" name="Musíš mít alespoň jeden pult." />
+		<text id="editstoreobj_removefailmin_fridge" name="Musíš mít alespoň jednu lednici." />
+		<text id="editstoreobj_removefailmin_stove" name="Musíš mít alespoň jeden sporák." />
 		<text id="editstoreobj_removefailmin_title" name="Pozor!" />
 		<text id="editstoreobj_removefail_counter" name="Pult musí být prázdný." />
-		<text id="editstoreobj_removefail_door" name="Musíš podržet dveře." />
+		<text id="editstoreobj_removefail_door" name="Musíš mít alespoň jedny dveře." />
 		<text id="editstoreobj_removefail_fridge" name="Máš příliš mnoho přísad." />
 		<text id="editstoreobj_removefail_stove" name="Sporák musí být prázdný." />
 		<text id="editstoreobj_removefail_title" name="Pozor!" />
 		<text id="edit_error" name="Pozor!" />
-		<text id="error" name="chyba" />
-		<text id="fullscreenerror_msg_copy" name="režim celé obrazovky není možný" />
+		<text id="error" name="Chyba" />
+		<text id="fullscreenerror_msg_copy" name="Režim celé obrazovky nelze zapnout." />
 		<text id="fullscreenerror_msg_title" name="Celá obrazovka:" />
 		<text id="gift_error" name="Nejde to!" />
 		<text id="gift_errorcode_20" name="Nemáš volný žádný pult na servírování tohoto jídla." />
-		<text id="gift_errorcode_40" name="V lednici nemáš místo na uskladnění potravin." />
-		<text id="gift_errorcode_5" name="Akce nemůže proběhnout. Neznámý dárek." />
-		<text id="invitefriend_error" name="Nezdařilo se." />
-		<text id="invitefriend_errorcode_13" name="Tento hráč je již registrován!" />
+		<text id="gift_errorcode_40" name="V lednici nemáš místo na uskladnění této přísady." />
+		<text id="gift_errorcode_5" name="Akci nelze provést. Dárek nebyl nalezen." />
+		<text id="invitefriend_error" name="Nepodařilo se pozvat přítele." />
+		<text id="invitefriend_errorcode_13" name="Tento hráč je už registrován!" />
 		<text id="invitefriend_errorcode_14" name="Neplatná e-mailová adresa!" />
 		<text id="jobrefill_error" name="Nejde to!" />
-		<text id="jobrefill_errorcode_1" name="Pracovné povolení jsou vyprodány." />
-		<text id="jobrefill_errorcode_61" name="Pracovné povolení můžeš doplňovat jenom jednou denně." />
+		<text id="jobrefill_errorcode_1" name="Pracovní povolení jsou momentálně vyprodána." />
+		<text id="jobrefill_errorcode_61" name="Pracovní povolení můžeš doplňovat pouze jednou denně." />
 		<text id="joincafe_error" name="Nejde to!" />
-		<text id="joincafe_errorcode_20" name="Zavřený obchod!" />
-		<text id="joincafe_errorcode_21" name="Ty už přece jseš v kavárně!" />
-		<text id="joincafe_errorcode_22" name="Kavárna bohužel neexistuje!" />
-		<text id="level_error" name="Kavárna není v pořádku. Informuj prosím Support." />
-		<text id="level_errorcode_1" name="Tvou kavárnu nebylo možné otevřít. Obrať se prosím na Cappuccino-Support." />
+		<text id="joincafe_errorcode_20" name="Tento hráč právě upravuje svou kavárnu. Přijď později!" />
+		<text id="joincafe_errorcode_21" name="Už jsi v této kavárně!" />
+		<text id="joincafe_errorcode_22" name="Tato kavárna neexistuje!" />
+		<text id="level_error" name="S tvou kavárnou je nějaký problém. Obrať se prosím na tým podpory." />
+		<text id="level_errorcode_1" name="Tvou kavárnu nebylo možné otevřít. Obrať se prosím na tým podpory." />
 		<text id="login_error" name="Pozor!" />
-		<text id="login_errorcode_1" name="chyba" />
-		<text id="login_errorcode_12" name="Uživatel je již přihlášen." />
-		<text id="login_errorcode_13" name="Uživatel je již přihlášen." />
-		<text id="login_errorcode_14" name="Jméno nebo heslo uživatele je nesprávné!" />
-		<text id="login_errorcode_15" name="již příhlášen" />
-		<text id="login_errorcode_16" name="Tvůj avatar je chybný.Prosím obrať se na Support." />
-		<text id="login_errorcode_wronglogin" name="Jméno nebo heslo uživetele je nesprávné!" />
+		<text id="login_errorcode_1" name="Chyba" />
+		<text id="login_errorcode_12" name="Uživatel je už zaregistrován." />
+		<text id="login_errorcode_13" name="Uživatel je už zaregistrován." />
+		<text id="login_errorcode_14" name="Uživatelské jméno nebo heslo je nesprávné!" />
+		<text id="login_errorcode_15" name="Jsi přihlášen." />
+		<text id="login_errorcode_16" name="Vyskytla se chyba s tvou postavou. Obrať se prosím na tým podpory." />
+		<text id="login_errorcode_wronglogin" name="Uživatelské jméno nebo heslo je nesprávné!" />
 		<text id="lostpassword_error" name="Pozor!" />
-		<text id="lostpassword_errorcode_1" name="chyba" />
-		<text id="lostpassword_errorcode_11" name="Pod touto adresou není registrován žádný uživatel!" />
-		<text id="marketplace_error" name="trh" />
-		<text id="marketplace_errorcode_20" name="Trh je bohužel plný, zkus to ještě jednou později." />
-		<text id="marketplace_errorcode_21" name="Již jsi na trhu." />
-		<text id="npcfire_errorcode_1" name="Tvůj číšník nemůže dostat výpověď." />
-		<text id="npchire_errorcode_1" name="Nový číšník nemůže být přijat." />
+		<text id="lostpassword_errorcode_1" name="Chyba" />
+		<text id="lostpassword_errorcode_11" name="Pod touto e-mailovou adresou není registrovaný žádný uživatel." />
+		<text id="marketplace_error" name="Trh" />
+		<text id="marketplace_errorcode_20" name="Trh je plný. Přijď později." />
+		<text id="marketplace_errorcode_21" name="Už jsi na trhu." />
+		<text id="npcfire_errorcode_1" name="Nepodařilo se propustit číšníka." />
+		<text id="npchire_errorcode_1" name="Nepodařilo se přijmout nového číšníka." />
 		<text id="npcrename_errorcode_12" name="Jméno je neplatné!" />
 		<text id="npc_error" name="Pozor!" />
-		<text id="register_error" name="registrace se nezdařila" />
-		<text id="register_errorcode_1" name="chyba" />
-		<text id="register_errorcode_10" name="Zadané heslo není správne." />
-		<text id="register_errorcode_13" name="Pod touto e-mailovou adresou je již registrován jiný hráč. Je nám to líto." />
+		<text id="register_error" name="Registrace se nezdařila" />
+		<text id="register_errorcode_1" name="Chyba" />
+		<text id="register_errorcode_10" name="Zadané heslo není správné." />
+		<text id="register_errorcode_13" name="Pod touto e-mailovou adresou je už registrovaný jiný hráč. Je nám to líto." />
 		<text id="register_errorcode_14" name="Zadaná e-mailová adresa není správná." />
-		<text id="server_msg_10" name="Server bude nově spuštěn. Hned bude pokračovat.\nAby se stránka opět načetla, stlač F5." />
-		<text id="server_msg_title" name="zpráva ze serveru:" />
+		<text id="server_msg_10" name="Server bude restartován. Za chvíli bude opět dostupný. Odhlas se prosím." />
+		<text id="server_msg_title" name="Serverová zpráva:" />
 		<text id="shopbuy_error" name="Není místo!" />
-		<text id="shopbuy_errorcode_40" name="Tvá lednice je již plná!" />
-		<text id="shopdelete_errorcode_41" name="zboží není dostupné" />
-		<text id="smoothiemaker_error_alreadyserved" name="Tohoto hosta si již obsloužil!" />
+		<text id="shopbuy_errorcode_40" name="Tvá lednice je už plná!" />
+		<text id="shopdelete_errorcode_41" name="Předmět není dostupný" />
+		<text id="smoothiemaker_error_alreadyserved" name="Tento host je už obsloužen!" />
 		<text id="useraction_error" name="Pozor!" />
 		<text id="useraction_errorcode_2" name="Padla! Už jsi pracoval dost!" />
-		<text id="useraction_errorcode_62" name="Nejdřiv musíš přinést jídlo z pultu." />
-		<text id="useraction_errorcode_63" name="Dřívě než budeš odklízet, přines jídlo pro hostě nebo ho přines zpět na pult." />
+		<text id="useraction_errorcode_62" name="Nejdřív musíš přinést jídlo z pultu." />
+		<text id="useraction_errorcode_63" name="Než budeš odklízet, přines jídlo hostovi nebo jej vrať zpět na pult." />
 		<text id="versioncheck_error" name="Stará verze!" />
 		<text id="versioncheck_errorcode_1" name="Aktualizuj stránku." />
 		<text id="waiter_name_invalide" name="Toto jméno číšníka není povoleno." />
