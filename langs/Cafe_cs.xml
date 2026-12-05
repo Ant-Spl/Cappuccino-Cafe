@@ -845,7 +845,7 @@
 		<text id="dialogwin_dishmastery_copy_1" name="Dej svým přátelům pár porcí navíc!" />
 		<text id="dialogwin_dishmastery_info" name="S každou hvězdičkou bude tvůj pokrm lepší!" />
 		<text id="dialogwin_dishmastery_title" name="Nová hvězdička!" />
-		<text id="dialogwin_fancycooking_title" name="Chceš toto jídlo okořenit přísadou {0}?" />
+		<text id="dialogwin_fancycooking_title" name="Chceš toto jídlo okořenit přísadou „{0}“?" />
 		<text id="dialogwin_featureUnlocked_coop" name="Začni spolupráci se svými přáteli!" />
 		<text id="dialogwin_featureUnlocked_decoration" name="Nyní máš přístup k novým dekoracím!" />
 		<text id="dialogwin_featureUnlocked_fancy" name="Dodej pokrmům extra koření pomocí speciálních přísad!" />
@@ -1246,73 +1246,73 @@
 		<text id="wheeloffortunetooltip_line3" name="Roztočení zdarma!" />
 	</ingame_tooltips>
 	<ingredients>
-		<text id="ingredient_cookfest" name="Event Ingredients" />
-		<text id="ingredient_limelemon" name="Citrus" />
-		<text id="ingredient_citrus" name="Citrus" />
-		<text id="ingredient_apple" name="jablka" />
-		<text id="ingredient_bacon" name="slanina" />
-		<text id="ingredient_bakingmix" name="směs na pečení" />
-		<text id="ingredient_ballpepper" name="paprika" />
-		<text id="ingredient_banana" name="banány" />
-		<text id="ingredient_basil" name="bazalka" />
-		<text id="ingredient_beans" name="fazole" />
-		<text id="ingredient_beetroot" name="červená řepa" />
-		<text id="ingredient_butter" name="máslo" />
-		<text id="ingredient_carrots" name="mrkev" />
-		<text id="ingredient_cheese" name="sýr" />
-		<text id="ingredient_cherries" name="třešně" />
-		<text id="ingredient_chicken" name="kuře" />
-		<text id="ingredient_chili" name="chili" />
-		<text id="ingredient_chocolate" name="čokoláda" />
-		<text id="ingredient_cinnamon" name="skořice" />
-		<text id="ingredient_cocktailcherry" name="koktejlová třešeň" />
-		<text id="ingredient_coconut" name="kokosové ořechy" />
-		<text id="ingredient_cookies" name="sušenky" />
-		<text id="ingredient_coriander" name="koriandr" />
-		<text id="ingredient_cream" name="smetana" />
-		<text id="ingredient_cucumber" name="okurky" />
-		<text id="ingredient_curryspice" name="kari" />
-		<text id="ingredient_duck" name="kachna" />
-		<text id="ingredient_eggplant" name="lilek" />
-		<text id="ingredient_eggs" name="vejce" />
-		<text id="ingredient_fish" name="ryba" />
-		<text id="ingredient_flour" name="mouka" />
-		<text id="ingredient_goldeneggs" name="Golden Eggs" />
-		<text id="ingredient_garlic" name="česnek" />
-		<text id="ingredient_horseradish" name="křen" />
-		<text id="ingredient_kidney" name="ledvinky" />
-		<text id="ingredient_lettuce" name="salát" />
-		<text id="ingredient_maplesyrup" name="javorový sirup" />
-		<text id="ingredient_meat" name="maso" />
-		<text id="ingredient_milk" name="mléko" />
-		<text id="ingredient_mincemeat" name="sekaná" />
-		<text id="ingredient_nutmeg" name="muškátový oříšek" />
-		<text id="ingredient_oil" name="olej" />
-		<text id="ingredient_onion" name="cibule" />
-		<text id="ingredient_orange" name="pomeranče" />
-		<text id="ingredient_parsley" name="petrželka" />
-		<text id="ingredient_pasta" name="nudle" />
-		<text id="ingredient_peas" name="hrách" />
-		<text id="ingredient_pinapple" name="ananas" />
-		<text id="ingredient_potato" name="brambory" />
-		<text id="ingredient_quark" name="tvaroh" />
-		<text id="ingredient_rhubarb" name="rebarbora" />
-		<text id="ingredient_rice" name="rýže" />
-		<text id="ingredient_rosemary" name="rozmarýn" />
-		<text id="ingredient_sausages" name="párky" />
-		<text id="ingredient_spicemix" name="směs koření" />
-		<text id="ingredient_strawberry" name="jahody" />
-		<text id="ingredient_sugar" name="cukr" />
-		<text id="ingredient_sweetcorn" name="kukuřice" />
-		<text id="ingredient_tofu" name="tofu" />
-		<text id="ingredient_tomato" name="rajčata" />
-		<text id="ingredient_turkeymix" name="směs na přípravu krocana" />
-		<text id="ingredient_vanilla" name="vanilka" />
-		<text id="ingredient_vegiemix" name="zeleninová směs" />
-		<text id="ingredient_passionfruit" name="Passion Fruit" />
-		<text id="ingredient_pumpkin" name="Pumpkin" />
-		<text id="ingredient_eventspice" name="Event Spice" />
-		<text id="ingredient_whitechocolat" name="bílá čokoláda" />
+		<text id="ingredient_cookfest" name="Sezónní přísady" />
+		<text id="ingredient_limelemon" name="Citrusy" />
+		<text id="ingredient_citrus" name="Citrusy" />
+		<text id="ingredient_apple" name="Jablka" />
+		<text id="ingredient_bacon" name="Slanina" />
+		<text id="ingredient_bakingmix" name="Směs na pečení" />
+		<text id="ingredient_ballpepper" name="Paprika" />
+		<text id="ingredient_banana" name="Banány" />
+		<text id="ingredient_basil" name="Bazalka" />
+		<text id="ingredient_beans" name="Fazole" />
+		<text id="ingredient_beetroot" name="Červená řepa" />
+		<text id="ingredient_butter" name="Máslo" />
+		<text id="ingredient_carrots" name="Mrkev" />
+		<text id="ingredient_cheese" name="Sýr" />
+		<text id="ingredient_cherries" name="Třešně" />
+		<text id="ingredient_chicken" name="Kuře" />
+		<text id="ingredient_chili" name="Chilli" />
+		<text id="ingredient_chocolate" name="Čokoláda" />
+		<text id="ingredient_cinnamon" name="Skořice" />
+		<text id="ingredient_cocktailcherry" name="Koktejlová třešeň" />
+		<text id="ingredient_coconut" name="Kokosové ořechy" />
+		<text id="ingredient_cookies" name="Sušenky" />
+		<text id="ingredient_coriander" name="Koriandr" />
+		<text id="ingredient_cream" name="Smetana" />
+		<text id="ingredient_cucumber" name="Okurky" />
+		<text id="ingredient_curryspice" name="Kari" />
+		<text id="ingredient_duck" name="Kachna" />
+		<text id="ingredient_eggplant" name="Lilek" />
+		<text id="ingredient_eggs" name="Vejce" />
+		<text id="ingredient_fish" name="Ryba" />
+		<text id="ingredient_flour" name="Mouka" />
+		<text id="ingredient_goldeneggs" name="Zlatá vejce" />
+		<text id="ingredient_garlic" name="Česnek" />
+		<text id="ingredient_horseradish" name="Křen" />
+		<text id="ingredient_kidney" name="Ledvinky" />
+		<text id="ingredient_lettuce" name="Salát" />
+		<text id="ingredient_maplesyrup" name="Javorový sirup" />
+		<text id="ingredient_meat" name="Maso" />
+		<text id="ingredient_milk" name="Mléko" />
+		<text id="ingredient_mincemeat" name="Mleté maso" />
+		<text id="ingredient_nutmeg" name="Muškátový oříšek" />
+		<text id="ingredient_oil" name="Olej" />
+		<text id="ingredient_onion" name="Cibule" />
+		<text id="ingredient_orange" name="Pomeranče" />
+		<text id="ingredient_parsley" name="Petrželka" />
+		<text id="ingredient_pasta" name="Těstoviny" />
+		<text id="ingredient_peas" name="Hrášek" />
+		<text id="ingredient_pinapple" name="Ananas" />
+		<text id="ingredient_potato" name="Brambory" />
+		<text id="ingredient_quark" name="Tvaroh" />
+		<text id="ingredient_rhubarb" name="Rebarbora" />
+		<text id="ingredient_rice" name="Rýže" />
+		<text id="ingredient_rosemary" name="Rozmarýn" />
+		<text id="ingredient_sausages" name="Párky" />
+		<text id="ingredient_spicemix" name="Směs koření" />
+		<text id="ingredient_strawberry" name="Jahody" />
+		<text id="ingredient_sugar" name="Cukr" />
+		<text id="ingredient_sweetcorn" name="Kukuřice" />
+		<text id="ingredient_tofu" name="Tofu" />
+		<text id="ingredient_tomato" name="Rajčata" />
+		<text id="ingredient_turkeymix" name="Směs na krocana" />
+		<text id="ingredient_vanilla" name="Vanilka" />
+		<text id="ingredient_vegiemix" name="Zeleninová směs" />
+		<text id="ingredient_passionfruit" name="Marakuja" />
+		<text id="ingredient_pumpkin" name="Dýně" />
+		<text id="ingredient_eventspice" name="Sezónní koření" />
+		<text id="ingredient_whitechocolat" name="Bílá čokoláda" />
 	</ingredients>
 	<loggedin_msg id="" />
 	<panels>
@@ -1546,7 +1546,7 @@
 		<text id="preparestep_malaichickennaan_oil" name="rozpálíš olej" />
 		<text id="preparestep_malaichickennaan_flour" name="proseješ mouku" />
 		<text id="preparestep_veganplate_carrots" name="oloupeš mrkev" />
-		<text id="preparestep_veganplate_peas" name="uvaříš hrách" />
+		<text id="preparestep_veganplate_peas" name="uvaříš hrášek" />
 		<text id="preparestep_veganplate_cucumber" name="nakrájíš okurku" />
 		<text id="preparestep_veganplate_tomato" name="nakrájíš rajčata" />
 		<text id="preparestep_veganplate_rice" name="uvaříš rýži" />
@@ -1712,7 +1712,7 @@
 		<text id="preparestep_curry_coconut" name="rozlouskneš kokosové ořechy" />
 		<text id="preparestep_curry_curryspice" name="odměříš kari" />
 		<text id="preparestep_curry_meat" name="nakrájíš maso" />
-		<text id="preparestep_curry_peas" name="uvaříš hrách" />
+		<text id="preparestep_curry_peas" name="uvaříš hrášek" />
 		<text id="preparestep_duckalorange_butter" name="rozpustíš máslo" />
 		<text id="preparestep_duckalorange_duck" name="připravíš kachnu" />
 		<text id="preparestep_duckalorange_onion" name="nasekáš cibuli" />
@@ -1726,7 +1726,7 @@
 		<text id="preparestep_fishandchips_fish" name="připravíš rybu" />
 		<text id="preparestep_fishandchips_flour" name="proseješ mouku" />
 		<text id="preparestep_fishandchips_oil" name="rozpálíš olej" />
-		<text id="preparestep_fishandchips_peas" name="uvaříš hrách" />
+		<text id="preparestep_fishandchips_peas" name="uvaříš hrášek" />
 		<text id="preparestep_fishandchips_potato" name="oloupeš brambory" />
 		<text id="preparestep_friedpotatoes_bacon" name="opečeš slaninu" />
 		<text id="preparestep_friedpotatoes_onion" name="nasekáš cibuli" />
@@ -1779,7 +1779,7 @@
 		<text id="preparestep_minestrone_pasta" name="uvaříš těstoviny" />
 		<text id="preparestep_minestrone_tomato" name="nakrájíš rajčata" />
 		<text id="preparestep_mixedsalad_lettuce" name="umyješ salát" />
-		<text id="preparestep_mixedsalad_peas" name="uvaříš hrách" />
+		<text id="preparestep_mixedsalad_peas" name="uvaříš hrášek" />
 		<text id="preparestep_mixedsalad_sweetcorn" name="uvaříš kukuřici" />
 		<text id="preparestep_mixedsalad_tomato" name="nakrájíš rajčata" />
 		<text id="preparestep_nasigoreng_chicken" name="nakrájíš kuře" />
@@ -1878,7 +1878,7 @@
 		<text id="preparestep_stuffedpeppers_rice" name="uvaříš rýži" />
 		<text id="preparestep_sundayfeast_carrots" name="oloupeš mrkev" />
 		<text id="preparestep_sundayfeast_meat" name="nakrájíš maso" />
-		<text id="preparestep_sundayfeast_peas" name="uvaříš hrách" />
+		<text id="preparestep_sundayfeast_peas" name="uvaříš hrášek" />
 		<text id="preparestep_sundayfeast_potato" name="oloupeš brambory" />
 		<text id="preparestep_sushi_cucumber" name="nakrájíš okurku" />
 		<text id="preparestep_sushi_fish" name="nakrájíš rybu" />
@@ -1901,7 +1901,7 @@
 		<text id="preparestep_trifle_strawberry" name="očistíš jahody" />
 		<text id="preparestep_trifle_sugar" name="odměříš cukr" />
 		<text id="preparestep_veganstirfry_carrots" name="nastrouháš mrkev" />
-		<text id="preparestep_veganstirfry_peas" name="uvaříš hrách" />
+		<text id="preparestep_veganstirfry_peas" name="uvaříš hrášek" />
 		<text id="preparestep_veganstirfry_rice" name="odvážíš rýži" />
 		<text id="preparestep_veganstirfry_tomato" name="nakrájíš rajčata" />
 		<text id="preparestep_vegetablesoup_onion" name="nasekáš cibuli" />
