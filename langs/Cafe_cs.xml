@@ -1219,31 +1219,31 @@
 		<text id="descriptionlongcafe" name="Cappuccino Café je zbrusu nová hra od Cappuccino. Otevři si vlastní kavárnu a nadchni hosty svým kuchařským uměním. Rozhodni, jaká jídla budou na jídelním lístku, a nakupuj čerstvé přísady pro své recepty. Zaměstnej kamarády jako číšníky a udělej ze své kavárny nejoblíbenější místo setkání ve městě!" />
 	</feeds>
 	<ingame_tooltips>
-		<text id="fridgetooltip_line1" name="lednice" />
-		<text id="fridgetooltip_line2" name="klikni na otevření" />
+		<text id="fridgetooltip_line1" name="Lednice" />
+		<text id="fridgetooltip_line2" name="Kliknutím ji otevřeš!" />
 		<text id="muffinmantooltip_line1" name="Pekárna muffinů" />
-		<text id="muffinmantooltip_line2" name="Klikni a hrej!" />
+		<text id="muffinmantooltip_line2" name="Kliknutím začneš hrát!" />
 		<text id="player_action" name="Akce:" />
 		<text id="player_working" name="Pracovní doba" />
-		<text id="preparestep_cleaning" name="očistit sporák" />
-		<text id="preparestep_serving" name="připravit pokrm" />
+		<text id="preparestep_cleaning" name="vyčistíš sporák" />
+		<text id="preparestep_serving" name="připravíš pokrm" />
 		<text id="smoothiemaker_line1" name="Frosty" />
-		<text id="smoothiemaker_line2" name="Klikni na namíchání!" />
-		<text id="stovetooltip_clean1" name="špinavý sporák" />
-		<text id="stovetooltip_clean2" name="klikn na čistění" />
-		<text id="stovetooltip_empty1" name="prázdný pult" />
-		<text id="stovetooltip_empty2" name="uvař něco" />
-		<text id="stovetooltip_free" name="klikni na vaření" />
-		<text id="stovetooltip_full1" name="připraveno k servírování" />
-		<text id="stovetooltip_full2" name="porce" />
-		<text id="stovetooltip_prepare1" name="klikni na" />
-		<text id="stovetooltip_ready1" name="než se jídlo zkazí" />
-		<text id="stovetooltip_ready2" name="klikni na servírování" />
-		<text id="stovetooltip_spoiled1" name="zkažený" />
-		<text id="stovetooltip_spoiled2" name="klikni na čistění" />
+		<text id="smoothiemaker_line2" name="Kliknutím namícháš nápoje!" />
+		<text id="stovetooltip_clean1" name="Špinavý sporák!" />
+		<text id="stovetooltip_clean2" name="Kliknutím vyčistíš sporák!" />
+		<text id="stovetooltip_empty1" name="Prázdný pult!" />
+		<text id="stovetooltip_empty2" name="Uvař něco!" />
+		<text id="stovetooltip_free" name="Kliknutím začneš vařit!" />
+		<text id="stovetooltip_full1" name="Připraveno k servírování:" />
+		<text id="stovetooltip_full2" name="Porce" />
+		<text id="stovetooltip_prepare1" name="Kliknutím" />
+		<text id="stovetooltip_ready1" name="do zkažení jídla" />
+		<text id="stovetooltip_ready2" name="Kliknutím naservíruješ jídlo!" />
+		<text id="stovetooltip_spoiled1" name="Jídlo se zkazilo!" />
+		<text id="stovetooltip_spoiled2" name="Kliknutím vyčistíš sporák!" />
 		<text id="wheeloffortunetooltip_line1" name="Kolo štěstí!" />
-		<text id="wheeloffortunetooltip_line2" name="Klikni a hrej!" />
-		<text id="wheeloffortunetooltip_line3" name="Jedna hra zdarma" />
+		<text id="wheeloffortunetooltip_line2" name="Kliknutím roztočíš kolo!" />
+		<text id="wheeloffortunetooltip_line3" name="Roztočení zdarma!" />
 	</ingame_tooltips>
 	<ingredients>
 		<text id="ingredient_cookfest" name="Event Ingredients" />
@@ -1374,889 +1374,889 @@
 		<text id="panelwin_deco_sort_gold_desc" name="Price (Gold): high to low" />
 	</panels>
 	<preparestep>
-		<text id="preparestep_bananasplit_banana" name="oloupat banány" />
-		<text id="preparestep_bananasplit_chocolate" name="nasekat čokoládu" />
-		<text id="preparestep_brigadeiro_chocolate" name="Cut chocolate" />
-		<text id="preparestep_brigadeiro_cream" name="Mix cream" />
-		<text id="preparestep_brigadeiro_vanilla" name="Shave vanilla" />
-		<text id="preparestep_bananasplit_cream" name="šlehat smetanu" />
-		<text id="preparestep_bananasplit_milk" name="odměřit mléko" />
-		<text id="preparestep_bananasplit_sugar" name="zvážit cukr" />
-		<text id="preparestep_blackforestcherrycake_chocolate" name="strouhat čokoládu" />
-		<text id="preparestep_blackforestcherrycake_cocktailcherry" name="očistit třešně" />
-		<text id="preparestep_blackforestcherrycake_cream" name="šlehat smetanu" />
-		<text id="preparestep_pizzasalad_tomato" name="Cut tomatoes" />
-		<text id="preparestep_pizzasalad_onion" name="Cut onions" />
-		<text id="preparestep_pizzasalad_lettuce" name="Wash lettuce" />
-		<text id="preparestep_pizzasalad_cheese" name="Grate cheese" />
-		<text id="preparestep_pizzasalad_flour" name="Sift flour" />
-		<text id="preparestep_tripleomelette_eggs" name="Crack eggs strongly" />
-		<text id="preparestep_tripleomelette_chili" name="Make it spicy" />
-		<text id="preparestep_chocolatewaffles_flour" name="Measure flour" />
-		<text id="preparestep_chocolatewaffles_cream" name="Whip cream" />
-		<text id="preparestep_chocolatewaffles_eggs" name="Crack eggs softly" />
-		<text id="preparestep_chocolatewaffles_chocolate" name="Melt chocolate" />
-		<text id="preparestep_chocolatewaffles_vanilla" name="Add vanilla extract" />
-		<text id="preparestep_spanishomelette_potato" name="Peel potatoes" />
-		<text id="preparestep_spanishomelette_onion" name="Chop onions" />
-		<text id="preparestep_spanishomelette_eggs" name="Crack eggs in Spanish" />
-		<text id="preparestep_spanishomelette_parsley" name="Chop parsley" />
-		<text id="preparestep_sausagepasta_pasta" name="Boil pasta" />
-		<text id="preparestep_sausagepasta_sausages" name="Chop sausages" />
-		<text id="preparestep_sausagepasta_tomato" name="Make tomato sauce" />
-		<text id="preparestep_sausagepasta_coriander" name="Chop coriander" />
-		<text id="preparestep_applepie_cream" name="Whip cream" />
-		<text id="preparestep_applepie_eggs" name="Crack eggs elegantly" />
-		<text id="preparestep_applepie_flour" name="Measure flour" />
-		<text id="preparestep_applepie_apple" name="Think about apple economy" />
-		<text id="preparestep_applepie_cinnamon" name="Add cinnamon" />
-		<text id="preparestep_ramen_pasta" name="Boil pasta" />
-		<text id="preparestep_ramen_eggs" name="Boil eggs" />
-		<text id="preparestep_ramen_bacon" name="Chop bacon" />
-		<text id="preparestep_ramen_chili" name="Make it spicy" />
-		<text id="preparestep_corncake_sweetcorn" name="Make cornflakes" />
-		<text id="preparestep_corncake_butter" name="Melt butter" />
-		<text id="preparestep_corncake_eggs" name="Mix eggs" />
-		<text id="preparestep_corncake_milk" name="Add milk" />
-		<text id="preparestep_corncake_sugar" name="Mix sugar in the dough" />
-		<text id="preparestep_corncake_cinnamon" name="Add cinnamon" />
-		<text id="preparestep_feijoada_beans" name="Boil beans" />
-		<text id="preparestep_feijoada_bacon" name="Chop bacon chunks" />
-		<text id="preparestep_feijoada_sausages" name="Cut sausages" />
-		<text id="preparestep_feijoada_onion" name="Chop onions" />
-		<text id="preparestep_feijoada_garlic" name="Toss garlic in" />
-		<text id="preparestep_feijoada_coriander" name="Add coriander" />
-		<text id="preparestep_pinapjuice_pinapple" name="Chop pineapple" />
-		<text id="preparestep_pinapjuice_vanilla" name="Add vanilla" />
-		<text id="preparestep_orangejuice_orange" name="Slice oranges" />
-		<text id="preparestep_orangejuice_sugar" name="Add sugar" />
-		<text id="preparestep_orangejuice_vanilla" name="Add vanilla" />
-		<text id="preparestep_discodrinks_cream" name="Whip cream" />
-		<text id="preparestep_discodrinks_pinapple" name="Chop pineapple" />
-		<text id="preparestep_discodrinks_apple" name="Slice apples" />
-		<text id="preparestep_discodrinks_sugar" name="Add sugar" />
-		<text id="preparestep_discodrinks_milk" name="Pour milk" />
-		<text id="preparestep_discodrinks_vanilla" name="Add vanilla" />
-		<text id="preparestep_applejuice_apple" name="Slice apples" />
-		<text id="preparestep_applejuice_sugar" name="Add sugar" />
-		<text id="preparestep_applejuice_vanilla" name="Add vanilla" />
-		<text id="preparestep_rjuice_rhubarb" name="Chop rhubarb" />
-		<text id="preparestep_rjuice_sugar" name="Add sugar" />
-		<text id="preparestep_rjuice_vanilla" name="Add vanilla" />
-		<text id="preparestep_cherryjuice_cherries" name="Wash cherries" />
-		<text id="preparestep_cherryjuice_sugar" name="Add sugar" />
-		<text id="preparestep_cherryjuice_vanilla" name="Add vanilla" />
-		<text id="preparestep_strawberryjuice_strawberry" name="Wash strawberries" />
-		<text id="preparestep_strawberryjuice_sugar" name="Add sugar" />
-		<text id="preparestep_strawberryjuice_vanilla" name="Add vanilla" />
-		<text id="preparestep_cappuccino_cookfest" name="Think about next Cookfest" />
-		<text id="preparestep_cappuccino_cinnamon" name="Sprinkle cinnamon" />
-		<text id="preparestep_duckalcitrus_duck" name="Prepare duck" />
-		<text id="preparestep_duckalcitrus_butter" name="Melt butter" />
-		<text id="preparestep_duckalcitrus_onion" name="Chop onions" />
-		<text id="preparestep_duckalcitrus_citrus" name="Squeeze citrus" />
-		<text id="preparestep_ducktatters_duck" name="Prepare duck" />
-		<text id="preparestep_ducktatters_potato" name="Chop potatoes" />
-		<text id="preparestep_ducktatters_pasta" name="Boil pasta" />
-		<text id="preparestep_ducktatters_oil" name="Heat oil" />
-		<text id="preparestep_langos_flour" name="Sift flour" />
-		<text id="preparestep_langos_eggs" name="Crack eggs" />
-		<text id="preparestep_langos_cream" name="Whip cream" />
-		<text id="preparestep_langos_garlic" name="Press garlic" />
-		<text id="preparestep_langos_cheese" name="Grate cheese" />
-		<text id="preparestep_nasilemak_rice" name="Wash rice" />
-		<text id="preparestep_nasilemak_eggs" name="Boil eggs" />
-		<text id="preparestep_nasilemak_onion" name="Chop onions" />
-		<text id="preparestep_nasilemak_beans" name="Cook beans" />
-		<text id="preparestep_nasilemak_cucumber" name="Slice cucumbers" />
-		<text id="preparestep_citrusjuice_citrus" name="Squeeze citrus" />
-		<text id="preparestep_citrusjuice_sugar" name="Measure sugar" />
-		<text id="preparestep_carrotcake_carrots" name="Grate carrots" />
-		<text id="preparestep_carrotcake_flour" name="Sift flour" />
-		<text id="preparestep_carrotcake_whitechocolat" name="Chop white chocolate" />
-		<text id="preparestep_carrotcake_chocolate" name="Melt chocolate" />
-		<text id="preparestep_carrotcake_milk" name="Measure milk" />
-		<text id="preparestep_carrotjuice_carrots" name="Peel carrots" />
-		<text id="preparestep_carrotjuice_sugar" name="Measure sugar" />
-		<text id="preparestep_francesinha_cheese" name="Slice cheese" />
-		<text id="preparestep_francesinha_eggs" name="Fry eggs" />
-		<text id="preparestep_francesinha_mincemeat" name="Cook meat" />
-		<text id="preparestep_francesinha_sausages" name="Slice sausages" />
-		<text id="preparestep_francesinha_onion" name="Chop onions" />
-		<text id="preparestep_dorayaki_flour" name="Sift flour" />
-		<text id="preparestep_dorayaki_eggs" name="Crack eggs" />
-		<text id="preparestep_dorayaki_beans" name="Mash beans" />
-		<text id="preparestep_dorayaki_sugar" name="Measure sugar" />
-		<text id="preparestep_tiramisu_chocolate" name="Grate chocolate" />
-		<text id="preparestep_tiramisu_cookies" name="Soak cookies" />
-		<text id="preparestep_tiramisu_quark" name="Whip quark" />
-		<text id="preparestep_tiramisu_eggs" name="Separate eggs" />
-		<text id="preparestep_pridecupcakes_flour" name="Sift flour" />
-		<text id="preparestep_pridecupcakes_eggs" name="Crack eggs" />
-		<text id="preparestep_pridecupcakes_coconut" name="Shave coconut" />
-		<text id="preparestep_pridecupcakes_sugar" name="Measure sugar" />
-		<text id="preparestep_pridecupcakes_milk" name="Measure milk" />
-		<text id="preparestep_ratatouille_tomato" name="Cut tomatoes" />
-		<text id="preparestep_ratatouille_eggplant" name="Slice eggplant" />
-		<text id="preparestep_ratatouille_onion" name="Chop onions" />
-		<text id="preparestep_ratatouille_cream" name="Mix cream" />
-		<text id="preparestep_ratatouille_oil" name="Measure oil" />
-		<text id="preparestep_hotcherryricepudding_rice" name="Weigh rice" />
-		<text id="preparestep_hotcherryricepudding_cherries" name="Pit cherries" />
-		<text id="preparestep_hotcherryricepudding_sugar" name="Measure sugar" />
-		<text id="preparestep_hotcherryricepudding_milk" name="Measure milk" />
-		<text id="preparestep_coconutcake_flour" name="Sift flour" />
-		<text id="preparestep_coconutcake_eggs" name="Crack eggs" />
-		<text id="preparestep_coconutcake_milk" name="Pour milk" />
-		<text id="preparestep_coconutcake_coconut" name="Grate coconut" />
-		<text id="preparestep_coconutcake_sugar" name="Measure sugar" />
-		<text id="preparestep_paodequeijo_eggs" name="Crack eggs" />
-		<text id="preparestep_paodequeijo_cheese" name="Grate cheese" />
-		<text id="preparestep_paodequeijo_flour" name="Sift flour" />
-		<text id="preparestep_paodequeijo_oil" name="Measure oil" />
-		<text id="preparestep_baiaodedois_rice" name="Weigh rice" />
-		<text id="preparestep_baiaodedois_beans" name="Rinse beans" />
-		<text id="preparestep_baiaodedois_cheese" name="Cube cheese" />
-		<text id="preparestep_baiaodedois_bacon" name="Cube bacon" />
-		<text id="preparestep_baiaodedois_onion" name="Chop onion" />
-		<text id="preparestep_bakedalaska_cream" name="Whip cream" />
-		<text id="preparestep_bakedalaska_eggs" name="Separate eggs" />
-		<text id="preparestep_bakedalaska_sugar" name="Measure sugar" />
-		<text id="preparestep_butterchicken_tomato" name="Blend tomatoes" />
-		<text id="preparestep_butterchicken_chicken" name="Cut chicken" />
-		<text id="preparestep_butterchicken_cream" name="Measure cream" />
-		<text id="preparestep_butterchicken_butter" name="Melt butter" />
-		<text id="preparestep_butterchicken_curryspice" name="Add curry" />
-		<text id="preparestep_chickenbiryani_tomato" name="Chop tomatoes" />
-		<text id="preparestep_chickenbiryani_onion" name="Chop onions" />
-		<text id="preparestep_chickenbiryani_rice" name="Cook rice" />
-		<text id="preparestep_chickenbiryani_chicken" name="Sauté chicken" />
-		<text id="preparestep_chickenbiryani_potato" name="Cube potatoes" />
-		<text id="preparestep_cottagepotatoes_cream" name="Mix cream" />
-		<text id="preparestep_cottagepotatoes_onion" name="Chop onions" />
-		<text id="preparestep_cottagepotatoes_quark" name="Whip quark" />
-		<text id="preparestep_cottagepotatoes_butter" name="Add butter" />
-		<text id="preparestep_cottagepotatoes_potato" name="Boil potatoes" />
-		<text id="preparestep_cuzcuzcomovo_sweetcorn" name="Prepare cornmeal" />
-		<text id="preparestep_cuzcuzcomovo_eggs" name="Crack eggs" />
-		<text id="preparestep_cuzcuzcomovo_butter" name="Melt butter" />
-		<text id="preparestep_malaichickennaan_chicken" name="Cut chicken" />
-		<text id="preparestep_malaichickennaan_cream" name="Whip cream" />
-		<text id="preparestep_malaichickennaan_garlic" name="Press garlic" />
-		<text id="preparestep_malaichickennaan_oil" name="Heat oil" />
-		<text id="preparestep_malaichickennaan_flour" name="Sift flour" />
-		<text id="preparestep_veganplate_carrots" name="Peel carrots" />
-		<text id="preparestep_veganplate_peas" name="Cook peas" />
-		<text id="preparestep_veganplate_cucumber" name="Slice cucumber" />
-		<text id="preparestep_veganplate_tomato" name="Cut tomatoes" />
-		<text id="preparestep_veganplate_rice" name="Cook rice" />
-		<text id="preparestep_neapolitancake_whitechocolat" name="Melt white chocolate" />
-		<text id="preparestep_neapolitancake_chocolate" name="Melt chocolate" />
-		<text id="preparestep_neapolitancake_strawberry" name="Mash strawberries" />
-		<text id="preparestep_neapolitancake_flour" name="Sift flour" />
-		<text id="preparestep_neapolitancake_milk" name="Pour milk" />
-		<text id="preparestep_strawberrycheesecake_cream" name="Add Cream" />
-		<text id="preparestep_strawberrycheesecake_milk" name="Add Milk" />
-		<text id="preparestep_strawberrycheesecake_cookies" name="Crumble Cookies" />
-		<text id="preparestep_strawberrycheesecake_quark" name="Add Quark" />
-		<text id="preparestep_strawberrycheesecake_strawberry" name="Add Strawberries" />
-		<text id="preparestep_combomeal_flour" name="Make instant bread" />
-		<text id="preparestep_combomeal_mincemeat" name="Make patties" />
-		<text id="preparestep_combomeal_cheese" name="Slice cheese" />
-		<text id="preparestep_combomeal_potato" name="Cut fries" />
-		<text id="preparestep_combomeal_oil" name="Add lots of oil" />
-		<text id="preparestep_zcordonbleu_chicken" name="Flatten chicken" />
-		<text id="preparestep_zcordonbleu_flour" name="Sift flour" />
-		<text id="preparestep_zcordonbleu_cheese" name="Slice cheese" />
-		<text id="preparestep_zcordonbleu_oil" name="Heat oil" />
-		<text id="preparestep_zcordonbleu_eggs" name="Beat eggs" />
-		<text id="preparestep_brazilianpastel_flour" name="Make pastel dough" />
-		<text id="preparestep_brazilianpastel_cheese" name="Grate cheese" />
-		<text id="preparestep_brazilianpastel_oil" name="Heat oil" />
-		<text id="preparestep_brazilianpastel_sugar" name="Make sugarcane drink" />
-		<text id="preparestep_lechonkawali_bacon" name="Slice bacon" />
-		<text id="preparestep_lechonkawali_cucumber" name="Slice cucumber" />
-		<text id="preparestep_lechonkawali_garlic" name="Crush garlic" />
-		<text id="preparestep_lechonkawali_oil" name="Heat oil" />
-		<text id="preparestep_sweetpizza_flour" name="Prepare pizza dough" />
-		<text id="preparestep_sweetpizza_chocolate" name="Melt chocolate" />
-		<text id="preparestep_sweetpizza_strawberry" name="Slice strawberries" />
-		<text id="preparestep_sweetpizza_cookfest" name="Find fruits" />
-		<text id="preparestep_sweetpizza_banana" name="slice bananas" />
-		<text id="preparestep_shakshuka_onion" name="Chop onions" />
-		<text id="preparestep_shakshuka_garlic" name="Crush garlic" />
-		<text id="preparestep_shakshuka_tomato" name="Chop tomatoes" />
-		<text id="preparestep_shakshuka_eggs" name="Crack eggs" />
-		<text id="preparestep_matildacake_chocolate" name="Melt lots of chocolate" />
-		<text id="preparestep_matildacake_flour" name="Levitate flour" />
-		<text id="preparestep_matildacake_cream" name="Toss cream in strongly" />
-		<text id="preparestep_matildacake_cocktailcherry" name="Add cherries" />
-		<text id="preparestep_birthdaycake_chocolate" name="Melt chocolate happily" />
-		<text id="preparestep_birthdaycake_cream" name="Whip cream with joy" />
-		<text id="preparestep_birthdaycake_eggs" name="Separate eggs laughing" />
-		<text id="preparestep_birthdaycake_flour" name="Sift flour celebrating" />
-		<text id="preparestep_chickennuggets_chicken" name="Cut chicken" />
-		<text id="preparestep_chickennuggets_flour" name="Coat in flour" />
-		<text id="preparestep_chickennuggets_oil" name="Heat oil" />
-		<text id="preparestep_lavenderlemoncake_beetroot" name="Make purple dye" />
-		<text id="preparestep_lavenderlemoncake_cream" name="Whip cream" />
-		<text id="preparestep_lavenderlemoncake_citrus" name="Slice lemons" />
-		<text id="preparestep_lavenderlemoncake_flour" name="Sift flour" />
-		<text id="preparestep_potatosoup_potato" name="Peel potatoes" />
-		<text id="preparestep_potatosoup_onion" name="Chop onion" />
-		<text id="preparestep_potatosoup_beetroot" name="Slice beetroot" />
-		<text id="preparestep_potatosoup_cream" name="Pour cream" />
-		<text id="preparestep_potatosoup_carrots" name="Dice carrots" />
-		<text id="preparestep_chocochipcake_cookies" name="Organize cookies" />
-		<text id="preparestep_chocochipcake_chocolate" name="Melt chocolate" />
-		<text id="preparestep_chocochipcake_flour" name="Sift flour" />
-		<text id="preparestep_chocochipcake_butter" name="Melt butter" />
-		<text id="preparestep_chocochipcake_eggs" name="Crack eggs" />
-		<text id="preparestep_cakewithtoy_flour" name="Sift flour" />
-		<text id="preparestep_cakewithtoy_whitechocolat" name="Dye chocolate" />
-		<text id="preparestep_cakewithtoy_cream" name="Whip cream" />
-		<text id="preparestep_goldencake_goldeneggs" name="Question egg investment" />
-		<text id="preparestep_goldencake_flour" name="Sift flour" />
-		<text id="preparestep_goldencake_cream" name="Whip cream" />
-		<text id="preparestep_tofusandwich_tofu" name="Slice tofu" />
-		<text id="preparestep_tofusandwich_tomato" name="Make ketchup" />
-		<text id="preparestep_tofusandwich_lettuce" name="Wash lettuce" />
-		<text id="preparestep_tofusandwich_flour" name="Sift flour" />
-		<text id="preparestep_tofusandwich_cream" name="Make sauce" />
-		<text id="preparestep_tofupizza_tofu" name="Slice tofu" />
-		<text id="preparestep_tofupizza_onion" name="Slice onion" />
-		<text id="preparestep_tofupizza_flour" name="Sift flour" />
-		<text id="preparestep_tofupizza_cream" name="Spread cream" />
-		<text id="preparestep_tofupizza_garlic" name="Make garlic sauce" />
-		<text id="preparestep_orangecheesecake_orange" name="Slice oranges" />
-		<text id="preparestep_orangecheesecake_cherries" name="Coat cherries" />
-		<text id="preparestep_orangecheesecake_quark" name="Mix quark" />
-		<text id="preparestep_orangecheesecake_sugar" name="Measure sugar" />
-		<text id="preparestep_goulash_onion" name="Chop onions" />
-		<text id="preparestep_goulash_meat" name="Cube meat" />
-		<text id="preparestep_goulash_ballpepper" name="Cut peppers" />
-		<text id="preparestep_goulash_potato" name="Peel potatoes" />
-		<text id="preparestep_goulash_tomato" name="Crush tomatoes" />
-		<text id="preparestep_extravagantmeal_orange" name="Slice oranges" />
-		<text id="preparestep_extravagantmeal_cocktailcherry" name="Position cherries" />
-		<text id="preparestep_extravagantmeal_goldeneggs" name="Fry golden eggs" />
-		<text id="preparestep_trendymeal_citrus" name="Slice lemons" />
-		<text id="preparestep_trendymeal_cherries" name="Position cherries" />
-		<text id="preparestep_trendymeal_eggs" name="Fry eggs" />
-		<text id="preparestep_instantnoodles_pasta" name="Break noodles" />
-		<text id="preparestep_sausagesoup_potato" name="Peel potatoes" />
-		<text id="preparestep_sausagesoup_onion" name="Chop onions" />
-		<text id="preparestep_sausagesoup_cream" name="Pour cream" />
-		<text id="preparestep_sausagesoup_sausages" name="Slice sausages" />
-		<text id="preparestep_sausagesoup_beans" name="Wash beans" />
-		<text id="preparestep_lemoncheesecake_citrus" name="Slice lemons" />
-		<text id="preparestep_lemoncheesecake_cherries" name="Position cherries" />
-		<text id="preparestep_lemoncheesecake_sugar" name="Measure sugar" />
-		<text id="preparestep_lemoncheesecake_quark" name="Mix quark" />
-		<text id="preparestep_blackforestcherrycake_flour" name="prosít mouku" />
-		<text id="preparestep_cheeseburger_cheese" name="nakrájet sýr" />
-		<text id="preparestep_cheeseburger_flour" name="prosít mouku" />
-		<text id="preparestep_cheeseburger_mincemeat" name="okořenit sekanou" />
-		<text id="preparestep_cheeseburger_tomato" name="nakrájet rajčata" />
-		<text id="preparestep_cheesedish_cheese" name="rozkrojit sýr" />
-		<text id="preparestep_cheesefondue_cheese" name="rozpustit sýr" />
-		<text id="preparestep_cheesefondue_flour" name="prosít mouku" />
-		<text id="preparestep_cheesefondue_garlic" name="rozetřet česnek" />
-		<text id="preparestep_cherriecake_cherries" name="uvařit třešně" />
-		<text id="preparestep_cherriecake_cream" name="šlehat smetanu" />
-		<text id="preparestep_cherriecake_flour" name="prosít mouku" />
-		<text id="preparestep_cherriecake_sugar" name="zvážit cukr" />
-		<text id="preparestep_cherrycompote_cherries" name="odpeckovat třešně" />
-		<text id="preparestep_cherrycompote_sugar" name="karamelizovat cukr" />
-		<text id="preparestep_chickenburger_chicken" name="porcovat kuře" />
-		<text id="preparestep_chickenburger_cucumber" name="nakrájet okurku" />
-		<text id="preparestep_chickenburger_flour" name="prosít mouku" />
-		<text id="preparestep_chickenburger_tomato" name="nakrájet rajčata" />
-		<text id="preparestep_chickensalad_chicken" name="připravit kuře" />
-		<text id="preparestep_chickensalad_lettuce" name="umýt salát" />
-		<text id="preparestep_chickensalad_onion" name="nasekat cibuli" />
-		<text id="preparestep_chickensalad_tomato" name="nakrájet rajčata" />
-		<text id="preparestep_chickensoup_bacon" name="krájet slaninu" />
-		<text id="preparestep_chickensoup_chicken" name="porcovat kuře" />
-		<text id="preparestep_chickensoup_onion" name="nasekat cibuli" />
-		<text id="preparestep_chickensoup_pasta" name="odvážit nudle" />
-		<text id="preparestep_chiliconcarne_bacon" name="nakrájet slaninu" />
-		<text id="preparestep_chiliconcarne_beans" name="namočit fazole" />
-		<text id="preparestep_chiliconcarne_mincemeat" name="okořenit sekanou" />
-		<text id="preparestep_chiliconcarne_onion" name="nasekat cibuli" />
-		<text id="preparestep_chiliconcarne_tomato" name="nakrájet rajčata" />
-		<text id="preparestep_chocmousse_chocolate" name="rozpustit čokoládu" />
-		<text id="preparestep_chocmousse_cream" name="šlehat smetanu" />
-		<text id="preparestep_chocmousse_eggs" name="oddělit žloutek od bílku" />
-		<text id="preparestep_chocolatecake_chocolate" name="rozpustit čokoládu" />
-		<text id="preparestep_chocolatecake_cream" name="šlehat smetanu" />
-		<text id="preparestep_chocolatecake_eggs" name="oddělit žloutek od bílku" />
-		<text id="preparestep_chocolatecake_flour" name="prosít mouku" />
-		<text id="preparestep_chocolatecheesecake_chocolate" name="nasekat čokoládu" />
-		<text id="preparestep_chocolatecheesecake_cookies" name="rozdrobit sušenky" />
-		<text id="preparestep_chocolatecheesecake_milk" name="odměřit mléko" />
-		<text id="preparestep_chocolatecheesecake_quark" name="rozmíchat tvaroh" />
-		<text id="preparestep_chocolatefondue_chocolate" name="ochutnat čokoládu" />
-		<text id="preparestep_chocolatefondue_cream" name="odměřit smetanu" />
-		<text id="preparestep_chocolatefondue_strawberry" name="očistit jahody" />
-		<text id="preparestep_christmasturkey_turkeymix" name="připravit krocana" />
-		<text id="preparestep_christmasturkey_vegiemix" name="rozmrazit zeleninu" />
-		<text id="preparestep_cookieplate_butter" name="rozpustit máslo" />
-		<text id="preparestep_cookieplate_chocolate" name="nasekat čokoládu" />
-		<text id="preparestep_cookieplate_flour" name="prosít mouku" />
-		<text id="preparestep_cookieplate_sugar" name="karamelizovat cukr" />
-		<text id="preparestep_cornonthecob_butter" name="nakrájet máslo na plátky" />
-		<text id="preparestep_cornonthecob_lettuce" name="umýt salát" />
-		<text id="preparestep_cornonthecob_sweetcorn" name="očistit kukuřici" />
-		<text id="preparestep_curry_ballpepper" name="nakrájet papriku" />
-		<text id="preparestep_curry_coconut" name="rozlousknout kokosový ořech" />
-		<text id="preparestep_curry_curryspice" name="odměřit kari" />
-		<text id="preparestep_curry_meat" name="nakrájet maso" />
-		<text id="preparestep_curry_peas" name="uvařit hrách" />
-		<text id="preparestep_duckalorange_butter" name="rozpustit máslo" />
-		<text id="preparestep_duckalorange_duck" name="připravit kachnu" />
-		<text id="preparestep_duckalorange_onion" name="nasekat cibuli" />
-		<text id="preparestep_duckalorange_orange" name="oloupat pomeranče" />
-		<text id="preparestep_easterdish_chocolate" name="ochutnat čokoládu" />
-		<text id="preparestep_easterdish_eggs" name="spočítat vejce" />
-		<text id="preparestep_englishbreakfast_beans" name="uvařit fazole" />
-		<text id="preparestep_englishbreakfast_eggs" name="rozbít vajíčka" />
-		<text id="preparestep_englishbreakfast_flour" name="prosít mouku" />
-		<text id="preparestep_englishbreakfast_sausages" name="spočítat párky" />
-		<text id="preparestep_fishandchips_fish" name="připravit rybu" />
-		<text id="preparestep_fishandchips_flour" name="prosít mouku" />
-		<text id="preparestep_fishandchips_oil" name="rozpálit olej" />
-		<text id="preparestep_fishandchips_peas" name="uvařit hrách" />
-		<text id="preparestep_fishandchips_potato" name="oloupat brambory" />
-		<text id="preparestep_friedpotatoes_bacon" name="opéct slaninu" />
-		<text id="preparestep_friedpotatoes_onion" name="nasekat cibuli" />
-		<text id="preparestep_friedpotatoes_potato" name="oloupat brambory" />
-		<text id="preparestep_fruitpudding_bakingmix" name="namíchat směs" />
-		<text id="preparestep_fruitpudding_spicemix" name="odvážit koření" />
-		<text id="preparestep_fruitsalad_apple" name="oloupat jablka" />
-		<text id="preparestep_fruitsalad_banana" name="oloupat babány" />
-		<text id="preparestep_fruitsalad_cherries" name="odpeckovat třešně" />
-		<text id="preparestep_fruitsalad_orange" name="oloupat pomeranče" />
-		<text id="preparestep_greensalad_lettuce" name="umýt salát" />
-		<text id="preparestep_greensalad_onion" name="nasekat cibuli" />
-		<text id="preparestep_greensalad_tomato" name="nakrájet rajčata" />
-		<text id="preparestep_gumbo_curryspice" name="opéct kari" />
-		<text id="preparestep_gumbo_fish" name="nakrájet rybu" />
-		<text id="preparestep_gumbo_onion" name="nasekat cibuli" />
-		<text id="preparestep_gumbo_rice" name="uvařit rýži" />
-		<text id="preparestep_hamburger_flour" name="prosít mouku" />
-		<text id="preparestep_hamburger_mincemeat" name="okořenit sekanou" />
-		<text id="preparestep_hamburger_tomato" name="nakrájet rajčata" />
-		<text id="preparestep_hotcherrywaffles_cherries" name="odpeckovat třešně" />
-		<text id="preparestep_hotcherrywaffles_cream" name="šlehat smetanu" />
-		<text id="preparestep_hotcherrywaffles_eggs" name="oddělit žloutek od bílku" />
-		<text id="preparestep_hotcherrywaffles_flour" name="prosít mouku" />
-		<text id="preparestep_hotcherrywaffles_milk" name="ohřát mléko" />
-		<text id="preparestep_jamspongepudding_flour" name="prosít mouku" />
-		<text id="preparestep_jamspongepudding_milk" name="ohřát mléko" />
-		<text id="preparestep_jamspongepudding_strawberry" name="očistit jahody" />
-		<text id="preparestep_jamspongepudding_sugar" name="karamelizovat cukr" />
-		<text id="preparestep_lasagne_cheese" name="nastrouhat sýr" />
-		<text id="preparestep_lasagne_mincemeat" name="okořenit sekanou" />
-		<text id="preparestep_lasagne_pasta" name="uvařit nudle" />
-		<text id="preparestep_lasagne_tomato" name="nakrájet rajčata" />
-		<text id="preparestep_macncheese_cheese" name="nastrouhat sýr" />
-		<text id="preparestep_macncheese_cream" name="odměřit smetanu" />
-		<text id="preparestep_macncheese_pasta" name="uvařit nudle" />
-		<text id="preparestep_maplepancakes_eggs" name="oddělit žloutek od bílku" />
-		<text id="preparestep_maplepancakes_flour" name="prosít mouku" />
-		<text id="preparestep_maplepancakes_maple" name="zkusit javorový sirup" />
-		<text id="preparestep_maplepancakes_milk" name="odměřit mléko" />
-		<text id="preparestep_marblecake_butter" name="rozpustit máslo" />
-		<text id="preparestep_marblecake_chocolate" name="rozpustit čokoládu" />
-		<text id="preparestep_marblecake_flour" name="prosít mouku" />
-		<text id="preparestep_marblecake_sugar" name="zvážit cukr" />
-		<text id="preparestep_mexicansalad_bacon" name="opéct slaninu" />
-		<text id="preparestep_mexicansalad_beans" name="namočit fazole" />
-		<text id="preparestep_mexicansalad_onion" name="opéct cibuli" />
-		<text id="preparestep_mexicansalad_sweetcorn" name="uvařit kukuřici" />
-		<text id="preparestep_minestrone_eggplant" name="nakrájet lilek" />
-		<text id="preparestep_minestrone_pasta" name="uvařit nudle" />
-		<text id="preparestep_minestrone_tomato" name="nakrájet rajčata" />
-		<text id="preparestep_mixedsalad_lettuce" name="umýt salát" />
-		<text id="preparestep_mixedsalad_peas" name="uvařit hrách" />
-		<text id="preparestep_mixedsalad_sweetcorn" name="uvařit kukuřici" />
-		<text id="preparestep_mixedsalad_tomato" name="nakrájet rajčata" />
-		<text id="preparestep_nasigoreng_chicken" name="naporcovat kuře" />
-		<text id="preparestep_nasigoreng_eggs" name="uvařit vajíčka" />
-		<text id="preparestep_nasigoreng_onion" name="nasekat cibuli" />
-		<text id="preparestep_nasigoreng_pinapple" name="nakrájet ananas" />
-		<text id="preparestep_nasigoreng_rice" name="uvařit rýži" />
-		<text id="preparestep_newyorkcheesecake_cookies" name="rozdrobit sušenky" />
-		<text id="preparestep_newyorkcheesecake_cream" name="šlehat smetanu" />
-		<text id="preparestep_newyorkcheesecake_quark" name="míchat tvaroh" />
-		<text id="preparestep_newyorkcheesecake_sugar" name="odvážit cukr" />
-		<text id="preparestep_noodlesalad_eggs" name="oddělit žloutek od bílku" />
-		<text id="preparestep_noodlesalad_oil" name="vyšlehat olej" />
-		<text id="preparestep_noodlesalad_pasta" name="uvařit nudle" />
-		<text id="preparestep_noodlesalad_tomato" name="nakrájet rajčata" />
-		<text id="preparestep_omelette_eggs" name="spočítat vejce" />
-		<text id="preparestep_onionsoup_cheese" name="nastrouhat sýr" />
-		<text id="preparestep_onionsoup_garlic" name="rozetřet česnek" />
-		<text id="preparestep_onionsoup_onion" name="nasekat cibuli" />
-		<text id="preparestep_peasoup_bacon" name="opéct slaninu" />
-		<text id="preparestep_peasoup_garlic" name="rozetřet česnek" />
-		<text id="preparestep_peasoup_onion" name="nasekat cibuli" />
-		<text id="preparestep_goldenomelette_goldeneggs" name="Count golden eggs" />
-		<text id="preparestep_peasoup_peas" name="očistit hrách" />
-		<text id="preparestep_pizzahawaii_bacon" name="nakrájet slaninu" />
-		<text id="preparestep_pizzahawaii_cheese" name="nastrouhat sýr" />
-		<text id="preparestep_pizzahawaii_flour" name="prosít mouku" />
-		<text id="preparestep_pizzahawaii_pinapple" name="nakrájet ananas" />
-		<text id="preparestep_pizzahawaii_tomato" name="rozmačkat rajčata" />
-		<text id="preparestep_pizzatonno_cheese" name="nastrouhat sýr" />
-		<text id="preparestep_pizzatonno_fish" name="nakrájet rybu" />
-		<text id="preparestep_pizzatonno_flour" name="prosít mouku" />
-		<text id="preparestep_pizzatonno_onion" name="nakrájet cibuli" />
-		<text id="preparestep_pizzatonno_tomato" name="rozmačkat rajčata" />
-		<text id="preparestep_pizza_cheese" name="nastrouhat sýr" />
-		<text id="preparestep_pizza_flour" name="prosít mouku" />
-		<text id="preparestep_pizza_tomato" name="rozmačkat rajčata" />
-		<text id="preparestep_porkroastwithcrackling_carrots" name="oloupat mrkev" />
-		<text id="preparestep_porkroastwithcrackling_garlic" name="rozetřet česnek" />
-		<text id="preparestep_porkroastwithcrackling_meat" name="nakrájet maso" />
-		<text id="preparestep_porkroastwithcrackling_onion" name="nasekat cibuli" />
-		<text id="preparestep_potatosalad_cucumber" name="rozkrojit okurky" />
-		<text id="preparestep_potatosalad_oil" name="vyšlehat olej" />
-		<text id="preparestep_pizza_sausages" name="Slice sausages" />
-		<text id="preparestep_potatosalad_potato" name="oloupat brambory" />
-		<text id="preparestep_redberrycompote_cherries" name="očistit třešně" />
-		<text id="preparestep_redberrycompote_rhubarb" name="očistit rebarboru" />
-		<text id="preparestep_redberrycompote_strawberry" name="očistit jahody" />
-		<text id="preparestep_redberrycompote_sugar" name="karamelizovat cukr" />
-		<text id="preparestep_ricepudding_apple" name="oloupat jablka" />
-		<text id="preparestep_ricepudding_cream" name="šlehat smetanu" />
-		<text id="preparestep_ricepudding_milk" name="odměřit mléko" />
-		<text id="preparestep_ricepudding_rice" name="zvážit rýži" />
-		<text id="preparestep_roastchicken_butter" name="rozpustit máslo" />
-		<text id="preparestep_roastchicken_chicken" name="připravit kuře" />
-		<text id="preparestep_roastchicken_onion" name="nasekat cibuli" />
-		<text id="preparestep_sandwich_bacon" name="krájet slaninu" />
-		<text id="preparestep_sandwich_butter" name="zvážit máslo" />
-		<text id="preparestep_sandwich_cheese" name="rozkrojit sýr" />
-		<text id="preparestep_sandwich_flour" name="prosít mouku" />
-		<text id="preparestep_sandwich_tomato" name="nakrájet rajčata" />
-		<text id="preparestep_scouse_beetroot" name="nakrájet červenou řepu" />
-		<text id="preparestep_scouse_cucumber" name="nakládat okurky" />
-		<text id="preparestep_scouse_eggs" name="opéct vájíčka" />
-		<text id="preparestep_scouse_meat" name="nakrájet maso" />
-		<text id="preparestep_spagetti_mincemeat" name="okořenit sekanou" />
-		<text id="preparestep_spagetti_pasta" name="uvařit nudle" />
-		<text id="preparestep_spagetti_tomato" name="nakrájet rajčata" />
-		<text id="preparestep_spareribs_meat" name="nakrájet maso" />
-		<text id="preparestep_spareribs_oil" name="odměřit olej" />
-		<text id="preparestep_spareribs_onion" name="nasekat cibuli" />
-		<text id="preparestep_spareribs_tomato" name="rozmačkat rajčata" />
-		<text id="preparestep_steakkidneypie_flour" name="prosít mouku" />
-		<text id="preparestep_steakkidneypie_kidney" name="rozdělit ledvinky" />
-		<text id="preparestep_steakkidneypie_meat" name="nakrájet maso" />
-		<text id="preparestep_steakkidneypie_onion" name="nasekat cibuli" />
-		<text id="preparestep_steak_butter" name="nakrájet máslo na plátky" />
-		<text id="preparestep_steak_lettuce" name="umýt salát" />
-		<text id="preparestep_steak_meat" name="nakrájet maso" />
-		<text id="preparestep_steak_potato" name="oloupat brambory" />
-		<text id="preparestep_steak_tomato" name="nakrájet rajčata" />
-		<text id="preparestep_stewedrhubarb_rhubarb" name="nakrájet rebarboru" />
-		<text id="preparestep_stewedrhubarb_sugar" name="karamelizovat cukr" />
-		<text id="preparestep_stew_meat" name="nakrájet maso" />
-		<text id="preparestep_stew_oil" name="rozpálit olej" />
-		<text id="preparestep_stew_onion" name="nasekat cibuli" />
-		<text id="preparestep_strawberrycake_cream" name="šlehat smetanu" />
-		<text id="preparestep_strawberrycake_flour" name="prosít mouku" />
-		<text id="preparestep_strawberrycake_strawberry" name="očistit jahody" />
-		<text id="preparestep_strawberrymousse_cream" name="šlehat smetanu" />
-		<text id="preparestep_strawberrymousse_eggs" name="oddělit žloutek od bílku" />
-		<text id="preparestep_strawberrymousse_strawberry" name="očistit jahody" />
-		<text id="preparestep_strawberrymousse_sugar" name="zvážit cukr" />
-		<text id="preparestep_stuffedpeppers_ballpepper" name="vydlabat papriku" />
-		<text id="preparestep_stuffedpeppers_eggs" name="rozbít vejce" />
-		<text id="preparestep_stuffedpeppers_rice" name="uvařit rýži" />
-		<text id="preparestep_sundayfeast_carrots" name="oloupat mrkev" />
-		<text id="preparestep_sundayfeast_meat" name="nakrájet maso" />
-		<text id="preparestep_sundayfeast_peas" name="uvařit hrách" />
-		<text id="preparestep_sundayfeast_potato" name="oloupat brambory" />
-		<text id="preparestep_sushi_cucumber" name="nakrájet okurku" />
-		<text id="preparestep_sushi_fish" name="nakrájet rybu" />
-		<text id="preparestep_sushi_rice" name="uvařit rýži" />
-		<text id="preparestep_toadinhole_flour" name="prosít mouku" />
-		<text id="preparestep_toadinhole_onion" name="nasekat cibuli" />
-		<text id="preparestep_toadinhole_sausages" name="spočítat párky" />
-		<text id="preparestep_toast_cheese" name="nastrouhat sýr" />
-		<text id="preparestep_toast_flour" name="prosít mouku" />
-		<text id="preparestep_toast_pinapple" name="nakrájet ananas" />
-		<text id="preparestep_tofuburger_flour" name="prosít mouku" />
-		<text id="preparestep_tofuburger_lettuce" name="umýt salát" />
-		<text id="preparestep_tofuburger_tofu" name="pasírovat tofu" />
-		<text id="preparestep_tofuburger_tomato" name="nakrájet rajčata" />
-		<text id="preparestep_tomatosoup_cream" name="šlehat smetanu" />
-		<text id="preparestep_tomatosoup_onion" name="nasekat cibuli" />
-		<text id="preparestep_tomatosoup_tomato" name="oloupat rajčata" />
-		<text id="preparestep_trifle_cookies" name="odvážit sušenky" />
-		<text id="preparestep_trifle_cream" name="šlehat smetanu" />
-		<text id="preparestep_trifle_strawberry" name="očistit jahody" />
-		<text id="preparestep_trifle_sugar" name="odměřit cukr" />
-		<text id="preparestep_veganstirfry_carrots" name="strouhat mrkev" />
-		<text id="preparestep_veganstirfry_peas" name="uvařit hrách" />
-		<text id="preparestep_veganstirfry_rice" name="zvážit rýži" />
-		<text id="preparestep_veganstirfry_tomato" name="nakrájet rajčata" />
-		<text id="preparestep_vegetablesoup_onion" name="nasekat cibuli" />
-		<text id="preparestep_vegetablesoup_potato" name="oloupat brambory" />
-		<text id="preparestep_vegetablesoup_tomato" name="nakrájet rajčata" />
-		<text id="preparestep_veggiecurry_ballpepper" name="nakrájet papriku" />
-		<text id="preparestep_veggiecurry_coconut" name="rozlousknout kokosový ořech" />
-		<text id="preparestep_veggiecurry_curryspice" name="odmeřit kari" />
-		<text id="preparestep_veggiecurry_eggplant" name="nakrájet lilek" />
-		<text id="preparestep_veggiecurry_rice" name="zvážit rýži" />
-		<text id="preparestep_veggielasagne_cheese" name="nastrouhat sýr" />
-		<text id="preparestep_veggielasagne_eggplant" name="nakrájet lilek" />
-		<text id="preparestep_veggielasagne_pasta" name="uvařit nudle" />
-		<text id="preparestep_veggielasagne_tomato" name="rozmačkat rajčata" />
-		<text id="preparestep_whitechoccheesecake_cookies" name="rozdrobit sušenky" />
-		<text id="preparestep_whitechoccheesecake_cream" name="šlehat smetanu" />
-		<text id="preparestep_whitechoccheesecake_milk" name="ohřát mléko" />
-		<text id="preparestep_whitechoccheesecake_quark" name="rozmíchat tvaroh" />
-		<text id="preparestep_whitechoccheesecake_whitechocolat" name="zvážit čokoládu" />
-		<text id="preparestep_whitechocmousse_cream" name="šlehat smetanu" />
-		<text id="preparestep_whitechocmousse_eggs" name="oddělit žloutek od bílku" />
-		<text id="preparestep_whitechocmousse_whitechocolat" name="rozpustit čokoládu" />
-		<text id="preparestep_coxinha_flour" name="Spread flour" />
-		<text id="preparestep_coxinha_chicken" name="Shred chicken" />
-		<text id="preparestep_coxinha_onion" name="Chop onions" />
-		<text id="preparestep_coxinha_cream" name="Make cream cheese" />
-		<text id="preparestep_coxinha_oil" name="Heat oil" />
-		<text id="preparestep_coxinha_coriander" name="Chop coriander" />
-		<text id="preparestep_pinksoup_beetroot" name="Slice beetroot" />
-		<text id="preparestep_pinksoup_cucumber" name="Slice cucumber" />
-		<text id="preparestep_pinksoup_onion" name="Chop onion" />
-		<text id="preparestep_pinksoup_potato" name="Peel potatoes" />
-		<text id="preparestep_borschtsch_beetroot" name="Slice beetroot" />
-		<text id="preparestep_borschtsch_cream" name="Pour cream" />
-		<text id="preparestep_borschtsch_meat" name="Cube meat" />
-		<text id="preparestep_borschtsch_potato" name="Peel potatoes" />
-		<text id="preparestep_borschtsch_onion" name="Chop onion" />
-		<text id="preparestep_strawberrysalad_strawberry" name="Slice strawberries" />
-		<text id="preparestep_strawberrysalad_lettuce" name="Wash lettuce" />
-		<text id="preparestep_strawberrysalad_oil" name="Spread olive oil" />
-		<text id="preparestep_fishnoodlesalad_fish" name="Cut fish" />
-		<text id="preparestep_fishnoodlesalad_oil" name="Heat oil" />
-		<text id="preparestep_fishnoodlesalad_pasta" name="Boil pasta" />
-		<text id="preparestep_fishnoodlesalad_garlic" name="Chop garlic" />
-		<text id="preparestep_croissant_flour" name="Make dough" />
-		<text id="preparestep_croissant_chocolate" name="Make chocolate dip" />
-		<text id="preparestep_croissant_strawberry" name="Make strawberry dip" />
-		<text id="preparestep_croissant_butter" name="Cut butter" />
-		<text id="preparestep_vegetariansushi_rice" name="wash rice" />
-		<text id="preparestep_vegetariansushi_cucumber" name="slice cucumbers" />
-		<text id="preparestep_vegetariansushi_carrots" name="slice carrots" />
-		<text id="preparestep_vegetariansushi_passionfruit" name="make fruit sauce" />
-		<text id="preparestep_vegetariansushi_tofu" name="fry tofu" />
-		<text id="preparestep_passionfruitmousse_whitechocolat" name="melt chocolate" />
-		<text id="preparestep_passionfruitmousse_passionfruit" name="slice passion fruit" />
-		<text id="preparestep_passionfruitmousse_cream" name="whip cream" />
-		<text id="preparestep_passionfruitmousse_sugar" name="add sugar" />
-		<text id="preparestep_passionfruitmousse_eggs" name="separate eggs" />
-		<text id="preparestep_passionfruitfondue_passionfruit" name="open passion fruits" />
-		<text id="preparestep_passionfruitfondue_chocolate" name="melt chocolate" />
-		<text id="preparestep_passionfruitfondue_strawberry" name="wash strawberries" />
-		<text id="preparestep_passionfruitjuice_passionfruit" name="open passion fruit" />
-		<text id="preparestep_passionfruitjuice_sugar" name="add sugar" />
-		<text id="preparestep_passionfruitcheesecake_passionfruit" name="open passion fruit" />
-		<text id="preparestep_passionfruitcheesecake_quark" name="whip quark" />
-		<text id="preparestep_passionfruitcheesecake_cookies" name="crumble cookies" />
-		<text id="preparestep_passionfruitcheesecake_sugar" name="add sugar" />
-		<text id="preparestep_passionfruitcheesecake_milk" name="heat milk" />
-		<text id="preparestep_pietray_flour" name="make crusts" />
-		<text id="preparestep_pietray_cherries" name="wash cherries" />
-		<text id="preparestep_pietray_apple" name="peel apples" />
-		<text id="preparestep_pietray_sugar" name="mix sugar" />
-		<text id="preparestep_meatstuffedpeppers_mincemeat" name="cook meat" />
-		<text id="preparestep_meatstuffedpeppers_ballpepper" name="wash peppers" />
-		<text id="preparestep_meatstuffedpeppers_cheese" name="melt cheese" />
-		<text id="preparestep_gourmetcheesedish_cheese" name="cut cheese" />
-		<text id="preparestep_bluecheesefondue_cheese" name="melt cheese" />
-		<text id="preparestep_bluecheesefondue_garlic" name="squeeze garlic" />
-		<text id="preparestep_greensalad_cookfest" name="use fast ingredients" />
-		<text id="preparestep_omelette_cookfest" name="use fast ingredients" />
-		<text id="preparestep_tomatosoup_cookfest" name="use fast ingredients" />
-		<text id="preparestep_brigadeiro_cookfest" name="use fast ingredients" />
-		<text id="preparestep_chocmousse_cookfest" name="use fast ingredients" />
-		<text id="preparestep_spagetti_cookfest" name="use fast ingredients" />
-		<text id="preparestep_fruitpudding_cookfest" name="use fast ingredients" />
-		<text id="preparestep_easterdish_cookfest" name="use fast ingredients" />
-		<text id="preparestep_christmasturkey_cookfest" name="use fast ingredients" />
-		<text id="preparestep_hamburger_cookfest" name="use fast ingredients" />
-		<text id="preparestep_instantnoodles_cookfest" name="use fast ingredients" />
-		<text id="preparestep_tripleomelette_cookfest" name="use fast ingredients" />
-		<text id="preparestep_cheesedish_cookfest" name="use fast ingredients" />
-		<text id="preparestep_pizzasalad_cookfest" name="use fast ingredients" />
-		<text id="preparestep_mixedsalad_cookfest" name="use fast ingredients" />
-		<text id="preparestep_toast_cookfest" name="use fast ingredients" />
-		<text id="preparestep_chocolatewaffles_cookfest" name="use fast ingredients" />
-		<text id="preparestep_noodlesalad_cookfest" name="use fast ingredients" />
-		<text id="preparestep_brazilianpastel_cookfest" name="use fast ingredients" />
-		<text id="preparestep_mexicansalad_cookfest" name="use fast ingredients" />
-		<text id="preparestep_ramen_cookfest" name="use fast ingredients" />
-		<text id="preparestep_birthdaycake_cookfest" name="use fast ingredients" />
-		<text id="preparestep_stuffedpeppers_cookfest" name="use fast ingredients" />
-		<text id="preparestep_spanishomelette_cookfest" name="use fast ingredients" />
-		<text id="preparestep_vegetablesoup_cookfest" name="use fast ingredients" />
-		<text id="preparestep_duckalcitrus_cookfest" name="use fast ingredients" />
-		<text id="preparestep_scouse_cookfest" name="use fast ingredients" />
-		<text id="preparestep_pinapjuice_cookfest" name="use fast ingredients" />
-		<text id="preparestep_pinksoup_cookfest" name="use fast ingredients" />
-		<text id="preparestep_potatosalad_cookfest" name="use fast ingredients" />
-		<text id="preparestep_cuzcuzcomovo_cookfest" name="use fast ingredients" />
-		<text id="preparestep_minestrone_cookfest" name="use fast ingredients" />
-		<text id="preparestep_applepie_cookfest" name="use fast ingredients" />
-		<text id="preparestep_croissant_cookfest" name="use fast ingredients" />
-		<text id="preparestep_vegetariansushi_cookfest" name="use fast ingredients" />
-		<text id="preparestep_passionfruitmousse_cookfest" name="use fast ingredients" />
-		<text id="preparestep_passionfruitfondue_cookfest" name="use fast ingredients" />
-		<text id="preparestep_passionfruitjuice_cookfest" name="use fast ingredients" />
-		<text id="preparestep_passionfruitcheesecake_cookfest" name="use fast ingredients" />
-		<text id="preparestep_pietray_cookfest" name="use fast ingredients" />
-		<text id="preparestep_meatstuffedpeppers_cookfest" name="use fast ingredients" />
-		<text id="preparestep_gourmetcheesedish_cookfest" name="use fast ingredients" />
-		<text id="preparestep_bluecheesefondue_cookfest" name="use fast ingredients" />
-		<text id="preparestep_cookieplate_cookfest" name="use fast ingredients" />
-		<text id="preparestep_stewedrhubarb_cookfest" name="use fast ingredients" />
-		<text id="preparestep_combomeal_cookfest" name="use fast ingredients" />
-		<text id="preparestep_onionsoup_cookfest" name="use fast ingredients" />
-		<text id="preparestep_cheesefondue_cookfest" name="use fast ingredients" />
-		<text id="preparestep_coxinha_cookfest" name="use fast ingredients" />
-		<text id="preparestep_nasigoreng_cookfest" name="use fast ingredients" />
-		<text id="preparestep_chickennuggets_cookfest" name="use fast ingredients" />
-		<text id="preparestep_friedpotatoes_cookfest" name="use fast ingredients" />
-		<text id="preparestep_paodequeijo_cookfest" name="use fast ingredients" />
-		<text id="preparestep_macncheese_cookfest" name="use fast ingredients" />
-		<text id="preparestep_sausagepasta_cookfest" name="use fast ingredients" />
-		<text id="preparestep_whitechoccheesecake_cookfest" name="use fast ingredients" />
-		<text id="preparestep_coconutcake_cookfest" name="use fast ingredients" />
-		<text id="preparestep_pizza_cookfest" name="use fast ingredients" />
-		<text id="preparestep_langos_cookfest" name="use fast ingredients" />
-		<text id="preparestep_englishbreakfast_cookfest" name="use fast ingredients" />
-		<text id="preparestep_chocochipcake_cookfest" name="use fast ingredients" />
-		<text id="preparestep_tofuburger_cookfest" name="use fast ingredients" />
-		<text id="preparestep_corncake_cookfest" name="use fast ingredients" />
-		<text id="preparestep_sausagesoup_cookfest" name="use fast ingredients" />
-		<text id="preparestep_lasagne_cookfest" name="use fast ingredients" />
-		<text id="preparestep_discodrinks_cookfest" name="use fast ingredients" />
-		<text id="preparestep_nasilemak_cookfest" name="use fast ingredients" />
-		<text id="preparestep_cherriecake_cookfest" name="use fast ingredients" />
-		<text id="preparestep_whitechocmousse_cookfest" name="use fast ingredients" />
-		<text id="preparestep_trendymeal_cookfest" name="use fast ingredients" />
-		<text id="preparestep_cheeseburger_cookfest" name="use fast ingredients" />
-		<text id="preparestep_feijoada_cookfest" name="use fast ingredients" />
-		<text id="preparestep_lavenderlemoncake_cookfest" name="use fast ingredients" />
-		<text id="preparestep_strawberrymousse_cookfest" name="use fast ingredients" />
-		<text id="preparestep_citrusjuice_cookfest" name="use fast ingredients" />
-		<text id="preparestep_jamspongepudding_cookfest" name="use fast ingredients" />
-		<text id="preparestep_ducktatters_cookfest" name="use fast ingredients" />
-		<text id="preparestep_malaichickennaan_cookfest" name="use fast ingredients" />
-		<text id="preparestep_chocolatefondue_cookfest" name="use fast ingredients" />
-		<text id="preparestep_baiaodedois_cookfest" name="use fast ingredients" />
-		<text id="preparestep_strawberrysalad_cookfest" name="use fast ingredients" />
-		<text id="preparestep_sushi_cookfest" name="use fast ingredients" />
-		<text id="preparestep_dorayaki_cookfest" name="use fast ingredients" />
-		<text id="preparestep_redberrycompote_cookfest" name="use fast ingredients" />
-		<text id="preparestep_butterchicken_cookfest" name="use fast ingredients" />
-		<text id="preparestep_chocolatecake_cookfest" name="use fast ingredients" />
-		<text id="preparestep_bakedalaska_cookfest" name="use fast ingredients" />
-		<text id="preparestep_tofusandwich_cookfest" name="use fast ingredients" />
-		<text id="preparestep_pizzatonno_cookfest" name="use fast ingredients" />
-		<text id="preparestep_carrotcake_cookfest" name="use fast ingredients" />
-		<text id="preparestep_borschtsch_cookfest" name="use fast ingredients" />
-		<text id="preparestep_strawberrycake_cookfest" name="use fast ingredients" />
-		<text id="preparestep_pridecupcakes_cookfest" name="use fast ingredients" />
-		<text id="preparestep_cakewithtoy_cookfest" name="use fast ingredients" />
-		<text id="preparestep_chickensoup_cookfest" name="use fast ingredients" />
-		<text id="preparestep_ratatouille_cookfest" name="use fast ingredients" />
-		<text id="preparestep_newyorkcheesecake_cookfest" name="use fast ingredients" />
-		<text id="preparestep_hotcherryricepudding_cookfest" name="use fast ingredients" />
-		<text id="preparestep_applejuice_cookfest" name="use fast ingredients" />
-		<text id="preparestep_francesinha_cookfest" name="use fast ingredients" />
-		<text id="preparestep_peasoup_cookfest" name="use fast ingredients" />
-		<text id="preparestep_tiramisu_cookfest" name="use fast ingredients" />
-		<text id="preparestep_rjuice_cookfest" name="use fast ingredients" />
-		<text id="preparestep_curry_cookfest" name="use fast ingredients" />
-		<text id="preparestep_veggiecurry_cookfest" name="use fast ingredients" />
-		<text id="preparestep_roastchicken_cookfest" name="use fast ingredients" />
-		<text id="preparestep_chickenbiryani_cookfest" name="use fast ingredients" />
-		<text id="preparestep_lemoncheesecake_cookfest" name="use fast ingredients" />
-		<text id="preparestep_cherryjuice_cookfest" name="use fast ingredients" />
-		<text id="preparestep_cottagepotatoes_cookfest" name="use fast ingredients" />
-		<text id="preparestep_lechonkawali_cookfest" name="use fast ingredients" />
-		<text id="preparestep_fishandchips_cookfest" name="use fast ingredients" />
-		<text id="preparestep_veganplate_cookfest" name="use fast ingredients" />
-		<text id="preparestep_goulash_cookfest" name="use fast ingredients" />
-		<text id="preparestep_strawberryjuice_cookfest" name="use fast ingredients" />
-		<text id="preparestep_strawberrycheesecake_cookfest" name="use fast ingredients" />
-		<text id="preparestep_porkroastwithcrackling_cookfest" name="use fast ingredients" />
-		<text id="preparestep_tofupizza_cookfest" name="use fast ingredients" />
-		<text id="preparestep_carrotjuice_cookfest" name="use fast ingredients" />
-		<text id="preparestep_hotcherrywaffles_cookfest" name="use fast ingredients" />
-		<text id="preparestep_zcordonbleu_cookfest" name="use fast ingredients" />
-		<text id="preparestep_sandwich_cookfest" name="use fast ingredients" />
-		<text id="preparestep_shakshuka_cookfest" name="use fast ingredients" />
-		<text id="preparestep_neapolitancake_cookfest" name="use fast ingredients" />
-		<text id="preparestep_potatosoup_cookfest" name="use fast ingredients" />
-		<text id="preparestep_chickenburger_cookfest" name="use fast ingredients" />
-		<text id="preparestep_fishnoodlesalad_cookfest" name="use fast ingredients" />
-		<text id="preparestep_cherrycompote_cookfest" name="use fast ingredients" />
-		<text id="preparestep_chiliconcarne_cookfest" name="use fast ingredients" />
-		<text id="preparestep_marblecake_cookfest" name="use fast ingredients" />
-		<text id="preparestep_pizzahawaii_cookfest" name="use fast ingredients" />
-		<text id="preparestep_chocolatecheesecake_cookfest" name="use fast ingredients" />
-		<text id="preparestep_pumpkinpie_pumpkin" name="mash pumpkin" />
-		<text id="preparestep_pumpkinpie_sugar" name="add sugar" />
-		<text id="preparestep_pumpkinpie_eggs" name="crack eggs" />
-		<text id="preparestep_pumpkinpie_milk" name="add milk" />
-		<text id="preparestep_pumpkinpie_cream" name="whip cream" />
-		<text id="preparestep_pumpkinpie_cookfest" name="use fast ingredients" />
-		<text id="preparestep_pumpkincake_pumpkin" name="wash pumpkin" />
-		<text id="preparestep_pumpkincake_flour" name="sift flour" />
-		<text id="preparestep_pumpkincake_sugar" name="caramelize sugar" />
-		<text id="preparestep_pumpkincake_eggs" name="crack eggs" />
-		<text id="preparestep_pumpkincake_cream" name="make frosting" />
-		<text id="preparestep_pumpkincake_cookfest" name="use fast ingredients" />
-		<text id="preparestep_sugarglazeroastchicken_chicken" name="defrost chicken" />
-		<text id="preparestep_sugarglazeroastchicken_sugar" name="caramelize sugar" />
-		<text id="preparestep_sugarglazeroastchicken_potato" name="peel potatoes" />
-		<text id="preparestep_sugarglazeroastchicken_onion" name="cut onion" />
-		<text id="preparestep_sugarglazeroastchicken_garlic" name="crush garlic" />
-		<text id="preparestep_sugarglazeroastchicken_cookfest" name="use fast ingredients" />
-		<text id="preparestep_pumpkinsoup_pumpkin" name="mash pumpkin" />
-		<text id="preparestep_pumpkinsoup_tomato" name="peel tomatoes" />
-		<text id="preparestep_pumpkinsoup_onion" name="chop onions" />
-		<text id="preparestep_pumpkinsoup_cream" name="whip cream" />
-		<text id="preparestep_pumpkinsoup_cookfest" name="use fast ingredients" />
-		<text id="preparestep_pumpkinfondue_pumpkin" name="mash pumpkin" />
-		<text id="preparestep_pumpkinfondue_cheese" name="cut cheese" />
-		<text id="preparestep_pumpkinfondue_cookfest" name="use fast ingredients" />
-		<text id="preparestep_krabbypatty_pinapple" name="make patties" />
-		<text id="preparestep_krabbypatty_flour" name="make buns" />
-		<text id="preparestep_krabbypatty_tomato" name="wash tomatoes" />
-		<text id="preparestep_krabbypatty_cheese" name="organize cheese" />
-		<text id="preparestep_krabbypatty_lettuce" name="wash lettuce" />
-		<text id="preparestep_krabbypatty_cookfest" name="use fast ingredients" />
-		<text id="preparestep_pumpkinspicelatte_milk" name="heat milk" />
-		<text id="preparestep_pumpkinspicelatte_pumpkin" name="mash pumpkin" />
-		<text id="preparestep_pumpkinspicelatte_sugar" name="add sugar" />
-		<text id="preparestep_pumpkinspicelatte_cookfest" name="use fast ingredients" />
-		<text id="preparestep_spookymousse_milk" name="pour milk" />
-		<text id="preparestep_spookymousse_whitechocolat" name="melt chocolate" />
-		<text id="preparestep_spookymousse_sugar" name="lure ghost" />
-		<text id="preparestep_spookymousse_cookfest" name="use fast ingredients" />
-		<text id="preparestep_fallchips_pumpkin" name="Mash pumpkin" />
-		<text id="preparestep_fallchips_potato" name="Peel potatoes" />
-		<text id="preparestep_fallchips_oil" name="Heat oil" />
-		<text id="preparestep_fallchips_cookfest" name="Use fast ingredients" />
-		<text id="preparestep_orangecompote_orange" name="Slice oranges" />
-		<text id="preparestep_orangecompote_sugar" name="Caramelize sugar" />
-		<text id="preparestep_orangecompote_cookfest" name="Use fast ingredients" />
-		<text id="preparestep_citruscompote_citrus" name="Slice citrus fruits" />
-		<text id="preparestep_citruscompote_sugar" name="Caramelize sugar" />
-		<text id="preparestep_citruscompote_cookfest" name="Use fast ingredients" />
-		<text id="preparestep_pierogi_potato" name="peel potatoes" />
-		<text id="preparestep_pierogi_flour" name="sift flour" />
-		<text id="preparestep_pierogi_onion" name="chop onion" />
-		<text id="preparestep_pierogi_meat" name="mince meat" />
-		<text id="preparestep_pierogi_cookfest" name="use fast ingredients" />
-		<text id="preparestep_fourcheesepizza_flour" name="sift flour" />
-		<text id="preparestep_fourcheesepizza_cheese" name="cut cheese" />
-		<text id="preparestep_fourcheesepizza_cookfest" name="use fast ingredients" />
-		<text id="preparestep_superchocolatecake_flour" name="sift lots of flour" />
-		<text id="preparestep_superchocolatecake_chocolate" name="melt lots of chocolate" />
-		<text id="preparestep_superchocolatecake_sugar" name="add lots sugar" />
-		<text id="preparestep_superchocolatecake_goldeneggs" name="crack golden eggs" />
-		<text id="preparestep_superchocolatecake_eggs" name="crack tens of eggs" />
-		<text id="preparestep_superchocolatecake_milk" name="add lots of milk" />
-		<text id="preparestep_superchocolatecake_cookfest" name="use fast ingredients" />
-		<text id="preparestep_chickencurry_chicken" name="cut chicken" />
-		<text id="preparestep_chickencurry_curryspice" name="spread curry" />
-		<text id="preparestep_chickencurry_tomato" name="chop tomatoes" />
-		<text id="preparestep_chickencurry_onion" name="chop onions" />
-		<text id="preparestep_chickencurry_rice" name="cook rice" />
-		<text id="preparestep_chickencurry_cookfest" name="use fast ingredients" />
-		<text id="preparestep_spookyfondue_cheese" name="cut cheese" />
-		<text id="preparestep_spookyfondue_cream" name="whip cream" />
-		<text id="preparestep_spookyfondue_citrus" name="make green dye" />
-		<text id="preparestep_spookyfondue_cookfest" name="use fast ingredients" />
-		<text id="preparestep_simplefruitsalad_banana" name="slice bananas" />
-		<text id="preparestep_simplefruitsalad_apple" name="dice apples" />
-		<text id="preparestep_simplefruitsalad_cherries" name="pit cherries" />
-		<text id="preparestep_simplefruitsalad_citrus" name="slice citrus" />
-		<text id="preparestep_simplefruitsalad_cookfest" name="use fast ingredients" />
-		<text id="preparestep_fruitsalad_cookfest" name="use fast ingredients" />
-		<text id="preparestep_whitechocpizza_banana" name="slice bananas" />
-		<text id="preparestep_whitechocpizza_cherries" name="pit cherries" />
-		<text id="preparestep_whitechocpizza_flour" name="sift flour" />
-		<text id="preparestep_whitechocpizza_whitechocolat" name="melt chocolate" />
-		<text id="preparestep_whitechocpizza_strawberry" name="wash strawberries" />
-		<text id="preparestep_whitechocpizza_cookfest" name="use fast ingredients" />
-		<text id="preparestep_icecream_milk" name="add milk" />
-		<text id="preparestep_icecream_cream" name="whip cream" />
-		<text id="preparestep_icecream_sugar" name="add sugar" />
-		<text id="preparestep_icecream_chocolate" name="melt chocolate" />
-		<text id="preparestep_icecream_cherries" name="wash cherries" />
-		<text id="preparestep_icecream_cookfest" name="use fast ingredients" />
-		<text id="preparestep_bananasplit_cookfest" name="use fast ingredients" />
-		<text id="preparestep_steak_cookfest" name="use fast ingredients" />
-		<text id="preparestep_ricepudding_cookfest" name="use fast ingredients" />
-		<text id="preparestep_maplepancakes_cookfest" name="use fast ingredients" />
-		<text id="preparestep_maplepancakes_maplesyrup" name="taste maple syrup" />
-		<text id="preparestep_cookieswithmilk_milk" name="Heat milk" />
-		<text id="preparestep_cookieswithmilk_cookies" name="Organize cookies" />
-		<text id="preparestep_cookieswithmilk_cookfest" name="use magic ingredients" />
-		<text id="preparestep_bananasmoothie_banana" name="peel bananas" />
-		<text id="preparestep_bananasmoothie_milk" name="add milk" />
-		<text id="preparestep_bananasmoothie_cookfest" name="use fast ingredients" />
-		<text id="preparestep_fourseasonspizza_flour" name="make dough" />
-		<text id="preparestep_fourseasonspizza_cheese" name="grate cheese" />
-		<text id="preparestep_fourseasonspizza_pinapple" name="cut pineapple" />
-		<text id="preparestep_fourseasonspizza_sausages" name="slice sausages" />
-		<text id="preparestep_fourseasonspizza_tomato" name="slice tomatoes" />
-		<text id="preparestep_fourseasonspizza_cookfest" name="use fast ingredients" />
-		<text id="preparestep_elegantcake_goldeneggs" name="separate eggs" />
-		<text id="preparestep_elegantcake_flour" name="sift flour" />
-		<text id="preparestep_elegantcake_milk" name="add milk" />
-		<text id="preparestep_elegantcake_sugar" name="caramelize sugar" />
-		<text id="preparestep_leolavacake_flour" name="sift flour" />
-		<text id="preparestep_leolavacake_eggs" name="crack eggs" />
-		<text id="preparestep_leolavacake_chocolate" name="melt chocolate" />
-		<text id="preparestep_leolavacake_milk" name="heat milk" />
-		<text id="preparestep_leolavacake_sugar" name="caramelize sugar" />
-		<text id="preparestep_leolavacake_cookfest" name="use fast ingredients" />
-		<text id="preparestep_chocolatemilkshake_chocolate" name="melt chocolate" />
-		<text id="preparestep_chocolatemilkshake_milk" name="add milk" />
-		<text id="preparestep_chocolatemilkshake_cookies" name="crumble cookies" />
-		<text id="preparestep_chocolatemilkshake_cookfest" name="use fast ingredients" />
-		<text id="preparestep_beefstew_meat" name="cut meat" />
-		<text id="preparestep_beefstew_oil" name="heat up oil" />
-		<text id="preparestep_beefstew_onion" name="chop onions" />
-		<text id="preparestep_beefstew_cookfest" name="use fast ingredients" />
-		<text id="preparestep_gumbo_cookfest" name="use fast ingredients" />
-		<text id="preparestep_coconutmilkshake_coconut" name="crack coconuts" />
-		<text id="preparestep_coconutmilkshake_chocolate" name="melt chocolate" />
-		<text id="preparestep_coconutmilkshake_milk" name="add milk" />
-		<text id="preparestep_coconutmilkshake_cookfest" name="use fast ingredients" />
-		<text id="preparestep_strawberrymilkshake_strawberry" name="wash strawberries" />
-		<text id="preparestep_strawberrymilkshake_milk" name="add milk" />
-		<text id="preparestep_strawberrymilkshake_sugar" name="add sugar" />
-		<text id="preparestep_strawberrymilkshake_cookfest" name="use fast ingredients" />
-		<text id="preparestep_neapolitanmilkshake_chocolate" name="melt chocolate" />
-		<text id="preparestep_neapolitanmilkshake_whitechocolat" name="melt white chocolate" />
-		<text id="preparestep_neapolitanmilkshake_strawberry" name="wash strawberries" />
-		<text id="preparestep_neapolitanmilkshake_milk" name="add milk" />
-		<text id="preparestep_neapolitanmilkshake_cookfest" name="use fast ingredients" />
-		<text id="preparestep_bluemoonmilkshake_sugar" name="add sugar" />
-		<text id="preparestep_bluemoonmilkshake_milk" name="add milk" />
-		<text id="preparestep_bluemoonmilkshake_cookfest" name="use fast ingredients" />
+		<text id="preparestep_bananasplit_banana" name="oloupeš banány" />
+		<text id="preparestep_bananasplit_chocolate" name="nasekáš čokoládu" />
+		<text id="preparestep_brigadeiro_chocolate" name="nakrájíš čokoládu" />
+		<text id="preparestep_brigadeiro_cream" name="rozmícháš smetanu" />
+		<text id="preparestep_brigadeiro_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_bananasplit_cream" name="vyšleháš smetanu" />
+		<text id="preparestep_bananasplit_milk" name="odměříš mléko" />
+		<text id="preparestep_bananasplit_sugar" name="odměříš cukr" />
+		<text id="preparestep_blackforestcherrycake_chocolate" name="nakrájíš čokoládu" />
+		<text id="preparestep_blackforestcherrycake_cocktailcherry" name="očistíš třešně" />
+		<text id="preparestep_blackforestcherrycake_cream" name="vyšleháš smetanu" />
+		<text id="preparestep_pizzasalad_tomato" name="nakrájíš rajčata" />
+		<text id="preparestep_pizzasalad_onion" name="nakrájíš cibuli" />
+		<text id="preparestep_pizzasalad_lettuce" name="umyješ salát" />
+		<text id="preparestep_pizzasalad_cheese" name="nastrouháš sýr" />
+		<text id="preparestep_pizzasalad_flour" name="proseješ mouku" />
+		<text id="preparestep_tripleomelette_eggs" name="rázně rozbiješ vejce" />
+		<text id="preparestep_tripleomelette_chili" name="dodáš jídlu pálivost" />
+		<text id="preparestep_chocolatewaffles_flour" name="odměříš mouku" />
+		<text id="preparestep_chocolatewaffles_cream" name="vyšleháš smetanu" />
+		<text id="preparestep_chocolatewaffles_eggs" name="jemně rozbiješ vejce" />
+		<text id="preparestep_chocolatewaffles_chocolate" name="rozpustíš čokoládu" />
+		<text id="preparestep_chocolatewaffles_vanilla" name="přidáš vanilkový extrakt" />
+		<text id="preparestep_spanishomelette_potato" name="oloupeš brambory" />
+		<text id="preparestep_spanishomelette_onion" name="nasekáš cibuli" />
+		<text id="preparestep_spanishomelette_eggs" name="rozbiješ vejce po španělsku" />
+		<text id="preparestep_spanishomelette_parsley" name="nasekáš petrželku" />
+		<text id="preparestep_sausagepasta_pasta" name="uvaříš těstoviny" />
+		<text id="preparestep_sausagepasta_sausages" name="nakrájíš párky" />
+		<text id="preparestep_sausagepasta_tomato" name="připravíš rajčatovou omáčku" />
+		<text id="preparestep_sausagepasta_coriander" name="nasekáš koriandr" />
+		<text id="preparestep_applepie_cream" name="vyšleháš smetanu" />
+		<text id="preparestep_applepie_eggs" name="elegantně rozbiješ vejce" />
+		<text id="preparestep_applepie_flour" name="odměříš mouku" />
+		<text id="preparestep_applepie_apple" name="se zamyslíš nad jablečnou ekonomikou" />
+		<text id="preparestep_applepie_cinnamon" name="přidáš skořici" />
+		<text id="preparestep_ramen_pasta" name="uvaříš nudle" />
+		<text id="preparestep_ramen_eggs" name="uvaříš vejce" />
+		<text id="preparestep_ramen_bacon" name="nakrájíš slaninu" />
+		<text id="preparestep_ramen_chili" name="dodáš jídlu pálivost" />
+		<text id="preparestep_corncake_sweetcorn" name="připravíš kukuřičné lupínky" />
+		<text id="preparestep_corncake_butter" name="rozpustíš máslo" />
+		<text id="preparestep_corncake_eggs" name="rozmícháš vejce" />
+		<text id="preparestep_corncake_milk" name="přidáš mléko" />
+		<text id="preparestep_corncake_sugar" name="vmícháš cukr do těsta" />
+		<text id="preparestep_corncake_cinnamon" name="přidáš skořici" />
+		<text id="preparestep_feijoada_beans" name="uvaříš fazole" />
+		<text id="preparestep_feijoada_bacon" name="nakrájíš slaninu na kousky" />
+		<text id="preparestep_feijoada_sausages" name="nakrájíš párky" />
+		<text id="preparestep_feijoada_onion" name="nasekáš cibuli" />
+		<text id="preparestep_feijoada_garlic" name="vhodíš česnek" />
+		<text id="preparestep_feijoada_coriander" name="přidáš koriandr" />
+		<text id="preparestep_pinapjuice_pinapple" name="nakrájíš ananas" />
+		<text id="preparestep_pinapjuice_vanilla" name="přidáš vanilku" />
+		<text id="preparestep_orangejuice_orange" name="nakrájíš pomeranče" />
+		<text id="preparestep_orangejuice_sugar" name="přidáš cukr" />
+		<text id="preparestep_orangejuice_vanilla" name="přidáš vanilku" />
+		<text id="preparestep_discodrinks_cream" name="vyšleháš smetanu" />
+		<text id="preparestep_discodrinks_pinapple" name="nakrájíš ananas" />
+		<text id="preparestep_discodrinks_apple" name="nakrájíš jablka" />
+		<text id="preparestep_discodrinks_sugar" name="přidáš cukr" />
+		<text id="preparestep_discodrinks_milk" name="naliješ mléko" />
+		<text id="preparestep_discodrinks_vanilla" name="přidáš vanilku" />
+		<text id="preparestep_applejuice_apple" name="nakrájíš jablka" />
+		<text id="preparestep_applejuice_sugar" name="přidáš cukr" />
+		<text id="preparestep_applejuice_vanilla" name="přidáš vanilku" />
+		<text id="preparestep_rjuice_rhubarb" name="nakrájíš rebarboru" />
+		<text id="preparestep_rjuice_sugar" name="přidáš cukr" />
+		<text id="preparestep_rjuice_vanilla" name="přidáš vanilku" />
+		<text id="preparestep_cherryjuice_cherries" name="umyješ třešně" />
+		<text id="preparestep_cherryjuice_sugar" name="přidáš cukr" />
+		<text id="preparestep_cherryjuice_vanilla" name="přidáš vanilku" />
+		<text id="preparestep_strawberryjuice_strawberry" name="umyješ jahody" />
+		<text id="preparestep_strawberryjuice_sugar" name="přidáš cukr" />
+		<text id="preparestep_strawberryjuice_vanilla" name="přidáš vanilku" />
+		<text id="preparestep_cappuccino_cookfest" name="popřemýšlíš nad dalším Cookfestem" />
+		<text id="preparestep_cappuccino_cinnamon" name="posypeš skořicí" />
+		<text id="preparestep_duckalcitrus_duck" name="připravíš kachnu" />
+		<text id="preparestep_duckalcitrus_butter" name="rozpustíš máslo" />
+		<text id="preparestep_duckalcitrus_onion" name="nasekáš cibuli" />
+		<text id="preparestep_duckalcitrus_citrus" name="vymačkáš citrusy" />
+		<text id="preparestep_ducktatters_duck" name="připravíš kachnu" />
+		<text id="preparestep_ducktatters_potato" name="nakrájíš brambory" />
+		<text id="preparestep_ducktatters_pasta" name="uvaříš těstoviny" />
+		<text id="preparestep_ducktatters_oil" name="rozpálíš olej" />
+		<text id="preparestep_langos_flour" name="proseješ mouku" />
+		<text id="preparestep_langos_eggs" name="rozbiješ vejce" />
+		<text id="preparestep_langos_cream" name="vyšleháš smetanu" />
+		<text id="preparestep_langos_garlic" name="prolisuješ česnek" />
+		<text id="preparestep_langos_cheese" name="nastrouháš sýr" />
+		<text id="preparestep_nasilemak_rice" name="propláchneš rýži" />
+		<text id="preparestep_nasilemak_eggs" name="uvaříš vejce" />
+		<text id="preparestep_nasilemak_onion" name="nasekáš cibuli" />
+		<text id="preparestep_nasilemak_beans" name="uvaříš fazole" />
+		<text id="preparestep_nasilemak_cucumber" name="nakrájíš okurky" />
+		<text id="preparestep_citrusjuice_citrus" name="vymačkáš citrusy" />
+		<text id="preparestep_citrusjuice_sugar" name="odměříš cukr" />
+		<text id="preparestep_carrotcake_carrots" name="nastrouháš mrkev" />
+		<text id="preparestep_carrotcake_flour" name="proseješ mouku" />
+		<text id="preparestep_carrotcake_whitechocolat" name="nasekáš bílou čokoládu" />
+		<text id="preparestep_carrotcake_chocolate" name="rozpustíš čokoládu" />
+		<text id="preparestep_carrotcake_milk" name="odměříš mléko" />
+		<text id="preparestep_carrotjuice_carrots" name="oloupeš mrkev" />
+		<text id="preparestep_carrotjuice_sugar" name="odměříš cukr" />
+		<text id="preparestep_francesinha_cheese" name="nakrájíš sýr" />
+		<text id="preparestep_francesinha_eggs" name="usmažíš vejce" />
+		<text id="preparestep_francesinha_mincemeat" name="opečeš maso" />
+		<text id="preparestep_francesinha_sausages" name="nakrájíš párky" />
+		<text id="preparestep_francesinha_onion" name="nasekáš cibuli" />
+		<text id="preparestep_dorayaki_flour" name="proseješ mouku" />
+		<text id="preparestep_dorayaki_eggs" name="rozbiješ vejce" />
+		<text id="preparestep_dorayaki_beans" name="rozmačkáš fazole" />
+		<text id="preparestep_dorayaki_sugar" name="odměříš cukr" />
+		<text id="preparestep_tiramisu_chocolate" name="nastrouháš čokoládu" />
+		<text id="preparestep_tiramisu_cookies" name="namočíš sušenky" />
+		<text id="preparestep_tiramisu_quark" name="vyšleháš tvaroh" />
+		<text id="preparestep_tiramisu_eggs" name="oddělíš žloutky od bílků" />
+		<text id="preparestep_pridecupcakes_flour" name="proseješ mouku" />
+		<text id="preparestep_pridecupcakes_eggs" name="hrdě rozbiješ vejce" />
+		<text id="preparestep_pridecupcakes_coconut" name="nastrouháš kokos" />
+		<text id="preparestep_pridecupcakes_sugar" name="odměříš cukr" />
+		<text id="preparestep_pridecupcakes_milk" name="odměříš mléko" />
+		<text id="preparestep_ratatouille_tomato" name="nakrájíš rajčata" />
+		<text id="preparestep_ratatouille_eggplant" name="nakrájíš lilek" />
+		<text id="preparestep_ratatouille_onion" name="nasekáš cibuli" />
+		<text id="preparestep_ratatouille_cream" name="rozmícháš smetanu" />
+		<text id="preparestep_ratatouille_oil" name="odměříš olej" />
+		<text id="preparestep_hotcherryricepudding_rice" name="odvážíš rýži" />
+		<text id="preparestep_hotcherryricepudding_cherries" name="vypeckuješ třešně" />
+		<text id="preparestep_hotcherryricepudding_sugar" name="odměříš cukr" />
+		<text id="preparestep_hotcherryricepudding_milk" name="odměříš mléko" />
+		<text id="preparestep_coconutcake_flour" name="proseješ mouku" />
+		<text id="preparestep_coconutcake_eggs" name="rozbiješ vejce" />
+		<text id="preparestep_coconutcake_milk" name="naliješ mléko" />
+		<text id="preparestep_coconutcake_coconut" name="nastrouháš kokos" />
+		<text id="preparestep_coconutcake_sugar" name="odměříš cukr" />
+		<text id="preparestep_paodequeijo_eggs" name="rozbiješ vejce" />
+		<text id="preparestep_paodequeijo_cheese" name="nastrouháš sýr" />
+		<text id="preparestep_paodequeijo_flour" name="proseješ mouku" />
+		<text id="preparestep_paodequeijo_oil" name="odměříš olej" />
+		<text id="preparestep_baiaodedois_rice" name="odvážíš rýži" />
+		<text id="preparestep_baiaodedois_beans" name="opláchneš fazole" />
+		<text id="preparestep_baiaodedois_cheese" name="nakrájíš sýr na kostičky" />
+		<text id="preparestep_baiaodedois_bacon" name="nakrájíš slaninu na kostičky" />
+		<text id="preparestep_baiaodedois_onion" name="nasekáš cibuli" />
+		<text id="preparestep_bakedalaska_cream" name="vyšleháš smetanu" />
+		<text id="preparestep_bakedalaska_eggs" name="oddělíš žloutky od bílků" />
+		<text id="preparestep_bakedalaska_sugar" name="odměříš cukr" />
+		<text id="preparestep_butterchicken_tomato" name="rozmixuješ rajčata" />
+		<text id="preparestep_butterchicken_chicken" name="nakrájíš kuře" />
+		<text id="preparestep_butterchicken_cream" name="odměříš smetanu" />
+		<text id="preparestep_butterchicken_butter" name="rozpustíš máslo" />
+		<text id="preparestep_butterchicken_curryspice" name="přidáš kari" />
+		<text id="preparestep_chickenbiryani_tomato" name="nakrájíš rajčata" />
+		<text id="preparestep_chickenbiryani_onion" name="nasekáš cibuli" />
+		<text id="preparestep_chickenbiryani_rice" name="uvaříš rýži" />
+		<text id="preparestep_chickenbiryani_chicken" name="orestuješ kuře" />
+		<text id="preparestep_chickenbiryani_potato" name="nakrájíš brambory na kostičky" />
+		<text id="preparestep_cottagepotatoes_cream" name="rozmícháš smetanu" />
+		<text id="preparestep_cottagepotatoes_onion" name="nasekáš cibuli" />
+		<text id="preparestep_cottagepotatoes_quark" name="vyšleháš tvaroh" />
+		<text id="preparestep_cottagepotatoes_butter" name="přidáš máslo" />
+		<text id="preparestep_cottagepotatoes_potato" name="uvaříš brambory" />
+		<text id="preparestep_cuzcuzcomovo_sweetcorn" name="připravíš kukuřičnou krupici" />
+		<text id="preparestep_cuzcuzcomovo_eggs" name="rozbiješ vejce" />
+		<text id="preparestep_cuzcuzcomovo_butter" name="rozpustíš máslo" />
+		<text id="preparestep_malaichickennaan_chicken" name="nakrájíš kuře" />
+		<text id="preparestep_malaichickennaan_cream" name="vyšleháš smetanu" />
+		<text id="preparestep_malaichickennaan_garlic" name="prolisuješ česnek" />
+		<text id="preparestep_malaichickennaan_oil" name="rozpálíš olej" />
+		<text id="preparestep_malaichickennaan_flour" name="proseješ mouku" />
+		<text id="preparestep_veganplate_carrots" name="oloupeš mrkev" />
+		<text id="preparestep_veganplate_peas" name="uvaříš hrách" />
+		<text id="preparestep_veganplate_cucumber" name="nakrájíš okurku" />
+		<text id="preparestep_veganplate_tomato" name="nakrájíš rajčata" />
+		<text id="preparestep_veganplate_rice" name="uvaříš rýži" />
+		<text id="preparestep_neapolitancake_whitechocolat" name="rozpustíš bílou čokoládu" />
+		<text id="preparestep_neapolitancake_chocolate" name="rozpustíš čokoládu" />
+		<text id="preparestep_neapolitancake_strawberry" name="rozmačkáš jahody" />
+		<text id="preparestep_neapolitancake_flour" name="proseješ mouku" />
+		<text id="preparestep_neapolitancake_milk" name="naliješ mléko" />
+		<text id="preparestep_strawberrycheesecake_cream" name="přidáš smetanu" />
+		<text id="preparestep_strawberrycheesecake_milk" name="přidáš mléko" />
+		<text id="preparestep_strawberrycheesecake_cookies" name="rozdrobíš sušenky" />
+		<text id="preparestep_strawberrycheesecake_quark" name="přidáš tvaroh" />
+		<text id="preparestep_strawberrycheesecake_strawberry" name="přidáš jahody" />
+		<text id="preparestep_combomeal_flour" name="připravíš instantní chléb" />
+		<text id="preparestep_combomeal_mincemeat" name="připravíš masové placky" />
+		<text id="preparestep_combomeal_cheese" name="nakrájíš sýr" />
+		<text id="preparestep_combomeal_potato" name="nakrájíš hranolky" />
+		<text id="preparestep_combomeal_oil" name="přidáš spoustu oleje" />
+		<text id="preparestep_zcordonbleu_chicken" name="naklepeš kuře" />
+		<text id="preparestep_zcordonbleu_flour" name="proseješ mouku" />
+		<text id="preparestep_zcordonbleu_cheese" name="nakrájíš sýr" />
+		<text id="preparestep_zcordonbleu_oil" name="rozpálíš olej" />
+		<text id="preparestep_zcordonbleu_eggs" name="rozšleháš vejce" />
+		<text id="preparestep_brazilianpastel_flour" name="připravíš těsto na pastely" />
+		<text id="preparestep_brazilianpastel_cheese" name="nastrouháš sýr" />
+		<text id="preparestep_brazilianpastel_oil" name="rozpálíš olej" />
+		<text id="preparestep_brazilianpastel_sugar" name="připravíš nápoj z cukrové třtiny" />
+		<text id="preparestep_lechonkawali_bacon" name="nakrájíš slaninu" />
+		<text id="preparestep_lechonkawali_cucumber" name="nakrájíš okurku" />
+		<text id="preparestep_lechonkawali_garlic" name="rozdrtíš česnek" />
+		<text id="preparestep_lechonkawali_oil" name="rozpálíš olej" />
+		<text id="preparestep_sweetpizza_flour" name="připravíš těsto na pizzu" />
+		<text id="preparestep_sweetpizza_chocolate" name="rozpustíš čokoládu" />
+		<text id="preparestep_sweetpizza_strawberry" name="nakrájíš jahody" />
+		<text id="preparestep_sweetpizza_cookfest" name="najdeš ovoce" />
+		<text id="preparestep_sweetpizza_banana" name="nakrájíš banány" />
+		<text id="preparestep_shakshuka_onion" name="nasekáš cibuli" />
+		<text id="preparestep_shakshuka_garlic" name="rozdrtíš česnek" />
+		<text id="preparestep_shakshuka_tomato" name="nakrájíš rajčata" />
+		<text id="preparestep_shakshuka_eggs" name="rozbiješ vejce" />
+		<text id="preparestep_matildacake_chocolate" name="rozpustíš spoustu čokolády" />
+		<text id="preparestep_matildacake_flour" name="necháš mouku levitovat" />
+		<text id="preparestep_matildacake_cream" name="rázně vmícháš smetanu" />
+		<text id="preparestep_matildacake_cocktailcherry" name="přidáš třešně" />
+		<text id="preparestep_birthdaycake_chocolate" name="vesele rozpustíš čokoládu" />
+		<text id="preparestep_birthdaycake_cream" name="s radostí vyšleháš smetanu" />
+		<text id="preparestep_birthdaycake_eggs" name="se smíchem oddělíš žloutky od bílků" />
+		<text id="preparestep_birthdaycake_flour" name="slavnostně proseješ mouku" />
+		<text id="preparestep_chickennuggets_chicken" name="nakrájíš kuře" />
+		<text id="preparestep_chickennuggets_flour" name="obalíš v mouce" />
+		<text id="preparestep_chickennuggets_oil" name="rozpálíš olej" />
+		<text id="preparestep_lavenderlemoncake_beetroot" name="připravíš fialové barvivo" />
+		<text id="preparestep_lavenderlemoncake_cream" name="vyšleháš smetanu" />
+		<text id="preparestep_lavenderlemoncake_citrus" name="nakrájíš citrony" />
+		<text id="preparestep_lavenderlemoncake_flour" name="proseješ mouku" />
+		<text id="preparestep_potatosoup_potato" name="oloupeš brambory" />
+		<text id="preparestep_potatosoup_onion" name="nasekáš cibuli" />
+		<text id="preparestep_potatosoup_beetroot" name="nakrájíš červenou řepu" />
+		<text id="preparestep_potatosoup_cream" name="naliješ smetanu" />
+		<text id="preparestep_potatosoup_carrots" name="nakrájíš mrkev na kostičky" />
+		<text id="preparestep_chocochipcake_cookies" name="naskládáš sušenky" />
+		<text id="preparestep_chocochipcake_chocolate" name="rozpustíš čokoládu" />
+		<text id="preparestep_chocochipcake_flour" name="proseješ mouku" />
+		<text id="preparestep_chocochipcake_butter" name="rozpustíš máslo" />
+		<text id="preparestep_chocochipcake_eggs" name="rozbiješ vejce" />
+		<text id="preparestep_cakewithtoy_flour" name="proseješ mouku" />
+		<text id="preparestep_cakewithtoy_whitechocolat" name="obarvíš čokoládu" />
+		<text id="preparestep_cakewithtoy_cream" name="vyšleháš smetanu" />
+		<text id="preparestep_goldencake_goldeneggs" name="zpochybníš investici do vajec" />
+		<text id="preparestep_goldencake_flour" name="proseješ mouku" />
+		<text id="preparestep_goldencake_cream" name="vyšleháš smetanu" />
+		<text id="preparestep_tofusandwich_tofu" name="nakrájíš tofu" />
+		<text id="preparestep_tofusandwich_tomato" name="připravíš kečup" />
+		<text id="preparestep_tofusandwich_lettuce" name="umyješ salát" />
+		<text id="preparestep_tofusandwich_flour" name="proseješ mouku" />
+		<text id="preparestep_tofusandwich_cream" name="připravíš omáčku" />
+		<text id="preparestep_tofupizza_tofu" name="nakrájíš tofu" />
+		<text id="preparestep_tofupizza_onion" name="nakrájíš cibuli" />
+		<text id="preparestep_tofupizza_flour" name="proseješ mouku" />
+		<text id="preparestep_tofupizza_cream" name="rozetřeš smetanu" />
+		<text id="preparestep_tofupizza_garlic" name="připravíš česnekovou omáčku" />
+		<text id="preparestep_orangecheesecake_orange" name="nakrájíš pomeranče" />
+		<text id="preparestep_orangecheesecake_cherries" name="obalíš třešně" />
+		<text id="preparestep_orangecheesecake_quark" name="rozmícháš tvaroh" />
+		<text id="preparestep_orangecheesecake_sugar" name="odměříš cukr" />
+		<text id="preparestep_goulash_onion" name="nasekáš cibuli" />
+		<text id="preparestep_goulash_meat" name="nakrájíš maso na kostičky" />
+		<text id="preparestep_goulash_ballpepper" name="nakrájíš papriku" />
+		<text id="preparestep_goulash_potato" name="oloupeš brambory" />
+		<text id="preparestep_goulash_tomato" name="rozmačkáš rajčata" />
+		<text id="preparestep_extravagantmeal_orange" name="nakrájíš pomeranče" />
+		<text id="preparestep_extravagantmeal_cocktailcherry" name="rozmístíš třešně" />
+		<text id="preparestep_extravagantmeal_goldeneggs" name="usmažíš zlatá vejce" />
+		<text id="preparestep_trendymeal_citrus" name="nakrájíš citrony" />
+		<text id="preparestep_trendymeal_cherries" name="rozmístíš třešně" />
+		<text id="preparestep_trendymeal_eggs" name="usmažíš vejce" />
+		<text id="preparestep_instantnoodles_pasta" name="nalámeš nudle" />
+		<text id="preparestep_sausagesoup_potato" name="oloupeš brambory" />
+		<text id="preparestep_sausagesoup_onion" name="nasekáš cibuli" />
+		<text id="preparestep_sausagesoup_cream" name="naliješ smetanu" />
+		<text id="preparestep_sausagesoup_sausages" name="nakrájíš párky" />
+		<text id="preparestep_sausagesoup_beans" name="umyješ fazole" />
+		<text id="preparestep_lemoncheesecake_citrus" name="nakrájíš citrony" />
+		<text id="preparestep_lemoncheesecake_cherries" name="rozmístíš třešně" />
+		<text id="preparestep_lemoncheesecake_sugar" name="odměříš cukr" />
+		<text id="preparestep_lemoncheesecake_quark" name="rozmícháš tvaroh" />
+		<text id="preparestep_blackforestcherrycake_flour" name="proseješ mouku" />
+		<text id="preparestep_cheeseburger_cheese" name="nakrájíš sýr" />
+		<text id="preparestep_cheeseburger_flour" name="proseješ mouku" />
+		<text id="preparestep_cheeseburger_mincemeat" name="okořeníš mleté maso" />
+		<text id="preparestep_cheeseburger_tomato" name="nakrájíš rajčata" />
+		<text id="preparestep_cheesedish_cheese" name="nakrájíš sýr" />
+		<text id="preparestep_cheesefondue_cheese" name="rozpustíš sýr" />
+		<text id="preparestep_cheesefondue_flour" name="proseješ mouku" />
+		<text id="preparestep_cheesefondue_garlic" name="prolisuješ česnek" />
+		<text id="preparestep_cherriecake_cherries" name="uvaříš třešně" />
+		<text id="preparestep_cherriecake_cream" name="vyšleháš smetanu" />
+		<text id="preparestep_cherriecake_flour" name="proseješ mouku" />
+		<text id="preparestep_cherriecake_sugar" name="odměříš cukr" />
+		<text id="preparestep_cherrycompote_cherries" name="vypeckuješ třešně" />
+		<text id="preparestep_cherrycompote_sugar" name="zkaramelizuješ cukr" />
+		<text id="preparestep_chickenburger_chicken" name="naporcuješ kuře" />
+		<text id="preparestep_chickenburger_cucumber" name="nakrájíš okurku" />
+		<text id="preparestep_chickenburger_flour" name="proseješ mouku" />
+		<text id="preparestep_chickenburger_tomato" name="nakrájíš rajčata" />
+		<text id="preparestep_chickensalad_chicken" name="připravíš kuře" />
+		<text id="preparestep_chickensalad_lettuce" name="umyješ salát" />
+		<text id="preparestep_chickensalad_onion" name="nasekáš cibuli" />
+		<text id="preparestep_chickensalad_tomato" name="nakrájíš rajčata" />
+		<text id="preparestep_chickensoup_bacon" name="nakrájíš slaninu" />
+		<text id="preparestep_chickensoup_chicken" name="naporcuješ kuře" />
+		<text id="preparestep_chickensoup_onion" name="nasekáš cibuli" />
+		<text id="preparestep_chickensoup_pasta" name="odvážíš nudle" />
+		<text id="preparestep_chiliconcarne_bacon" name="nakrájíš slaninu" />
+		<text id="preparestep_chiliconcarne_beans" name="opláchneš fazole" />
+		<text id="preparestep_chiliconcarne_mincemeat" name="okořeníš mleté maso" />
+		<text id="preparestep_chiliconcarne_onion" name="nasekáš cibuli" />
+		<text id="preparestep_chiliconcarne_tomato" name="nakrájíš rajčata" />
+		<text id="preparestep_chocmousse_chocolate" name="rozpustíš čokoládu" />
+		<text id="preparestep_chocmousse_cream" name="vyšleháš smetanu" />
+		<text id="preparestep_chocmousse_eggs" name="oddělíš žloutky od bílků" />
+		<text id="preparestep_chocolatecake_chocolate" name="rozpustíš čokoládu" />
+		<text id="preparestep_chocolatecake_cream" name="vyšleháš smetanu" />
+		<text id="preparestep_chocolatecake_eggs" name="oddělíš žloutky od bílků" />
+		<text id="preparestep_chocolatecake_flour" name="proseješ mouku" />
+		<text id="preparestep_chocolatecheesecake_chocolate" name="nasekáš čokoládu" />
+		<text id="preparestep_chocolatecheesecake_cookies" name="rozdrobíš sušenky" />
+		<text id="preparestep_chocolatecheesecake_milk" name="ohřeješ mléko" />
+		<text id="preparestep_chocolatecheesecake_quark" name="rozmícháš tvaroh" />
+		<text id="preparestep_chocolatefondue_chocolate" name="ochutnáš čokoládu" />
+		<text id="preparestep_chocolatefondue_cream" name="odměříš smetanu" />
+		<text id="preparestep_chocolatefondue_strawberry" name="umyješ jahody" />
+		<text id="preparestep_christmasturkey_turkeymix" name="připravíš krocana" />
+		<text id="preparestep_christmasturkey_vegiemix" name="rozmrazíš zeleninu" />
+		<text id="preparestep_cookieplate_butter" name="rozpustíš máslo" />
+		<text id="preparestep_cookieplate_chocolate" name="nasekáš čokoládu" />
+		<text id="preparestep_cookieplate_flour" name="proseješ mouku" />
+		<text id="preparestep_cookieplate_sugar" name="zkaramelizuješ cukr" />
+		<text id="preparestep_cornonthecob_butter" name="přidáš máslo" />
+		<text id="preparestep_cornonthecob_lettuce" name="umyješ salát" />
+		<text id="preparestep_cornonthecob_sweetcorn" name="umyješ kukuřici" />
+		<text id="preparestep_curry_ballpepper" name="nakrájíš papriku" />
+		<text id="preparestep_curry_coconut" name="rozlouskneš kokosové ořechy" />
+		<text id="preparestep_curry_curryspice" name="odměříš kari" />
+		<text id="preparestep_curry_meat" name="nakrájíš maso" />
+		<text id="preparestep_curry_peas" name="uvaříš hrách" />
+		<text id="preparestep_duckalorange_butter" name="rozpustíš máslo" />
+		<text id="preparestep_duckalorange_duck" name="připravíš kachnu" />
+		<text id="preparestep_duckalorange_onion" name="nasekáš cibuli" />
+		<text id="preparestep_duckalorange_orange" name="oloupeš pomeranče" />
+		<text id="preparestep_easterdish_chocolate" name="ochutnáš čokoládu" />
+		<text id="preparestep_easterdish_eggs" name="spočítáš vejce" />
+		<text id="preparestep_englishbreakfast_beans" name="uvaříš fazole" />
+		<text id="preparestep_englishbreakfast_eggs" name="vyšleháš vejce" />
+		<text id="preparestep_englishbreakfast_flour" name="proseješ mouku" />
+		<text id="preparestep_englishbreakfast_sausages" name="spočítáš párky" />
+		<text id="preparestep_fishandchips_fish" name="připravíš rybu" />
+		<text id="preparestep_fishandchips_flour" name="proseješ mouku" />
+		<text id="preparestep_fishandchips_oil" name="rozpálíš olej" />
+		<text id="preparestep_fishandchips_peas" name="uvaříš hrách" />
+		<text id="preparestep_fishandchips_potato" name="oloupeš brambory" />
+		<text id="preparestep_friedpotatoes_bacon" name="opečeš slaninu" />
+		<text id="preparestep_friedpotatoes_onion" name="nasekáš cibuli" />
+		<text id="preparestep_friedpotatoes_potato" name="oloupeš brambory" />
+		<text id="preparestep_fruitpudding_bakingmix" name="zamícháš směs" />
+		<text id="preparestep_fruitpudding_spicemix" name="odvážíš koření" />
+		<text id="preparestep_fruitsalad_apple" name="oloupeš jablka" />
+		<text id="preparestep_fruitsalad_banana" name="oloupeš banány" />
+		<text id="preparestep_fruitsalad_cherries" name="vypeckuješ třešně" />
+		<text id="preparestep_fruitsalad_orange" name="oloupeš pomeranče" />
+		<text id="preparestep_greensalad_lettuce" name="umyješ salát" />
+		<text id="preparestep_greensalad_onion" name="nasekáš cibuli" />
+		<text id="preparestep_greensalad_tomato" name="nakrájíš rajčata" />
+		<text id="preparestep_gumbo_curryspice" name="opečeš kari" />
+		<text id="preparestep_gumbo_fish" name="nakrájíš rybu" />
+		<text id="preparestep_gumbo_onion" name="nasekáš cibuli" />
+		<text id="preparestep_gumbo_rice" name="uvaříš rýži" />
+		<text id="preparestep_hamburger_flour" name="proseješ mouku" />
+		<text id="preparestep_hamburger_mincemeat" name="okořeníš mleté maso" />
+		<text id="preparestep_hamburger_tomato" name="nakrájíš rajčata" />
+		<text id="preparestep_hotcherrywaffles_cherries" name="vypeckuješ třešně" />
+		<text id="preparestep_hotcherrywaffles_cream" name="vyšleháš smetanu" />
+		<text id="preparestep_hotcherrywaffles_eggs" name="oddělíš žloutky od bílků" />
+		<text id="preparestep_hotcherrywaffles_flour" name="proseješ mouku" />
+		<text id="preparestep_hotcherrywaffles_milk" name="ohřeješ mléko" />
+		<text id="preparestep_jamspongepudding_flour" name="proseješ mouku" />
+		<text id="preparestep_jamspongepudding_milk" name="ohřeješ mléko" />
+		<text id="preparestep_jamspongepudding_strawberry" name="očistíš jahody" />
+		<text id="preparestep_jamspongepudding_sugar" name="zkaramelizuješ cukr" />
+		<text id="preparestep_lasagne_cheese" name="nastrouháš sýr" />
+		<text id="preparestep_lasagne_mincemeat" name="okořeníš mleté maso" />
+		<text id="preparestep_lasagne_pasta" name="uvaříš těstoviny" />
+		<text id="preparestep_lasagne_tomato" name="nakrájíš rajčata" />
+		<text id="preparestep_macncheese_cheese" name="nastrouháš sýr" />
+		<text id="preparestep_macncheese_cream" name="odměříš smetanu" />
+		<text id="preparestep_macncheese_pasta" name="uvaříš těstoviny" />
+		<text id="preparestep_maplepancakes_eggs" name="oddělíš žloutky od bílků" />
+		<text id="preparestep_maplepancakes_flour" name="proseješ mouku" />
+		<text id="preparestep_maplepancakes_maple" name="ochutnáš javorový sirup" />
+		<text id="preparestep_maplepancakes_milk" name="odměříš mléko" />
+		<text id="preparestep_marblecake_butter" name="rozpustíš máslo" />
+		<text id="preparestep_marblecake_chocolate" name="rozpustíš čokoládu" />
+		<text id="preparestep_marblecake_flour" name="proseješ mouku" />
+		<text id="preparestep_marblecake_sugar" name="odměříš cukr" />
+		<text id="preparestep_mexicansalad_bacon" name="opečeš slaninu" />
+		<text id="preparestep_mexicansalad_beans" name="namočíš fazole" />
+		<text id="preparestep_mexicansalad_onion" name="opečeš cibuli" />
+		<text id="preparestep_mexicansalad_sweetcorn" name="uvaříš kukuřici" />
+		<text id="preparestep_minestrone_eggplant" name="nakrájíš lilek" />
+		<text id="preparestep_minestrone_pasta" name="uvaříš těstoviny" />
+		<text id="preparestep_minestrone_tomato" name="nakrájíš rajčata" />
+		<text id="preparestep_mixedsalad_lettuce" name="umyješ salát" />
+		<text id="preparestep_mixedsalad_peas" name="uvaříš hrách" />
+		<text id="preparestep_mixedsalad_sweetcorn" name="uvaříš kukuřici" />
+		<text id="preparestep_mixedsalad_tomato" name="nakrájíš rajčata" />
+		<text id="preparestep_nasigoreng_chicken" name="nakrájíš kuře" />
+		<text id="preparestep_nasigoreng_eggs" name="uvaříš vejce" />
+		<text id="preparestep_nasigoreng_onion" name="nasekáš cibuli" />
+		<text id="preparestep_nasigoreng_pinapple" name="nakrájíš ananas" />
+		<text id="preparestep_nasigoreng_rice" name="uvaříš rýži" />
+		<text id="preparestep_newyorkcheesecake_cookies" name="rozdrobíš sušenky" />
+		<text id="preparestep_newyorkcheesecake_cream" name="vyšleháš smetanu" />
+		<text id="preparestep_newyorkcheesecake_quark" name="rozmícháš tvaroh" />
+		<text id="preparestep_newyorkcheesecake_sugar" name="odměříš cukr" />
+		<text id="preparestep_noodlesalad_eggs" name="oddělíš žloutky od bílků" />
+		<text id="preparestep_noodlesalad_oil" name="vyšleháš olej" />
+		<text id="preparestep_noodlesalad_pasta" name="uvaříš nudle" />
+		<text id="preparestep_noodlesalad_tomato" name="nakrájíš rajčata" />
+		<text id="preparestep_omelette_eggs" name="spočítáš vejce" />
+		<text id="preparestep_onionsoup_cheese" name="nastrouháš sýr" />
+		<text id="preparestep_onionsoup_garlic" name="prolisuješ česnek" />
+		<text id="preparestep_onionsoup_onion" name="nasekáš cibuli" />
+		<text id="preparestep_peasoup_bacon" name="opečeš slaninu" />
+		<text id="preparestep_peasoup_garlic" name="prolisuješ česnek" />
+		<text id="preparestep_peasoup_onion" name="nasekáš cibuli" />
+		<text id="preparestep_goldenomelette_goldeneggs" name="spočítáš zlatá vejce" />
+		<text id="preparestep_peasoup_peas" name="očistíš hrách" />
+		<text id="preparestep_pizzahawaii_bacon" name="nakrájíš slaninu" />
+		<text id="preparestep_pizzahawaii_cheese" name="nastrouháš sýr" />
+		<text id="preparestep_pizzahawaii_flour" name="proseješ mouku" />
+		<text id="preparestep_pizzahawaii_pinapple" name="nakrájíš ananas" />
+		<text id="preparestep_pizzahawaii_tomato" name="rozmixuješ rajčata" />
+		<text id="preparestep_pizzatonno_cheese" name="nastrouháš sýr" />
+		<text id="preparestep_pizzatonno_fish" name="nakrájíš rybu" />
+		<text id="preparestep_pizzatonno_flour" name="proseješ mouku" />
+		<text id="preparestep_pizzatonno_onion" name="nakrájíš cibuli" />
+		<text id="preparestep_pizzatonno_tomato" name="rozmixuješ rajčata" />
+		<text id="preparestep_pizza_cheese" name="nastrouháš sýr" />
+		<text id="preparestep_pizza_flour" name="proseješ mouku" />
+		<text id="preparestep_pizza_tomato" name="rozmixuješ rajčata" />
+		<text id="preparestep_porkroastwithcrackling_carrots" name="oloupeš mrkev" />
+		<text id="preparestep_porkroastwithcrackling_garlic" name="prolisuješ česnek" />
+		<text id="preparestep_porkroastwithcrackling_meat" name="nakrájíš maso" />
+		<text id="preparestep_porkroastwithcrackling_onion" name="nasekáš cibuli" />
+		<text id="preparestep_potatosalad_cucumber" name="nakrájíš okurku" />
+		<text id="preparestep_potatosalad_oil" name="vyšleháš olej" />
+		<text id="preparestep_pizza_sausages" name="nakrájíš párky" />
+		<text id="preparestep_potatosalad_potato" name="oloupeš brambory" />
+		<text id="preparestep_redberrycompote_cherries" name="očistíš třešně" />
+		<text id="preparestep_redberrycompote_rhubarb" name="umyješ rebarboru" />
+		<text id="preparestep_redberrycompote_strawberry" name="umyješ jahody" />
+		<text id="preparestep_redberrycompote_sugar" name="zkaramelizuješ cukr" />
+		<text id="preparestep_ricepudding_apple" name="oloupeš jablka" />
+		<text id="preparestep_ricepudding_cream" name="vyšleháš smetanu" />
+		<text id="preparestep_ricepudding_milk" name="odměříš mléko" />
+		<text id="preparestep_ricepudding_rice" name="odvážíš rýži" />
+		<text id="preparestep_roastchicken_butter" name="rozpustíš máslo" />
+		<text id="preparestep_roastchicken_chicken" name="připravíš kuře" />
+		<text id="preparestep_roastchicken_onion" name="nasekáš cibuli" />
+		<text id="preparestep_sandwich_bacon" name="nakrájíš slaninu" />
+		<text id="preparestep_sandwich_butter" name="odvážíš máslo" />
+		<text id="preparestep_sandwich_cheese" name="nakrájíš sýr" />
+		<text id="preparestep_sandwich_flour" name="proseješ mouku" />
+		<text id="preparestep_sandwich_tomato" name="nakrájíš rajčata" />
+		<text id="preparestep_scouse_beetroot" name="nakrájíš červenou řepu" />
+		<text id="preparestep_scouse_cucumber" name="naložíš okurky" />
+		<text id="preparestep_scouse_eggs" name="usmažíš vejce" />
+		<text id="preparestep_scouse_meat" name="nakrájíš maso" />
+		<text id="preparestep_spagetti_mincemeat" name="okořeníš mleté maso" />
+		<text id="preparestep_spagetti_pasta" name="uvaříš těstoviny" />
+		<text id="preparestep_spagetti_tomato" name="nakrájíš rajčata" />
+		<text id="preparestep_spareribs_meat" name="nakrájíš maso" />
+		<text id="preparestep_spareribs_oil" name="odměříš olej" />
+		<text id="preparestep_spareribs_onion" name="nasekáš cibuli" />
+		<text id="preparestep_spareribs_tomato" name="rozmixuješ rajčata" />
+		<text id="preparestep_steakkidneypie_flour" name="proseješ mouku" />
+		<text id="preparestep_steakkidneypie_kidney" name="nakrájíš ledvinky" />
+		<text id="preparestep_steakkidneypie_meat" name="nakrájíš maso" />
+		<text id="preparestep_steakkidneypie_onion" name="nasekáš cibuli" />
+		<text id="preparestep_steak_butter" name="přidáš máslo" />
+		<text id="preparestep_steak_lettuce" name="umyješ salát" />
+		<text id="preparestep_steak_meat" name="nakrájíš maso" />
+		<text id="preparestep_steak_potato" name="oloupeš brambory" />
+		<text id="preparestep_steak_tomato" name="nakrájíš rajčata" />
+		<text id="preparestep_stewedrhubarb_rhubarb" name="nakrájíš rebarboru" />
+		<text id="preparestep_stewedrhubarb_sugar" name="zkaramelizuješ cukr" />
+		<text id="preparestep_stew_meat" name="nakrájíš maso" />
+		<text id="preparestep_stew_oil" name="rozpálíš olej" />
+		<text id="preparestep_stew_onion" name="nasekáš cibuli" />
+		<text id="preparestep_strawberrycake_cream" name="vyšleháš smetanu" />
+		<text id="preparestep_strawberrycake_flour" name="proseješ mouku" />
+		<text id="preparestep_strawberrycake_strawberry" name="očistíš jahody" />
+		<text id="preparestep_strawberrymousse_cream" name="vyšleháš smetanu" />
+		<text id="preparestep_strawberrymousse_eggs" name="oddělíš žloutky od bílků" />
+		<text id="preparestep_strawberrymousse_strawberry" name="umyješ jahody" />
+		<text id="preparestep_strawberrymousse_sugar" name="odměříš cukr" />
+		<text id="preparestep_stuffedpeppers_ballpepper" name="vydlabeš papriku" />
+		<text id="preparestep_stuffedpeppers_eggs" name="vyšleháš vejce" />
+		<text id="preparestep_stuffedpeppers_rice" name="uvaříš rýži" />
+		<text id="preparestep_sundayfeast_carrots" name="oloupeš mrkev" />
+		<text id="preparestep_sundayfeast_meat" name="nakrájíš maso" />
+		<text id="preparestep_sundayfeast_peas" name="uvaříš hrách" />
+		<text id="preparestep_sundayfeast_potato" name="oloupeš brambory" />
+		<text id="preparestep_sushi_cucumber" name="nakrájíš okurku" />
+		<text id="preparestep_sushi_fish" name="nakrájíš rybu" />
+		<text id="preparestep_sushi_rice" name="uvaříš rýži" />
+		<text id="preparestep_toadinhole_flour" name="proseješ mouku" />
+		<text id="preparestep_toadinhole_onion" name="nasekáš cibuli" />
+		<text id="preparestep_toadinhole_sausages" name="spočítáš párky" />
+		<text id="preparestep_toast_cheese" name="nastrouháš sýr" />
+		<text id="preparestep_toast_flour" name="proseješ mouku" />
+		<text id="preparestep_toast_pinapple" name="nakrájíš ananas" />
+		<text id="preparestep_tofuburger_flour" name="proseješ mouku" />
+		<text id="preparestep_tofuburger_lettuce" name="umyješ salát" />
+		<text id="preparestep_tofuburger_tofu" name="rozmixuješ tofu" />
+		<text id="preparestep_tofuburger_tomato" name="nakrájíš rajčata" />
+		<text id="preparestep_tomatosoup_cream" name="vyšleháš smetanu" />
+		<text id="preparestep_tomatosoup_onion" name="nasekáš cibuli" />
+		<text id="preparestep_tomatosoup_tomato" name="oloupeš rajčata" />
+		<text id="preparestep_trifle_cookies" name="odvážíš sušenky" />
+		<text id="preparestep_trifle_cream" name="vyšleháš smetanu" />
+		<text id="preparestep_trifle_strawberry" name="očistíš jahody" />
+		<text id="preparestep_trifle_sugar" name="odměříš cukr" />
+		<text id="preparestep_veganstirfry_carrots" name="nastrouháš mrkev" />
+		<text id="preparestep_veganstirfry_peas" name="uvaříš hrách" />
+		<text id="preparestep_veganstirfry_rice" name="odvážíš rýži" />
+		<text id="preparestep_veganstirfry_tomato" name="nakrájíš rajčata" />
+		<text id="preparestep_vegetablesoup_onion" name="nasekáš cibuli" />
+		<text id="preparestep_vegetablesoup_potato" name="oloupeš brambory" />
+		<text id="preparestep_vegetablesoup_tomato" name="nakrájíš rajčata" />
+		<text id="preparestep_veggiecurry_ballpepper" name="nakrájíš papriku" />
+		<text id="preparestep_veggiecurry_coconut" name="rozlouskneš kokosové ořechy" />
+		<text id="preparestep_veggiecurry_curryspice" name="odměříš kari" />
+		<text id="preparestep_veggiecurry_eggplant" name="nakrájíš lilek" />
+		<text id="preparestep_veggiecurry_rice" name="odvážíš rýži" />
+		<text id="preparestep_veggielasagne_cheese" name="nastrouháš sýr" />
+		<text id="preparestep_veggielasagne_eggplant" name="nakrájíš lilek" />
+		<text id="preparestep_veggielasagne_pasta" name="uvaříš těstoviny" />
+		<text id="preparestep_veggielasagne_tomato" name="rozmixuješ rajčata" />
+		<text id="preparestep_whitechoccheesecake_cookies" name="rozdrobíš sušenky" />
+		<text id="preparestep_whitechoccheesecake_cream" name="vyšleháš smetanu" />
+		<text id="preparestep_whitechoccheesecake_milk" name="ohřeješ mléko" />
+		<text id="preparestep_whitechoccheesecake_quark" name="rozmícháš tvaroh" />
+		<text id="preparestep_whitechoccheesecake_whitechocolat" name="odměříš čokoládu" />
+		<text id="preparestep_whitechocmousse_cream" name="vyšleháš smetanu" />
+		<text id="preparestep_whitechocmousse_eggs" name="oddělíš žloutky od bílků" />
+		<text id="preparestep_whitechocmousse_whitechocolat" name="rozpustíš čokoládu" />
+		<text id="preparestep_coxinha_flour" name="poprášíš moukou" />
+		<text id="preparestep_coxinha_chicken" name="natrháš kuře" />
+		<text id="preparestep_coxinha_onion" name="nasekáš cibuli" />
+		<text id="preparestep_coxinha_cream" name="připravíš krémový sýr" />
+		<text id="preparestep_coxinha_oil" name="rozpálíš olej" />
+		<text id="preparestep_coxinha_coriander" name="nasekáš koriandr" />
+		<text id="preparestep_pinksoup_beetroot" name="nakrájíš červenou řepu" />
+		<text id="preparestep_pinksoup_cucumber" name="nakrájíš okurku" />
+		<text id="preparestep_pinksoup_onion" name="nasekáš cibuli" />
+		<text id="preparestep_pinksoup_potato" name="oloupeš brambory" />
+		<text id="preparestep_borschtsch_beetroot" name="nakrájíš červenou řepu" />
+		<text id="preparestep_borschtsch_cream" name="naliješ smetanu" />
+		<text id="preparestep_borschtsch_meat" name="nakrájíš maso na kostičky" />
+		<text id="preparestep_borschtsch_potato" name="oloupeš brambory" />
+		<text id="preparestep_borschtsch_onion" name="nasekáš cibuli" />
+		<text id="preparestep_strawberrysalad_strawberry" name="nakrájíš jahody" />
+		<text id="preparestep_strawberrysalad_lettuce" name="umyješ salát" />
+		<text id="preparestep_strawberrysalad_oil" name="pokapeš olivovým olejem" />
+		<text id="preparestep_fishnoodlesalad_fish" name="nakrájíš rybu" />
+		<text id="preparestep_fishnoodlesalad_oil" name="rozpálíš olej" />
+		<text id="preparestep_fishnoodlesalad_pasta" name="uvaříš nudle" />
+		<text id="preparestep_fishnoodlesalad_garlic" name="nasekáš česnek" />
+		<text id="preparestep_croissant_flour" name="připravíš těsto" />
+		<text id="preparestep_croissant_chocolate" name="připravíš čokoládový dip" />
+		<text id="preparestep_croissant_strawberry" name="připravíš jahodový dip" />
+		<text id="preparestep_croissant_butter" name="nakrájíš máslo" />
+		<text id="preparestep_vegetariansushi_rice" name="propláchneš rýži" />
+		<text id="preparestep_vegetariansushi_cucumber" name="nakrájíš okurky" />
+		<text id="preparestep_vegetariansushi_carrots" name="nakrájíš mrkev" />
+		<text id="preparestep_vegetariansushi_passionfruit" name="připravíš ovocnou omáčku" />
+		<text id="preparestep_vegetariansushi_tofu" name="usmažíš tofu" />
+		<text id="preparestep_passionfruitmousse_whitechocolat" name="rozpustíš čokoládu" />
+		<text id="preparestep_passionfruitmousse_passionfruit" name="nakrájíš marakuju" />
+		<text id="preparestep_passionfruitmousse_cream" name="vyšleháš smetanu" />
+		<text id="preparestep_passionfruitmousse_sugar" name="přidáš cukr" />
+		<text id="preparestep_passionfruitmousse_eggs" name="oddělíš žloutky od bílků" />
+		<text id="preparestep_passionfruitfondue_passionfruit" name="rozkrojíš marakuju" />
+		<text id="preparestep_passionfruitfondue_chocolate" name="rozpustíš čokoládu" />
+		<text id="preparestep_passionfruitfondue_strawberry" name="umyješ jahody" />
+		<text id="preparestep_passionfruitjuice_passionfruit" name="rozkrojíš marakuju" />
+		<text id="preparestep_passionfruitjuice_sugar" name="přidáš cukr" />
+		<text id="preparestep_passionfruitcheesecake_passionfruit" name="rozkrojíš marakuju" />
+		<text id="preparestep_passionfruitcheesecake_quark" name="vyšleháš tvaroh" />
+		<text id="preparestep_passionfruitcheesecake_cookies" name="rozdrobíš sušenky" />
+		<text id="preparestep_passionfruitcheesecake_sugar" name="přidáš cukr" />
+		<text id="preparestep_passionfruitcheesecake_milk" name="ohřeješ mléko" />
+		<text id="preparestep_pietray_flour" name="připravíš korpusy" />
+		<text id="preparestep_pietray_cherries" name="umyješ třešně" />
+		<text id="preparestep_pietray_apple" name="oloupeš jablka" />
+		<text id="preparestep_pietray_sugar" name="zamícháš cukr" />
+		<text id="preparestep_meatstuffedpeppers_mincemeat" name="opečeš maso" />
+		<text id="preparestep_meatstuffedpeppers_ballpepper" name="umyješ papriky" />
+		<text id="preparestep_meatstuffedpeppers_cheese" name="rozpustíš sýr" />
+		<text id="preparestep_gourmetcheesedish_cheese" name="nakrájíš sýr" />
+		<text id="preparestep_bluecheesefondue_cheese" name="rozpustíš sýr" />
+		<text id="preparestep_bluecheesefondue_garlic" name="prolisuješ česnek" />
+		<text id="preparestep_greensalad_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_omelette_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_tomatosoup_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_brigadeiro_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_chocmousse_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_spagetti_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_fruitpudding_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_easterdish_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_christmasturkey_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_hamburger_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_instantnoodles_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_tripleomelette_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_cheesedish_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_pizzasalad_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_mixedsalad_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_toast_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_chocolatewaffles_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_noodlesalad_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_brazilianpastel_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_mexicansalad_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_ramen_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_birthdaycake_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_stuffedpeppers_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_spanishomelette_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_vegetablesoup_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_duckalcitrus_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_scouse_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_pinapjuice_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_pinksoup_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_potatosalad_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_cuzcuzcomovo_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_minestrone_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_applepie_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_croissant_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_vegetariansushi_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_passionfruitmousse_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_passionfruitfondue_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_passionfruitjuice_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_passionfruitcheesecake_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_pietray_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_meatstuffedpeppers_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_gourmetcheesedish_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_bluecheesefondue_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_cookieplate_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_stewedrhubarb_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_combomeal_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_onionsoup_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_cheesefondue_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_coxinha_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_nasigoreng_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_chickennuggets_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_friedpotatoes_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_paodequeijo_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_macncheese_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_sausagepasta_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_whitechoccheesecake_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_coconutcake_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_pizza_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_langos_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_englishbreakfast_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_chocochipcake_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_tofuburger_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_corncake_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_sausagesoup_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_lasagne_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_discodrinks_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_nasilemak_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_cherriecake_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_whitechocmousse_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_trendymeal_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_cheeseburger_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_feijoada_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_lavenderlemoncake_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_strawberrymousse_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_citrusjuice_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_jamspongepudding_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_ducktatters_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_malaichickennaan_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_chocolatefondue_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_baiaodedois_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_strawberrysalad_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_sushi_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_dorayaki_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_redberrycompote_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_butterchicken_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_chocolatecake_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_bakedalaska_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_tofusandwich_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_pizzatonno_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_carrotcake_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_borschtsch_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_strawberrycake_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_pridecupcakes_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_cakewithtoy_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_chickensoup_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_ratatouille_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_newyorkcheesecake_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_hotcherryricepudding_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_applejuice_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_francesinha_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_peasoup_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_tiramisu_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_rjuice_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_curry_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_veggiecurry_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_roastchicken_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_chickenbiryani_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_lemoncheesecake_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_cherryjuice_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_cottagepotatoes_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_lechonkawali_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_fishandchips_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_veganplate_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_goulash_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_strawberryjuice_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_strawberrycheesecake_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_porkroastwithcrackling_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_tofupizza_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_carrotjuice_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_hotcherrywaffles_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_zcordonbleu_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_sandwich_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_shakshuka_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_neapolitancake_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_potatosoup_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_chickenburger_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_fishnoodlesalad_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_cherrycompote_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_chiliconcarne_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_marblecake_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_pizzahawaii_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_chocolatecheesecake_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_pumpkinpie_pumpkin" name="rozmačkáš dýni" />
+		<text id="preparestep_pumpkinpie_sugar" name="přidáš cukr" />
+		<text id="preparestep_pumpkinpie_eggs" name="rozbiješ vejce" />
+		<text id="preparestep_pumpkinpie_milk" name="přidáš mléko" />
+		<text id="preparestep_pumpkinpie_cream" name="vyšleháš smetanu" />
+		<text id="preparestep_pumpkinpie_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_pumpkincake_pumpkin" name="umyješ dýni" />
+		<text id="preparestep_pumpkincake_flour" name="proseješ mouku" />
+		<text id="preparestep_pumpkincake_sugar" name="zkaramelizuješ cukr" />
+		<text id="preparestep_pumpkincake_eggs" name="rozbiješ vejce" />
+		<text id="preparestep_pumpkincake_cream" name="připravíš polevu" />
+		<text id="preparestep_pumpkincake_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_sugarglazeroastchicken_chicken" name="rozmrazíš kuře" />
+		<text id="preparestep_sugarglazeroastchicken_sugar" name="zkaramelizuješ cukr" />
+		<text id="preparestep_sugarglazeroastchicken_potato" name="oloupeš brambory" />
+		<text id="preparestep_sugarglazeroastchicken_onion" name="nakrájíš cibuli" />
+		<text id="preparestep_sugarglazeroastchicken_garlic" name="rozdrtíš česnek" />
+		<text id="preparestep_sugarglazeroastchicken_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_pumpkinsoup_pumpkin" name="rozmačkáš dýni" />
+		<text id="preparestep_pumpkinsoup_tomato" name="oloupeš rajčata" />
+		<text id="preparestep_pumpkinsoup_onion" name="nasekáš cibuli" />
+		<text id="preparestep_pumpkinsoup_cream" name="vyšleháš smetanu" />
+		<text id="preparestep_pumpkinsoup_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_pumpkinfondue_pumpkin" name="rozmačkáš dýni" />
+		<text id="preparestep_pumpkinfondue_cheese" name="nakrájíš sýr" />
+		<text id="preparestep_pumpkinfondue_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_krabbypatty_pinapple" name="připravíš masové placky" />
+		<text id="preparestep_krabbypatty_flour" name="upečeš housky" />
+		<text id="preparestep_krabbypatty_tomato" name="umyješ rajčata" />
+		<text id="preparestep_krabbypatty_cheese" name="naskládáš sýr" />
+		<text id="preparestep_krabbypatty_lettuce" name="umyješ salát" />
+		<text id="preparestep_krabbypatty_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_pumpkinspicelatte_milk" name="ohřeješ mléko" />
+		<text id="preparestep_pumpkinspicelatte_pumpkin" name="rozmačkáš dýni" />
+		<text id="preparestep_pumpkinspicelatte_sugar" name="přidáš cukr" />
+		<text id="preparestep_pumpkinspicelatte_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_spookymousse_milk" name="naliješ mléko" />
+		<text id="preparestep_spookymousse_whitechocolat" name="rozpustíš čokoládu" />
+		<text id="preparestep_spookymousse_sugar" name="přilákáš ducha" />
+		<text id="preparestep_spookymousse_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_fallchips_pumpkin" name="rozmačkáš dýni" />
+		<text id="preparestep_fallchips_potato" name="oloupeš brambory" />
+		<text id="preparestep_fallchips_oil" name="rozpálíš olej" />
+		<text id="preparestep_fallchips_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_orangecompote_orange" name="nakrájíš pomeranče" />
+		<text id="preparestep_orangecompote_sugar" name="zkaramelizuješ cukr" />
+		<text id="preparestep_orangecompote_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_citruscompote_citrus" name="nakrájíš citrusy" />
+		<text id="preparestep_citruscompote_sugar" name="zkaramelizuješ cukr" />
+		<text id="preparestep_citruscompote_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_pierogi_potato" name="oloupeš brambory" />
+		<text id="preparestep_pierogi_flour" name="proseješ mouku" />
+		<text id="preparestep_pierogi_onion" name="nasekáš cibuli" />
+		<text id="preparestep_pierogi_meat" name="umeleš maso" />
+		<text id="preparestep_pierogi_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_fourcheesepizza_flour" name="proseješ mouku" />
+		<text id="preparestep_fourcheesepizza_cheese" name="nakrájíš sýr" />
+		<text id="preparestep_fourcheesepizza_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_superchocolatecake_flour" name="proseješ spoustu mouky" />
+		<text id="preparestep_superchocolatecake_chocolate" name="rozpustíš spoustu čokolády" />
+		<text id="preparestep_superchocolatecake_sugar" name="přidáš spoustu cukru" />
+		<text id="preparestep_superchocolatecake_goldeneggs" name="rozbiješ zlatá vejce" />
+		<text id="preparestep_superchocolatecake_eggs" name="rozbiješ desítky vajec" />
+		<text id="preparestep_superchocolatecake_milk" name="přidáš spoustu mléka" />
+		<text id="preparestep_superchocolatecake_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_chickencurry_chicken" name="nakrájíš kuře" />
+		<text id="preparestep_chickencurry_curryspice" name="posypeš kari" />
+		<text id="preparestep_chickencurry_tomato" name="nakrájíš rajčata" />
+		<text id="preparestep_chickencurry_onion" name="nasekáš cibuli" />
+		<text id="preparestep_chickencurry_rice" name="uvaříš rýži" />
+		<text id="preparestep_chickencurry_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_spookyfondue_cheese" name="nakrájíš sýr" />
+		<text id="preparestep_spookyfondue_cream" name="vyšleháš smetanu" />
+		<text id="preparestep_spookyfondue_citrus" name="připravíš zelené barvivo" />
+		<text id="preparestep_spookyfondue_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_simplefruitsalad_banana" name="nakrájíš banány" />
+		<text id="preparestep_simplefruitsalad_apple" name="nakrájíš jablka na kostičky" />
+		<text id="preparestep_simplefruitsalad_cherries" name="vypeckuješ třešně" />
+		<text id="preparestep_simplefruitsalad_citrus" name="nakrájíš citrusy" />
+		<text id="preparestep_simplefruitsalad_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_fruitsalad_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_whitechocpizza_banana" name="nakrájíš banány" />
+		<text id="preparestep_whitechocpizza_cherries" name="vypeckuješ třešně" />
+		<text id="preparestep_whitechocpizza_flour" name="proseješ mouku" />
+		<text id="preparestep_whitechocpizza_whitechocolat" name="rozpustíš čokoládu" />
+		<text id="preparestep_whitechocpizza_strawberry" name="umyješ jahody" />
+		<text id="preparestep_whitechocpizza_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_icecream_milk" name="přidáš mléko" />
+		<text id="preparestep_icecream_cream" name="vyšleháš smetanu" />
+		<text id="preparestep_icecream_sugar" name="přidáš cukr" />
+		<text id="preparestep_icecream_chocolate" name="rozpustíš čokoládu" />
+		<text id="preparestep_icecream_cherries" name="umyješ třešně" />
+		<text id="preparestep_icecream_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_bananasplit_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_steak_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_ricepudding_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_maplepancakes_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_maplepancakes_maplesyrup" name="ochutnáš javorový sirup" />
+		<text id="preparestep_cookieswithmilk_milk" name="ohřeješ mléko" />
+		<text id="preparestep_cookieswithmilk_cookies" name="naskládáš sušenky" />
+		<text id="preparestep_cookieswithmilk_cookfest" name="použiješ kouzelné přísady" />
+		<text id="preparestep_bananasmoothie_banana" name="oloupeš banány" />
+		<text id="preparestep_bananasmoothie_milk" name="přidáš mléko" />
+		<text id="preparestep_bananasmoothie_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_fourseasonspizza_flour" name="připravíš těsto" />
+		<text id="preparestep_fourseasonspizza_cheese" name="nastrouháš sýr" />
+		<text id="preparestep_fourseasonspizza_pinapple" name="nakrájíš ananas" />
+		<text id="preparestep_fourseasonspizza_sausages" name="nakrájíš párky" />
+		<text id="preparestep_fourseasonspizza_tomato" name="nakrájíš rajčata" />
+		<text id="preparestep_fourseasonspizza_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_elegantcake_goldeneggs" name="oddělíš žloutky od bílků" />
+		<text id="preparestep_elegantcake_flour" name="proseješ mouku" />
+		<text id="preparestep_elegantcake_milk" name="přidáš mléko" />
+		<text id="preparestep_elegantcake_sugar" name="zkaramelizuješ cukr" />
+		<text id="preparestep_leolavacake_flour" name="proseješ mouku" />
+		<text id="preparestep_leolavacake_eggs" name="rozbiješ vejce" />
+		<text id="preparestep_leolavacake_chocolate" name="rozpustíš čokoládu" />
+		<text id="preparestep_leolavacake_milk" name="ohřeješ mléko" />
+		<text id="preparestep_leolavacake_sugar" name="zkaramelizuješ cukr" />
+		<text id="preparestep_leolavacake_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_chocolatemilkshake_chocolate" name="rozpustíš čokoládu" />
+		<text id="preparestep_chocolatemilkshake_milk" name="přidáš mléko" />
+		<text id="preparestep_chocolatemilkshake_cookies" name="rozdrobíš sušenky" />
+		<text id="preparestep_chocolatemilkshake_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_beefstew_meat" name="nakrájíš maso" />
+		<text id="preparestep_beefstew_oil" name="rozpálíš olej" />
+		<text id="preparestep_beefstew_onion" name="nasekáš cibuli" />
+		<text id="preparestep_beefstew_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_gumbo_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_coconutmilkshake_coconut" name="rozlouskneš kokosové ořechy" />
+		<text id="preparestep_coconutmilkshake_chocolate" name="rozpustíš čokoládu" />
+		<text id="preparestep_coconutmilkshake_milk" name="přidáš mléko" />
+		<text id="preparestep_coconutmilkshake_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_strawberrymilkshake_strawberry" name="umyješ jahody" />
+		<text id="preparestep_strawberrymilkshake_milk" name="přidáš mléko" />
+		<text id="preparestep_strawberrymilkshake_sugar" name="přidáš cukr" />
+		<text id="preparestep_strawberrymilkshake_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_neapolitanmilkshake_chocolate" name="rozpustíš čokoládu" />
+		<text id="preparestep_neapolitanmilkshake_whitechocolat" name="rozpustíš bílou čokoládu" />
+		<text id="preparestep_neapolitanmilkshake_strawberry" name="umyješ jahody" />
+		<text id="preparestep_neapolitanmilkshake_milk" name="přidáš mléko" />
+		<text id="preparestep_neapolitanmilkshake_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_bluemoonmilkshake_sugar" name="přidáš cukr" />
+		<text id="preparestep_bluemoonmilkshake_milk" name="přidáš mléko" />
+		<text id="preparestep_bluemoonmilkshake_cookfest" name="použiješ rychlé přísady" />
 		<text id="preparestep_toastwithjelly_flour" name="sift flour" />
 		<text id="preparestep_toastwithjelly_strawberry" name="lure jellyfish" />
 		<text id="preparestep_toastwithjelly_cookfest" name="use fast ingredients" />
@@ -2267,354 +2267,354 @@
 		<text id="preparestep_jellyfishjellypudding_cookfest" name="use fast ingredients" />
 		<text id="preparestep_ggcoffee_cookfest" name="think about your hard work" />
 		<text id="preparestep_ggcoffee_cinnamon" name="grate cinnamon" />
-		<text id="preparestep_elegantcake_cookfest" name="use fast ingredients" />
+		<text id="preparestep_elegantcake_cookfest" name="použiješ rychlé přísady" />
 	</preparestep>
 	<preparestep_fancy>
-		<text id="preparestep_duckalcitrus_cinnamon" name="Sprinkle cinnamon" />
-		<text id="preparestep_ducktatters_parsley" name="Chop parsley" />
-		<text id="preparestep_langos_parsley" name="Chop parsley" />
-		<text id="preparestep_nasilemak_chili" name="Chop chili" />
-		<text id="preparestep_citrusjuice_vanilla" name="Scrape out vanilla" />
-		<text id="preparestep_carrotcake_vanilla" name="Scrape out vanilla" />
-		<text id="preparestep_carrotjuice_vanilla" name="Scrape out vanilla" />
-		<text id="preparestep_francesinha_chili" name="Chop chili" />
-		<text id="preparestep_dorayaki_vanilla" name="Scrape out vanilla" />
-		<text id="preparestep_tiramisu_vanilla" name="Scrape out vanilla" />
-		<text id="preparestep_pridecupcakes_vanilla" name="Scrape out vanilla" />
-		<text id="preparestep_ratatouille_rosemary" name="Chop rosemary" />
-		<text id="preparestep_hotcherryricepudding_cinnamon" name="Sprinkle cinnamon" />
-		<text id="preparestep_coconutcake_vanilla" name="Scrape out vanilla" />
-		<text id="preparestep_fancy_coconutcake_vanilla" name="Scrape out vanilla" />
-		<text id="preparestep_paodequeijo_rosemary" name="Add rosemary" />
-		<text id="preparestep_baiaodedois_coriander" name="Chop coriander" />
-		<text id="preparestep_bakedalaska_vanilla" name="Add vanilla" />
-		<text id="preparestep_butterchicken_coriander" name="Chop coriander" />
-		<text id="preparestep_chickenbiryani_coriander" name="Add coriander" />
-		<text id="preparestep_cuzcuzcomovo_parsley" name="Chop parsley" />
-		<text id="preparestep_malaichickennaan_coriander" name="Chop coriander" />
-		<text id="preparestep_veganplate_parsley" name="Chop parsley" />
-		<text id="preparestep_neapolitancake_vanilla" name="Scrape out vanilla" />
-		<text id="preparestep_strawberrycheesecake_vanilla" name="Add Vanilla" />
-		<text id="preparestep_combomeal_chili" name="Make spicy sauce packets" />
-		<text id="preparestep_zcordonbleu_parsley" name="Chop parsley" />
-		<text id="preparestep_brazilianpastel_basil" name="Chop basil" />
-		<text id="preparestep_lechonkawali_rosemary" name="Chop rosemary" />
-		<text id="preparestep_sweetpizza_cinnamon" name="Sprinkle cinnamon" />
-		<text id="preparestep_shakshuka_parsley" name="Chop parsley" />
-		<text id="preparestep_matildacake_vanilla" name="Scrape out vanilla" />
-		<text id="preparestep_birthdaycake_vanilla" name="Ask how old is vanilla" />
-		<text id="preparestep_chickennuggets_coriander" name="Chop coriander" />
-		<text id="preparestep_lavenderlemoncake_vanilla" name="Add vanilla" />
-		<text id="preparestep_potatosoup_chili" name="Chop chili" />
-		<text id="preparestep_chocochipcake_vanilla" name="Add vanilla" />
-		<text id="preparestep_cakewithtoy_nutmeg" name="Grate nutmeg" />
-		<text id="preparestep_goldencake_nutmeg" name="Grate nutmeg" />
-		<text id="preparestep_tofusandwich_parsley" name="Chop parsley" />
-		<text id="preparestep_tofupizza_parsley" name="Chop parsley" />
-		<text id="preparestep_orangecheesecake_vanilla" name="Scrape out vanilla" />
-		<text id="preparestep_goulash_chili" name="Chop chili" />
-		<text id="preparestep_extravagantmeal_coriander" name="Chop coriander" />
-		<text id="preparestep_trendymeal_coriander" name="Chop coriander" />
-		<text id="preparestep_instantnoodles_coriander" name="Chop coriander" />
-		<text id="preparestep_sausagesoup_parsley" name="Chop parsley" />
-		<text id="preparestep_lemoncheesecake_vanilla" name="Scrape out vanilla" />
-		<text id="preparestep_cottagepotatoes_parsley" name="Chop parsley" />
-		<text id="preparestep_bananasplit_vanilla" name="vyškrábat vanilku" />
-		<text id="preparestep_blackforestcherrycake_vanilla" name="vyškrábat vanilku" />
-		<text id="preparestep_pizzasalad_chili" name="Chop chili" />
-		<text id="preparestep_cheeseburger_chili" name="krájet chili" />
-		<text id="preparestep_cheesedish_parsley" name="nasekat petrželku" />
-		<text id="preparestep_cheesefondue_chili" name="krájet chili" />
-		<text id="preparestep_cherriecake_vanilla" name="vyškrábat vanilku" />
-		<text id="preparestep_cherrycompote_vanilla" name="vyškrábat vanilku" />
-		<text id="preparestep_chickenburger_chili" name="nasekat chilli" />
-		<text id="preparestep_chickensalad_chili" name="krájet chili" />
-		<text id="preparestep_chickensoup_parsley" name="nasekat petrželku" />
-		<text id="preparestep_chiliconcarne_chili" name="nasekat chilli" />
-		<text id="preparestep_chocmousse_vanilla" name="vyškrábat vanilku" />
-		<text id="preparestep_chocolatecake_vanilla" name="vyškrábat vanilku" />
-		<text id="preparestep_chocolatecheesecake_vanilla" name="vyškrábat vanilku" />
-		<text id="preparestep_chocolatefondue_cinnamon" name="poprášit skořicí" />
-		<text id="preparestep_christmasturkey_rosemary" name="nasekat rozmarýn" />
-		<text id="preparestep_cookieplate_cinnamon" name="semlít skořici" />
-		<text id="preparestep_cornonthecob_parsley" name="nasekat petrželku" />
-		<text id="preparestep_curry_coriander" name="nasekat koriandr" />
-		<text id="preparestep_duckalorange_cinnamon" name="semlít skořici" />
-		<text id="preparestep_easterdish_vanilla" name="vyškrábat vanilku" />
-		<text id="preparestep_englishbreakfast_chili" name="krájet chili" />
-		<text id="preparestep_fishandchips_parsley" name="nasekat petrželku" />
-		<text id="preparestep_friedpotatoes_rosemary" name="nasekat rozmarýn" />
-		<text id="preparestep_fruitpudding_cinnamon" name="semlít skořici" />
-		<text id="preparestep_fruitsalad_vanilla" name="vyškrábat vanilku" />
-		<text id="preparestep_gardensalad_parsley" name="nasekat petrželku" />
-		<text id="preparestep_greensalad_parsley" name="nasekat petrželku" />
-		<text id="preparestep_gumbo_chili" name="krájet chili" />
-		<text id="preparestep_hamburger_chili" name="krájet chili" />
-		<text id="preparestep_hotcherrywaffles_vanilla" name="vyškrábat vanilku" />
-		<text id="preparestep_jamspongepudding_vanilla" name="vyškrábat vanilku" />
-		<text id="preparestep_lasagne_basil" name="otrhat listy bazalky" />
-		<text id="preparestep_macncheese_nutmeg" name="nastrouhat muškátový oříšek" />
-		<text id="preparestep_maplepancakes_vanilla" name="vyškrábat vanilku" />
-		<text id="preparestep_marblecake_vanilla" name="vyškrábat vanilku" />
-		<text id="preparestep_mexicansalad_chili" name="krájet chili" />
-		<text id="preparestep_minestrone_basil" name="otrhat listy bazalky" />
-		<text id="preparestep_mixedsalad_parsley" name="nasekat petrželku" />
-		<text id="preparestep_nasigoreng_chili" name="krájet chili" />
-		<text id="preparestep_newyorkcheesecake_vanilla" name="vyškrábat vanilku" />
-		<text id="preparestep_noodlesalad_parsley" name="nasekat petrželku" />
-		<text id="preparestep_goldenomelette_nutmeg" name="Grate nutmeg" />
-		<text id="preparestep_omelette_chili" name="nasekat chilli" />
-		<text id="preparestep_onionsoup_chili" name="krájet chili" />
-		<text id="preparestep_peasoup_parsley" name="nasekat petrželku" />
-		<text id="preparestep_pizzahawaii_chili" name="nasekat chilli" />
-		<text id="preparestep_pizzatonno_horseradish" name="nastrouhat křen" />
-		<text id="preparestep_pizza_chili" name="krájet chili" />
-		<text id="preparestep_porkroastwithcrackling_rosemary" name="nasekat rozmarýn" />
-		<text id="preparestep_potatosalad_parsley" name="nasekat petrželku" />
-		<text id="preparestep_redberrycompote_vanilla" name="vyškrábat vanilku" />
-		<text id="preparestep_ricepudding_cinnamon" name="semlít skořici" />
-		<text id="preparestep_roastchicken_parsley" name="nasekat petrželku" />
-		<text id="preparestep_sandwich_parsley" name="nasekat petrželku" />
-		<text id="preparestep_scouse_parsley" name="nasekat petrželku" />
-		<text id="preparestep_spagetti_basil" name="otrhat listy bazalky" />
-		<text id="preparestep_spareribs_chili" name="krájet chili" />
-		<text id="preparestep_steakkidneypie_parsley" name="nasekat petrželku" />
-		<text id="preparestep_steak_parsley" name="nasekat petrželku" />
-		<text id="preparestep_stewedrhubarb_vanilla" name="vyškrábat vanilku" />
-		<text id="preparestep_stew_chili" name="krájet chili" />
-		<text id="preparestep_strawberrycake_vanilla" name="vyškrábat vanilku" />
-		<text id="preparestep_strawberrymousse_vanilla" name="vyškrábat vanilku" />
-		<text id="preparestep_stuffedpeppers_parsley" name="nasekat petrželku" />
-		<text id="preparestep_sundayfeast_rosemary" name="nasekat rozmarýn" />
-		<text id="preparestep_sushi_horseradish" name="nastrouhat křen" />
-		<text id="preparestep_toadinhole_rosemary" name="nasekat rozmarýn" />
-		<text id="preparestep_toast_chili" name="krájet chili" />
-		<text id="preparestep_tofuburger_chili" name="nasekat chilli" />
-		<text id="preparestep_tomatosoup_basil" name="otrhat listy bazalky" />
-		<text id="preparestep_trifle_vanilla" name="vyškrábat vanilku" />
-		<text id="preparestep_veganstirfry_chili" name="krájet chili" />
-		<text id="preparestep_vegetablesoup_basil" name="otrhat listy bazalky" />
-		<text id="preparestep_veggiecurry_coriander" name="nasekat koriandr" />
-		<text id="preparestep_veggielasagne_basil" name="otrhat listy bazalky" />
-		<text id="preparestep_whitechoccheesecake_vanilla" name="vyškrábat vanilku" />
-		<text id="preparestep_pinksoup_parsley" name="Chop parsley" />
-		<text id="preparestep_borschtsch_parsley" name="Chop parsley" />
-		<text id="preparestep_strawberrysalad_basil" name="Add basil leaves" />
-		<text id="preparestep_fishnoodlesalad_coriander" name="Chop coriander" />
-		<text id="preparestep_croissant_vanilla" name="Scrape out vanilla" />
-		<text id="preparestep_vegetariansushi_horseradish" name="scrape horseradish" />
-		<text id="preparestep_passionfruitmousse_vanilla" name="scrape out vanilla" />
-		<text id="preparestep_passionfruitfondue_vanilla" name="scrape out vanilla" />
-		<text id="preparestep_passionfruitjuice_vanilla" name="scrape out vanilla" />
-		<text id="preparestep_passionfruitcheesecake_vanilla" name="scrape out vanilla" />
-		<text id="preparestep_pietray_cinnamon" name="spread cinnamon" />
-		<text id="preparestep_meatstuffedpeppers_chili" name="chop chili" />
-		<text id="preparestep_gourmetcheesedish_coriander" name="chop coriander" />
-		<text id="preparestep_bluecheesefondue_parsley" name="chop parsley" />
-		<text id="preparestep_greensalad_eventspice" name="spread event spice" />
-		<text id="preparestep_omelette_eventspice" name="spread event spice" />
-		<text id="preparestep_tomatosoup_eventspice" name="spread event spice" />
-		<text id="preparestep_brigadeiro_eventspice" name="spread event spice" />
-		<text id="preparestep_chocmousse_eventspice" name="spread event spice" />
-		<text id="preparestep_spagetti_eventspice" name="spread event spice" />
-		<text id="preparestep_fruitpudding_eventspice" name="spread event spice" />
-		<text id="preparestep_easterdish_eventspice" name="spread event spice" />
-		<text id="preparestep_christmasturkey_eventspice" name="spread event spice" />
-		<text id="preparestep_hamburger_eventspice" name="spread event spice" />
-		<text id="preparestep_instantnoodles_eventspice" name="spread event spice" />
-		<text id="preparestep_tripleomelette_eventspice" name="spread event spice" />
-		<text id="preparestep_cheesedish_eventspice" name="spread event spice" />
-		<text id="preparestep_pizzasalad_eventspice" name="spread event spice" />
-		<text id="preparestep_mixedsalad_eventspice" name="spread event spice" />
-		<text id="preparestep_toast_eventspice" name="spread event spice" />
-		<text id="preparestep_chocolatewaffles_eventspice" name="spread event spice" />
-		<text id="preparestep_noodlesalad_eventspice" name="spread event spice" />
-		<text id="preparestep_brazilianpastel_eventspice" name="spread event spice" />
-		<text id="preparestep_mexicansalad_eventspice" name="spread event spice" />
-		<text id="preparestep_ramen_eventspice" name="spread event spice" />
-		<text id="preparestep_birthdaycake_eventspice" name="spread event spice" />
-		<text id="preparestep_stuffedpeppers_eventspice" name="spread event spice" />
-		<text id="preparestep_spanishomelette_eventspice" name="spread event spice" />
-		<text id="preparestep_vegetablesoup_eventspice" name="spread event spice" />
-		<text id="preparestep_duckalcitrus_eventspice" name="spread event spice" />
-		<text id="preparestep_scouse_eventspice" name="spread event spice" />
-		<text id="preparestep_pinapjuice_eventspice" name="spread event spice" />
-		<text id="preparestep_pinksoup_eventspice" name="spread event spice" />
-		<text id="preparestep_potatosalad_eventspice" name="spread event spice" />
-		<text id="preparestep_cuzcuzcomovo_eventspice" name="spread event spice" />
-		<text id="preparestep_minestrone_eventspice" name="spread event spice" />
-		<text id="preparestep_applepie_eventspice" name="spread event spice" />
-		<text id="preparestep_croissant_eventspice" name="spread event spice" />
-		<text id="preparestep_vegetariansushi_eventspice" name="spread event spice" />
-		<text id="preparestep_passionfruitmousse_eventspice" name="spread event spice" />
-		<text id="preparestep_passionfruitfondue_eventspice" name="spread event spice" />
-		<text id="preparestep_passionfruitjuice_eventspice" name="spread event spice" />
-		<text id="preparestep_passionfruitcheesecake_eventspice" name="spread event spice" />
-		<text id="preparestep_pietray_eventspice" name="spread event spice" />
-		<text id="preparestep_meatstuffedpeppers_eventspice" name="spread event spice" />
-		<text id="preparestep_gourmetcheesedish_eventspice" name="spread event spice" />
-		<text id="preparestep_bluecheesefondue_eventspice" name="spread event spice" />
-		<text id="preparestep_cookieplate_eventspice" name="spread event spice" />
-		<text id="preparestep_stewedrhubarb_eventspice" name="spread event spice" />
-		<text id="preparestep_combomeal_eventspice" name="spread event spice" />
-		<text id="preparestep_onionsoup_eventspice" name="spread event spice" />
-		<text id="preparestep_cheesefondue_eventspice" name="spread event spice" />
-		<text id="preparestep_coxinha_eventspice" name="spread event spice" />
-		<text id="preparestep_nasigoreng_eventspice" name="spread event spice" />
-		<text id="preparestep_chickennuggets_eventspice" name="spread event spice" />
-		<text id="preparestep_friedpotatoes_eventspice" name="spread event spice" />
-		<text id="preparestep_paodequeijo_eventspice" name="spread event spice" />
-		<text id="preparestep_macncheese_eventspice" name="spread event spice" />
-		<text id="preparestep_sausagepasta_eventspice" name="spread event spice" />
-		<text id="preparestep_whitechoccheesecake_eventspice" name="spread event spice" />
-		<text id="preparestep_coconutcake_eventspice" name="spread event spice" />
-		<text id="preparestep_pizza_eventspice" name="spread event spice" />
-		<text id="preparestep_langos_eventspice" name="spread event spice" />
-		<text id="preparestep_englishbreakfast_eventspice" name="spread event spice" />
-		<text id="preparestep_chocochipcake_eventspice" name="spread event spice" />
-		<text id="preparestep_tofuburger_eventspice" name="spread event spice" />
-		<text id="preparestep_corncake_eventspice" name="spread event spice" />
-		<text id="preparestep_sausagesoup_eventspice" name="spread event spice" />
-		<text id="preparestep_lasagne_eventspice" name="spread event spice" />
-		<text id="preparestep_discodrinks_eventspice" name="spread event spice" />
-		<text id="preparestep_nasilemak_eventspice" name="spread event spice" />
-		<text id="preparestep_cherriecake_eventspice" name="spread event spice" />
-		<text id="preparestep_whitechocmousse_eventspice" name="spread event spice" />
-		<text id="preparestep_trendymeal_eventspice" name="spread event spice" />
-		<text id="preparestep_cheeseburger_eventspice" name="spread event spice" />
-		<text id="preparestep_feijoada_eventspice" name="spread event spice" />
-		<text id="preparestep_lavenderlemoncake_eventspice" name="spread event spice" />
-		<text id="preparestep_strawberrymousse_eventspice" name="spread event spice" />
-		<text id="preparestep_citrusjuice_eventspice" name="spread event spice" />
-		<text id="preparestep_jamspongepudding_eventspice" name="spread event spice" />
-		<text id="preparestep_ducktatters_eventspice" name="spread event spice" />
-		<text id="preparestep_malaichickennaan_eventspice" name="spread event spice" />
-		<text id="preparestep_chocolatefondue_eventspice" name="spread event spice" />
-		<text id="preparestep_baiaodedois_eventspice" name="spread event spice" />
-		<text id="preparestep_strawberrysalad_eventspice" name="spread event spice" />
-		<text id="preparestep_sushi_eventspice" name="spread event spice" />
-		<text id="preparestep_dorayaki_eventspice" name="spread event spice" />
-		<text id="preparestep_redberrycompote_eventspice" name="spread event spice" />
-		<text id="preparestep_butterchicken_eventspice" name="spread event spice" />
-		<text id="preparestep_chocolatecake_eventspice" name="spread event spice" />
-		<text id="preparestep_bakedalaska_eventspice" name="spread event spice" />
-		<text id="preparestep_tofusandwich_eventspice" name="spread event spice" />
-		<text id="preparestep_pizzatonno_eventspice" name="spread event spice" />
-		<text id="preparestep_carrotcake_eventspice" name="spread event spice" />
-		<text id="preparestep_borschtsch_eventspice" name="spread event spice" />
-		<text id="preparestep_strawberrycake_eventspice" name="spread event spice" />
-		<text id="preparestep_pridecupcakes_eventspice" name="spread event spice" />
-		<text id="preparestep_cakewithtoy_eventspice" name="spread event spice" />
-		<text id="preparestep_chickensoup_eventspice" name="spread event spice" />
-		<text id="preparestep_ratatouille_eventspice" name="spread event spice" />
-		<text id="preparestep_newyorkcheesecake_eventspice" name="spread event spice" />
-		<text id="preparestep_hotcherryricepudding_eventspice" name="spread event spice" />
-		<text id="preparestep_applejuice_eventspice" name="spread event spice" />
-		<text id="preparestep_francesinha_eventspice" name="spread event spice" />
-		<text id="preparestep_peasoup_eventspice" name="spread event spice" />
-		<text id="preparestep_tiramisu_eventspice" name="spread event spice" />
-		<text id="preparestep_rjuice_eventspice" name="spread event spice" />
-		<text id="preparestep_curry_eventspice" name="spread event spice" />
-		<text id="preparestep_veggiecurry_eventspice" name="spread event spice" />
-		<text id="preparestep_roastchicken_eventspice" name="spread event spice" />
-		<text id="preparestep_chickenbiryani_eventspice" name="spread event spice" />
-		<text id="preparestep_lemoncheesecake_eventspice" name="spread event spice" />
-		<text id="preparestep_cherryjuice_eventspice" name="spread event spice" />
-		<text id="preparestep_cottagepotatoes_eventspice" name="spread event spice" />
-		<text id="preparestep_lechonkawali_eventspice" name="spread event spice" />
-		<text id="preparestep_fishandchips_eventspice" name="spread event spice" />
-		<text id="preparestep_veganplate_eventspice" name="spread event spice" />
-		<text id="preparestep_goulash_eventspice" name="spread event spice" />
-		<text id="preparestep_strawberryjuice_eventspice" name="spread event spice" />
-		<text id="preparestep_strawberrycheesecake_eventspice" name="spread event spice" />
-		<text id="preparestep_porkroastwithcrackling_eventspice" name="spread event spice" />
-		<text id="preparestep_tofupizza_eventspice" name="spread event spice" />
-		<text id="preparestep_carrotjuice_eventspice" name="spread event spice" />
-		<text id="preparestep_hotcherrywaffles_eventspice" name="spread event spice" />
-		<text id="preparestep_zcordonbleu_eventspice" name="spread event spice" />
-		<text id="preparestep_sandwich_eventspice" name="spread event spice" />
-		<text id="preparestep_shakshuka_eventspice" name="spread event spice" />
-		<text id="preparestep_neapolitancake_eventspice" name="spread event spice" />
-		<text id="preparestep_potatosoup_eventspice" name="spread event spice" />
-		<text id="preparestep_chickenburger_eventspice" name="spread event spice" />
-		<text id="preparestep_fishnoodlesalad_eventspice" name="spread event spice" />
-		<text id="preparestep_cherrycompote_eventspice" name="spread event spice" />
-		<text id="preparestep_chiliconcarne_eventspice" name="spread event spice" />
-		<text id="preparestep_marblecake_eventspice" name="spread event spice" />
-		<text id="preparestep_pizzahawaii_eventspice" name="spread event spice" />
-		<text id="preparestep_chocolatecheesecake_eventspice" name="spread event spice" />
-		<text id="preparestep_pumpkinpie_nutmeg" name="grate nutmeg" />
-		<text id="preparestep_pumpkinpie_eventspice" name="spread event spice" />
-		<text id="preparestep_pumpkincake_cinnamon" name="grate cinnamon" />
-		<text id="preparestep_pumpkincake_eventspice" name="spread event spice" />
-		<text id="preparestep_sugarglazeroastchicken_parsley" name="chop parsley" />
-		<text id="preparestep_sugarglazeroastchicken_eventspice" name="spread event spice" />
-		<text id="preparestep_pumpkinsoup_chili" name="chop chili" />
-		<text id="preparestep_pumpkinsoup_eventspice" name="spread event spice" />
-		<text id="preparestep_pumpkinfondue_chili" name="chop chili" />
-		<text id="preparestep_pumpkinfondue_eventspice" name="spread event spice" />
-		<text id="preparestep_krabbypatty_chili" name="make hot sauce" />
-		<text id="preparestep_krabbypatty_eventspice" name="spread event spice" />
-		<text id="preparestep_pumpkinspicelatte_cinnamon" name="grate cinnamon" />
-		<text id="preparestep_pumpkinspicelatte_eventspice" name="spread event spice" />
-		<text id="preparestep_spookymousse_nutmeg" name="grate nutmeg" />
-		<text id="preparestep_spookymousse_eventspice" name="spread event spice" />
-		<text id="preparestep_fallchips_rosemary" name="Add rosemary" />
-		<text id="preparestep_fallchips_eventspice" name="Use event spice" />
-		<text id="preparestep_orangecompote_vanilla" name="Scrap vanilla" />
-		<text id="preparestep_orangecompote_eventspice" name="Spread event spice" />
-		<text id="preparestep_citruscompote_vanilla" name="Scrap vanilla" />
-		<text id="preparestep_citruscompote_eventspice" name="Spread event spice" />
-		<text id="preparestep_pierogi_parsley" name="chop parsley" />
-		<text id="preparestep_pierogi_eventspice" name="spread event spice" />
-		<text id="preparestep_fourcheesepizza_parsley" name="chop parsley" />
-		<text id="preparestep_fourcheesepizza_eventspice" name="spread event spice" />
-		<text id="preparestep_superchocolatecake_cinnamon" name="grate cinnamon" />
-		<text id="preparestep_superchocolatecake_eventspice" name="spread event spice" />
-		<text id="preparestep_chickencurry_coriander" name="add coriander" />
-		<text id="preparestep_chickencurry_eventspice" name="spread event spice" />
-		<text id="preparestep_spookyfondue_horseradish" name="add magical ingredient" />
-		<text id="preparestep_spookyfondue_eventspice" name="spread event spice spookily" />
-		<text id="preparestep_sweetpizza_eventspice" name="spread event spice" />
-		<text id="preparestep_simplefruitsalad_vanilla" name="scrape out vanilla" />
-		<text id="preparestep_simplefruitsalad_eventspice" name="spread event spice" />
-		<text id="preparestep_fruitsalad_eventspice" name="spread event spice" />
-		<text id="preparestep_whitechocpizza_nutmeg" name="ground nutmeg" />
-		<text id="preparestep_whitechocpizza_eventspice" name="spread event spice" />
-		<text id="preparestep_icecream_vanilla" name="make vanilla extract" />
-		<text id="preparestep_icecream_eventspice" name="spread event spice" />
-		<text id="preparestep_bananasplit_eventspice" name="spread event spice" />
-		<text id="preparestep_steak_eventspice" name="spread event spice" />
-		<text id="preparestep_ricepudding_eventspice" name="spread event spice" />
-		<text id="preparestep_maplepancakes_eventspice" name="spread event spice" />
-		<text id="preparestep_cookieswithmilk_cinnamon" name="Sprinkle cinnamon" />
-		<text id="preparestep_cookieswithmilk_eventspice" name="spread event spice" />
-		<text id="preparestep_bananasmoothie_vanilla" name="add vanilla extract" />
-		<text id="preparestep_bananasmoothie_eventspice" name="spread event spice" />
-		<text id="preparestep_fourseasonspizza_chili" name="chop chili" />
-		<text id="preparestep_fourseasonspizza_eventspice" name="spread event spice" />
-		<text id="preparestep_elegantcake_nutmeg" name="grate nutmeg" />
-		<text id="preparestep_elegantcake_eventspice" name="spread event spice" />
-		<text id="preparestep_leolavacake_chili" name="chop chili finely" />
-		<text id="preparestep_leolavacake_eventspice" name="spread event spice" />
-		<text id="preparestep_chocolatemilkshake_vanilla" name="add vanilla extract" />
-		<text id="preparestep_chocolatemilkshake_eventspice" name="spread event spice" />
-		<text id="preparestep_beefstew_chili" name="cut chili" />
-		<text id="preparestep_beefstew_eventspice" name="spread event spice" />
-		<text id="preparestep_gumbo_eventspice" name="spread event spice" />
-		<text id="preparestep_coconutmilkshake_vanilla" name="add vanilla extract" />
-		<text id="preparestep_coconutmilkshake_eventspice" name="spread event spice" />
-		<text id="preparestep_strawberrymilkshake_vanilla" name="add vanilla extract" />
-		<text id="preparestep_strawberrymilkshake_eventspice" name="spread event spice" />
-		<text id="preparestep_neapolitanmilkshake_vanilla" name="add vanilla extract" />
-		<text id="preparestep_neapolitanmilkshake_eventspice" name="spread event spice" />
-		<text id="preparestep_bluemoonmilkshake_vanilla" name="add vanilla extract" />
-		<text id="preparestep_bluemoonmilkshake_eventspice" name="spread event spice" />
+		<text id="preparestep_duckalcitrus_cinnamon" name="posypeš skořicí" />
+		<text id="preparestep_ducktatters_parsley" name="nasekáš petrželku" />
+		<text id="preparestep_langos_parsley" name="nasekáš petrželku" />
+		<text id="preparestep_nasilemak_chili" name="nasekáš chilli" />
+		<text id="preparestep_citrusjuice_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_carrotcake_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_carrotjuice_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_francesinha_chili" name="nasekáš chilli" />
+		<text id="preparestep_dorayaki_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_tiramisu_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_pridecupcakes_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_ratatouille_rosemary" name="nasekáš rozmarýn" />
+		<text id="preparestep_hotcherryricepudding_cinnamon" name="posypeš skořicí" />
+		<text id="preparestep_coconutcake_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_fancy_coconutcake_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_paodequeijo_rosemary" name="přidáš rozmarýn" />
+		<text id="preparestep_baiaodedois_coriander" name="nasekáš koriandr" />
+		<text id="preparestep_bakedalaska_vanilla" name="přidáš vanilku" />
+		<text id="preparestep_butterchicken_coriander" name="nasekáš koriandr" />
+		<text id="preparestep_chickenbiryani_coriander" name="přidáš koriandr" />
+		<text id="preparestep_cuzcuzcomovo_parsley" name="nasekáš petrželku" />
+		<text id="preparestep_malaichickennaan_coriander" name="nasekáš koriandr" />
+		<text id="preparestep_veganplate_parsley" name="nasekáš petrželku" />
+		<text id="preparestep_neapolitancake_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_strawberrycheesecake_vanilla" name="přidáš vanilku" />
+		<text id="preparestep_combomeal_chili" name="připravíš sáčky pálivé omáčky" />
+		<text id="preparestep_zcordonbleu_parsley" name="nasekáš petrželku" />
+		<text id="preparestep_brazilianpastel_basil" name="nasekáš bazalku" />
+		<text id="preparestep_lechonkawali_rosemary" name="nasekáš rozmarýn" />
+		<text id="preparestep_sweetpizza_cinnamon" name="posypeš skořicí" />
+		<text id="preparestep_shakshuka_parsley" name="nasekáš petrželku" />
+		<text id="preparestep_matildacake_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_birthdaycake_vanilla" name="se zeptáš vanilky, kolik jí je" />
+		<text id="preparestep_chickennuggets_coriander" name="nasekáš koriandr" />
+		<text id="preparestep_lavenderlemoncake_vanilla" name="přidáš vanilku" />
+		<text id="preparestep_potatosoup_chili" name="nasekáš chilli" />
+		<text id="preparestep_chocochipcake_vanilla" name="přidáš vanilku" />
+		<text id="preparestep_cakewithtoy_nutmeg" name="nastrouháš muškátový oříšek" />
+		<text id="preparestep_goldencake_nutmeg" name="nastrouháš muškátový oříšek" />
+		<text id="preparestep_tofusandwich_parsley" name="nasekáš petrželku" />
+		<text id="preparestep_tofupizza_parsley" name="nasekáš petrželku" />
+		<text id="preparestep_orangecheesecake_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_goulash_chili" name="nasekáš chilli" />
+		<text id="preparestep_extravagantmeal_coriander" name="nasekáš koriandr" />
+		<text id="preparestep_trendymeal_coriander" name="nasekáš koriandr" />
+		<text id="preparestep_instantnoodles_coriander" name="nasekáš koriandr" />
+		<text id="preparestep_sausagesoup_parsley" name="nasekáš petrželku" />
+		<text id="preparestep_lemoncheesecake_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_cottagepotatoes_parsley" name="nasekáš petrželku" />
+		<text id="preparestep_bananasplit_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_blackforestcherrycake_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_pizzasalad_chili" name="nasekáš chilli" />
+		<text id="preparestep_cheeseburger_chili" name="nakrájíš chilli" />
+		<text id="preparestep_cheesedish_parsley" name="nasekáš petrželku" />
+		<text id="preparestep_cheesefondue_chili" name="nakrájíš chilli" />
+		<text id="preparestep_cherriecake_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_cherrycompote_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_chickenburger_chili" name="nasekáš chilli" />
+		<text id="preparestep_chickensalad_chili" name="nakrájíš chilli" />
+		<text id="preparestep_chickensoup_parsley" name="nasekáš petrželku" />
+		<text id="preparestep_chiliconcarne_chili" name="nasekáš chilli" />
+		<text id="preparestep_chocmousse_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_chocolatecake_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_chocolatecheesecake_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_chocolatefondue_cinnamon" name="posypeš skořicí" />
+		<text id="preparestep_christmasturkey_rosemary" name="nasekáš rozmarýn" />
+		<text id="preparestep_cookieplate_cinnamon" name="posypeš skořicí" />
+		<text id="preparestep_cornonthecob_parsley" name="nasekáš petrželku" />
+		<text id="preparestep_curry_coriander" name="nasekáš koriandr" />
+		<text id="preparestep_duckalorange_cinnamon" name="posypeš skořicí" />
+		<text id="preparestep_easterdish_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_englishbreakfast_chili" name="nakrájíš chilli" />
+		<text id="preparestep_fishandchips_parsley" name="nasekáš petrželku" />
+		<text id="preparestep_friedpotatoes_rosemary" name="nasekáš rozmarýn" />
+		<text id="preparestep_fruitpudding_cinnamon" name="posypeš skořicí" />
+		<text id="preparestep_fruitsalad_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_gardensalad_parsley" name="nasekáš petrželku" />
+		<text id="preparestep_greensalad_parsley" name="nasekáš petrželku" />
+		<text id="preparestep_gumbo_chili" name="nakrájíš chilli" />
+		<text id="preparestep_hamburger_chili" name="nakrájíš chilli" />
+		<text id="preparestep_hotcherrywaffles_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_jamspongepudding_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_lasagne_basil" name="otrháš listy bazalky" />
+		<text id="preparestep_macncheese_nutmeg" name="nastrouháš muškátový oříšek" />
+		<text id="preparestep_maplepancakes_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_marblecake_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_mexicansalad_chili" name="nakrájíš chilli" />
+		<text id="preparestep_minestrone_basil" name="otrháš listy bazalky" />
+		<text id="preparestep_mixedsalad_parsley" name="nasekáš petrželku" />
+		<text id="preparestep_nasigoreng_chili" name="nakrájíš chilli" />
+		<text id="preparestep_newyorkcheesecake_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_noodlesalad_parsley" name="nasekáš petrželku" />
+		<text id="preparestep_goldenomelette_nutmeg" name="nastrouháš muškátový oříšek" />
+		<text id="preparestep_omelette_chili" name="nasekáš chilli" />
+		<text id="preparestep_onionsoup_chili" name="nakrájíš chilli" />
+		<text id="preparestep_peasoup_parsley" name="nasekáš petrželku" />
+		<text id="preparestep_pizzahawaii_chili" name="nasekáš chilli" />
+		<text id="preparestep_pizzatonno_horseradish" name="nastrouháš křen" />
+		<text id="preparestep_pizza_chili" name="nakrájíš chilli" />
+		<text id="preparestep_porkroastwithcrackling_rosemary" name="nasekáš rozmarýn" />
+		<text id="preparestep_potatosalad_parsley" name="nasekáš petrželku" />
+		<text id="preparestep_redberrycompote_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_ricepudding_cinnamon" name="posypeš skořicí" />
+		<text id="preparestep_roastchicken_parsley" name="nasekáš petrželku" />
+		<text id="preparestep_sandwich_parsley" name="nasekáš petrželku" />
+		<text id="preparestep_scouse_parsley" name="nasekáš petrželku" />
+		<text id="preparestep_spagetti_basil" name="otrháš listy bazalky" />
+		<text id="preparestep_spareribs_chili" name="nakrájíš chilli" />
+		<text id="preparestep_steakkidneypie_parsley" name="nasekáš petrželku" />
+		<text id="preparestep_steak_parsley" name="nasekáš petrželku" />
+		<text id="preparestep_stewedrhubarb_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_stew_chili" name="nakrájíš chilli" />
+		<text id="preparestep_strawberrycake_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_strawberrymousse_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_stuffedpeppers_parsley" name="nasekáš petrželku" />
+		<text id="preparestep_sundayfeast_rosemary" name="nasekáš rozmarýn" />
+		<text id="preparestep_sushi_horseradish" name="nastrouháš křen" />
+		<text id="preparestep_toadinhole_rosemary" name="nasekáš rozmarýn" />
+		<text id="preparestep_toast_chili" name="nakrájíš chilli" />
+		<text id="preparestep_tofuburger_chili" name="nasekáš chilli" />
+		<text id="preparestep_tomatosoup_basil" name="otrháš listy bazalky" />
+		<text id="preparestep_trifle_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_veganstirfry_chili" name="nakrájíš chilli" />
+		<text id="preparestep_vegetablesoup_basil" name="otrháš listy bazalky" />
+		<text id="preparestep_veggiecurry_coriander" name="nasekáš koriandr" />
+		<text id="preparestep_veggielasagne_basil" name="otrháš listy bazalky" />
+		<text id="preparestep_whitechoccheesecake_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_pinksoup_parsley" name="nasekáš petrželku" />
+		<text id="preparestep_borschtsch_parsley" name="nasekáš petrželku" />
+		<text id="preparestep_strawberrysalad_basil" name="přidáš lístky bazalky" />
+		<text id="preparestep_fishnoodlesalad_coriander" name="nasekáš koriandr" />
+		<text id="preparestep_croissant_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_vegetariansushi_horseradish" name="oškrábeš křen" />
+		<text id="preparestep_passionfruitmousse_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_passionfruitfondue_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_passionfruitjuice_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_passionfruitcheesecake_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_pietray_cinnamon" name="posypeš skořicí" />
+		<text id="preparestep_meatstuffedpeppers_chili" name="nasekáš chilli" />
+		<text id="preparestep_gourmetcheesedish_coriander" name="nasekáš koriandr" />
+		<text id="preparestep_bluecheesefondue_parsley" name="nasekáš petrželku" />
+		<text id="preparestep_greensalad_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_omelette_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_tomatosoup_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_brigadeiro_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_chocmousse_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_spagetti_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_fruitpudding_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_easterdish_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_christmasturkey_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_hamburger_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_instantnoodles_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_tripleomelette_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_cheesedish_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_pizzasalad_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_mixedsalad_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_toast_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_chocolatewaffles_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_noodlesalad_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_brazilianpastel_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_mexicansalad_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_ramen_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_birthdaycake_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_stuffedpeppers_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_spanishomelette_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_vegetablesoup_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_duckalcitrus_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_scouse_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_pinapjuice_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_pinksoup_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_potatosalad_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_cuzcuzcomovo_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_minestrone_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_applepie_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_croissant_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_vegetariansushi_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_passionfruitmousse_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_passionfruitfondue_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_passionfruitjuice_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_passionfruitcheesecake_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_pietray_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_meatstuffedpeppers_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_gourmetcheesedish_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_bluecheesefondue_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_cookieplate_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_stewedrhubarb_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_combomeal_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_onionsoup_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_cheesefondue_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_coxinha_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_nasigoreng_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_chickennuggets_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_friedpotatoes_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_paodequeijo_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_macncheese_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_sausagepasta_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_whitechoccheesecake_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_coconutcake_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_pizza_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_langos_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_englishbreakfast_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_chocochipcake_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_tofuburger_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_corncake_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_sausagesoup_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_lasagne_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_discodrinks_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_nasilemak_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_cherriecake_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_whitechocmousse_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_trendymeal_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_cheeseburger_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_feijoada_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_lavenderlemoncake_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_strawberrymousse_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_citrusjuice_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_jamspongepudding_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_ducktatters_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_malaichickennaan_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_chocolatefondue_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_baiaodedois_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_strawberrysalad_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_sushi_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_dorayaki_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_redberrycompote_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_butterchicken_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_chocolatecake_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_bakedalaska_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_tofusandwich_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_pizzatonno_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_carrotcake_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_borschtsch_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_strawberrycake_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_pridecupcakes_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_cakewithtoy_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_chickensoup_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_ratatouille_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_newyorkcheesecake_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_hotcherryricepudding_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_applejuice_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_francesinha_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_peasoup_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_tiramisu_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_rjuice_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_curry_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_veggiecurry_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_roastchicken_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_chickenbiryani_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_lemoncheesecake_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_cherryjuice_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_cottagepotatoes_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_lechonkawali_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_fishandchips_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_veganplate_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_goulash_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_strawberryjuice_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_strawberrycheesecake_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_porkroastwithcrackling_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_tofupizza_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_carrotjuice_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_hotcherrywaffles_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_zcordonbleu_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_sandwich_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_shakshuka_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_neapolitancake_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_potatosoup_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_chickenburger_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_fishnoodlesalad_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_cherrycompote_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_chiliconcarne_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_marblecake_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_pizzahawaii_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_chocolatecheesecake_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_pumpkinpie_nutmeg" name="nastrouháš muškátový oříšek" />
+		<text id="preparestep_pumpkinpie_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_pumpkincake_cinnamon" name="nastrouháš skořici" />
+		<text id="preparestep_pumpkincake_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_sugarglazeroastchicken_parsley" name="nasekáš petrželku" />
+		<text id="preparestep_sugarglazeroastchicken_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_pumpkinsoup_chili" name="nasekáš chilli" />
+		<text id="preparestep_pumpkinsoup_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_pumpkinfondue_chili" name="nasekáš chilli" />
+		<text id="preparestep_pumpkinfondue_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_krabbypatty_chili" name="připravíš pálivou omáčku" />
+		<text id="preparestep_krabbypatty_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_pumpkinspicelatte_cinnamon" name="nastrouháš skořici" />
+		<text id="preparestep_pumpkinspicelatte_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_spookymousse_nutmeg" name="nastrouháš muškátový oříšek" />
+		<text id="preparestep_spookymousse_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_fallchips_rosemary" name="přidáš rozmarýn" />
+		<text id="preparestep_fallchips_eventspice" name="použiješ sezónní koření" />
+		<text id="preparestep_orangecompote_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_orangecompote_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_citruscompote_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_citruscompote_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_pierogi_parsley" name="nasekáš petrželku" />
+		<text id="preparestep_pierogi_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_fourcheesepizza_parsley" name="nasekáš petrželku" />
+		<text id="preparestep_fourcheesepizza_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_superchocolatecake_cinnamon" name="nastrouháš skořici" />
+		<text id="preparestep_superchocolatecake_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_chickencurry_coriander" name="přidáš koriandr" />
+		<text id="preparestep_chickencurry_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_spookyfondue_horseradish" name="přidáš kouzelnou přísadu" />
+		<text id="preparestep_spookyfondue_eventspice" name="strašidelně posypeš sezónním kořením" />
+		<text id="preparestep_sweetpizza_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_simplefruitsalad_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_simplefruitsalad_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_fruitsalad_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_whitechocpizza_nutmeg" name="nameleš muškátový oříšek" />
+		<text id="preparestep_whitechocpizza_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_icecream_vanilla" name="připravíš vanilkový extrakt" />
+		<text id="preparestep_icecream_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_bananasplit_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_steak_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_ricepudding_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_maplepancakes_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_cookieswithmilk_cinnamon" name="posypeš skořicí" />
+		<text id="preparestep_cookieswithmilk_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_bananasmoothie_vanilla" name="přidáš vanilkový extrakt" />
+		<text id="preparestep_bananasmoothie_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_fourseasonspizza_chili" name="nasekáš chilli" />
+		<text id="preparestep_fourseasonspizza_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_elegantcake_nutmeg" name="nastrouháš muškátový oříšek" />
+		<text id="preparestep_elegantcake_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_leolavacake_chili" name="nadrobno nasekáš chilli" />
+		<text id="preparestep_leolavacake_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_chocolatemilkshake_vanilla" name="přidáš vanilkový extrakt" />
+		<text id="preparestep_chocolatemilkshake_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_beefstew_chili" name="nakrájíš chilli" />
+		<text id="preparestep_beefstew_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_gumbo_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_coconutmilkshake_vanilla" name="přidáš vanilkový extrakt" />
+		<text id="preparestep_coconutmilkshake_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_strawberrymilkshake_vanilla" name="přidáš vanilkový extrakt" />
+		<text id="preparestep_strawberrymilkshake_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_neapolitanmilkshake_vanilla" name="přidáš vanilkový extrakt" />
+		<text id="preparestep_neapolitanmilkshake_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_bluemoonmilkshake_vanilla" name="přidáš vanilkový extrakt" />
+		<text id="preparestep_bluemoonmilkshake_eventspice" name="posypeš sezónním kořením" />
 		<text id="preparestep_toastwithjelly_vanilla" name="scrape out vanilla" />
 		<text id="preparestep_toastwithjelly_eventspice" name="spread event spice" />
 		<text id="preparestep_jellyfishjellypudding_vanilla" name="scrape out vanilla" />
 		<text id="preparestep_jellyfishjellypudding_eventspice" name="spread event spice" />
-		<text id="preparestep_whitechocmousse_vanilla" name="vyškrábat vanilku" />
+		<text id="preparestep_whitechocmousse_vanilla" name="vyškrábeš vanilku" />
 	</preparestep_fancy>
 	<recipe>
 		<text id="recipe_bananasplit" name="Bananasplit" />
