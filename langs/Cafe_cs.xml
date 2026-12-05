@@ -1149,74 +1149,74 @@
 		<text id="waiter_name_invalide" name="Toto jméno číšníka není povoleno." />
 	</error_codes>
 	<feature>
-		<text id="featureDialog_0_text_0" name="Nové dekorace, aby byla tvoje kavárna ještě hezčí!" />
-		<text id="featureDialog_0_text_0_sozial" name="Nech si ocenit svou práci v kavárně!" />
-		<text id="featureDialog_0_text_1" name="Nech si svou práci extra ocenit: kavárenské dolary, XP, nebo zlato!" />
+		<text id="featureDialog_0_text_0" name="Nové dekorace, se kterými bude tvá kavárna ještě hezčí!" />
+		<text id="featureDialog_0_text_0_sozial" name="Získej speciální odměny za svou tvrdou práci!" />
+		<text id="featureDialog_0_text_1" name="Získej XP, kavárenské dolary nebo zlato navíc za svou tvrdou práci!" />
 		<text id="featureDialog_0_text_1_sozial" name="Nové dekorace v obchodě!" />
-		<text id="featureDialog_0_text_2" name="Zjisti, kdo ještě hrá kavárnu!" />
-		<text id="featureDialog_0_text_2_sozial" name="Zjisti, kdo ještě hraje kavárnu!" />
-		<text id="featureDialog_10_text_0" name="Potřebuješ víc místa pro tvé hosty nebo pro dekorace? Obstarej si nové rozšíření!" />
-		<text id="featureDialog_11_text_0" name="Nový a zajímavý typ spolupráce pro tebe a tvé přátele!" />
-		<text id="featureDialog_16_text_0" name="Taková pastva pro uši! Zkus kavárnu se zvukem!" />
+		<text id="featureDialog_0_text_2" name="Zjisti, kdo další hraje Café!" />
+		<text id="featureDialog_0_text_2_sozial" name="Zjisti, kdo další hraje Café!" />
+		<text id="featureDialog_10_text_0" name="Potřebuješ víc místa pro své hosty nebo dekorace? Udělej si prostor s novými rozšířeními!" />
+		<text id="featureDialog_11_text_0" name="Nové a zajímavé spolupráce pro tebe a tvé přátele!" />
+		<text id="featureDialog_16_text_0" name="Taková pastva pro uši! Užij si teď svou kavárnu i se zvukem!" />
 		<text id="featureDialog_16_text_1" name="Staň se pekařem s novými pekařskými dekoracemi!" />
 		<text id="featureDialog_17_text_0" name="Veselé Vánoce! Přenes si díky nádherným vánočním dekoracím severní pól přímo do kavárny!" />
-		<text id="featureDialog_18_text_0" name="Duch Vánoc se tady potuluje s novými vánočními recepty a novými spoluprácemi!" />
-		<text id="featureDialog_19_text_0" name="Udělej ze svoji kavárny tu nejluxusnější široko daleko s novým luxusním nábytkem a dekoracemi!" />
-		<text id="featureDialog_1_text_0" name="Nech si ocenit svou práci v kavárně!" />
+		<text id="featureDialog_18_text_0" name="Duch Vánoc se tady potuluje s novými vánočními recepty a novými spolupracemi!" />
+		<text id="featureDialog_19_text_0" name="Udělej ze své kavárny tu nejluxusnější široko daleko s novým luxusním nábytkem a dekoracemi!" />
+		<text id="featureDialog_1_text_0" name="Získej speciální odměny za svou tvrdou práci!" />
 		<text id="featureDialog_1_text_1" name="Nové dekorace v obchodě!" />
-		<text id="featureDialog_1_text_2" name="Zjisti, kdo ještě hraje kavárnu!" />
-		<text id="featureDialog_20_text_0" name="Udělej ze svých pokrmů chutné hvězdičkové menu!" />
-		<text id="featureDialog_20_text_1" name="Poslední šance na vánoční pokrmy a vánoční dekorace!\nUž jenom týden!" />
-		<text id="featureDialog_21_text_0" name="Nadchni své hosty novými chutnými pokrmi." />
-		<text id="featureDialog_22_text_0" name="Čekají na Tebe nové vyznamenání, díky kterým budeš ještě úspěšnější!" />
-		<text id="featureDialog_23_text_0" name="Teď ještě víc společného vaření! Nové typy spolupráce čekají právě na Tebe!" />
-		<text id="featureDialog_24_text_0" name="Velikonoční zajíček byl usilovný! Nové velikonoční dekorace jsou tady!" />
-		<text id="featureDialog_24_text_1" name="Drůbež se eště nikdy tak nevyplatila! Objev kachnu na pomerančích!" />
-		<text id="featureDialog_25_text_0" name="Jsi dítě štěstěny? Zkus svoje štěstí v nové pekárně muffinů!" />
-		<text id="featureDialog_26_text_0" name="Stojí štěstěna u Tebe? Zjisti to na novém kole šťestí na trhu!" />
-		<text id="featureDialog_27_text_0" name="Zvyš svojí oblíbenost pomocí přístroje na výrobu cukrové vaty! Získat ho můžeš v kole štěstí!" />
-		<text id="featureDialog_28_text_0" name="Přístroj na výrobu cukrové vaty je v kole štěstí k dispozici už jenom dnes!" />
-		<text id="featureDialog_29_text_0" name="Od teď můžeš svojí postavu kdykoliv převlíknout!" />
-		<text id="featureDialog_2_text_0" name="Potkej se a chatuj s dalšími hráči!" />
-		<text id="featureDialog_2_text_1" name="Nová úprava poledního menu!" />
-		<text id="featureDialog_2_text_2" name="Buduj svoji kavárnu dál!" />
-		<text id="featureDialog_30_text_0" name="Víc místa v Tvojí lednici! Od teď se speciální přísady nepočítají do kapacity lednice. Můžeš jich skladovat kolik chceš." />
+		<text id="featureDialog_1_text_2" name="Zjisti, kdo další hraje Café!" />
+		<text id="featureDialog_20_text_0" name="S novými hvězdičkami budou tvé pokrmy ty nejlepší!" />
+		<text id="featureDialog_20_text_1" name="Poslední šance na vánoční pokrmy a zimní dekorace!\nZbývá už jen týden!" />
+		<text id="featureDialog_21_text_0" name="Nadchni své hosty novými chutnými pokrmy!" />
+		<text id="featureDialog_22_text_0" name="Čekají na tebe nová vyznamenání, díky kterým budeš ještě úspěšnější!" />
+		<text id="featureDialog_23_text_0" name="Společné vaření je větší zábava! Čekají na tebe nové spolupráce!" />
+		<text id="featureDialog_24_text_0" name="Velikonoční zajíček ti něco nechal v kavárně!\nObjev nové velikonoční dekorace!" />
+		<text id="featureDialog_24_text_1" name="Drůbež se ještě nikdy tak nevyplatila! Objev kachnu na pomerančích!" />
+		<text id="featureDialog_25_text_0" name="Stojí při tobě štěstí? Vyzkoušej ho v nové pekárně muffinů!" />
+		<text id="featureDialog_26_text_0" name="Stojí při tobě štěstí? Zjisti to v novém kole štěstí na trhu!" />
+		<text id="featureDialog_27_text_0" name="Zvyš svou oblíbenost pomocí přístroje na výrobu cukrové vaty! Získat ho můžeš v kole štěstí!" />
+		<text id="featureDialog_28_text_0" name="Přístroj na výrobu cukrové vaty je v kole štěstí k dispozici už pouze dnes!" />
+		<text id="featureDialog_29_text_0" name="Od teď můžeš svou postavu kdykoliv převléct!" />
+		<text id="featureDialog_2_text_0" name="Sejdi se a povídej si s ostatními hráči!" />
+		<text id="featureDialog_2_text_1" name="Nové vybavení ve stylu amerického bistra!" />
+		<text id="featureDialog_2_text_2" name="Rozšiř svou kavárnu ještě víc!" />
+		<text id="featureDialog_30_text_0" name="Více místa ve tvé lednici! Od teď se speciální přísady nepočítají do kapacity lednice. Můžeš jich mít, kolik jen chceš." />
 		<text id="featureDialog_30_text_1" name="Od teď můžeš nakupovat rozšíření i za kavárenské dolary!" />
-		<text id="featureDialog_31_text_0" name="Víc místa v Tvojí lednici! Od teď se speciální přísady nepočítají do kapacity lednice. Můžeš jich skladovat kolik chceš." />
-		<text id="featureDialog_31_text_1" name="Od teď jsou rozšíření zdarma, jestli budeš mít dostatek přátel!" />
-		<text id="featureDialog_32_text_0" name="Hosté mají žízeň? Tak si rychle vyzvedni Frosty a osvěž hosty!" />
-		<text id="featureDialog_33_text_0" name="Objev omeletu! Nové a velmi rychlé jídlo ve Tvé kuchařské knižce!" />
-		<text id="featureDialog_3_text_0" name="Vydělej si jako číšník v jiné kavárně kavárenské dolary a XP navíc!" />
-		<text id="featureDialog_3_text_1" name="Nová chutná jídla, která nadchnou hosty." />
-		<text id="featureDialog_4_text_0" name="Poznej na trhu nové přátely!" />
-		<text id="featureDialog_4_text_1" name="Nové polední dekorace! Tvoje kavárna bude ještě originálnější!" />
-		<text id="featureDialog_5_text_0" name="Zvětši svoji výhru a XP tvých jídel pomoci nových speciálních přísad!" />
-		<text id="featureDialog_6_text_0" name="Dostávej a posílej dárky pomoci nového dárkového boxu!" />
-		<text id="featureDialog_6_text_1" name="Zvětši svoji výhru a XP tvých jídel pomoci nových zabavných přísad!" />
-		<text id="featureDialog_7_text_0" name="Přines do Kavárny kousek divokého západu pomoci nových salonních úprav!" />
-		<text id="featureDialog_8_text_0" name="Nová skvělá jídla, která nadchnou tvé přatelé!" />
-		<text id="featureDialog_9_text_0" name="Zjisti, jak na tom jsi v novém žebříčku!" />
-		<text id="featureDialog_9_text_1" name="V týmu budeš silnější! Vyskoušej nové typy spolupráce!" />
-		<text id="featureDialog_9_text_2" name="Připrav se na pořádnu dávku vyděšení s novou halloweenskou úpravou!" />
-		<text id="featureDialog_title" name="nové vlastnosti" />
-		<text id="limitedfeatureDialog_12_copy_0" name="Kup halloweenské dekorace!\nDostupné jenom omezenou dobu!" />
-		<text id="limitedfeatureDialog_12_copy_1" name="JEŠTĚ 4 DNY!" />
-		<text id="limitedfeatureDialog_13_copy_0" name="Kup halloweenské dekorace!\nDostupné jenom omezenou dobu!" />
-		<text id="limitedfeatureDialog_13_copy_1" name="JEŠTĚ 3 DNY!" />
-		<text id="limitedfeatureDialog_14_copy_0" name="Kup halloweenské dekorace!\nDostupné jenom omezenou dobu!" />
-		<text id="limitedfeatureDialog_14_copy_1" name="JEŠTĚ 2 DNY!" />
-		<text id="limitedfeatureDialog_15_copy_0" name="Kup halloweenské dekorace!\nDostupné jenom omezenou dobu!" />
-		<text id="limitedfeatureDialog_15_copy_1" name="UŽ JENOM DNES!" />
-		<text id="limitedfeatureDialog_2_copy_0" name="Kup halloweenské dekorace!\nDostupné jenom omezenou dobu!" />
-		<text id="limitedfeatureDialog_3_copy_0" name="Blíží se konec zimy! Zimní dekorace budou k dostáni už jen krátky čas!" />
-		<text id="limitedfeatureDialog_5_copy_0" name="Nakup velikonočné dekorace teď hned! Dostupné jenom omezený čas!" />
+		<text id="featureDialog_31_text_0" name="Více místa ve tvé lednici! Od teď se speciální přísady nepočítají do kapacity lednice. Můžeš jich mít, kolik jen chceš." />
+		<text id="featureDialog_31_text_1" name="Od teď jsou rozšíření zdarma, když budeš mít dostatek přátel!" />
+		<text id="featureDialog_32_text_0" name="Mají tví hosté žízeň? Pořiď si rychle Frosty a osvěž je!" />
+		<text id="featureDialog_33_text_0" name="Objev omeletu! Nové a velmi rychlé jídlo ve tvé kuchařské knize!" />
+		<text id="featureDialog_3_text_0" name="Vydělej si kavárenské dolary a XP navíc jako číšník v jiné kavárně!" />
+		<text id="featureDialog_3_text_1" name="Nová chutná jídla, která nadchnou hosty!" />
+		<text id="featureDialog_4_text_0" name="Poznej na trhu nové přátele!" />
+		<text id="featureDialog_4_text_1" name="Nové dekorace ve stylu amerického bistra! Tvoje kavárna bude ještě originálnější!" />
+		<text id="featureDialog_5_text_0" name="Zvyš svůj výdělek a XP z jídel pomocí nových speciálních přísad!" />
+		<text id="featureDialog_6_text_0" name="Dostávej a posílej dárky pomocí nového dárkového boxu!" />
+		<text id="featureDialog_6_text_1" name="Zvyš svůj výdělek a XP z jídel pomocí nových speciálních přísad!" />
+		<text id="featureDialog_7_text_0" name="Přines do kavárny kousek Divokého západu s novým vybavením ve stylu saloonu!" />
+		<text id="featureDialog_8_text_0" name="Nová skvělá jídla, která nadchnou tvé hosty!" />
+		<text id="featureDialog_9_text_0" name="Zjisti v novém žebříčku, jak na tom jsi!" />
+		<text id="featureDialog_9_text_1" name="V týmu budeš silnější! Vyzkoušej nové spolupráce!" />
+		<text id="featureDialog_9_text_2" name="Připrav se na pořádnou dávku hrůzy s novými halloweenskými dekoracemi!" />
+		<text id="featureDialog_title" name="Novinky" />
+		<text id="limitedfeatureDialog_12_copy_0" name="Kup si halloweenské dekorace!\nDostupné pouze po omezenou dobu!" />
+		<text id="limitedfeatureDialog_12_copy_1" name="UŽ JEN 4 DNY!" />
+		<text id="limitedfeatureDialog_13_copy_0" name="Kup si halloweenské dekorace!\nDostupné pouze po omezenou dobu!" />
+		<text id="limitedfeatureDialog_13_copy_1" name="UŽ JEN 3 DNY!" />
+		<text id="limitedfeatureDialog_14_copy_0" name="Kup si halloweenské dekorace!\nDostupné pouze po omezenou dobu!" />
+		<text id="limitedfeatureDialog_14_copy_1" name="UŽ JEN 2 DNY!" />
+		<text id="limitedfeatureDialog_15_copy_0" name="Kup si halloweenské dekorace!\nDostupné pouze po omezenou dobu!" />
+		<text id="limitedfeatureDialog_15_copy_1" name="UŽ JEN DNES!" />
+		<text id="limitedfeatureDialog_2_copy_0" name="Kup si halloweenské dekorace!\nDostupné pouze po omezenou dobu!" />
+		<text id="limitedfeatureDialog_3_copy_0" name="Blíží se konec zimy! Zimní dekorace budou k dostání už jen chvíli!" />
+		<text id="limitedfeatureDialog_5_copy_0" name="Kup si velikonoční dekorace! Dostupné pouze po omezenou dobu!" />
 		<text id="limitedfeatureDialog_time" name="ZBÝVÁ DNÍ: {0}" />
-		<text id="limitedfeatureDialog_time_single" name="UŽ JENOM DNES!" />
-		<text id="limitedfeatureDialog_title" name="Dávej pozor!" />
+		<text id="limitedfeatureDialog_time_single" name="UŽ JEN DNES!" />
+		<text id="limitedfeatureDialog_title" name="Pozor!" />
 	</feature>
 	<feeds>
-		<text id="descriptionfeedcafe" name="Právě jsem nainstaloval Cappuccino Café. Chceš si taky otevřít vlastní kavárnu a vařit chutné jídla? Tak to zkus!" />
-		<text id="descriptionlongcafe" name="Hra Cappuccino Café je žhavá novinka od Cappuccino. Otevři vlastní kavárnu a a nadchni hosty svím kuchřským uměním. Sám rozhodni, jaké jídla budou na tvém jídelním lístku a nakupuj čerstvé přísady pro tvé recepty. Zaměstnej své kamarády jako číšníky a udělej ze své kavárny nejvyhlášenější místo setkání ve městě." />
+		<text id="descriptionfeedcafe" name="Právě jsem nainstaloval Cappuccino Café. Chceš si taky otevřít vlastní kavárnu a vařit chutná jídla? Tak to zkus!" />
+		<text id="descriptionlongcafe" name="Cappuccino Café je zbrusu nová hra od Cappuccino. Otevři si vlastní kavárnu a nadchni hosty svým kuchařským uměním. Rozhodni, jaká jídla budou na jídelním lístku, a nakupuj čerstvé přísady pro své recepty. Zaměstnej kamarády jako číšníky a udělej ze své kavárny nejoblíbenější místo setkání ve městě!" />
 	</feeds>
 	<ingame_tooltips>
 		<text id="fridgetooltip_line1" name="lednice" />
