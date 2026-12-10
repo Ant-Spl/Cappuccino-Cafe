@@ -537,6 +537,10 @@ Se você estocá-la, as porções existentes serão perdidas!" />
 		<text id="cookstep_neapolitanmilkshake2" name="Resfriando milkshake" />
 		<text id="cookstep_bluemoonmilkshake1" name="Batendo ingredientes" />
 		<text id="cookstep_bluemoonmilkshake2" name="Resfriando milkshake" />
+		<text id="cookstep_toastwithjelly1" name="Espalhando geleia" />
+		<text id="cookstep_toastwithjelly2" name="Empilhando torradas" />
+		<text id="cookstep_jellyfishjellypudding1" name="Atraindo águas-vivas" />
+		<text id="cookstep_jellyfishjellypudding2" name="Espalhando geleia" />
 	</cookstep>
 	<coopmission>
 		<text id="coop_desc_long_1" name="Nós oferemos um curso de culinária para aperfeiçoar alguns pratos. Você gostaria de participar?" />
@@ -737,6 +741,9 @@ Se você estocá-la, as porções existentes serão perdidas!" />
 		<text id="coop_title_67" name="É NATAL 2!" />
 		<text id="coop_desc_short_67" name="Precisamos de uma ceia ainda maior!" />
 		<text id="coop_desc_long_67" name="Sua família contou a todos sobre suas habilidades culinárias. Agora você precisa preparar ainda mais comida para mostrar do que é capaz!" />
+		<text id="coop_title_68" name="BANQUETE NA FENDA DO BIQUÍNI" />
+		<text id="coop_desc_short_68" name="Estou pronto! Estou pronto!" />
+		<text id="coop_desc_long_68" name="Um famoso chef da Fenda do Biquíni precisa de muita comida para um banquete que está chegando. Use suas habilidades culinárias para ajudá-lo!" />
 	</coopmission>
 	<dialogs>
 		<text id="dialogwin_achievement_title" name="Conquistas" />
@@ -2252,6 +2259,14 @@ Apenas disponível por tempo limitado!" />
 		<text id="preparestep_bluemoonmilkshake_sugar" name="adicionar açúcar" />
 		<text id="preparestep_bluemoonmilkshake_milk" name="adicionar leite" />
 		<text id="preparestep_bluemoonmilkshake_cookfest" name="usar ingredientes rápidos" />
+		<text id="preparestep_toastwithjelly_flour" name="peneirar farinha" />
+		<text id="preparestep_toastwithjelly_strawberry" name="atrair águas-vivas" />
+		<text id="preparestep_toastwithjelly_cookfest" name="usar ingredientes rápidos" />
+		<text id="preparestep_jellyfishjellypudding_milk" name="aquecer leite" />
+		<text id="preparestep_jellyfishjellypudding_sugar" name="adoçar mistura" />
+		<text id="preparestep_jellyfishjellypudding_cream" name="bater creme" />
+		<text id="preparestep_jellyfishjellypudding_cherries" name="atrair águas-vivas" />
+		<text id="preparestep_jellyfishjellypudding_cookfest" name="usar ingredientes rápidos" />
 	</preparestep>
 	<preparestep_fancy>
 		<text id="preparestep_duckalcitrus_cinnamon" name="moer canela" />
@@ -2595,6 +2610,10 @@ Apenas disponível por tempo limitado!" />
 		<text id="preparestep_neapolitanmilkshake_eventspice" name="espalhar tempero de evento" />
 		<text id="preparestep_bluemoonmilkshake_vanilla" name="adicionar extrato de baunilha" />
 		<text id="preparestep_bluemoonmilkshake_eventspice" name="espalhar tempero de evento" />
+		<text id="preparestep_toastwithjelly_vanilla" name="raspar baunilha" />
+		<text id="preparestep_toastwithjelly_eventspice" name="espalhar tempero de evento" />
+		<text id="preparestep_jellyfishjellypudding_vanilla" name="raspar baunilha" />
+		<text id="preparestep_jellyfishjellypudding_eventspice" name="espalhar tempero de evento" />
 	</preparestep_fancy>
 	<recipe>
 		<text id="recipe_bananasplit" name="Banana Split" />
@@ -2784,6 +2803,8 @@ Apenas disponível por tempo limitado!" />
 		<text id="recipe_strawberrymilkshake" name="Milkshake de Morango" />
 		<text id="recipe_neapolitanmilkshake" name="Milkshake Napolitano" />
 		<text id="recipe_bluemoonmilkshake" name="Milkshake Lua Azul" />
+		<text id="recipe_toastwithjelly" name="Torrada c/ G. de Água Viva" />
+		<text id="recipe_jellyfishjellypudding" name="Pudim c/ G. de Água Viva" />
 	</recipe>
 	<recipes_fastfood>
 		<text id="recipe_smoothiemaker_greensmoothie" name="Batida Verde" />
