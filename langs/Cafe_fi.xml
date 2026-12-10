@@ -535,6 +535,10 @@
 		<text id="cookstep_neapolitanmilkshake2" name="Cooling shake" />
 		<text id="cookstep_bluemoonmilkshake1" name="Blending ingredients" />
 		<text id="cookstep_bluemoonmilkshake2" name="Cooling shake" />
+		<text id="cookstep_toastwithjelly1" name="spreading jelly" />
+		<text id="cookstep_toastwithjelly2" name="stacking toasts" />
+		<text id="cookstep_jellyfishjellypudding1" name="luring jellyfish" />
+		<text id="cookstep_jellyfishjellypudding2" name="spreading jelly" />
 	</cookstep>
 	<coopmission>
 		<text id="coop_desc_long_1" name="Olemme aloittamassa kokkikerhoa parantaaksemme annoksiamme. Haluatko tulla mukaan?" />
@@ -735,6 +739,9 @@
 		<text id="coop_title_67" name="CHRISTMAS IS HERE 2!" />
 		<text id="coop_desc_short_67" name="A bigger meal is needed!" />
 		<text id="coop_desc_long_67" name="Your family told everyone about your culinary skills. Now you have to deliver even more to show your abilities!" />
+		<text id="coop_title_68" name="BIKINI BOTTOM FEAST" />
+		<text id="coop_desc_short_68" name="I&apos;m ready! I&apos;m ready!" />
+		<text id="coop_desc_long_68" name="A famous chef from Bikini Bottom has a large demand of food for an upcoming feast. Use your culinary skills to help him out!" />
 		<text id="coop_title_30" name="A MOUSE IN THE KITCHEN!" />
 		<text id="coop_desc_short_30" name="Don&apos;t let anyone see it!" />
 		<text id="coop_desc_long_30" name="A mouse was spotted in your Café and it wants fancy food to be served or it will ruin your business! Why does this feel familiar?" />
@@ -2231,6 +2238,14 @@
 		<text id="preparestep_bluemoonmilkshake_sugar" name="add sugar" />
 		<text id="preparestep_bluemoonmilkshake_milk" name="add milk" />
 		<text id="preparestep_bluemoonmilkshake_cookfest" name="use fast ingredients" />
+		<text id="preparestep_toastwithjelly_flour" name="sift flour" />
+		<text id="preparestep_toastwithjelly_strawberry" name="lure jellyfish" />
+		<text id="preparestep_toastwithjelly_cookfest" name="use fast ingredients" />
+		<text id="preparestep_jellyfishjellypudding_milk" name="heat milk" />
+		<text id="preparestep_jellyfishjellypudding_sugar" name="sweeten mixture" />
+		<text id="preparestep_jellyfishjellypudding_cream" name="whip cream" />
+		<text id="preparestep_jellyfishjellypudding_cherries" name="lure jellyfish" />
+		<text id="preparestep_jellyfishjellypudding_cookfest" name="use fast ingredients" />
 		<text id="preparestep_elegantcake_cookfest" name="use fast ingredients" />
 	</preparestep>
 	<preparestep_fancy>
@@ -2574,6 +2589,10 @@
 		<text id="preparestep_neapolitanmilkshake_eventspice" name="spread event spice" />
 		<text id="preparestep_bluemoonmilkshake_vanilla" name="add vanilla extract" />
 		<text id="preparestep_bluemoonmilkshake_eventspice" name="spread event spice" />
+		<text id="preparestep_toastwithjelly_vanilla" name="scrape out vanilla" />
+		<text id="preparestep_toastwithjelly_eventspice" name="spread event spice" />
+		<text id="preparestep_jellyfishjellypudding_vanilla" name="scrape out vanilla" />
+		<text id="preparestep_jellyfishjellypudding_eventspice" name="spread event spice" />
 		<text id="preparestep_whitechocmousse_vanilla" name="Raaputa siemenet vaniljatangon sisältä" />
 	</preparestep_fancy>
 	<recipe>
@@ -2764,6 +2783,8 @@
 		<text id="recipe_strawberrymilkshake" name="Strawberry Milkshake" />
 		<text id="recipe_neapolitanmilkshake" name="Neapolitan Milkshake" />
 		<text id="recipe_bluemoonmilkshake" name="Blue Moon Milkshake" />
+		<text id="recipe_toastwithjelly" name="Toast with J. Jelly" />
+		<text id="recipe_jellyfishjellypudding" name="Jellyfish J. Pudding" />
 	</recipe>
 	<recipes_fastfood>
 		<text id="recipe_smoothiemaker_greensmoothie" name="Vihreä smoothie" />
