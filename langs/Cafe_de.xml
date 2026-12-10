@@ -2579,7 +2579,7 @@
 	<recipe>
 		<text id="recipe_bananasplit" name="Bananensplit" />
 		<text id="recipe_brigadeiro" name="Brigadeiro" />
-		<text id="recipe_beefstew" name="Gulasch" />
+		<text id="recipe_beefstew" name="Eintopf" />
 		<text id="recipe_pizzasalad" name="Pizza mit Salat" />
 		<text id="recipe_tripleomelette" name="Dreifach Omelett" />
 		<text id="recipe_chocolatewaffles" name="Schokoladenwaffeln" />
