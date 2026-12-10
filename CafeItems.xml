@@ -1148,7 +1148,7 @@
 	<wod id="1554" n="Static" g="Background" t="Villagewinternewnightcookfest"/>
 	<wod id="2297" n="Basic" g="Dish" t="Pumpkinpie" events="0" xp="1692" incomePerServing="2" servings="1950" duration="900" level="18" dishcategory="0" requirements="1352+1#1325+1#1311+1#1330+1#1308+1#1404+1" />
 	<wod id="2298" n="Basic" g="Dish" t="Pumpkincake" events="0" xp="2026" incomePerServing="3" servings="1300" duration="540" level="54" dishcategory="0" requirements="1352+1#1312+1#1325+1#1311+1#1308+1#1409+1" />
-	<wod id="2299" n="Basic" g="Dish" t="Sugarglazeroastchicken" events="0" xp="6996" incomePerServing="3" servings="2900" duration="3000" level="56" dishcategory="1" requirements="1306+1#1325+3#1322+2#1318+1#1313+2#1406+1" />
+	<wod id="2299" n="Basic" g="Dish" t="Sugarglazeroastchicken" events="0" xp="9000" incomePerServing="3" servings="2900" duration="3000" level="56" dishcategory="1" requirements="1306+1#1325+3#1322+2#1318+1#1313+2#1406+1" />
 	<wod id="2300" n="Basic" g="Dish" t="Pumpkinsoup" events="0" xp="2307" incomePerServing="2" servings="1375" duration="600" level="57" dishcategory="2" requirements="1352+1#1327+1#1318+1#1308+3#1402+1" />
 	<wod id="2301" n="Basic" g="Dish" t="Pumpkinfondue" events="0" xp="4164" incomePerServing="4" servings="2250" duration="1200" level="58" dishcategory="4" requirements="1352+5#1305+5#1402+1" />
 	<wod id="2302" n="Basic" g="Dish" t="Krabbypatty" events="0" xp="4588" incomePerServing="5" servings="2500" duration="1320" level="60" dishcategory="5" requirements="1321+10#1312+10#1327+10#1305+10#1314+10#1402+1" />
