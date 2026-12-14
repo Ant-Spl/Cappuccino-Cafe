@@ -820,6 +820,17 @@ Duração bronze: {3} horas" />
 		<text id="dialogwin_coop_timeleft" name="Tempo restante:" />
 		<text id="dialogwin_coop_txt_noactive" name="Não existem cooperações no momento. \nInicie uma agora!" />
 		<text id="dialogwin_coop_txt_title" name="CO-OP" />
+		<text id="dialogwin_coop_tab_progress" name="PROGRESSO" />
+		<text id="dialogwin_coop_tab_chat" name="CHAT" />
+		<text id="dialogwin_coop_owner" name="Dono(a) da Co-Op" />
+		<text id="dialogwin_coop_want_tooltip" name="Clique para se oferecer a preparar isso" />
+		<text id="dialogwin_coop_want_copy" name="Quantos você vai preparar? Isso será enviado no chat da Co-Op." />
+		<text id="coop_msg_0" name="{0} iniciou a Co-Op." />
+		<text id="coop_msg_1" name="{0} entrou na Co-Op." />
+		<text id="coop_msg_2" name="{0} saiu da Co-Op." />
+		<text id="coop_msg_3" name="{0} gostaria de preparar {1} {2} vez(es)." />
+		<text id="coop_msg_4" name="{0} preparou {2}x {1}." />
+		<text id="coop_msg_5" name="{0} aumentou a duração da Co-Op." />
 		<text id="dialogwin_decoshophelp_copy" name="Se você arrastar seu móveis até essa barra, e NÃO até o caixa, eles serão guardados.\nSe você colocá-los novamente em seu café não custará nada.\nA quantidade de cada móvel você visualiza na etiqueta vermelha." />
 		<text id="dialogwin_decoshophelp_copy_1" name="Os móveis e as decorações têm um valor de luxo que com certeza aumenta a popularidade do seu Café! O quão luxuoso é o seu Café?" />
 		<text id="dialogwin_decoshophelp_title" name="Guardar móveis/decorações?" />
