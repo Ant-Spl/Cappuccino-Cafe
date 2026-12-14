@@ -1146,6 +1146,7 @@
 	<wod id="1552" n="Marketplace" g="Background" t="Winternightsnow"/>
 	<wod id="1553" n="Cafe" g="Background" t="Villagewintercookfest"/>
 	<wod id="1554" n="Static" g="Background" t="Villagewinternewnightcookfest"/>
+	<wod id="1555" n="Static" g="Background" t="Villagewinternewnightsnow"/>
 	<wod id="2297" n="Basic" g="Dish" t="Pumpkinpie" events="0" xp="1692" incomePerServing="2" servings="1950" duration="900" level="18" dishcategory="0" requirements="1352+1#1325+1#1311+1#1330+1#1308+1#1404+1" />
 	<wod id="2298" n="Basic" g="Dish" t="Pumpkincake" events="0" xp="2026" incomePerServing="3" servings="1300" duration="540" level="54" dishcategory="0" requirements="1352+1#1312+1#1325+1#1311+1#1308+1#1409+1" />
 	<wod id="2299" n="Basic" g="Dish" t="Sugarglazeroastchicken" events="0" xp="9000" incomePerServing="3" servings="2900" duration="3000" level="56" dishcategory="1" requirements="1306+1#1325+3#1322+2#1318+1#1313+2#1406+1" />
