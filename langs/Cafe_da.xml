@@ -818,6 +818,17 @@
 		<text id="dialogwin_coop_timeleft" name="Øvrig tid:" />
 		<text id="dialogwin_coop_txt_noactive" name="Momentan findes der ikke nogen aktive Co-=ps.\nStart dog bare en!" />
 		<text id="dialogwin_coop_txt_title" name="CO-OPS" />
+		<text id="dialogwin_coop_tab_progress" name="PROGRESS" />
+		<text id="dialogwin_coop_tab_chat" name="CHAT" />
+		<text id="dialogwin_coop_owner" name="Co-op owner" />
+		<text id="dialogwin_coop_want_tooltip" name="Click to offer to cook this" />
+		<text id="dialogwin_coop_want_copy" name="How many will you cook? This only tells your co-op in the chat." />
+		<text id="coop_msg_0" name="{0} started this Co-Op." />
+		<text id="coop_msg_1" name="{0} joined the Co-Op." />
+		<text id="coop_msg_2" name="{0} left the Co-Op." />
+		<text id="coop_msg_3" name="{0} would like to cook {1} {2} times." />
+		<text id="coop_msg_4" name="{0} cooked {2}x {1}." />
+		<text id="coop_msg_5" name="{0} extended the Co-Op." />
 		<text id="dialogwin_decoshophelp_copy" name="Når du trækker dine møbler eller dekorationer ind på dette adressefelt og IKKE ind på kassen, så bliver disse lagret.\nNår du trækker disse ind i din café påny, så koster det dig ikke penge.\nAntallet for de pågældende genstande ser du via det røde mærkat." />
 		<text id="dialogwin_decoshophelp_copy_1" name="Møblerne og dekorationerne har en luksusværdi, som, når man lægger disse sammen,bestemmer luksusværdien af din Café! Hvor luksoriøs er din Café?" />
 		<text id="dialogwin_decoshophelp_title" name="Indlagring af møbler/dekorationer?" />

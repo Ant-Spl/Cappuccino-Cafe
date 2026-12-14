@@ -818,6 +818,17 @@
 		<text id="dialogwin_coop_timeleft" name="Übrige Zeit:" />
 		<text id="dialogwin_coop_txt_noactive" name="Momentan gibt es keine aktiven Co-Ops.\nStarte doch einfach einen!" />
 		<text id="dialogwin_coop_txt_title" name="CO-OPS" />
+		<text id="dialogwin_coop_tab_progress" name="PROGRESS" />
+		<text id="dialogwin_coop_tab_chat" name="CHAT" />
+		<text id="dialogwin_coop_owner" name="Co-op owner" />
+		<text id="dialogwin_coop_want_tooltip" name="Click to offer to cook this" />
+		<text id="dialogwin_coop_want_copy" name="How many will you cook? This only tells your co-op in the chat." />
+		<text id="coop_msg_0" name="{0} started this Co-Op." />
+		<text id="coop_msg_1" name="{0} joined the Co-Op." />
+		<text id="coop_msg_2" name="{0} left the Co-Op." />
+		<text id="coop_msg_3" name="{0} would like to cook {1} {2} times." />
+		<text id="coop_msg_4" name="{0} cooked {2}x {1}." />
+		<text id="coop_msg_5" name="{0} extended the Co-Op." />
 		<text id="dialogwin_decoshophelp_copy" name="Wenn du deine Möbel oder Dekorationen in diese Leiste und NICHT auf die Kasse ziehst, werden diese eingelagert.\nWenn du sie erneut in dein Café ziehst kostet dich dies kein Geld.\nDie Stückzahl des jeweiligen Gegenstandes siehst du an dem roten Sticker." />
 		<text id="dialogwin_decoshophelp_copy_1" name="Die Möbel und Dekorationen haben einen Luxuswert, der aufaddiert den Luxuswert deines Cafés bestimmt! Wie luxuriös ist dein Café?" />
 		<text id="dialogwin_decoshophelp_title" name="Möbel/Dekorationen einlagern?" />

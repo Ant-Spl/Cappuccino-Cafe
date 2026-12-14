@@ -822,6 +822,17 @@
 		<text id="dialogwin_coop_timeleft" name="Temps extra" />
 		<text id="dialogwin_coop_txt_noactive" name="Il n’y a pas de Coop active pour le moment.\n Commences-en une" />
 		<text id="dialogwin_coop_txt_title" name="COOPS" />
+		<text id="dialogwin_coop_tab_progress" name="PROGRESS" />
+		<text id="dialogwin_coop_tab_chat" name="CHAT" />
+		<text id="dialogwin_coop_owner" name="Co-op owner" />
+		<text id="dialogwin_coop_want_tooltip" name="Click to offer to cook this" />
+		<text id="dialogwin_coop_want_copy" name="How many will you cook? This only tells your co-op in the chat." />
+		<text id="coop_msg_0" name="{0} started this Co-Op." />
+		<text id="coop_msg_1" name="{0} joined the Co-Op." />
+		<text id="coop_msg_2" name="{0} left the Co-Op." />
+		<text id="coop_msg_3" name="{0} would like to cook {1} {2} times." />
+		<text id="coop_msg_4" name="{0} cooked {2}x {1}." />
+		<text id="coop_msg_5" name="{0} extended the Co-Op." />
 		<text id="dialogwin_decoshophelp_copy" name="Si tu glisses le mobilier et les décorations vers ce panneau et non pas vers la machine à billet, ils seront stockés. Tu peux donc les réutiliser en les ramenant vers ton Café. Cela ne te coûtera rien.\nLe nombre d’objets est visible dans l’autocollant rouge qui est joint avec l’objet." />
 		<text id="dialogwin_decoshophelp_copy_1" name="L’aspect luxueux de ton café est défini par la grande qualité des meubles et de la déco. Ton café est-il luxueux ?" />
 		<text id="dialogwin_decoshophelp_title" name="Entreposer les décorations/meubles ?" />

@@ -815,6 +815,17 @@
 		<text id="dialogwin_coop_timeleft" name="Kalan zaman:" />
 		<text id="dialogwin_coop_txt_noactive" name="Hiç aktif işbirliği yok? Neden sen başlatmıyorsun?" />
 		<text id="dialogwin_coop_txt_title" name="İŞBİRLİKLERİ" />
+		<text id="dialogwin_coop_tab_progress" name="PROGRESS" />
+		<text id="dialogwin_coop_tab_chat" name="CHAT" />
+		<text id="dialogwin_coop_owner" name="Co-op owner" />
+		<text id="dialogwin_coop_want_tooltip" name="Click to offer to cook this" />
+		<text id="dialogwin_coop_want_copy" name="How many will you cook? This only tells your co-op in the chat." />
+		<text id="coop_msg_0" name="{0} started this Co-Op." />
+		<text id="coop_msg_1" name="{0} joined the Co-Op." />
+		<text id="coop_msg_2" name="{0} left the Co-Op." />
+		<text id="coop_msg_3" name="{0} would like to cook {1} {2} times." />
+		<text id="coop_msg_4" name="{0} cooked {2}x {1}." />
+		<text id="coop_msg_5" name="{0} extended the Co-Op." />
 		<text id="dialogwin_decoshophelp_copy" name="Eğer mobilya ve dekorasyonlarını kasa yerine bu panele sürüklersen, saklanacaklar. Cafe&apos;ne tekrar sürükleyerek kullanabilirsin. Bu ücretsiz bir servis. Kullanılabilecek stok sayısını kırmızı kutucukta görebilirsin." />
 		<text id="dialogwin_decoshophelp_copy_1" name="Mobilya ve dekorasyonun konfor değerleri, Cafe&apos;nin konfor değerini tanımlar! Cafe&apos;n ne kadar konforlu?" />
 		<text id="dialogwin_decoshophelp_title" name="Dekorasyonları depola?" />

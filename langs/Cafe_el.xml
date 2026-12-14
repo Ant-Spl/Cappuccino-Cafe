@@ -834,6 +834,17 @@
 		<text id="dialogwin_coop_txt_noactive" name="Δεν υπάρχουν ενεργές Συνεργασίες αυτή τη στιγμή.
 Γιατί δε ξεκινάς μία!" />
 		<text id="dialogwin_coop_txt_title" name="ΣΥΝΕΡΓΑΣΙΕΣ" />
+		<text id="dialogwin_coop_tab_progress" name="PROGRESS" />
+		<text id="dialogwin_coop_tab_chat" name="CHAT" />
+		<text id="dialogwin_coop_owner" name="Co-op owner" />
+		<text id="dialogwin_coop_want_tooltip" name="Click to offer to cook this" />
+		<text id="dialogwin_coop_want_copy" name="How many will you cook? This only tells your co-op in the chat." />
+		<text id="coop_msg_0" name="{0} started this Co-Op." />
+		<text id="coop_msg_1" name="{0} joined the Co-Op." />
+		<text id="coop_msg_2" name="{0} left the Co-Op." />
+		<text id="coop_msg_3" name="{0} would like to cook {1} {2} times." />
+		<text id="coop_msg_4" name="{0} cooked {2}x {1}." />
+		<text id="coop_msg_5" name="{0} extended the Co-Op." />
 		<text id="dialogwin_decoshophelp_copy" name="Αν σύρεις τα έπιπλα και τις διακοσμήσεις μέσα σε αυτό το πλαίσιο καί όχι πάνω στην ταμειακή μηχανή, θα αποθηκευτούν. Μπορείς να τα ξαναχρησιμοποιήσεις με το να τα τραβήξεις πίσω μέσα στο καφέ σου. Αυτό δε θα σου στοιχίσει τίποτα. Ο αριθμός των αντικειμένων είναι ορατός στο κόκκινο αυτοκόλλητο που είναι πάνω του." />
 		<text id="dialogwin_decoshophelp_copy_1" name="Τα έπιπλα και οι διακοσμήσεις έχουν μία αξία πολυτέλειας. Στο σύνολο, αυτό ορίζει την αξία πολυτέλειας του καφέ σου! Πόσο πολυτελές είναι το καφέ σου;" />
 		<text id="dialogwin_decoshophelp_title" name="Αποθήκευση διακοσμήσεων;" />

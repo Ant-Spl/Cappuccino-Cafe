@@ -821,6 +821,17 @@
 		<text id="dialogwin_coop_timeleft" name="剩餘時間" />
 		<text id="dialogwin_coop_txt_noactive" name="目前並無進行中的共同任務.\n自己開始一個吧!" />
 		<text id="dialogwin_coop_txt_title" name="共同任務" />
+		<text id="dialogwin_coop_tab_progress" name="PROGRESS" />
+		<text id="dialogwin_coop_tab_chat" name="CHAT" />
+		<text id="dialogwin_coop_owner" name="Co-op owner" />
+		<text id="dialogwin_coop_want_tooltip" name="Click to offer to cook this" />
+		<text id="dialogwin_coop_want_copy" name="How many will you cook? This only tells your co-op in the chat." />
+		<text id="coop_msg_0" name="{0} started this Co-Op." />
+		<text id="coop_msg_1" name="{0} joined the Co-Op." />
+		<text id="coop_msg_2" name="{0} left the Co-Op." />
+		<text id="coop_msg_3" name="{0} would like to cook {1} {2} times." />
+		<text id="coop_msg_4" name="{0} cooked {2}x {1}." />
+		<text id="coop_msg_5" name="{0} extended the Co-Op." />
 		<text id="dialogwin_decoshophelp_copy" name="將你的傢俱或裝飾品拖曳至這個框框儲藏.\n你可以再把它們拖曳到你的咖啡館使用,免收費.\n於紅色標籤處可以看到此物品的數量." />
 		<text id="dialogwin_decoshophelp_copy_1" name="用價值不菲的傢俱和裝飾品增加咖啡館的奢華指數!你的咖啡館有多豪華呢?" />
 		<text id="dialogwin_decoshophelp_title" name="儲藏傢俱/裝飾品?" />

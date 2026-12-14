@@ -826,6 +826,17 @@
 		<text id="dialogwin_coop_timeleft" name="剩余时间：" />
 		<text id="dialogwin_coop_txt_noactive" name="您现在还没有正在进行的共同任务。\n快来创建一个共同任务吧！" />
 		<text id="dialogwin_coop_txt_title" name="共同任务" />
+		<text id="dialogwin_coop_tab_progress" name="PROGRESS" />
+		<text id="dialogwin_coop_tab_chat" name="CHAT" />
+		<text id="dialogwin_coop_owner" name="Co-op owner" />
+		<text id="dialogwin_coop_want_tooltip" name="Click to offer to cook this" />
+		<text id="dialogwin_coop_want_copy" name="How many will you cook? This only tells your co-op in the chat." />
+		<text id="coop_msg_0" name="{0} started this Co-Op." />
+		<text id="coop_msg_1" name="{0} joined the Co-Op." />
+		<text id="coop_msg_2" name="{0} left the Co-Op." />
+		<text id="coop_msg_3" name="{0} would like to cook {1} {2} times." />
+		<text id="coop_msg_4" name="{0} cooked {2}x {1}." />
+		<text id="coop_msg_5" name="{0} extended the Co-Op." />
 		<text id="dialogwin_decoshophelp_copy" name="如果您拖动您的家具和装饰到这个面板里，而不是拖动到贩卖机上，他们会被储藏起来。您可以通过拖动他们回到餐厅来重新使用他们，这个过程不会有任何花费。物品上的红色的标签显示了物品的数量。" />
 		<text id="dialogwin_decoshophelp_copy_1" name="家具和装饰有奢侈度的属性。把所有家具和装饰的奢侈度加在一起就是你的咖啡馆的奢侈度！看看你的咖啡馆有多豪华吧？" />
 		<text id="dialogwin_decoshophelp_title" name="装饰店面？" />

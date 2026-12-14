@@ -818,6 +818,17 @@
 		<text id="dialogwin_coop_timeleft" name="남은 시간:" />
 		<text id="dialogwin_coop_txt_noactive" name="활동 중인 Co-Ops가 없습니다.\n먼저 시작해보세요!" />
 		<text id="dialogwin_coop_txt_title" name="CO-OPS" />
+		<text id="dialogwin_coop_tab_progress" name="PROGRESS" />
+		<text id="dialogwin_coop_tab_chat" name="CHAT" />
+		<text id="dialogwin_coop_owner" name="Co-op owner" />
+		<text id="dialogwin_coop_want_tooltip" name="Click to offer to cook this" />
+		<text id="dialogwin_coop_want_copy" name="How many will you cook? This only tells your co-op in the chat." />
+		<text id="coop_msg_0" name="{0} started this Co-Op." />
+		<text id="coop_msg_1" name="{0} joined the Co-Op." />
+		<text id="coop_msg_2" name="{0} left the Co-Op." />
+		<text id="coop_msg_3" name="{0} would like to cook {1} {2} times." />
+		<text id="coop_msg_4" name="{0} cooked {2}x {1}." />
+		<text id="coop_msg_5" name="{0} extended the Co-Op." />
 		<text id="dialogwin_decoshophelp_copy" name="비품과 설비들을 계산대가 아닌 이 곳으로 드래그하면, 이 곳에 저장되어집니다. 반대로 아이템을 카페로 드래그하면 다시 사용할 수 있습니다. 비품과 설비 저장은 물론 무료입니다. 하단의 빨간색 스티커로 남은 아이템 수를 확인할 수 있습니다." />
 		<text id="dialogwin_decoshophelp_copy_1" name="이 비품과 설비들은 카페의 가치를 높여주는 럭셔리한 제품들이에요! 지금 당신의 카페는 만족스러울만큼 호화롭고 멋진가요?" />
 		<text id="dialogwin_decoshophelp_title" name="설비 및 장식품 저장하기" />

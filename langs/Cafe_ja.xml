@@ -818,6 +818,17 @@
 		<text id="dialogwin_coop_timeleft" name="残り時間:" />
 		<text id="dialogwin_coop_txt_noactive" name="現在アクティブなCo-Opはありません。\n新しく始めませんか?" />
 		<text id="dialogwin_coop_txt_title" name="Co-Op" />
+		<text id="dialogwin_coop_tab_progress" name="PROGRESS" />
+		<text id="dialogwin_coop_tab_chat" name="CHAT" />
+		<text id="dialogwin_coop_owner" name="Co-op owner" />
+		<text id="dialogwin_coop_want_tooltip" name="Click to offer to cook this" />
+		<text id="dialogwin_coop_want_copy" name="How many will you cook? This only tells your co-op in the chat." />
+		<text id="coop_msg_0" name="{0} started this Co-Op." />
+		<text id="coop_msg_1" name="{0} joined the Co-Op." />
+		<text id="coop_msg_2" name="{0} left the Co-Op." />
+		<text id="coop_msg_3" name="{0} would like to cook {1} {2} times." />
+		<text id="coop_msg_4" name="{0} cooked {2}x {1}." />
+		<text id="coop_msg_5" name="{0} extended the Co-Op." />
 		<text id="dialogwin_decoshophelp_copy" name="家具をレジでなく、このバーにドラッグすると保管することができます。\n新たにカフェ内にドラッグしてもお金はかかりません。\nアイテムそれぞれの数量は赤いステッカーに表示されています。" />
 		<text id="dialogwin_decoshophelp_copy_1" name="家具や装飾品には、それぞれ豪華値が設定されており、それらの合計があなたのカフェの豪華値を決定します。あなたのカフェはどれだけ豪華でしょうか?" />
 		<text id="dialogwin_decoshophelp_title" name="家具/デコレーションを保管しますか?" />
