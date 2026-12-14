@@ -818,6 +818,17 @@
 		<text id="dialogwin_coop_timeleft" name="Tiempo restante:" />
 		<text id="dialogwin_coop_txt_noactive" name="No hay Co-Ops activos en este momento. ¿Por qué no empiezas uno tú mismo?" />
 		<text id="dialogwin_coop_txt_title" name="Co-Ops" />
+		<text id="dialogwin_coop_tab_progress" name="PROGRESS" />
+		<text id="dialogwin_coop_tab_chat" name="CHAT" />
+		<text id="dialogwin_coop_owner" name="Co-op owner" />
+		<text id="dialogwin_coop_want_tooltip" name="Click to offer to cook this" />
+		<text id="dialogwin_coop_want_copy" name="How many will you cook? This only tells your co-op in the chat." />
+		<text id="coop_msg_0" name="{0} started this Co-Op." />
+		<text id="coop_msg_1" name="{0} joined the Co-Op." />
+		<text id="coop_msg_2" name="{0} left the Co-Op." />
+		<text id="coop_msg_3" name="{0} would like to cook {1} {2} times." />
+		<text id="coop_msg_4" name="{0} cooked {2}x {1}." />
+		<text id="coop_msg_5" name="{0} extended the Co-Op." />
 		<text id="dialogwin_decoshophelp_copy" name="Si arrastras los muebles y adornos a este panel en vez de a la caja registradora, se almacenarán. Puedes volver a utilizarlos si los arrastras hacia tu café, esto no te costará dinero. Puedes ver la cantidad de items en el sticker rojo pegado a (??)." />
 		<text id="dialogwin_decoshophelp_copy_1" name="Muebles y accesorios tienen un valor de lujo. Sumando todo en conjunto, esto define el valor de lujo de tu café! ¿Qué tan lujosa es tu cafetería?" />
 		<text id="dialogwin_decoshophelp_title" name="¿Almacenar adornos?" />

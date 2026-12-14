@@ -820,6 +820,17 @@
 		<text id="dialogwin_coop_timeleft" name="Tid kvar:" />
 		<text id="dialogwin_coop_txt_noactive" name="Det finns inga aktiva Co-Op spel för tillfället.\nVarför inte starta ett själv!" />
 		<text id="dialogwin_coop_txt_title" name="CO-OP-SPEL" />
+		<text id="dialogwin_coop_tab_progress" name="PROGRESS" />
+		<text id="dialogwin_coop_tab_chat" name="CHAT" />
+		<text id="dialogwin_coop_owner" name="Co-op owner" />
+		<text id="dialogwin_coop_want_tooltip" name="Click to offer to cook this" />
+		<text id="dialogwin_coop_want_copy" name="How many will you cook? This only tells your co-op in the chat." />
+		<text id="coop_msg_0" name="{0} started this Co-Op." />
+		<text id="coop_msg_1" name="{0} joined the Co-Op." />
+		<text id="coop_msg_2" name="{0} left the Co-Op." />
+		<text id="coop_msg_3" name="{0} would like to cook {1} {2} times." />
+		<text id="coop_msg_4" name="{0} cooked {2}x {1}." />
+		<text id="coop_msg_5" name="{0} extended the Co-Op." />
 		<text id="dialogwin_decoshophelp_copy" name="Om du drar dina möbler eller dekorationer till den här panelen och inte till kassamaskinen förvarar du dem. Du kan dra tillbaka dem till ditt kafé. Detta kostar ingenting. Antal föremål i lager visas på det röda klistermärket." />
 		<text id="dialogwin_decoshophelp_copy_1" name="Möbler och inredning har ett lyxvärde. Totalt definierar detta lyxvärdet på ditt kafé! Hur lyxig är ditt kafé?" />
 		<text id="dialogwin_decoshophelp_title" name="Förvara dekorationer?" />

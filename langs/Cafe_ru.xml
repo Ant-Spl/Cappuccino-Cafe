@@ -818,6 +818,17 @@
 		<text id="dialogwin_coop_timeleft" name="Осталось времени:" />
 		<text id="dialogwin_coop_txt_noactive" name="Пока никаких банкетов не намечалось. Так почему бы не наметить!" />
 		<text id="dialogwin_coop_txt_title" name="Банкеты" />
+		<text id="dialogwin_coop_tab_progress" name="PROGRESS" />
+		<text id="dialogwin_coop_tab_chat" name="CHAT" />
+		<text id="dialogwin_coop_owner" name="Co-op owner" />
+		<text id="dialogwin_coop_want_tooltip" name="Click to offer to cook this" />
+		<text id="dialogwin_coop_want_copy" name="How many will you cook? This only tells your co-op in the chat." />
+		<text id="coop_msg_0" name="{0} started this Co-Op." />
+		<text id="coop_msg_1" name="{0} joined the Co-Op." />
+		<text id="coop_msg_2" name="{0} left the Co-Op." />
+		<text id="coop_msg_3" name="{0} would like to cook {1} {2} times." />
+		<text id="coop_msg_4" name="{0} cooked {2}x {1}." />
+		<text id="coop_msg_5" name="{0} extended the Co-Op." />
 		<text id="dialogwin_decoshophelp_copy" name="Если вы перетащите предмет мебели, оборудования или обстановки обратно на панель выбора, то они будут сложены на хранение. Если на кассовый аппарат - они будут проданы. Вещи со склада можно потом использовать, перетаскивая их обратно в кафе, это бесплатно. Количество предметов на складе указано на красном ярлычке." />
 		<text id="dialogwin_decoshophelp_copy_1" name="Оборудование, предметы мебели и интерьера имеют каждый определённую степень роскоши и вместе определяют роскошь кафе в целом." />
 		<text id="dialogwin_decoshophelp_title" name="Поместить на склад" />

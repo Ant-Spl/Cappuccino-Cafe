@@ -818,6 +818,17 @@
 		<text id="dialogwin_coop_timeleft" name="Resterende tijd:" />
 		<text id="dialogwin_coop_txt_noactive" name="Er zijn op dit moment geen actieve Co-Ops. \n Waarom begin je er niet een?!" />
 		<text id="dialogwin_coop_txt_title" name="CO-OPS" />
+		<text id="dialogwin_coop_tab_progress" name="PROGRESS" />
+		<text id="dialogwin_coop_tab_chat" name="CHAT" />
+		<text id="dialogwin_coop_owner" name="Co-op owner" />
+		<text id="dialogwin_coop_want_tooltip" name="Click to offer to cook this" />
+		<text id="dialogwin_coop_want_copy" name="How many will you cook? This only tells your co-op in the chat." />
+		<text id="coop_msg_0" name="{0} started this Co-Op." />
+		<text id="coop_msg_1" name="{0} joined the Co-Op." />
+		<text id="coop_msg_2" name="{0} left the Co-Op." />
+		<text id="coop_msg_3" name="{0} would like to cook {1} {2} times." />
+		<text id="coop_msg_4" name="{0} cooked {2}x {1}." />
+		<text id="coop_msg_5" name="{0} extended the Co-Op." />
 		<text id="dialogwin_decoshophelp_copy" name="Als je je meubels en decoraties naar dit paneel sleept en niet naar de kassa, worden ze bewaard. Je kunt ze opnieuw gebruiken door ze terug naar je café te slepen. Dit kost je niets. Het nummer van het item is zichtbaar op de rode sticker die er aan vast hangt." />
 		<text id="dialogwin_decoshophelp_copy_1" name="Meubels en decoraties hebben een luxe waarde. Allemaal opgeteld bepaald dit de luxe waarde van je café! Hoe luxueus is jouw café?" />
 		<text id="dialogwin_decoshophelp_title" name="Decoraties opslaan?" />
