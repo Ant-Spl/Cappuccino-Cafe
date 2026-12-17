@@ -417,6 +417,8 @@
 	<wod id="9532" n="Basic" g="Deco" t="Stonewallrightwinter" walkable="0" rotatetype="0" />
 	<wod id="9533" n="Basic" g="Deco" t="Stonewallleftnightwinter" walkable="0" rotatetype="0" />
 	<wod id="9534" n="Basic" g="Deco" t="Stonewallrightnightwinter" walkable="0" rotatetype="0" />
+	<wod id="9535" n="Basic" g="Deco" t="Bestof2026" walkable="0" rotatetype="2" cash="0" gold="50" friends="0" goldNoFriends="0" releaseDate="1797390000" world="0" events="4" xp="0" level="0" isCappEx="1"/>
+	<wod id="9536" n="Basic" g="Deco" t="Appreciationtrophy" walkable="0" rotatetype="2" cash="0" gold="50" friends="0" goldNoFriends="0" releaseDate="1797390000" world="0" events="4" xp="0" level="0" isCappEx="1"/>
 	<wod id="1" n="Static" g="Tile" t="Stonemediumgrey" walkable="1" rotatetype="0" cash="20" gold="0" friends="0" goldNoFriends="0" releaseDate="0" world="0" events="0" xp="0" level="0" />
 	<wod id="2" n="Static" g="Tile" t="Wooddarkbrown" walkable="1" rotatetype="0" cash="20" gold="0" friends="0" goldNoFriends="0" releaseDate="0" world="0" events="0" xp="0" level="1" />
 	<wod id="3" n="Static" g="Tile" t="Blank" walkable="1" rotatetype="0" />
@@ -741,7 +743,7 @@
 	<wod id="2267" n="Basic" g="Dish" t="Chickennuggets" events="0" xp="43" incomePerServing="36" servings="50" duration="15" level="15" dishcategory="5" requirements="1306+1#1312+1#1317+1#1403+1" />
 	<wod id="2284" n="Basic" g="Dish" t="Goldenomelette" events="0" xp="1347" incomePerServing="5" servings="20000" duration="720" level="15" dishcategory="5" requirements="1350+1#1404+1" />
 	<wod id="1214" n="Basic" g="Dish" t="Friedpotatoes" events="0" xp="143" incomePerServing="9" servings="130" duration="60" level="16" dishcategory="1" requirements="1322+1#1318+1#1301+1#1407+1" />
-	<wod id="2230" n="Basic" g="Dish" t="Orangejuice" events="0" xp="90" incomePerServing="9" servings="2222" duration="7" level="16" dishcategory="0" requirements="1340+1#1325+1#1408+1" />
+	<wod id="2230" n="Basic" g="Dish" t="Orangejuice" events="0" xp="7200" incomePerServing="2" servings="6000" duration="1500" level="16" dishcategory="0" requirements="1340+2#1325+2#1408+1" />
 	<wod id="2247" n="Basic" g="Dish" t="Paodequeijo" events="0" xp="1035" incomePerServing="2" servings="1000" duration="500" level="16" dishcategory="5" requirements="1311+1#1305+2#1312+1#1317+1#1407+1" />
 	<wod id="1215" n="Basic" g="Dish" t="Macncheese" events="0" xp="1322" incomePerServing="1" servings="1400" duration="660" level="17" dishcategory="4" requirements="1319+1#1305+1#1308+1#1404+1" />
 	<wod id="2224" n="Basic" g="Dish" t="Sausagepasta" events="0" xp="1577" incomePerServing="2" servings="1340" duration="840" level="17" dishcategory="1" requirements="1319+1#1344+1#1327+1#1403+1" />
@@ -1052,6 +1054,8 @@
 	<wod id="2165" n="Basic" g="Coop" t="66" events="0" maxMember="5" maxLevel="22" chips="2000" xp="255" gold="5" duration="4320" dishes="1255+999#2221+333" />
 	<wod id="2166" n="Basic" g="Coop" t="67" events="3" maxMember="5" maxLevel="129" chips="7175" xp="1364" gold="12" duration="13400" dishes="1229+25#1230+60#2321+30" />
 	<wod id="2167" n="Basic" g="Coop" t="68" events="0" maxMember="5" maxLevel="129" chips="42600" xp="3202" gold="10" duration="13480" dishes="2302+60#2334+60#2333+60" />
+	<wod id="2168" n="Basic" g="Coop" t="69" events="0" maxMember="5" maxLevel="129" chips="17875" xp="1330" gold="10" duration="9600" dishes="2229+420#1224+50#2333+15#2302+15" />
+	<wod id="2169" n="Basic" g="Coop" t="70" events="0" maxMember="5" maxLevel="129" chips="21550" xp="1903" gold="10" duration="17280" dishes="1249+50#1242+100#2271+70#2315+35" />
 	<wod id="2201" n="Smoothie" g="Fastfood" t="Tomatojuice" cash="1000" gold="0" friends="0" goldNoFriends="0" releaseDate="0" world="0" events="0" xp="5" level="0" incomePerServing="1" servings="10" color="D83600" ratingBonus="20" />
 	<wod id="2202" n="Smoothie" g="Fastfood" t="Greensmoothie" cash="2500" gold="0" friends="0" goldNoFriends="0" releaseDate="0" world="0" events="0" xp="8" level="0" incomePerServing="2" servings="60" color="B1CC28" ratingBonus="40" />
 	<wod id="2203" n="Smoothie" g="Fastfood" t="Kiba" cash="0" gold="1" friends="0" goldNoFriends="0" releaseDate="0" world="0" events="0" xp="12" level="0" incomePerServing="3" servings="400" color="E65C8A" ratingBonus="60" />
@@ -1188,6 +1192,7 @@
 	<wod id="2332" n="Basic" g="Dish" t="Bluemoonmilkshake" events="0" xp="3936" incomePerServing="5" servings="1625" duration="1080" level="60" dishcategory="0" requirements="1325+5#1330+5#1408+1" />
 	<wod id="2333" n="Basic" g="Dish" t="Toastwithjelly" events="0" xp="3312" incomePerServing="1" servings="1560" duration="900" level="58" dishcategory="5" requirements="1312+3#1328+3#1408+1" />
 	<wod id="2334" n="Basic" g="Dish" t="Jellyfishjellypudding" events="0" xp="2773" incomePerServing="3" servings="1560" duration="720" level="59" dishcategory="0" requirements="1330+2#1325+2#1308+2#1339+2#1408+1" />
+	<wod id="2335" n="Basic" g="Dish" t="Ggcoffee" events="0" xp="6181" incomePerServing="1" servings="10400" duration="899" level="129" dishcategory="0" requirements="1346+10#1409+1" />
 	<wod id="4259" n="Basic" g="Table" t="Springwickerpink" walkable="0" rotatetype="1" cash="5000" gold="0" friends="0" goldNoFriends="0" releaseDate="1796007600" world="0" events="0" xp="0" level="10" isCappEx="1" />
 	<wod id="4260" n="Static" g="Tile" t="Xmasgreen" walkable="1" rotatetype="1" cash="1500" gold="0" friends="0" goldNoFriends="0" releaseDate="1796180400" world="0" events="3" xp="0" level="1" isCappEx="1" />
 	<wod id="4261" n="Basic" g="Table" t="Xmasgreen2" walkable="0" rotatetype="1" cash="8000" gold="0" friends="0" goldNoFriends="0" releaseDate="1796180400" world="0" events="3" xp="0" level="1" isCappEx="1" />

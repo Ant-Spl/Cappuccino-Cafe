@@ -541,6 +541,8 @@ Se você estocá-la, as porções existentes serão perdidas!" />
 		<text id="cookstep_toastwithjelly2" name="Empilhando torradas" />
 		<text id="cookstep_jellyfishjellypudding1" name="Atraindo águas-vivas" />
 		<text id="cookstep_jellyfishjellypudding2" name="Espalhando geleia" />
+		<text id="cookstep_ggcoffee1" name="Derretendo ingredientes" />
+		<text id="cookstep_ggcoffee2" name="Preparando café" />
 	</cookstep>
 	<coopmission>
 		<text id="coop_desc_long_1" name="Nós oferemos um curso de culinária para aperfeiçoar alguns pratos. Você gostaria de participar?" />
@@ -744,6 +746,12 @@ Se você estocá-la, as porções existentes serão perdidas!" />
 		<text id="coop_title_68" name="BANQUETE NA FENDA DO BIQUÍNI" />
 		<text id="coop_desc_short_68" name="Estou pronto! Estou pronto!" />
 		<text id="coop_desc_long_68" name="Um famoso chef da Fenda do Biquíni precisa de muita comida para um banquete que está chegando. Use suas habilidades culinárias para ajudá-lo!" />
+		<text id="coop_title_69" name="SELVAGEM E LOUCO 2!" />
+		<text id="coop_desc_short_69" name="Você está MESMO sentindo agora?!" />
+		<text id="coop_desc_long_69" name="Um certo caranguejo da Fenda do Biquíni esqueceu como se divertir! Talvez alguns pratos icônicos o façam voltar a si!" />
+		<text id="coop_title_70" name="AMANTES DE CHOCOLATE BRANCO!" />
+		<text id="coop_desc_short_70" name="Para todos os apreciadores de chocolate branco!" />
+		<text id="coop_desc_long_70" name="Tem gente que diz que chocolate branco não é chocolate! Prove o contrário hoje mostrando o valor dele!" />
 	</coopmission>
 	<dialogs>
 		<text id="dialogwin_achievement_title" name="Conquistas" />
@@ -2278,6 +2286,8 @@ Apenas disponível por tempo limitado!" />
 		<text id="preparestep_jellyfishjellypudding_cream" name="bater creme" />
 		<text id="preparestep_jellyfishjellypudding_cherries" name="atrair águas-vivas" />
 		<text id="preparestep_jellyfishjellypudding_cookfest" name="usar ingredientes rápidos" />
+		<text id="preparestep_ggcoffee_cookfest" name="pensar no seu trabalho duro" />
+		<text id="preparestep_ggcoffee_cinnamon" name="ralar canela" />
 	</preparestep>
 	<preparestep_fancy>
 		<text id="preparestep_duckalcitrus_cinnamon" name="moer canela" />
@@ -2816,6 +2826,7 @@ Apenas disponível por tempo limitado!" />
 		<text id="recipe_bluemoonmilkshake" name="Milkshake Lua Azul" />
 		<text id="recipe_toastwithjelly" name="Torrada c/ G. de Água Viva" />
 		<text id="recipe_jellyfishjellypudding" name="Pudim c/ G. de Água Viva" />
+		<text id="recipe_ggcoffee" name="GG Café" />
 	</recipe>
 	<recipes_fastfood>
 		<text id="recipe_smoothiemaker_greensmoothie" name="Batida Verde" />
