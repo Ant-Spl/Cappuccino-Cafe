@@ -487,7 +487,7 @@ Se você estocá-la, as porções existentes serão perdidas!" />
 		<text id="cookstep_pumpkinsoup2" name="Cozinhando sopa" />
 		<text id="cookstep_pumpkinfondue1" name="Derretendo queijo" />
 		<text id="cookstep_pumpkinfondue2" name="Misturando ingredientes" />
-		<text id="cookstep_krabbypatty1" name="Fritando hambúrger de abacaxi" />
+		<text id="cookstep_krabbypatty1" name="Fritando abacaxi" />
 		<text id="cookstep_krabbypatty2" name="Derretendo queijo" />
 		<text id="cookstep_pumpkinspicelatte1" name="Misturando ingredientes" />
 		<text id="cookstep_pumpkinspicelatte2" name="Servindo bebidas" />
@@ -2286,7 +2286,7 @@ Apenas disponível por tempo limitado!" />
 		<text id="preparestep_jellyfishjellypudding_cream" name="bater creme" />
 		<text id="preparestep_jellyfishjellypudding_cherries" name="atrair águas-vivas" />
 		<text id="preparestep_jellyfishjellypudding_cookfest" name="usar ingredientes rápidos" />
-		<text id="preparestep_ggcoffee_cookfest" name="pensar no seu trabalho duro" />
+		<text id="preparestep_ggcoffee_cookfest" name="pensar na sua jornada" />
 		<text id="preparestep_ggcoffee_cinnamon" name="ralar canela" />
 	</preparestep>
 	<preparestep_fancy>
