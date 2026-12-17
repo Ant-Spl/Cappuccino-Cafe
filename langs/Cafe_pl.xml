@@ -539,6 +539,8 @@
 		<text id="cookstep_toastwithjelly2" name="stacking toasts" />
 		<text id="cookstep_jellyfishjellypudding1" name="luring jellyfish" />
 		<text id="cookstep_jellyfishjellypudding2" name="spreading jelly" />
+		<text id="cookstep_ggcoffee1" name="Melting ingredients" />
+		<text id="cookstep_ggcoffee2" name="Brewing coffee" />
 	</cookstep>
 	<coopmission>
 		<text id="coop_title_1" name="NAUKA GOTOWANIA" />
@@ -742,6 +744,12 @@
 		<text id="coop_title_68" name="BIKINI BOTTOM FEAST" />
 		<text id="coop_desc_short_68" name="I&apos;m ready! I&apos;m ready!" />
 		<text id="coop_desc_long_68" name="A famous chef from Bikini Bottom has a large demand of food for an upcoming feast. Use your culinary skills to help him out!" />
+		<text id="coop_title_69" name="WILD AND CRAZY 2!" />
+		<text id="coop_desc_short_69" name="Are you REALLY feeling it now?!" />
+		<text id="coop_desc_long_69" name="A certain crab from Bikini Bottom forgot how to have fun! Perhaps some iconic food will make him snap out of it!" />
+		<text id="coop_title_70" name="WHITE CHOC ENJOYERS!" />
+		<text id="coop_desc_short_70" name="For all the white chocolate connoisseurs!" />
+		<text id="coop_desc_long_70" name="Some people say white chocolate isn&apos;t chocolate! Prove them wrong today by showing its value!" />
 	</coopmission>
 	<dialogs>
 		<text id="dialogwin_achievement_title" name="Osiągnięca" />
@@ -2254,6 +2262,8 @@
 		<text id="preparestep_jellyfishjellypudding_cream" name="whip cream" />
 		<text id="preparestep_jellyfishjellypudding_cherries" name="lure jellyfish" />
 		<text id="preparestep_jellyfishjellypudding_cookfest" name="use fast ingredients" />
+		<text id="preparestep_ggcoffee_cookfest" name="think about your hard work" />
+		<text id="preparestep_ggcoffee_cinnamon" name="grate cinnamon" />
 		<text id="preparestep_elegantcake_cookfest" name="use fast ingredients" />
 	</preparestep>
 	<preparestep_fancy>
@@ -2793,6 +2803,7 @@
 		<text id="recipe_bluemoonmilkshake" name="Blue Moon Milkshake" />
 		<text id="recipe_toastwithjelly" name="Toast with J. Jelly" />
 		<text id="recipe_jellyfishjellypudding" name="Jellyfish J. Pudding" />
+		<text id="recipe_ggcoffee" name="GG Coffee" />
 	</recipe>
 	<recipes_fastfood>
 		<text id="recipe_smoothiemaker_greensmoothie" name="Zielone smoothie" />
