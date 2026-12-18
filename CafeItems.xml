@@ -69,6 +69,7 @@
 	<wod id="3075" n="Basic" g="Counter" t="DiagonalOrange" walkable="0" rotatetype="2" cash="0" gold="1" friends="0" goldNoFriends="0" releaseDate="1769365184" world="0" events="0" xp="0" level="5" isCappEx="1" />
 	<wod id="3076" n="Basic" g="Counter" t="DiagonalPurple" walkable="0" rotatetype="2" cash="0" gold="1" friends="0" goldNoFriends="0" releaseDate="1769365184" world="0" events="0" xp="0" level="5" isCappEx="1" />
 	<wod id="3077" n="Basic" g="Counter" t="DiagonalViolet" walkable="0" rotatetype="2" cash="0" gold="1" friends="0" goldNoFriends="0" releaseDate="1769365184" world="0" events="0" xp="0" level="5" isCappEx="1" />
+	<wod id="3200" n="Basic" g="Counter" t="DiagonalBlack" walkable="0" rotatetype="2" cash="0" gold="1" friends="0" goldNoFriends="0" releaseDate="1797562800" world="0" events="0" xp="0" level="5" isCappEx="1" />
 	<wod id="3078" n="Basic" g="Counter" t="MechanicGreen" walkable="0" rotatetype="2" cash="3500" gold="0" friends="0" goldNoFriends="0" releaseDate="1769365184" world="0" events="0" xp="0" level="5" isCappEx="1" />
 	<wod id="3079" n="Basic" g="Counter" t="MechanicYellow" walkable="0" rotatetype="2" cash="3500" gold="0" friends="0" goldNoFriends="0" releaseDate="1769365184" world="0" events="0" xp="0" level="5" isCappEx="1" />
 	<wod id="3080" n="Basic" g="Counter" t="SimpleBarCounterGreen" walkable="0" rotatetype="2" cash="1500" gold="0" friends="0" goldNoFriends="0" releaseDate="1769365184" world="0" events="0" xp="0" level="5" isCappEx="1" />
@@ -419,6 +420,9 @@
 	<wod id="9534" n="Basic" g="Deco" t="Stonewallrightnightwinter" walkable="0" rotatetype="0" />
 	<wod id="9535" n="Basic" g="Deco" t="Bestof2026" walkable="0" rotatetype="2" cash="0" gold="50" friends="0" goldNoFriends="0" releaseDate="1797390000" world="0" events="4" xp="0" level="0" isCappEx="1"/>
 	<wod id="9536" n="Basic" g="Deco" t="Appreciationtrophy" walkable="0" rotatetype="2" cash="0" gold="50" friends="0" goldNoFriends="0" releaseDate="1797390000" world="0" events="4" xp="0" level="0" isCappEx="1"/>
+	<wod id="9537" n="Basic" g="Deco" t="Orangedisplay" walkable="0" rotatetype="2" cash="0" gold="15" friends="0" goldNoFriends="0" releaseDate="1797562800" world="0" events="4" xp="0" level="0" isCappEx="1"/>
+	<wod id="9538" n="Basic" g="Deco" t="Goldenxmastree" walkable="0" rotatetype="2" cash="0" gold="25" friends="0" goldNoFriends="0" releaseDate="1797562800" world="0" events="4" xp="0" level="0" isCappEx="1"/>
+	<wod id="9539" n="Basic" g="Deco" t="Xmastreestar" walkable="0" rotatetype="2" cash="0" gold="5" friends="0" goldNoFriends="0" releaseDate="1797562800" world="0" events="3" xp="0" level="1" isCappEx="1" />
 	<wod id="1" n="Static" g="Tile" t="Stonemediumgrey" walkable="1" rotatetype="0" cash="20" gold="0" friends="0" goldNoFriends="0" releaseDate="0" world="0" events="0" xp="0" level="0" />
 	<wod id="2" n="Static" g="Tile" t="Wooddarkbrown" walkable="1" rotatetype="0" cash="20" gold="0" friends="0" goldNoFriends="0" releaseDate="0" world="0" events="0" xp="0" level="1" />
 	<wod id="3" n="Static" g="Tile" t="Blank" walkable="1" rotatetype="0" />
