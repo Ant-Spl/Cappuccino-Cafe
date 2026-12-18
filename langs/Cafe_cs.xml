@@ -336,7 +336,7 @@
 		<text id="cookstep_englishbreakfast1" name="Vaření fazolí" />
 		<text id="cookstep_englishbreakfast2" name="Opékání párků" />
 		<text id="cookstep_fishandchips1" name="Smažení" />
-		<text id="cookstep_fishandchips2" name="Šťouchání hrachu" />
+		<text id="cookstep_fishandchips2" name="Šťouchání hrášku" />
 		<text id="cookstep_friedpotatoes1" name="Vaření brambor" />
 		<text id="cookstep_friedpotatoes2" name="Opékání brambor" />
 		<text id="cookstep_fruitpudding1" name="Odležení těsta" />
@@ -1225,8 +1225,8 @@
 		<text id="muffinmantooltip_line2" name="Kliknutím začneš hrát!" />
 		<text id="player_action" name="Akce:" />
 		<text id="player_working" name="Pracovní doba" />
-		<text id="preparestep_cleaning" name="vyčistíš sporák" />
-		<text id="preparestep_serving" name="připravíš pokrm" />
+		<text id="preparestep_cleaning" name="Čištění sporáku" />
+		<text id="preparestep_serving" name="Servírování jídla" />
 		<text id="smoothiemaker_line1" name="Frosty" />
 		<text id="smoothiemaker_line2" name="Kliknutím namícháš nápoje!" />
 		<text id="stovetooltip_clean1" name="Špinavý sporák!" />
@@ -1383,7 +1383,7 @@
 		<text id="preparestep_bananasplit_milk" name="odměříš mléko" />
 		<text id="preparestep_bananasplit_sugar" name="odměříš cukr" />
 		<text id="preparestep_blackforestcherrycake_chocolate" name="nakrájíš čokoládu" />
-		<text id="preparestep_blackforestcherrycake_cocktailcherry" name="očistíš třešně" />
+		<text id="preparestep_blackforestcherrycake_cocktailcherry" name="umyješ třešně" />
 		<text id="preparestep_blackforestcherrycake_cream" name="vyšleháš smetanu" />
 		<text id="preparestep_pizzasalad_tomato" name="nakrájíš rajčata" />
 		<text id="preparestep_pizzasalad_onion" name="nakrájíš cibuli" />
@@ -1803,7 +1803,7 @@
 		<text id="preparestep_peasoup_garlic" name="prolisuješ česnek" />
 		<text id="preparestep_peasoup_onion" name="nasekáš cibuli" />
 		<text id="preparestep_goldenomelette_goldeneggs" name="spočítáš zlatá vejce" />
-		<text id="preparestep_peasoup_peas" name="očistíš hrách" />
+		<text id="preparestep_peasoup_peas" name="umyješ hrášek" />
 		<text id="preparestep_pizzahawaii_bacon" name="nakrájíš slaninu" />
 		<text id="preparestep_pizzahawaii_cheese" name="nastrouháš sýr" />
 		<text id="preparestep_pizzahawaii_flour" name="proseješ mouku" />
@@ -1825,7 +1825,7 @@
 		<text id="preparestep_potatosalad_oil" name="vyšleháš olej" />
 		<text id="preparestep_pizza_sausages" name="nakrájíš párky" />
 		<text id="preparestep_potatosalad_potato" name="oloupeš brambory" />
-		<text id="preparestep_redberrycompote_cherries" name="očistíš třešně" />
+		<text id="preparestep_redberrycompote_cherries" name="umyješ třešně" />
 		<text id="preparestep_redberrycompote_rhubarb" name="umyješ rebarboru" />
 		<text id="preparestep_redberrycompote_strawberry" name="umyješ jahody" />
 		<text id="preparestep_redberrycompote_sugar" name="zkaramelizuješ cukr" />
@@ -2728,7 +2728,7 @@
 		<text id="recipe_omelette" name="Omeleta" />
 		<text id="recipe_onionsoup" name="zapekaná cibulová polévka" />
 		<text id="recipe_goldenomelette" name="Golden Omelette" />
-		<text id="recipe_peasoup" name="hrachová polévka" />
+		<text id="recipe_peasoup" name="hrášková polévka" />
 		<text id="recipe_pizza" name="pizza" />
 		<text id="recipe_pizzahawaii" name="pizza Hawai" />
 		<text id="recipe_pizzatonno" name="pizza Tonno" />
