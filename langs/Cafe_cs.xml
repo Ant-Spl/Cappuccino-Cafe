@@ -521,26 +521,26 @@
 		<text id="cookstep_fourseasonspizza2" name="Obkládání pizzy" />
 		<text id="cookstep_elegantcake1" name="Míchání přísad" />
 		<text id="cookstep_elegantcake2" name="Pečení" />
-		<text id="cookstep_leolavacake1" name="Melting chocolate" />
-		<text id="cookstep_leolavacake2" name="Baking cake" />
-		<text id="cookstep_chocolatemilkshake1" name="Blending ingredients" />
-		<text id="cookstep_chocolatemilkshake2" name="Cooling shake" />
-		<text id="cookstep_beefstew1" name="Browning meat" />
-		<text id="cookstep_beefstew2" name="Stewing" />
-		<text id="cookstep_coconutmilkshake1" name="Blending ingredients" />
-		<text id="cookstep_coconutmilkshake2" name="Cooling shake" />
-		<text id="cookstep_strawberrymilkshake1" name="Blending ingredients" />
-		<text id="cookstep_strawberrymilkshake2" name="Cooling shake" />
-		<text id="cookstep_neapolitanmilkshake1" name="Blending ingredients" />
-		<text id="cookstep_neapolitanmilkshake2" name="Cooling shake" />
-		<text id="cookstep_bluemoonmilkshake1" name="Blending ingredients" />
-		<text id="cookstep_bluemoonmilkshake2" name="Cooling shake" />
-		<text id="cookstep_toastwithjelly1" name="spreading jelly" />
-		<text id="cookstep_toastwithjelly2" name="stacking toasts" />
-		<text id="cookstep_jellyfishjellypudding1" name="luring jellyfish" />
-		<text id="cookstep_jellyfishjellypudding2" name="spreading jelly" />
-		<text id="cookstep_ggcoffee1" name="Melting ingredients" />
-		<text id="cookstep_ggcoffee2" name="Brewing coffee" />
+		<text id="cookstep_leolavacake1" name="Rozpouštění čokolády" />
+		<text id="cookstep_leolavacake2" name="Pečení dortu" />
+		<text id="cookstep_chocolatemilkshake1" name="Mixování přísad" />
+		<text id="cookstep_chocolatemilkshake2" name="Chlazení koktejlu" />
+		<text id="cookstep_beefstew1" name="Opékání masa do zlatova" />
+		<text id="cookstep_beefstew2" name="Dušení" />
+		<text id="cookstep_coconutmilkshake1" name="Mixování přísad" />
+		<text id="cookstep_coconutmilkshake2" name="Chlazení koktejlu" />
+		<text id="cookstep_strawberrymilkshake1" name="Mixování přísad" />
+		<text id="cookstep_strawberrymilkshake2" name="Chlazení koktejlu" />
+		<text id="cookstep_neapolitanmilkshake1" name="Mixování přísad" />
+		<text id="cookstep_neapolitanmilkshake2" name="Chlazení koktejlu" />
+		<text id="cookstep_bluemoonmilkshake1" name="Mixování přísad" />
+		<text id="cookstep_bluemoonmilkshake2" name="Chlazení koktejlu" />
+		<text id="cookstep_toastwithjelly1" name="Roztírání želé" />
+		<text id="cookstep_toastwithjelly2" name="Skládání toastů" />
+		<text id="cookstep_jellyfishjellypudding1" name="Lákání medúz" />
+		<text id="cookstep_jellyfishjellypudding2" name="Roztírání želé" />
+		<text id="cookstep_ggcoffee1" name="Rozpouštění přísad" />
+		<text id="cookstep_ggcoffee2" name="Vaření kávy" />
 	</cookstep>
 	<coopmission>
 		<text id="coop_desc_long_1" name="Pořádáme kurz vaření, kde se naučíš připravit ještě lepší jídlo. Chceš se zapojit?" />
@@ -651,7 +651,7 @@
 		<text id="coop_title_37" name="STRAŠNÝ SÝROVÝ OMYL!" />
 		<text id="coop_desc_short_37" name="Sýr vládne všem!" />
 		<text id="coop_desc_long_37" name="Šéfkuchařka Cupcakekittycat8 měla na starosti jídlo na narozeniny slavné myši. Bohužel použila tofu místo sýra a myši zuří! Můžeš pomoct a připravit jídlo se sýrem?" />
-		<text id="coop_title_38" name="BURGER FESTIVAL" />
+		<text id="coop_title_38" name="FESTIVAL BURGERŮ" />
 		<text id="coop_desc_short_38" name="Klasická chuť pro dobrou sešlost!" />
 		<text id="coop_desc_long_38" name="Šéfkuchař Franskmayn bude na trhu podávat burgery. Připrav nějaké porce a získej svůj podíl ze zisku!" />
 		<text id="coop_title_39" name="SLADKÉ JAKO JAHODA!" />
@@ -738,18 +738,18 @@
 		<text id="coop_title_66" name="OMELETY NA MAX - LITE!" />
 		<text id="coop_desc_short_66" name="Prosím, tolik vajec ne!" />
 		<text id="coop_desc_long_66" name="Dělat omelety je zábava! Neustálé rozbíjení vajec ale může být pro začátečníky drsné. Nakoukni pod pokličku téhle pořádné fušky a ukaž, co v tobě je." />
-		<text id="coop_title_67" name="CHRISTMAS IS HERE 2!" />
-		<text id="coop_desc_short_67" name="A bigger meal is needed!" />
-		<text id="coop_desc_long_67" name="Your family told everyone about your culinary skills. Now you have to deliver even more to show your abilities!" />
-		<text id="coop_title_68" name="BIKINI BOTTOM FEAST" />
-		<text id="coop_desc_short_68" name="I&apos;m ready! I&apos;m ready!" />
-		<text id="coop_desc_long_68" name="A famous chef from Bikini Bottom has a large demand of food for an upcoming feast. Use your culinary skills to help him out!" />
-		<text id="coop_title_69" name="WILD AND CRAZY 2!" />
-		<text id="coop_desc_short_69" name="Are you REALLY feeling it now?!" />
-		<text id="coop_desc_long_69" name="A certain crab from Bikini Bottom forgot how to have fun! Perhaps some iconic food will make him snap out of it!" />
-		<text id="coop_title_70" name="WHITE CHOC ENJOYERS!" />
-		<text id="coop_desc_short_70" name="For all the white chocolate connoisseurs!" />
-		<text id="coop_desc_long_70" name="Some people say white chocolate isn&apos;t chocolate! Prove them wrong today by showing its value!" />
+		<text id="coop_title_67" name="JSOU VÁNOCE 2!" />
+		<text id="coop_desc_short_67" name="Tentokrát to chce ještě větší hostinu!" />
+		<text id="coop_desc_long_67" name="Tvoje rodina všem vyprávěla o tvém kuchařském umění. Teď musíš uvařit ještě víc a ukázat, co v tobě je!" />
+		<text id="coop_title_68" name="HOSTINA V BIKINI BOTTOM" />
+		<text id="coop_desc_short_68" name="Jsem připravený! Jsem připravený!" />
+		<text id="coop_desc_long_68" name="Slavný šéfkuchař z Bikini Bottom potřebuje na nadcházející hostinu spoustu jídla. Pomoz mu svým kuchařským uměním!" />
+		<text id="coop_title_69" name="DIVOKÉ A BLÁZNIVÉ 2!" />
+		<text id="coop_desc_short_69" name="Už to OPRAVDU cítíš?!" />
+		<text id="coop_desc_long_69" name="Jistý krab z Bikini Bottom zapomněl, jak se bavit! Možná ho z toho dostane nějaké legendární jídlo!" />
+		<text id="coop_title_70" name="MILOVNÍCI BÍLÉ ČOKOLÁDY!" />
+		<text id="coop_desc_short_70" name="Pro všechny znalce bílé čokolády!" />
+		<text id="coop_desc_long_70" name="Někteří tvrdí, že bílá čokoláda není čokoláda! Dokaž jim dnes opak a ukaž, co v ní je!" />
 		<text id="coop_title_30" name="MYŠ V KUCHYNI!" />
 		<text id="coop_desc_short_30" name="Ať ji nikdo nevidí!" />
 		<text id="coop_desc_long_30" name="V kavárně se objevila myš a dožaduje se luxusního jídla, jinak ti zruinuje podnik! Proč je mi to nějak povědomé?" />
@@ -826,17 +826,17 @@
 		<text id="dialogwin_coop_timeleft" name="Zbývající čas:" />
 		<text id="dialogwin_coop_txt_noactive" name="Momentálně nejsou aktivní žádné spolupráce. Proč jednu nezačít?" />
 		<text id="dialogwin_coop_txt_title" name="Spolupráce" />
-		<text id="dialogwin_coop_tab_progress" name="PROGRESS" />
+		<text id="dialogwin_coop_tab_progress" name="PRŮBĚH" />
 		<text id="dialogwin_coop_tab_chat" name="CHAT" />
-		<text id="dialogwin_coop_owner" name="Co-op owner" />
-		<text id="dialogwin_coop_want_tooltip" name="Click to offer to cook this" />
-		<text id="dialogwin_coop_want_copy" name="How many will you cook? This only tells your co-op in the chat." />
-		<text id="coop_msg_0" name="{0} started this Co-Op." />
-		<text id="coop_msg_1" name="{0} joined the Co-Op." />
-		<text id="coop_msg_2" name="{0} left the Co-Op." />
-		<text id="coop_msg_3" name="{0} would like to cook {1} {2} times." />
-		<text id="coop_msg_4" name="{0} cooked {2}x {1}." />
-		<text id="coop_msg_5" name="{0} extended the Co-Op." />
+		<text id="dialogwin_coop_owner" name="Vedoucí spolupráce" />
+		<text id="dialogwin_coop_want_tooltip" name="Kliknutím nabídneš, že toto jídlo uvaříš" />
+		<text id="dialogwin_coop_want_copy" name="Kolik porcí uvaříš? Je to jen informace pro ostatní účastníky v chatu." />
+		<text id="coop_msg_0" name="{0} zahajuje spolupráci." />
+		<text id="coop_msg_1" name="{0} se připojuje ke spolupráci." />
+		<text id="coop_msg_2" name="{0} opouští spolupráci." />
+		<text id="coop_msg_3" name="{0} chce uvařit „{1}“ {2}×." />
+		<text id="coop_msg_4" name="{0} má uvařeno {2}× „{1}“." />
+		<text id="coop_msg_5" name="{0} prodlužuje spolupráci." />
 		<text id="dialogwin_decoshophelp_copy" name="Pokud svůj nábytek nebo dekorace přesuneš na lištu a ne na pokladnu, budou uskladněny. Poté je můžeš znovu přesunout do kavárny. Přesun ze skladu tě nic stát nebude. Počet uskladněných kusů vidíš v červeném políčku." />
 		<text id="dialogwin_decoshophelp_copy_1" name="Nábytek a dekorace mají úroveň luxusu. V součtu to zvýší úroveň tvé kavárny! Jak luxusní je tvoje kavárna?" />
 		<text id="dialogwin_decoshophelp_title" name="Uskladnit nábytek/dekorace?" />
@@ -2257,16 +2257,16 @@
 		<text id="preparestep_bluemoonmilkshake_sugar" name="přidáš cukr" />
 		<text id="preparestep_bluemoonmilkshake_milk" name="přidáš mléko" />
 		<text id="preparestep_bluemoonmilkshake_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_toastwithjelly_flour" name="sift flour" />
-		<text id="preparestep_toastwithjelly_strawberry" name="lure jellyfish" />
-		<text id="preparestep_toastwithjelly_cookfest" name="use fast ingredients" />
-		<text id="preparestep_jellyfishjellypudding_milk" name="heat milk" />
-		<text id="preparestep_jellyfishjellypudding_sugar" name="sweeten mixture" />
-		<text id="preparestep_jellyfishjellypudding_cream" name="whip cream" />
-		<text id="preparestep_jellyfishjellypudding_cherries" name="lure jellyfish" />
-		<text id="preparestep_jellyfishjellypudding_cookfest" name="use fast ingredients" />
-		<text id="preparestep_ggcoffee_cookfest" name="think about your hard work" />
-		<text id="preparestep_ggcoffee_cinnamon" name="grate cinnamon" />
+		<text id="preparestep_toastwithjelly_flour" name="proseješ mouku" />
+		<text id="preparestep_toastwithjelly_strawberry" name="přilákáš medúzy" />
+		<text id="preparestep_toastwithjelly_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_jellyfishjellypudding_milk" name="ohřeješ mléko" />
+		<text id="preparestep_jellyfishjellypudding_sugar" name="osladíš směs" />
+		<text id="preparestep_jellyfishjellypudding_cream" name="vyšleháš smetanu" />
+		<text id="preparestep_jellyfishjellypudding_cherries" name="přilákáš medúzy" />
+		<text id="preparestep_jellyfishjellypudding_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_ggcoffee_cookfest" name="se zamyslíš nad svou tvrdou prací" />
+		<text id="preparestep_ggcoffee_cinnamon" name="nastrouháš skořici" />
 		<text id="preparestep_elegantcake_cookfest" name="použiješ rychlé přísady" />
 	</preparestep>
 	<preparestep_fancy>
@@ -2610,10 +2610,10 @@
 		<text id="preparestep_neapolitanmilkshake_eventspice" name="posypeš sezónním kořením" />
 		<text id="preparestep_bluemoonmilkshake_vanilla" name="přidáš vanilkový extrakt" />
 		<text id="preparestep_bluemoonmilkshake_eventspice" name="posypeš sezónním kořením" />
-		<text id="preparestep_toastwithjelly_vanilla" name="scrape out vanilla" />
-		<text id="preparestep_toastwithjelly_eventspice" name="spread event spice" />
-		<text id="preparestep_jellyfishjellypudding_vanilla" name="scrape out vanilla" />
-		<text id="preparestep_jellyfishjellypudding_eventspice" name="spread event spice" />
+		<text id="preparestep_toastwithjelly_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_toastwithjelly_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_jellyfishjellypudding_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_jellyfishjellypudding_eventspice" name="posypeš sezónním kořením" />
 		<text id="preparestep_whitechocmousse_vanilla" name="vyškrábeš vanilku" />
 	</preparestep_fancy>
 	<recipe>
@@ -2804,9 +2804,9 @@
 		<text id="recipe_strawberrymilkshake" name="Strawberry Milkshake" />
 		<text id="recipe_neapolitanmilkshake" name="Neapolitan Milkshake" />
 		<text id="recipe_bluemoonmilkshake" name="Blue Moon Milkshake" />
-		<text id="recipe_toastwithjelly" name="Toast with J. Jelly" />
-		<text id="recipe_jellyfishjellypudding" name="Jellyfish J. Pudding" />
-		<text id="recipe_ggcoffee" name="GG Coffee" />
+		<text id="recipe_toastwithjelly" name="Toast s medúzím želé" />
+		<text id="recipe_jellyfishjellypudding" name="Pudink z medúzího želé" />
+		<text id="recipe_ggcoffee" name="GG káva" />
 	</recipe>
 	<recipes_fastfood>
 		<text id="recipe_smoothiemaker_greensmoothie" name="Zelený smoothie" />
@@ -2903,7 +2903,7 @@
 		<text id="tt_CafeClearStoveDialog_btn_instantcook" name="ihned uvařit" />
 		<text id="tt_CafeClearStoveDialog_btn_instantcook_na" name="Dnes už nemůžeš použít ´ihned uvařit&apos;" />
 		<text id="tt_CafeClearStoveDialog_instantButton" name="ihned uvařit" />
-		<text id="tt_CafeIngredientShopDialog_btn_bulkCappuccino" name="Bulk purchase" />
+		<text id="tt_CafeIngredientShopDialog_btn_bulkCappuccino" name="Hromadný nákup" />
 		<text id="tt_CafeCookBookDialog_0" name="sladké jídla" />
 		<text id="tt_CafeCookBookDialog_1" name="hlavní jídla" />
 		<text id="tt_CafeCookBookDialog_2" name="polévky" />
@@ -3051,7 +3051,7 @@
 			<text id="generic_btn_no" name="Ne" />
 			<text id="generic_btn_noshare" name="Ale ne!" />
 			<text id="generic_btn_notaccept" name="Odmítnout" />
-			<text id="generic_btn_okay" name="Okay" />
+			<text id="generic_btn_okay" name="OK" />
 			<text id="generic_btn_reconnect" name="Znovu se připojit" />
 			<text id="generic_btn_refresh" name="Aktualizovat" />
 			<text id="generic_btn_report" name="Hlášení" />
@@ -3093,7 +3093,7 @@
 			<text id="generic_hours" name="Hodiny" />
 			<text id="generic_hour_short" name="Hod." />
 			<text id="generic_limited" name="Limitované" />
-			<text id="generic_logout" name="Logout" />
+			<text id="generic_logout" name="Odhlásit" />
 			<text id="generic_low" name="Nízká" />
 			<text id="generic_medium" name="Střední" />
 			<text id="generic_minute" name="Minuta" />
