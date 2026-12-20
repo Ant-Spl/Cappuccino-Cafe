@@ -140,19 +140,19 @@
 		<text id="cash" name="kavárenské dolary" />
 		<text id="comingsoon" name="*Již brzy*" />
 		<text id="day" name="den" />
-		<text id="days" name="dny" />
+		<text id="days" name="dní" />
 		<text id="friends" name="{0} přátelé" />
 		<text id="gold" name="zlato" />
 		<text id="hour" name="hodina" />
-		<text id="hours" name="hodiny" />
+		<text id="hours" name="hodin" />
 		<text id="level" name="level" />
 		<text id="logout" name="odhlásit" />
 		<text id="mastery" name="hvězdičkový level" />
 		<text id="minute" name="minuta" />
-		<text id="minutes" name="minuty" />
+		<text id="minutes" name="minut" />
 		<text id="new" name="Nové!" />
-		<text id="second" name="vteřina" />
-		<text id="seconds" name="vteřiny" />
+		<text id="second" name="sekunda" />
+		<text id="seconds" name="sekund" />
 		<text id="sell" name="prodat" />
 		<text id="usable_character" name="volné postavy" />
 		<text id="XofY" name="{0} z {1}" />
@@ -1145,7 +1145,7 @@
 		<text id="useraction_errorcode_62" name="Nejdřív musíš přinést jídlo z pultu." />
 		<text id="useraction_errorcode_63" name="Než budeš odklízet, přines jídlo hostovi nebo jej vrať zpět na pult." />
 		<text id="versioncheck_error" name="Stará verze!" />
-		<text id="versioncheck_errorcode_1" name="Aktualizuj stránku." />
+		<text id="versioncheck_errorcode_1" name="Obnov stránku." />
 		<text id="waiter_name_invalide" name="Toto jméno číšníka není povoleno." />
 	</error_codes>
 	<feature>
@@ -2832,12 +2832,12 @@
 	</recipes_fastfood>
 	<server>
 		<mail>
-			<text id="mail_invite_friend" name="Ahoj!%s!&lt;br /&gt;&lt;br /&gt;Právě jsem objevil skvělou on-line hru &quot;Cappuccino Café&quot;.&lt;br /&gt;&lt;br /&gt;Přes tento link se dostaneš přímo ke hře:&lt;br /&gt;http://www.Cappuccinostudios.com/cafe/&lt;br /&gt;&lt;br /&gt;Přihlaš se přes tento link a zdarma si založ vlastní Kavárnu na &quot;Cappuccino Café&quot;.&lt;br /&gt;&lt;br /&gt;Zjisti, jaké je to mít vlastní kavárnu. Podávej dobré jídlo, obsluhuj hosty a připravuj kafe podlé své chuti!&lt;br /&gt;&lt;br /&gt;Hodně zábavy u hry, %s" />
-			<text id="mail_lost_pw" name="Ahoj%s!&lt;br /&gt;&lt;br /&gt;Tento automatický e-mail je odpovědí na tvou žádost o přidělení hesla.&lt;br /&gt;Tvé heslo: %s&lt;br /&gt;&lt;br /&gt;Přes tento link se dostaneš přímo ke hře:&lt;br /&gt;http://www.Cappuccinostudios.com/cafe/&lt;br /&gt;&lt;br /&gt;V případě otázek nebo potíží se obrať na support@Cappuccinostudios.com&lt;br /&gt;&lt;br /&gt;Přejeme Ti hodně zábavy u hry!&lt;br /&gt;&lt;br /&gt;Tvůj tým z&lt;br /&gt;Cappuccinostudios.com" />
-			<text id="mail_registration" name="Ahoj,&lt;br /&gt;&lt;br /&gt;děkujeme za přihlášení a vítame Tě v &quot;Cappuccino Café&quot;.&lt;br /&gt;&lt;br /&gt; Kdykoliv se můžeš přihlásit pomocí těchto dat:&lt;br /&gt;E-mail: %s&lt;br /&gt;Heslo: %s&lt;br /&gt;&lt;br /&gt;Přes tento link se dostaneš přimo ke hře:&lt;br /&gt;http://www.Cappuccinostudios.com/cafe/&lt;br /&gt;&lt;br /&gt;V případě otázek nebo potíží se obrať na support@Cappuccinostudios.com&lt;br /&gt;&lt;br /&gt;Přejeme Ti hodně zábavy u hry!&lt;br /&gt;&lt;br /&gt;Tvůj tým z&lt;br /&gt;Cappuccinostudios.com" />
+			<text id="mail_invite_friend" name="Ahoj %s!&lt;br /&gt;&lt;br /&gt;Chci ti doporučit skvělou on-line hru „Cappuccino Café“.&lt;br /&gt;&lt;br /&gt;Tento odkaz tě zavede přímo do hry:&lt;br /&gt;http://www.Cappuccinostudios.com/cafe/&lt;br /&gt;&lt;br /&gt;Zaregistruj se přes něj zdarma a založ si v „Cappuccino Café“ vlastní kavárnu.&lt;br /&gt;&lt;br /&gt;Zjisti, jaké to je mít vlastní kavárnu. Veď vlastní podnik, vař skvělá jídla a sleduj, jak z tvé kavárny odcházejí spokojení hosté.&lt;br /&gt;&lt;br /&gt;Hodně zábavy u hry a měj se, %s" />
+			<text id="mail_lost_pw" name="Ahoj %s!&lt;br /&gt;&lt;br /&gt;Tento automatický e-mail je odpovědí na tvou žádost o nové heslo.&lt;br /&gt;Tvé heslo: %s&lt;br /&gt;&lt;br /&gt;Tento odkaz tě zavede přímo do hry:&lt;br /&gt;http://www.Cappuccinostudios.com/cafe/&lt;br /&gt;&lt;br /&gt;Pokud máš dotazy nebo potíže, napiš na support@Cappuccinostudios.com&lt;br /&gt;&lt;br /&gt;Přejeme ti hodně zábavy u hry!&lt;br /&gt;&lt;br /&gt;Tvůj tým z&lt;br /&gt;Cappuccinostudios.com" />
+			<text id="mail_registration" name="Ahoj,&lt;br /&gt;&lt;br /&gt;děkujeme za registraci a vítáme tě v „Cappuccino Café“.&lt;br /&gt;&lt;br /&gt;Přihlásit se můžeš kdykoli pomocí těchto údajů:&lt;br /&gt;E-mail: %s&lt;br /&gt;Heslo: %s&lt;br /&gt;&lt;br /&gt;Tento odkaz tě zavede přímo do hry:&lt;br /&gt;http://www.Cappuccinostudios.com/cafe/&lt;br /&gt;&lt;br /&gt;Pokud máš dotazy nebo potíže, napiš na support@Cappuccinostudios.com&lt;br /&gt;&lt;br /&gt;Přejeme ti hodně zábavy v Cappuccino Café!&lt;br /&gt;&lt;br /&gt;Tvůj tým z&lt;br /&gt;Cappuccinostudios.com" />
 		</mail>
 		<misc>
-			<text id="marketplace" name="trh" />
+			<text id="marketplace" name="Trh" />
 		</misc>
 	</server>
 	<std_buttons>
@@ -3003,42 +3003,42 @@
 		<text id="tt_Social_Achievement_Friendscount" name="Počet přátel" />
 	</tooltips>
 	<tutorial>
-		<text id="tut_buymissingingredient_copy" name="Podle &apos;0&apos; vedle malé lednice u cibule poznáš, že už v lednici žádnou nemáš.\n Dole vidíš její cenu.\nKup si cibuli!" />
-		<text id="tut_cafeopen_copy" name="Paráda!První hosté na sebe nenechají dlouho čekat.\n Teď víš všechno, co na začátku musíš vědět. Ještě se trochu rozhlídni kolem.\n\nPříjemnou zábavu!" />
-		<text id="tut_cookmeal_copy" name="A teď konečně k věci!\nUkaž, co v tobě je!" />
-		<text id="tut_cookopenshop_copy" name="Tady vidíš jídla s informacemi o potřebných přísadách a době přípravy.\nAle ne!Nemáš dostatek cibule na zahradní salát- ale můžeš si ji koupit." />
-		<text id="tut_cookpreparecook_copy" name="Nejdůležitější je samozřejmě jídlo. Nech nás připravit zahradní salát. Klikni na sporák!" />
-		<text id="tut_instantcook2_copy" name="Použij &apos;ihned uvařit&apos;.\nPlatí se zlatem a je to velmi praktické." />
-		<text id="tut_instantcook_copy" name="Za normálních okolností potřebuješ na přípravu zahradního salátu 6 minut. Existuje možnost tento čas zkrátit. To teď uděláme." />
-		<text id="tut_preparesteps_copy" name="Klikni několik krát na sporák, aby jsi podstoupil jednotlivé kroky přípravy." />
-		<text id="tut_servedish_copy" name="Výborně!\nTeď musíš jídlo naservírovat.\n Deset porcí ale nevydrží dlouho, proto nezapomeň na doplnění!" />
-		<text id="tut_start_copy" name="Vítej v kavárně, {0}!\nTento krátky úvod ti pomůže poznat úžasný svět gastronomie." />
-		<text id="tut_title" name="Úvod!" />
-		<text id="tut_welcome_title" name="Vítejte!" />
+		<text id="tut_buymissingingredient_copy" name="Podle „0“ vedle malé lednice u cibule poznáš, že ji v lednici už nemáš.\nPod tím vidíš její cenu.\nKup si jedno balení cibule!" />
+		<text id="tut_cafeopen_copy" name="Paráda! První hosté na sebe nenechají dlouho čekat.\nTeď víš všechno, co na začátek potřebuješ. Zbytek si můžeš prozkoumat na vlastní pěst.\n\nPříjemnou zábavu!" />
+		<text id="tut_cookmeal_copy" name="A teď konečně k věci!\nUkaž tomu salátu, co v tobě je!" />
+		<text id="tut_cookopenshop_copy" name="Tady u každého receptu najdeš potřebné přísady, dobu vaření a odměny.\nAle ne! Došla ti cibule. Můžeš si ji ale koupit." />
+		<text id="tut_cookpreparecook_copy" name="Nejdůležitější je samozřejmě jídlo. Připravíme zahradní salát. Klikni na sporák!" />
+		<text id="tut_instantcook2_copy" name="Použij „Okamžité uvaření“.\nStojí zlato, ale hodí se." />
+		<text id="tut_instantcook_copy" name="Příprava zahradního salátu obvykle trvá asi tři minuty. Můžeme to ale urychlit, a to teď uděláme." />
+		<text id="tut_preparesteps_copy" name="Několikrát klikni na sporák a projdi jednotlivé kroky přípravy." />
+		<text id="tut_servedish_copy" name="Výborně!\nTeď už jen jídlo naservíruj.\nDeset porcí ale dlouho nevydrží, tak nezapomeň pro hladové hosty uvařit další!" />
+		<text id="tut_start_copy" name="Vítej ve své nové kavárně, {0}!\nTento krátký úvod ti pomůže proniknout do úžasného světa gastronomie." />
+		<text id="tut_title" name="Úvod" />
+		<text id="tut_welcome_title" name="Vítej!" />
 	</tutorial>
 	<generic_flash>
 		<alert>
 			<text id="generic_alert_bug" name="Chyba" />
 			<text id="generic_alert_connection_failed_copy" name="Právě probíhají údržbové práce. Zkus to za chvíli ještě jednou!" />
 			<text id="generic_alert_connection_failed_title" name="Údržbové práce!" />
-			<text id="generic_alert_connection_lost_copy" name="Spojení s hracím servrem bylo přerušeno. Prosím, zkus to za chvíli jěště jednou." />
-			<text id="generic_alert_connection_lost_description" name="Zrovna se provádí údržba, to musí čas od času být. Aby bylo možné nainstalovat aktualizase a nové funkce nebo urovnat chybu.&lt;br&gt;&lt;br&gt; Pracujeme tvrdě, aby jsi mohl zase brzo hrát." />
-			<text id="generic_alert_connection_lost_promo" name="V přestávce vyzkoušej jinou hru." />
+			<text id="generic_alert_connection_lost_copy" name="Spojení s herním serverem bylo přerušeno. Zkus se prosím znovu připojit." />
+			<text id="generic_alert_connection_lost_description" name="Právě probíhá údržba, která je čas od času nutná, abychom mohli nasadit aktualizace a nové funkce nebo opravit chyby.&lt;br&gt;&lt;br&gt; Pracujeme co nejrychleji, aby se dalo co nejdřív zase hrát." />
+			<text id="generic_alert_connection_lost_promo" name="Mezitím můžeš vyzkoušet některou z našich dalších her." />
 			<text id="generic_alert_connection_lost_thanks" name="Děkujeme za pochopení!" />
 			<text id="generic_alert_connection_lost_title" name="Spojení ztraceno!" />
 			<text id="generic_alert_error" name="Chyba" />
-			<text id="generic_alert_information" name="Odkaz" />
-			<text id="generic_alert_loggedout_copy" name="Úspěšně jsi se odregistroval. Nezapomeň: každý den na tebe čeká login bonus!" />
+			<text id="generic_alert_information" name="Upozornění" />
+			<text id="generic_alert_loggedout_copy" name="Odhlášení proběhlo úspěšně. Nezapomeň, že na tebe každý den čeká bonus za přihlášení!" />
 			<text id="generic_alert_loggedout_title" name="Tak zatím!" />
 			<text id="generic_alert_warning" name="Varování" />
 			<text id="generic_alert_watchout" name="Pozor!" />
 			<text id="generic_alert_win7chromebug" name="Pokud není možné zapsat text, prosím stiskni klávesu Ctrl." />
-			<text id="generic_invalid_email_provider" name="E-mailová adresa tohoto provozovatele není povolena!" />
-			<text id="generic_js_alert_firstsessiontracking_loading" name="Tvé internetové spojení je pomalé. Zkus to za cvhíli jěště jednou!" />
-			<text id="generic_js_alert_firstsessiontracking_registered" name="Jak se ti líbí hra a co by se dalo vylepšit? Napiš nám svůj názor do Cappuccino fóra popř. skupiny!" />
-			<text id="generic_js_alert_firstsessiontracking_unregistered" name="Pozor: Průběh hry se pouze uloží, pokud se zaregistruješ!" />
-			<text id="generic_register_error_invalidemail" name="Zadaná emailová adresa není správná." />
-			<text id="generic_report_muted_chattry" name="Z důvodu zablokování nemůžeš nyní používat Chat." />
+			<text id="generic_invalid_email_provider" name="E-mailové adresy od tohoto poskytovatele nejsou povoleny!" />
+			<text id="generic_js_alert_firstsessiontracking_loading" name="Tvé internetové připojení je teď nejspíš pomalé. Zkus to prosím za chvíli znovu!" />
+			<text id="generic_js_alert_firstsessiontracking_registered" name="Jak se ti hra líbí a co bychom mohli vylepšit? Napiš nám svůj názor na fórum nebo do skupiny Cappuccino!" />
+			<text id="generic_js_alert_firstsessiontracking_unregistered" name="Pozor: Postup ve hře se uloží, jen pokud se zaregistruješ!" />
+			<text id="generic_register_error_invalidemail" name="Zadaná e-mailová adresa není platná." />
+			<text id="generic_report_muted_chattry" name="Z důvodu zablokování teď nemůžeš používat chat." />
 		</alert>
 		<button>
 			<text id="generic_btn_accept" name="Přijmout" />
@@ -3049,41 +3049,41 @@
 			<text id="generic_btn_endnow" name="Okamžitě ukončit" />
 			<text id="generic_btn_goback" name="Zpět" />
 			<text id="generic_btn_no" name="Ne" />
-			<text id="generic_btn_noshare" name="Ale ne!" />
+			<text id="generic_btn_noshare" name="Teď ne" />
 			<text id="generic_btn_notaccept" name="Odmítnout" />
 			<text id="generic_btn_okay" name="OK" />
 			<text id="generic_btn_reconnect" name="Znovu se připojit" />
 			<text id="generic_btn_refresh" name="Aktualizovat" />
-			<text id="generic_btn_report" name="Hlášení" />
+			<text id="generic_btn_report" name="Nahlásit" />
 			<text id="generic_btn_search" name="Hledat" />
-			<text id="generic_btn_share" name="Dělit se!" />
+			<text id="generic_btn_share" name="Sdílet!" />
 			<text id="generic_btn_skip" name="Přeskočit" />
 			<text id="generic_btn_start" name="Začít" />
 			<text id="generic_btn_topayment" name="Sem s tím!" />
 			<text id="generic_btn_yes" name="Ano" />
 		</button>
 		<chat>
-			<text id="generic_chat_writeable" name="Pouze zaregistrovaní hráči od úrovně 1 mohou použivat Chat." />
+			<text id="generic_chat_writeable" name="Chat mohou používat jen zaregistrovaní hráči od úrovně 1." />
 		</chat>
 		<common>
 			<text id="generic_admin" name="Správce" />
 			<text id="generic_animation" name="Ukázat animace" />
-			<text id="generic_bugreport" name="Nahlaš chybu" />
+			<text id="generic_bugreport" name="Nahlásit chybu" />
 			<text id="generic_changePass" name="Změna hesla" />
 			<text id="generic_comma" name="." />
-			<text id="generic_conningsoon" name="*Pracuje se na tom*" />
+			<text id="generic_conningsoon" name="*Již brzy*" />
 			<text id="generic_date" name="Datum" />
 			<text id="generic_day" name="Den" />
 			<text id="generic_dayformat" name="{0}.{1}" />
 			<text id="generic_days" name="Dny" />
-			<text id="generic_day_short" name="T" />
+			<text id="generic_day_short" name="d" />
 			<text id="generic_decimalseparator" name="." />
-			<text id="generic_email" name="Email" />
-			<text id="generic_faq" name="Otázky a odpovědi" />
+			<text id="generic_email" name="E-mail" />
+			<text id="generic_faq" name="Časté otázky" />
 			<text id="generic_forum" name="Fórum" />
 			<text id="generic_friend" name="Přítel" />
 			<text id="generic_friends" name="Přátelé" />
-			<text id="generic_general" name="Všeobecně" />
+			<text id="generic_general" name="Obecná nastavení" />
 			<text id="generic_ggs" name="Cappuccino" />
 			<text id="generic_group" name="Skupina" />
 			<text id="generic_guest" name="Host" />
@@ -3091,32 +3091,32 @@
 			<text id="generic_high" name="Vysoká" />
 			<text id="generic_hour" name="Hodina" />
 			<text id="generic_hours" name="Hodiny" />
-			<text id="generic_hour_short" name="Hod." />
+			<text id="generic_hour_short" name="hod." />
 			<text id="generic_limited" name="Limitované" />
 			<text id="generic_logout" name="Odhlásit" />
 			<text id="generic_low" name="Nízká" />
 			<text id="generic_medium" name="Střední" />
 			<text id="generic_minute" name="Minuta" />
 			<text id="generic_minutes" name="Minuty" />
-			<text id="generic_minute_short" name="Min." />
+			<text id="generic_minute_short" name="min." />
 			<text id="generic_moderator" name="Moderátor" />
-			<text id="generic_month" name="Měsíc" />
-			<text id="generic_months" name="Měsíce" />
-			<text id="generic_music" name="Hudba on/off" />
+			<text id="generic_month" name="měsíc" />
+			<text id="generic_months" name="měsíců" />
+			<text id="generic_music" name="Hudba zap./vyp." />
 			<text id="generic_name" name="Jméno" />
 			<text id="generic_news" name="Novinky" />
 			<text id="generic_options" name="Nastavení" />
 			<text id="generic_quality" name="Kvalita" />
-			<text id="generic_register" name="Uložit a registrovat" />
+			<text id="generic_register" name="Uložit a zaregistrovat se" />
 			<text id="generic_second" name="Sekunda" />
 			<text id="generic_seconds" name="Sekundy" />
-			<text id="generic_second_short" name="Sek." />
-			<text id="generic_sound" name="Tón on/off" />
+			<text id="generic_second_short" name="s" />
+			<text id="generic_sound" name="Zvuk zap./vyp." />
 			<text id="generic_support" name="Podpora" />
 			<text id="generic_today" name="Dnes" />
 			<text id="generic_tomorrow" name="Zítra" />
 			<text id="generic_tutorial" name="Tutoriál" />
-			<text id="generic_username" name="Hrací jméno" />
+			<text id="generic_username" name="Uživatelské jméno" />
 			<text id="generic_xp" name="XP" />
 			<text id="generic_yesterday" name="Včera" />
 		</common>
@@ -3126,30 +3126,30 @@
 		</error>
 		<feeds id="" />
 		<friends>
-			<text id="generic_friends_add_copy" name="Chceš {0} připojit jako přítele?" />
+			<text id="generic_friends_add_copy" name="Chceš přidat {0} mezi přátele?" />
 			<text id="generic_friends_add_title" name="Žádost o přátelství" />
 			<text id="generic_friends_buddy_btn_morefriends" name="Více přátel!" />
-			<text id="generic_friends_denied_copy" name="{0} tvoji žádost odmítnul." />
+			<text id="generic_friends_denied_copy" name="{0} odmítá tvou žádost. Au!" />
 			<text id="generic_friends_denied_title" name="Žádost odmítnuta!" />
 			<text id="generic_friends_invite_badword_copy" name="Zadané jméno není povoleno!" />
 			<text id="generic_friends_invite_badword_title" name="Pozor!" />
-			<text id="generic_friends_invite_error_copy" name="Pouze jako zaregistrovaný hráč můžeš pozvat přátele." />
-			<text id="generic_friends_invite_error_title" name="Teprve zaregistrovaný" />
+			<text id="generic_friends_invite_error_copy" name="Přátele můžeš zvát, až když se zaregistruješ." />
+			<text id="generic_friends_invite_error_title" name="Nejdřív se zaregistruj" />
 		</friends>
 		<fullscreen>
-			<text id="generic_fullscreen_error_copy" name="Režim celé obrazovky není možný" />
+			<text id="generic_fullscreen_error_copy" name="Režim celé obrazovky nelze zapnout." />
 		</fullscreen>
 		<languages>
 			<text id="generic_language_cs" name="Česky" />
 			<text id="generic_language_da" name="Dánsky" />
 			<text id="generic_language_de" name="Německy" />
-			<text id="generic_language_el" name="Řecké" />
+			<text id="generic_language_el" name="Řecky" />
 			<text id="generic_language_en" name="Anglicky" />
 			<text id="generic_language_es" name="Španělsky" />
 			<text id="generic_language_fi" name="Finsky" />
 			<text id="generic_language_fr" name="Francouzsky" />
 			<text id="generic_language_hu" name="Maďarsky" />
-			<text id="generic_language_id" name="Indonéský" />
+			<text id="generic_language_id" name="Indonésky" />
 			<text id="generic_language_it" name="Italsky" />
 			<text id="generic_language_ja" name="Japonsky" />
 			<text id="generic_language_ko" name="Korejsky" />
@@ -3157,153 +3157,153 @@
 			<text id="generic_language_no" name="Norsky" />
 			<text id="generic_language_pl" name="Polsky" />
 			<text id="generic_language_pt" name="Portugalsky" />
-			<text id="generic_language_pt_BR" name="Brazilské" />
+			<text id="generic_language_pt_BR" name="Portugalsky (Brazílie)" />
 			<text id="generic_language_ru" name="Rusky" />
 			<text id="generic_language_sv" name="Švédsky" />
 			<text id="generic_language_tr" name="Turecky" />
-			<text id="generic_language_zh_CN" name="Čínsky (zjednodušeně)" />
-			<text id="generic_language_zh_TW" name="Čínsky (tradičně)" />
+			<text id="generic_language_zh_CN" name="Čínsky (zjednodušené znaky)" />
+			<text id="generic_language_zh_TW" name="Čínsky (tradiční znaky)" />
 		</languages>
 		<login>
-			<text id="generic_login_banned" name="Tvoje konto bylo zablokováno! Prosím obrať se na support!" />
-			<text id="generic_login_banned_2" name="Tvé konto bylo uzavřeno!  Zákaz trvá do: {0}  Pokud máš otázky ohledně zákazu, obrať se na support." />
-			<text id="generic_login_banned_3" name="Tvé konto bylo trvale zablokováno.  Pokud máš otázky týkající se zablokování, obrať se na support." />
-			<text id="generic_login_banned_permanent" name="pernamentní" />
-			<text id="generic_login_facebook" name="Přihlásit se přes facebook" />
-			<text id="generic_login_login" name="Login" />
-			<text id="generic_login_loginname" name="Uživatelské jméno/ E-mail" />
+			<text id="generic_login_banned" name="Tvůj účet byl zablokován! Obrať se prosím na podporu Cappuccino na Discordu!" />
+			<text id="generic_login_banned_2" name="Tvůj účet byl zablokován!  Blokace trvá do: {0}  Pokud máš k blokaci dotazy, obrať se na podporu." />
+			<text id="generic_login_banned_3" name="Tvůj účet byl trvale zablokován.  Pokud máš k blokaci dotazy, obrať se na podporu." />
+			<text id="generic_login_banned_permanent" name="trvale" />
+			<text id="generic_login_facebook" name="Přihlásit se přes Facebook" />
+			<text id="generic_login_login" name="PŘIHLÁSIT SE" />
+			<text id="generic_login_loginname" name="Přihlašovací jméno / e-mail" />
 			<text id="generic_login_lostpassword" name="Zapomenuté heslo?" />
 			<text id="generic_login_lostpassword_copy" name="Zadej svoji e-mailovou adresu a my ti zašleme heslo." />
 			<text id="generic_login_lostpassword_title" name="Zapomenuté heslo" />
 			<text id="generic_login_newplayer" name="Jsi tady nový?" />
 			<text id="generic_login_password" name="Heslo" />
-			<text id="generic_login_play" name="OKAMŽITĚ HRÁT" />
-			<text id="generic_login_playnow" name="Nyní hrát!" />
-			<text id="generic_login_register" name="Registrace" />
+			<text id="generic_login_play" name="HRÁT" />
+			<text id="generic_login_playnow" name="Začít hrát!" />
+			<text id="generic_login_register" name="Zaregistrovat se" />
 			<text id="generic_login_rememberpassword" name="Uložit heslo" />
-			<text id="generic_login_wronglogin" name="Uživatelské jméno nebo heslo jsou neplatné!" />
+			<text id="generic_login_wronglogin" name="Uživatelské jméno nebo heslo není správné!" />
 		</login>
 		<logout>
-			<text id="generic_logout_guest_copy" name="Zaregistruj se a ulož si svůj stav hry!" />
+			<text id="generic_logout_guest_copy" name="Zaregistruj se a ulož si postup ve hře!" />
 			<text id="generic_logout_guest_title" name="Registrace" />
 		</logout>
 		<notification>
 			<text id="servershutdownpremonition_backin_copy" name="Nejpozději za {0} bude hra opět přístupná." />
-			<text id="servershutdownpremonition_copy" name="Hrací server je v {0}ukončován. Prosím odhlaš se nebo se přihlaš, aby jsi zajistil stav hry." />
-			<text id="servershutdownpremonition_registered_copy" name="Hrací server bude z důvodu údržby za {0} vypnut." />
-			<text id="servershutdown_copy" name="Server hry se vypíná. Za pár minut se zase můžeš přihlásit." />
-			<text id="welcomeback_copy" name="Super, tě zase vidět! Malá pozornost, která ti ulehčí návrat do hry!" />
-			<text id="welcomeback_title" name="Opět tady!" />
+			<text id="servershutdownpremonition_copy" name="Herní server se za {0} vypne. Odhlas se prosím, nebo se zaregistruj, aby se tvůj postup uložil." />
+			<text id="servershutdownpremonition_registered_copy" name="Herní server bude za {0} kvůli údržbě vypnut." />
+			<text id="servershutdown_copy" name="Herní server se právě vypíná. Za pár minut se zase můžeš přihlásit." />
+			<text id="welcomeback_copy" name="Rádi tě zase vidíme! Tady je malá pozornost, která ti usnadní návrat do hry!" />
+			<text id="welcomeback_title" name="Jsi zpátky!" />
 		</notification>
 		<password>
 			<text id="generic_change_password_copy_newpass" name="Nové heslo:" />
 			<text id="generic_change_password_copy_oldpass" name="Staré heslo:" />
-			<text id="generic_change_password_copy_send" name="Nové heslo ti bylo zasláno na tvoji emailovou adresu." />
-			<text id="generic_change_password_error_failed" name="Sorry, ale to není tvůj starý passwort." />
+			<text id="generic_change_password_copy_send" name="Nové heslo ti bylo zasláno na tvou e-mailovou adresu." />
+			<text id="generic_change_password_error_failed" name="Promiň, ale tohle není tvoje staré heslo." />
 			<text id="generic_change_password_error_success" name="Heslo bylo úspěšně změněno!" />
-			<text id="generic_change_password_faild_copy" name="Tvé nové heslo by mělo být delší než 2 znaky a staré heslo musí být zadané správně" />
-			<text id="generic_change_password_faild_specialcharacters" name="Tvé heslo nesmí být prázné nebo obsahovat speciální znaky." />
+			<text id="generic_change_password_faild_copy" name="Nové heslo musí mít víc než 2 znaky a staré heslo musí být zadané správně!" />
+			<text id="generic_change_password_faild_specialcharacters" name="Heslo nesmí být prázdné ani obsahovat speciální znaky." />
 			<text id="generic_change_password_faild_title" name="Zadání hesla" />
 			<text id="generic_change_password_title" name="Změna hesla" />
-			<text id="generic_guest_change_password_faild_copy" name="Pouze jako zaregistrovaný hráč můžeš změnit heslo!" />
-			<text id="generic_guest_change_password_faild_title" name="Teprve zaregistrovaný" />
+			<text id="generic_guest_change_password_faild_copy" name="Heslo si můžeš změnit až po registraci!" />
+			<text id="generic_guest_change_password_faild_title" name="Nejdřív se zaregistruj" />
 		</password>
 		<payment>
 			<text id="generic_discount_payment_title_general" name="Více {0} za peníze!" />
-			<text id="generic_payment_48hdiscount_button" name="V prvních 48 hodinách více zlata" />
-			<text id="generic_payment_48hdiscount_button_general" name="Více {0} v dalších 48 hodinách" />
-			<text id="generic_payment_48hdiscount_copy" name="V následujících 48 hodinách koupit zlato a u vybraných balení obdržet dodatečně {0}%!" />
-			<text id="generic_payment_48hdiscount_copy_1" name="V následujících 48 hodinách při nákupu zlata obdržíš při každém balení extra {0}%!" />
-			<text id="generic_payment_48hdiscount_copy_1_general" name="V prvních 48 hodinách {0} koupit a u všech balíků obdržet {1}% extra!" />
-			<text id="generic_payment_48hdiscount_copy_general" name="V prvních 48 hodinách {0} koupit a u vybraných paketů obdržet {1}% extra!" />
-			<text id="generic_payment_btn" name="K obchodu" />
-			<text id="generic_payment_copy" name="Budeš převeden na platební oddělení." />
-			<text id="generic_payment_discount_button" name="Nyní {0}% více zlata za peníze!" />
-			<text id="generic_payment_discount_copy" name="Kup nyní zlato a obdrž {0}% bonus!" />
-			<text id="generic_payment_discount_copy_general" name="Nyní {0} koupit a obdržet {1}% bonus!" />
-			<text id="generic_payment_discount_general" name="Nyní {0}% více {1} za peníze!" />
-			<text id="generic_payment_discount_generalshort" name="{0}% více za peníze!" />
-			<text id="generic_payment_discount_time" name="JEŠTĚ {0}!" />
+			<text id="generic_payment_48hdiscount_button" name="Víc zlata během prvních 48 hodin" />
+			<text id="generic_payment_48hdiscount_button_general" name="Více {0} během prvních 48 hodin" />
+			<text id="generic_payment_48hdiscount_copy" name="Jen 48 hodin po registraci: Kup si vybrané balíčky zlata a získej {0} % zlata navíc zdarma!" />
+			<text id="generic_payment_48hdiscount_copy_1" name="Jen 48 hodin po registraci: Kup si balíčky zlata a získej {0} % zlata navíc zdarma!" />
+			<text id="generic_payment_48hdiscount_copy_1_general" name="Jen 48 hodin po registraci: Kup si balíčky {0} a získej {1} % navíc zdarma!" />
+			<text id="generic_payment_48hdiscount_copy_general" name="Jen 48 hodin po registraci: Kup si vybrané balíčky {0} a získej {1} % navíc zdarma!" />
+			<text id="generic_payment_btn" name="Do obchodu" />
+			<text id="generic_payment_copy" name="Přesměrováváme tě do obchodu." />
+			<text id="generic_payment_discount_button" name="Teď o {0} % víc zlata!" />
+			<text id="generic_payment_discount_copy" name="Kup si teď zlato a získej bonus {0} %!" />
+			<text id="generic_payment_discount_copy_general" name="Kup si teď {0} a získej bonus {1} %!" />
+			<text id="generic_payment_discount_general" name="Teď o {0} % víc {1} za tvé peníze!" />
+			<text id="generic_payment_discount_generalshort" name="O {0} % víc za tvé peníze!" />
+			<text id="generic_payment_discount_time" name="Zbývá {0}!" />
 			<text id="generic_payment_discount_title" name="Více zlata za peníze!" />
-			<text id="generic_payment_newPrices" name="Od teď! Dlouhodobé snížení cen v splátkovém obchodě! Ušetři peníze!" />
-			<text id="generic_payment_title" name="Platební oddělení" />
+			<text id="generic_payment_newPrices" name="S okamžitou platností! Trvale snížené ceny v našem obchodě! Ušetři skutečné peníze!" />
+			<text id="generic_payment_title" name="Obchod" />
 		</payment>
 		<progressbar>
-			<text id="loading_text_1" name="Najdi tunel přes Cyberspace" />
-			<text id="loading_text_10" name="Rozmísti předměty po světě" />
-			<text id="loading_text_11" name="Namaluj grafiky" />
-			<text id="loading_text_12" name="Vybarvi tlačítka" />
-			<text id="loading_text_13" name="Schovej velikonoční vajíčka" />
-			<text id="loading_text_14" name="Vyhledej uživatelská data" />
-			<text id="loading_text_15" name="Zažeň chyby" />
-			<text id="loading_text_16" name="Nakrm programátory" />
-			<text id="loading_text_17" name="Prověř klienta" />
-			<text id="loading_text_18" name="Otoč přesýpací hodiny" />
-			<text id="loading_text_19" name="Ochlaď systém" />
-			<text id="loading_text_2" name="Namaž olejem ozubená kola" />
-			<text id="loading_text_20" name="Ukonči to" />
-			<text id="loading_text_3" name="Otoč kolem pro křečka" />
-			<text id="loading_text_4" name="Zahřej server" />
-			<text id="loading_text_5" name="Doufám, že vše probíhá dobře" />
-			<text id="loading_text_6" name="Vyzvedni deratizátora" />
-			<text id="loading_text_7" name="Vypočítej komplikované algoritmy" />
-			<text id="loading_text_8" name="Kalibruj proudící kompenzátory" />
-			<text id="loading_text_9" name="Vyrob předměty" />
+			<text id="loading_text_1" name="Hledáme tunel kyberprostorem" />
+			<text id="loading_text_10" name="Rozmísťujeme předměty po světě" />
+			<text id="loading_text_11" name="Malujeme grafiku" />
+			<text id="loading_text_12" name="Vybarvujeme tlačítka" />
+			<text id="loading_text_13" name="Schováváme velikonoční vajíčka" />
+			<text id="loading_text_14" name="Vyhledáváme údaje o uživateli" />
+			<text id="loading_text_15" name="Plašíme bugy" />
+			<text id="loading_text_16" name="Krmíme programátory" />
+			<text id="loading_text_17" name="Experimentujeme s klientem" />
+			<text id="loading_text_18" name="Otáčíme přesýpací hodiny" />
+			<text id="loading_text_19" name="Chladíme systém" />
+			<text id="loading_text_2" name="Mažeme ozubená kola" />
+			<text id="loading_text_20" name="Už to skoro bude" />
+			<text id="loading_text_3" name="Roztáčíme křeččí kolečko" />
+			<text id="loading_text_4" name="Zahříváme server" />
+			<text id="loading_text_5" name="Doufáme, že všechno dobře dopadne" />
+			<text id="loading_text_6" name="Voláme deratizátora" />
+			<text id="loading_text_7" name="Počítáme složité algoritmy" />
+			<text id="loading_text_8" name="Kalibrujeme kondenzátor toku" />
+			<text id="loading_text_9" name="Kutíme předměty" />
 			<text id="loading_text_default" name="Inicializace" />
-			<text id="loading_text_itemXML" name="Stáhnout herní prvky" />
-			<text id="progress_loadfiles" name="Herní grafiky jsou stahovány..." />
-			<text id="progress_serverconnection" name="Spojit s hracím serverem..." />
+			<text id="loading_text_itemXML" name="Načítáme herní prvky" />
+			<text id="progress_loadfiles" name="Načítáme grafiku..." />
+			<text id="progress_serverconnection" name="Připojujeme se k serveru..." />
 		</progressbar>
 		<register>
-			<text id="generic_register_agb_copy" name="Bez všeobecných podmínek by to nešlo. Jednoduše přečíst a tlačítkem na levo potvrdit. Pak se bude pokračovat!" />
-			<text id="generic_register_agb_read" name="Pročíst VOP" />
-			<text id="generic_register_alreadyavatar" name="Uživatel již má avatara." />
-			<text id="generic_register_badword" name="Nesmíš {0} používat ve svém jménu." />
-			<text id="generic_register_btn_agb" name="Akceptovat VOP" />
+			<text id="generic_register_agb_copy" name="Nejdřív si musíš přečíst a přijmout podmínky použití! Potvrď je tlačítkem vlevo a můžeš začít!" />
+			<text id="generic_register_agb_read" name="Přečíst podmínky použití" />
+			<text id="generic_register_alreadyavatar" name="Uživatel už má postavu." />
+			<text id="generic_register_badword" name="Ve jménu nesmíš použít „{0}“." />
+			<text id="generic_register_btn_agb" name="Přijmout podmínky použití" />
 			<text id="generic_register_btn_later" name="Později" />
 			<text id="generic_register_btn_next" name="Dále" />
 			<text id="generic_register_btn_save" name="Uložit" />
-			<text id="generic_register_character" name="Vytvoř vlastní charakter" />
-			<text id="generic_register_copy_0" name="Nyní se zaregistruj zdarma!" />
+			<text id="generic_register_character" name="Vytvoř si postavu" />
+			<text id="generic_register_copy_0" name="Zaregistruj se zdarma!" />
 			<text id="generic_register_copy_1" name="Ulož si stav hry!" />
-			<text id="generic_register_emaillong_copy" name="Tvoje emailová adresa je bohužel krátká." />
-			<text id="generic_register_emailwrong_copy" name="Zadaná emailová adresa není správná." />
-			<text id="generic_register_email_copy" name="E-mailová adresa nesmí být prázdná nebo obsahovat speciální znaky." />
+			<text id="generic_register_emaillong_copy" name="Tvoje e-mailová adresa je bohužel příliš dlouhá." />
+			<text id="generic_register_emailwrong_copy" name="Zadaná e-mailová adresa není platná." />
+			<text id="generic_register_email_copy" name="E-mailová adresa nesmí být prázdná ani obsahovat speciální znaky." />
 			<text id="generic_register_error" name="Registrace selhala" />
 			<text id="generic_register_errormistake" name="Chyba" />
-			<text id="generic_register_error_accountalreadyexists" name="Pod touto emailovou adresou je již přihlášen jeden hráč, sorry." />
-			<text id="generic_register_forfree" name="Zdarma se přihlásit!" />
-			<text id="generic_register_forfree1" name="Zdarma" />
-			<text id="generic_register_letsgo" name="Jdem na to!" />
-			<text id="generic_register_namealreadyused" name="Jméno je již zadané." />
+			<text id="generic_register_error_accountalreadyexists" name="Pod touto e-mailovou adresou už je zaregistrovaný jiný hráč, promiň." />
+			<text id="generic_register_forfree" name="Zaregistruj se zdarma!" />
+			<text id="generic_register_forfree1" name="Zdarma!" />
+			<text id="generic_register_letsgo" name="Jdeme na to!" />
+			<text id="generic_register_namealreadyused" name="Toto jméno už je obsazené." />
 			<text id="generic_register_namenotvalid" name="Zadané jméno je neplatné." />
 			<text id="generic_register_passwordshort_copy" name="Zadané heslo je příliš krátké. Musí se skládat nejméně ze 4 znaků." />
 			<text id="generic_register_passwordwrong_copy" name="Zadané heslo je neplatné." />
 			<text id="generic_register_password_copy" name="Tvé heslo nesmí být prázdné nebo obsahovat speciální znaky." />
-			<text id="generic_register_receivenews" name="Obdržet novinky" />
-			<text id="generic_register_rememberdata" name="Zaznamenat data" />
-			<text id="generic_register_reward" name="Přihlaš se zdarma a obdržíš {0} {1} jako dárek!" />
-			<text id="generic_register_subscribe" name="Přihlášení" />
-			<text id="generic_register_success" name="Úspěšně jsi se zaregistroval." />
+			<text id="generic_register_receivenews" name="Dostávat novinky" />
+			<text id="generic_register_rememberdata" name="Zapamatovat údaje" />
+			<text id="generic_register_reward" name="Zaregistruj se zdarma a získáš {0} {1} jako dárek!" />
+			<text id="generic_register_subscribe" name="Registrace" />
+			<text id="generic_register_success" name="Registrace proběhla úspěšně." />
 			<text id="generic_register_title" name="Chyba v registraci" />
-			<text id="generic_register_unlock" name="Tato funkce neproběhla!" />
+			<text id="generic_register_unlock" name="Odemkni tuto funkci!" />
 		</register>
 		<report>
-			<text id="generic_report_muted_badword1_copy" name="Prosím davej pozor na své vyjadřování. Jinak hrozí zablokování Chatu nebo časové zablokování konta. Důvod: {0}" />
-			<text id="generic_report_muted_badword2_copy" name="Po dobu dní {0} nesmíš z důvodu opakovaného chybného chování používat Chat. Důvod: {1}" />
-			<text id="generic_report_muted_domain1" name="Žádné e-mailové adresy na chatu!" />
-			<text id="generic_report_muted_reported_copy" name="Nekolik hráčů si na tebe stěžovalo. Po dobu {0} nemůžeš používat Chat. Důvod: {1}" />
-			<text id="generic_report_player_copy" name="Opravdu cheš hráče {0} nahlásit?\nPozor! Zneužití této funkce může způsobit zablokování konta." />
+			<text id="generic_report_muted_badword1_copy" name="Tvoje zpráva obsahuje nepovolené slovo. Kontext chatu byl automaticky nahlášen týmu správců. Pokud šlo o omyl, nic se nestane. Chovej se slušně! Důvod: {0}" />
+			<text id="generic_report_muted_badword2_copy" name="Kvůli opakovanému nevhodnému chování nemůžeš po dobu {0} používat chat. Důvod: {1}" />
+			<text id="generic_report_muted_domain1" name="Do chatu nepiš žádné odkazy!" />
+			<text id="generic_report_muted_reported_copy" name="Několik hráčů si na tebe stěžovalo. Po dobu {0} nemůžeš používat chat. Důvod: {1}" />
+			<text id="generic_report_player_copy" name="Opravdu chceš nahlásit hráče {0}?\nPozor! Zneužití této funkce může vést k zablokování tvého účtu." />
 			<text id="generic_report_player_reason_0" name="Urážka" />
 			<text id="generic_report_player_reason_1" name="Sexuální obtěžování" />
 			<text id="generic_report_player_reason_2" name="Rasistický výrok" />
-			<text id="generic_report_player_reason_3" name="Hrozba/Vydírání" />
-			<text id="generic_report_player_reason_title" name="Důvod zprávy:" />
+			<text id="generic_report_player_reason_3" name="Výhrůžky/vydírání" />
+			<text id="generic_report_player_reason_title" name="Důvod nahlášení:" />
 			<text id="generic_report_player_title" name="Nahlásit hráče?" />
-			<text id="generic_report_reported_copy" name="Jiný hráč tě nahlásil u správce. Důvod: {0}" />
+			<text id="generic_report_reported_copy" name="Jiný hráč tě nahlásil správci. Důvod: {0}" />
 		</report>
 		<worlds>
-			<text id="generic_connect" name="Spojit" />
+			<text id="generic_connect" name="Připojit" />
 			<text id="generic_select_world" name="Zvol svět:" />
 			<text id="generic_world" name="Svět: {0}" />
 			<text id="generic_world_international" name="Mezinárodní: {0}" />
