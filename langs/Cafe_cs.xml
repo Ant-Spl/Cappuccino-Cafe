@@ -34,13 +34,13 @@
 	</achievement>
 	<alerts>
 		<text id="alert_addcash_copy" name="Tady si můžeš koupit nebo vydělat zlato/kavárenské dolary." />
-		<text id="alert_addcash_title" name="Platby" />
-		<text id="alert_addFriend_copy" name="Chceš si {0} přidat jako přítele?" />
-		<text id="alert_addFriend_denied_copy" name="{0} bohužel odmítnul tvoji žádost." />
-		<text id="alert_addFriend_denied_title" name="Žádost odmítnuta" />
+		<text id="alert_addcash_title" name="Obchod" />
+		<text id="alert_addFriend_copy" name="Chceš přidat {0} mezi přátele?" />
+		<text id="alert_addFriend_denied_copy" name="{0} bohužel odmítá tvou žádost." />
+		<text id="alert_addFriend_denied_title" name="Žádost odmítnuta!" />
 		<text id="alert_addFriend_title" name="Žádost o přátelství" />
 		<text id="alert_addgold_copy" name="Abys tady mohl nakupovat, musíš se nejdřív zaregistrovat!" />
-		<text id="alert_addgold_title" name="Registrovat" />
+		<text id="alert_addgold_title" name="Registrace" />
 		<text id="alert_avatarcustom_copy" name="Během práce se nemůžeš převlékat!" />
 		<text id="alert_buytiles_copy" name="1. Vyber si jednu dlaždici z\n\n2. Kliknutím na tlačítko myši si vyber požadovaný předmět do kavárny.\n\n3. Pustit" />
 		<text id="alert_buytiles_title" name="Umístit dlaždice?" />
@@ -62,13 +62,13 @@
 		<text id="alert_giftboxfull_copy" name="Tvoje schránka na dárky je plná! Nemůžeš přijmout žádné další dárky od přátel!" />
 		<text id="alert_giftboxfull_title" name="Už nemáš místo!" />
 		<text id="alert_guestchangepassword_copy" name="Heslo si může změnit pouze registrovaný hráč!" />
-		<text id="alert_guestchangepassword_title" name="Nejdřív registrovat" />
+		<text id="alert_guestchangepassword_title" name="Nejdřív se zaregistruj" />
 		<text id="alert_guestcoop_copy" name="Abys mohl spolupracovat, musíš se nejdřív zaregistrovat!" />
 		<text id="alert_guestinvitefriend_copy" name="Jen jako registrovaný hráč můžeš zvát další přátele." />
-		<text id="alert_guestinvitefriend_title" name="Nejdřív zaregistrovat" />
-		<text id="alert_guestlogout_copy" name="Zaregistruj se, aby byl uložen stav tvé hry!" />
-		<text id="alert_guestlogout_title" name="Registrovat" />
-		<text id="alert_help_copy" name="Nejdřív si musíš pomoct sám..." />
+		<text id="alert_guestinvitefriend_title" name="Nejdřív se zaregistruj" />
+		<text id="alert_guestlogout_copy" name="Zaregistruj se a ulož si postup ve hře!" />
+		<text id="alert_guestlogout_title" name="Registrace" />
+		<text id="alert_help_copy" name="Nejdřív si musíš pomoct vlastními silami..." />
 		<text id="alert_help_title" name="Pomoc" />
 		<text id="alert_invitefriend_confirmed_copy" name="Tvoje pozvánka pro {0} byla odeslána!" />
 		<text id="alert_invitefriend_confirmed_title" name="byl pozvaný!" />
@@ -76,30 +76,30 @@
 		<text id="alert_invitefriend_mail" name="E-mailová adresa přítele:" />
 		<text id="alert_invitefriend_myname" name="Tvoje jméno:" />
 		<text id="alert_invitefriend_name" name="Jméno přítele:" />
-		<text id="alert_invitefriend_title" name="Pozvat přítele" />
+		<text id="alert_invitefriend_title" name="Pozvat přátele" />
 		<text id="alert_jobhelp_copy1" name="1. Vzít jídlo z pultu\n2. Obsloužit čekajícího hosta" />
 		<text id="alert_jobhelp_copy2" name="1. Vzít talíř ze stolu \n2. Přinést k pultu" />
 		<text id="alert_jobhelp_header1" name="Obsluhovat hosty" />
 		<text id="alert_jobhelp_header2" name="Odklízet talíře" />
 		<text id="alert_jobhelp_title" name="Tvé úkoly" />
 		<text id="alert_jobrefill_copy" name="Abys mohl pracovat, musíš se nejdřív zaregistrovat." />
-		<text id="alert_jobrefill_title" name="Registrovat" />
+		<text id="alert_jobrefill_title" name="Registrace" />
 		<text id="alert_lostpassword_copy" name="Zadej e-mailovou adresu a my ti pošleme heslo." />
-		<text id="alert_lostpassword_title" name="Zapomenuté heslo" />
-		<text id="alert_marketplace_jobcancled_copy" name="{0} tvoji nabídku práce bohužel odmítnul." />
+		<text id="alert_lostpassword_title" name="Zapomenuté heslo?" />
+		<text id="alert_marketplace_jobcancled_copy" name="{0} bohužel odmítá tvou nabídku práce." />
 		<text id="alert_marketplace_jobcancled_title" name="Práce odmítnuta" />
-		<text id="alert_marketplace_jobempty_copy" name="Vyčerpal jsi dnešní pracovné povolení." />
-		<text id="alert_marketplace_jobempty_title" name="Pracovné povolení vypršelo!" />
+		<text id="alert_marketplace_jobempty_copy" name="Pro dnešek už nemáš žádná pracovní povolení." />
+		<text id="alert_marketplace_jobempty_title" name="Došla ti pracovní povolení!" />
 		<text id="alert_marketplace_jobhired_copy" name="{0} přijal tvoji nabídku práce!" />
 		<text id="alert_marketplace_jobhired_title" name="Práce přijata" />
-		<text id="alert_marketplace_job_copy" name="{0} (level {1}) ti nabídnul práci číšníka. Chceš nabídku přijmout?" />
+		<text id="alert_marketplace_job_copy" name="{0} (úroveň {1}) ti nabízí práci číšníka. Chceš nabídku přijmout?" />
 		<text id="alert_marketplace_job_title" name="Nabídka práce!" />
 		<text id="alert_marketplace_noticeboard_copy" name="Přihlaš se jako uchazeč o práci, nebo jestli jsi tak už udělal, můžeš tady doplnit své pracovní povolení." />
 		<text id="alert_marketplace_noticeboard_title" name="Pracovní povolení" />
-		<text id="alert_marketplace_playerjobempty_copy" name="Hráč již dnes pracoval dost." />
+		<text id="alert_marketplace_playerjobempty_copy" name="Tento hráč už má pro dnešek odpracováno." />
 		<text id="alert_marketplace_playerjobempty_title" name="Práce odmítnuta" />
 		<text id="alert_marketplace_playerleaved_copy" name="Hráč opustil trh." />
-		<text id="alert_marketplace_playerleaved_title" name="Ups" />
+		<text id="alert_marketplace_playerleaved_title" name="Ups!" />
 		<text id="alert_nofreecounter_copy" name="Nemáš žádný volný pult." />
 		<text id="alert_nofreecounter_title" name="Ups!" />
 		<text id="alert_nofridge_copy" name="V kavárně ještě nemáš žádnou lednici. Rozhlédni se v režimu Přestavba a jednu si do kavárny vyber." />
@@ -108,10 +108,10 @@
 		<text id="alert_nojobpermission_title" name="Pozor!" />
 		<text id="alert_register_agb_copy" name="Bez Všeobecných obchodních podmínek to nejde. Přečti si je a potvrď tlačítkem vlevo! Pak můžeš začít." />
 		<text id="alert_register_email_copy" name="E-mailová adresa nesmí být prázdná a nesmí obsahovat zvláštní znaky." />
-		<text id="alert_register_password_copy" name="Heslo nesmí být prázdné a nesmí obsahovat zvláštní znaky." />
+		<text id="alert_register_password_copy" name="Heslo nesmí být prázdné ani obsahovat speciální znaky." />
 		<text id="alert_register_title" name="Chyba v registraci" />
 		<text id="alert_seekingjob_copy" name="Abys mohl pracovat, musíš se nejdřív zaregistrovat." />
-		<text id="alert_seekingjob_title" name="Registrovat" />
+		<text id="alert_seekingjob_title" name="Registrace" />
 		<text id="alert_selldeco_copy" name="Opravdu chceš tento předmět prodat za {0} za kus?" />
 		<text id="alert_selldeco_title" name="Prodat?" />
 		<text id="alert_sellitem_copy" name="Opravdu chceš tento předmět prodat za {0} za kus?" />
@@ -129,14 +129,14 @@
 		<text id="alert_stove_outofreach_title" name="Pozor!" />
 		<text id="alert_unlockitem_copy" name="Nech si tuto přísadu poslat kurýrem! Něco to ale stojí." />
 		<text id="alert_unlockitem_title" name="Doručit kurýrem?" />
-		<text id="alert_userkicked_copy" name="Byl jsi vyhozen z kavárny." />
+		<text id="alert_userkicked_copy" name="Vyhodili tě z kavárny." />
 		<text id="alert_userkicked_title" name="Vyhozen!" />
 		<text id="alert_workinghero_copy" name="Kuchař ještě musí pracovat!" />
 		<text id="alert_workinghero_title" name="Počkej!" />
 	</alerts>
 	<commons>
 		<text id="addgold" name="víc zlata" />
-		<text id="buy" name="koupit" />
+		<text id="buy" name="Koupit" />
 		<text id="cash" name="kavárenské dolary" />
 		<text id="comingsoon" name="*Již brzy*" />
 		<text id="day" name="den" />
@@ -145,15 +145,15 @@
 		<text id="gold" name="zlato" />
 		<text id="hour" name="hodina" />
 		<text id="hours" name="hodin" />
-		<text id="level" name="level" />
+		<text id="level" name="Úroveň" />
 		<text id="logout" name="odhlásit" />
-		<text id="mastery" name="hvězdičkový level" />
+		<text id="mastery" name="Úroveň hvězdičky" />
 		<text id="minute" name="minuta" />
 		<text id="minutes" name="minut" />
 		<text id="new" name="Nové!" />
 		<text id="second" name="sekunda" />
 		<text id="seconds" name="sekund" />
-		<text id="sell" name="prodat" />
+		<text id="sell" name="Prodat" />
 		<text id="usable_character" name="volné postavy" />
 		<text id="XofY" name="{0} z {1}" />
 		<text id="xp" name="XP" />
@@ -659,7 +659,7 @@
 		<text id="coop_desc_long_39" name="Jahodová úroda byla skvělá a šéfkuchař Gabriel se chce o tu sladkost podělit s každým. Pojď ukuchtit nějaké jahodně lahodné dobroty!" />
 		<text id="coop_title_40" name="OMELETY NA MAX!" />
 		<text id="coop_desc_short_40" name="Prostě jich nemůžeš mít dost!" />
-		<text id="coop_desc_long_40" name="Šéfkuchařka Xara chce, aby všichni poznali radost z přípravy a podávání obrovského množství omelet. Jsi na tuto výzvu připraven?" />
+		<text id="coop_desc_long_40" name="Šéfkuchařka Xara chce, aby všichni poznali radost z přípravy a podávání obrovského množství omelet. Přijmeš tuhle výzvu?" />
 		<text id="coop_title_41" name="PÁRTY U BALATONU" />
 		<text id="coop_desc_short_41" name="Pojďme se najíst u jezera!" />
 		<text id="coop_desc_long_41" name="Šéfkuchař Flinsical pořádá pohodové setkání u jezera Balaton. Pomoz s jídlem a občerstvením pro tuto malebnou akci!" />
@@ -704,22 +704,22 @@
 		<text id="coop_desc_long_54" name="Šéfkuchařka YunaStellaris s láskou vzpomíná na staré dobré časy v kavárně... Oživte si tyhle vzpomínky společně!" />
 		<text id="coop_title_55" name="ZAČÍNÁ TO BÝT ŠŤAVNATÉ!" />
 		<text id="coop_desc_short_55" name="Naplň sklenice!" />
-		<text id="coop_desc_long_55" name="Šéfkuchař Joey ti navrhuje tuto misi. Jsi připraven?" />
+		<text id="coop_desc_long_55" name="Šéfkuchař Joey ti navrhuje tuto misi. Jdeš do toho?" />
 		<text id="coop_title_56" name="JE TO JEŠTĚ ŠŤAVNATĚJŠÍ!" />
 		<text id="coop_desc_short_56" name="Ještě víc šťávy!" />
-		<text id="coop_desc_long_56" name="Šéfkuchařka YunaStellaris ti navrhuje tuto misi. Jsi připraven?" />
+		<text id="coop_desc_long_56" name="Šéfkuchařka YunaStellaris ti navrhuje tuto misi. Jdeš do toho?" />
 		<text id="coop_title_57" name="ZAJÍČKŮV RAUT!" />
 		<text id="coop_desc_short_57" name="Mrkvička, lesní plody a zelené dobroty!" />
-		<text id="coop_desc_long_57" name="Šéfkuchařka YunaStellaris ti navrhuje tuto misi. Jsi připraven?" />
+		<text id="coop_desc_long_57" name="Šéfkuchařka YunaStellaris ti navrhuje tuto misi. Jdeš do toho?" />
 		<text id="coop_title_58" name="VZPOMÍNKY DOLLY" />
 		<text id="coop_desc_short_58" name="Chuť minulosti!" />
-		<text id="coop_desc_long_58" name="Šéfkuchař EarthHunt3r ti navrhuje tuto misi. Jsi připraven?" />
+		<text id="coop_desc_long_58" name="Šéfkuchař EarthHunt3r ti navrhuje tuto misi. Jdeš do toho?" />
 		<text id="coop_title_59" name="NETFLIX A RYBY" />
 		<text id="coop_desc_short_59" name="Rybí noc je tu!" />
-		<text id="coop_desc_long_59" name="Šéfkuchařka Mignon ti navrhuje tuto misi. Jsi připraven?" />
+		<text id="coop_desc_long_59" name="Šéfkuchařka Mignon ti navrhuje tuto misi. Jdeš do toho?" />
 		<text id="coop_title_60" name="DIVOKÉ A BLÁZNIVÉ" />
 		<text id="coop_desc_short_60" name="Už to cítíš?" />
-		<text id="coop_desc_long_60" name="Šéfkuchař Celeste ti navrhuje tuto misi. Jsi připraven?" />
+		<text id="coop_desc_long_60" name="Šéfkuchař Celeste ti navrhuje tuto misi. Jdeš do toho?" />
 		<text id="coop_title_61" name="SLADKÉ JAKO JAHODA 2!" />
 		<text id="coop_desc_short_61" name="Sklizeň je ještě lepší!" />
 		<text id="coop_desc_long_61" name="Minulá sklizeň jahod byla vynikající. Letošní sklizeň je z nějakého důvodu ještě větší! Šéfkuchaři Lily_007 a Nightfall potřebují tvou pomoc s přeměnou všech těch jahod v lahodné pokrmy." />
@@ -764,14 +764,14 @@
 		<text id="dialogwin_avatarnameselect_copy" name="Toto jméno už někdo používá. Co třeba:" />
 		<text id="dialogwin_avatarnameselect_title" name="Ups!" />
 		<text id="dialogwin_avatar_btn_random" name="Náhoda" />
-		<text id="dialogwin_bonus_copy_achievement" name="Dosáhl jsi stupně {0} vyznamenání! Srdečné blahopřání!" />
+		<text id="dialogwin_bonus_copy_achievement" name="Získáváš {0}. stupeň tohoto vyznamenání! Gratulujeme!" />
 		<text id="dialogwin_bonus_copy_counter" name="Teď si můžeš koupit další pult." />
 		<text id="dialogwin_bonus_copy_dish" name="Máš přístup k novým receptům:" />
-		<text id="dialogwin_bonus_copy_expand" name="Rozšířil jsi svou kavárnu! Teď máš víc místa pro své hosty, dekorace a mnoho dalšího!" />
+		<text id="dialogwin_bonus_copy_expand" name="Tvoje kavárna byla rozšířena! Teď máš víc místa pro své hosty, dekorace a mnoho dalšího!" />
 		<text id="dialogwin_bonus_copy_fridge" name="Teď si můžeš koupit další lednici." />
 		<text id="dialogwin_bonus_copy_instant" name="Další okamžité uvaření! Jedním kliknutím je jídlo hotové." />
 		<text id="dialogwin_bonus_copy_level2" name="No podívejme! Svou kavárnu můžeš rozšířit a mít tak víc místa pro své hosty!" />
-		<text id="dialogwin_bonus_copy_login" name="Toto se stalo, zatímco jsi byl pryč:" />
+		<text id="dialogwin_bonus_copy_login" name="Toto se stalo během tvé nepřítomnosti:" />
 		<text id="dialogwin_bonus_copy_newwaiter" name="Teď máš nového spolupracovníka! Hosté mohou přijít!" />
 		<text id="dialogwin_bonus_copy_stove" name="Teď si můžeš koupit další sporák." />
 		<text id="dialogwin_bonus_copy_waiter" name="Teď můžeš přijmout dalšího číšníka." />
@@ -816,7 +816,7 @@
 		<text id="dialogwin_coop_btn_quit" name="Přerušit spolupráci" />
 		<text id="dialogwin_coop_extendtime_copy" name="Chceš prodloužit spolupráci za {0} zlata? Zlatý čas: {1} hodin Stříbrný čas: {2} hodin Bronzový čas: {3} hodin" />
 		<text id="dialogwin_coop_extendtime_title" name="Potřebuješ víc času?" />
-		<text id="dialogwin_coop_maxdone" name="Pro dnešek jsi vyčerpal všechny pokusy! Další spolupráci můžeš začít až zítra!" />
+		<text id="dialogwin_coop_maxdone" name="Pro dnešek máš limit spoluprací vyčerpaný! Další můžeš začít až zítra!" />
 		<text id="dialogwin_coop_maxuser" name="Maximální počet účastníků: {0}" />
 		<text id="dialogwin_coop_member" name="Účastníci spolupráce:" />
 		<text id="dialogwin_coop_minlevel" name="Minimální úroveň pro účast: {0}" />
@@ -861,7 +861,7 @@
 		<text id="dialogwin_giftbox_friendlist_empty" name="Každému příteli můžeš poslat jen jeden dárek denně." />
 		<text id="dialogwin_giftbox_friendlist_notavailable" name="Dárky pro přátele můžeš posílat až zase zítra!" />
 		<text id="dialogwin_giftbox_ggsgifts_empty" name="Žádné dárky! Nové dárky získáš v bonusu za přihlášení!" />
-		<text id="dialogwin_giftbox_mygifts_empty" name="Nedostal jsi žádné dárky. Pošli nějaké přátelům, možná ti taky něco pošlou." />
+		<text id="dialogwin_giftbox_mygifts_empty" name="Dnes ti zatím nepřišly žádné dárky. Pošli nějaké přátelům, možná ti taky něco pošlou." />
 		<text id="dialogwin_giftbox_remove" name="Vyhodit" />
 		<text id="dialogwin_giftbox_send" name="Darovat" />
 		<text id="dialogwin_giftbox_sendablegifts_empty" name="Dnes bohužel nemáš žádné dárky." />
@@ -888,13 +888,13 @@
 		<text id="dialogwin_ingamehelp_3_2" name="Body zkušeností dostaneš za servírování jídel. Další možnosti jsou: práce jako číšník, úspěšná spolupráce, vyznamenání nebo servírování nápojů." />
 		<text id="dialogwin_ingamehelp_3_3" name="Tvá oblíbenost určuje, kolik hostů tě navštíví. Tvá oblíbenost stoupá, když odcházejí spokojení, ale může i klesat, když jsou nespokojení. Hosté jsou spokojení, když dostanou něco k jídlu." />
 		<text id="dialogwin_ingamehelp_3_4" name="Kavárenské dolary vyděláš prodejem jídel. Další možnosti jsou: pracovat jako číšník, úspěšná spolupráce nebo vyznamenání." />
-		<text id="dialogwin_ingamehelp_3_5" name="Každý předmět v menu přestavby má úroveň luxusu. To se ukáže na oblíbenosti kavárny. Čím luxusnější, tím lépe..." />
-		<text id="dialogwin_ingamehelp_3_6" name="V menu přestavby najdeš sporáky, pulty, stoly a mnoho jiných předmětů. Buď kreativní!" />
+		<text id="dialogwin_ingamehelp_3_5" name="Každý předmět v režimu Přestavba má úroveň luxusu. To se ukáže na oblíbenosti kavárny. Čím luxusnější, tím lépe..." />
+		<text id="dialogwin_ingamehelp_3_6" name="V režimu Přestavba najdeš sporáky, pulty, stoly a mnoho jiných předmětů. Buď kreativní!" />
 		<text id="dialogwin_ingamehelp_3_7" name="Pokud je tvá kavárna malá, máš možnost ji zvětšit a získat tak více místa pro hosty." />
 		<text id="dialogwin_ingamehelp_4_1" name="Co bych měl ještě vědět?" />
 		<text id="dialogwin_ingamehelp_4_2" name="Na trhu poznáš nové přátele, můžeš najít novou práci nebo chatovat s ostatními hráči." />
 		<text id="dialogwin_ingamehelp_4_3" name="Vyznamenání dostaneš za všemožné akce, jsou doplňkovým zdrojem XP a kavárenských dolarů." />
-		<text id="dialogwin_ingamehelp_4_4" name="Na trhu můžeš najmout ostatní hráče jako číšníky do své kavárny nebo se nechat sám jako číšník najmout." />
+		<text id="dialogwin_ingamehelp_4_4" name="Na trhu můžeš najímat ostatní hráče jako číšníky do své kavárny, nebo se nechat najmout jako číšník u někoho jiného." />
 		<text id="dialogwin_ingamehelp_4_5" name="Spolupráce je společný projekt, na kterém můžeš pracovat se svými přáteli. V případě úspěchu získáš odměnu." />
 		<text id="dialogwin_ingamehelp_4_6" name="Tví číšníci servírují čekajícím hostům hotová jídla a odnášejí špinavé nádobí ze stolů." />
 		<text id="dialogwin_ingamehelp_4_7" name="Uvařená jídla, která se na pult nedostanou včas, se zkazí." />
@@ -915,7 +915,7 @@
 		<text id="dialogwin_instantcooking_title" name="Chceš použít\n„Okamžité uvaření“?" />
 		<text id="dialogwin_jobpaycheck_copy" name="Usilovní číšníci budou náležitě oceněni! Kromě spropitného můžeš sbírat i zkušenosti." />
 		<text id="dialogwin_jobpaycheck_title" name="Účet" />
-		<text id="dialogwin_levelup_copy" name="Dosáhl jsi úrovně {0}!" />
+		<text id="dialogwin_levelup_copy" name="Postupuješ na úroveň {0}!" />
 		<text id="dialogwin_levelup_copy_1" name="Tvá odměna:" />
 		<text id="dialogwin_levelup_copy_2" name="Odemklo se ti:" />
 		<text id="dialogwin_levelup_title" name="NOVÁ ÚROVEŇ" />
@@ -935,7 +935,7 @@
 		<text id="dialogwin_muffinman_onlyonebuy" name="Do své kavárny můžeš umístit jenom jednu pekárnu muffinů!" />
 		<text id="dialogwin_muffinman_placedbet" name="Velmi dobře! Ve kterém muffinu se nachází náplň?" />
 		<text id="dialogwin_muffinman_toohighbet" name="Tak moc vsadit nemůžeš! Tvá maximální sázka může být {0} zlata a {1} kavárenských dolarů!" />
-		<text id="dialogwin_muffinman_wonbet" name="Hmm, chutné! Našel jsi náplň! Zkus to ještě jednou." />
+		<text id="dialogwin_muffinman_wonbet" name="Mňam! Tady je náplň! Zkus to ještě jednou." />
 		<text id="dialogwin_nomoney_avatarchange" name="Nemáš dostatek zlata na převléknutí!" />
 		<text id="dialogwin_nomoney_clean_copy" name="Na čištění sporáku nemáš dost kavárenských dolarů. Čištění stojí 1 kavárenský dolar!" />
 		<text id="dialogwin_nomoney_copy" name="Ups, bohužel nemáš dost kavárenských dolarů/zlata ke koupi tohoto předmětu!" />
@@ -950,7 +950,7 @@
 		<text id="dialogwin_perfectdish_copy" name="Dokonale uvařeno: {0}!\nDej přátelům pár porcí navíc!" />
 		<text id="dialogwin_perfectdish_title" name="Skvělé!" />
 		<text id="dialogwin_presentreceived_copy" name="Tvůj dárek na uvítanou v hodnotě {0} zlata byl připsaný na tvůj účet." />
-		<text id="dialogwin_presentreceived_title" name="Dostal jsi dárek!" />
+		<text id="dialogwin_presentreceived_title" name="Přišel ti dárek!" />
 		<text id="dialogwin_presentreminder_btn_send" name="Odeslat" />
 		<text id="dialogwin_presentreminder_copy1" name="Jednoduše klikni na zlatý odkaz v e-mailu a získej {0} zlata!" />
 		<text id="dialogwin_presentreminder_copy2" name="Ano, odeslat {0} zlata na moji e-mailovou adresu:" />
@@ -962,10 +962,10 @@
 		<text id="dialogwin_refreshfood_btn_clean" name="Očistit" />
 		<text id="dialogwin_refreshfood_btn_refresh" name="Zachránit jídlo" />
 		<text id="dialogwin_refreshfood_title" name="Chceš zachránit své jídlo?" />
-		<text id="dialogwin_register_agbs" name="Akceptovat Všeobecné obchodní podmínky" />
+		<text id="dialogwin_register_agbs" name="Přijmout podmínky použití" />
 		<text id="dialogwin_register_mail" name="E-mail" />
 		<text id="dialogwin_register_password" name="Heslo" />
-		<text id="dialogwin_register_title" name="Registrovat se" />
+		<text id="dialogwin_register_title" name="Registrace" />
 		<text id="dialogwin_sendgift_send" name="Darovat" />
 		<text id="dialogwin_sendgift_titel" name="Darovat..." />
 		<text id="dialogwin_settings_email" name="Zablokovat příjem e-mailů" />
@@ -976,11 +976,11 @@
 		<text id="dialogwin_settings_quality" name="Kvalita" />
 		<text id="dialogwin_settings_cappFancy" name="Přeskočit speciální přísady" />
 		<text id="dialogwin_shippingconfirmation_copy1" name="Klikni na odkaz v e-mailu a vyzvedni si tak zlato." />
-		<text id="dialogwin_shippingconfirmation_copy2" name="Ještě jsi nedostal e-mail? Může to trvat pár minut. Pokud jej nenajdeš ani ve složce spam, pomůže ti naše podpora." />
+		<text id="dialogwin_shippingconfirmation_copy2" name="E-mail pořád nepřišel? Může to trvat pár minut. Pokud jej nenajdeš ani ve složce spam, pomůže ti naše podpora." />
 		<text id="dialogwin_shippingconfirmation_title" name="Zlatý e-mail je venku!" />
 		<text id="dialogwin_smoothiemakerhelp_copy" name="Tady můžeš míchat nápoje a podávat je hostům. Vyber si nápoj a klikni na „Namíchat“. Pro podání nápoje jednoduše klikni na „žíznivé“ hosty, než najdou místo. „Žíznivé“ hosty poznáš podle ikonky nad hlavou." />
 		<text id="dialogwin_smoothiemakerhelp_title" name="Jak prodám nápoje?" />
-		<text id="dialogwin_smoothiemaker_allserved_copy" name="Naservíroval jsi všechny porce! Počkej, až bude Frosty prázdný, a připrav nové nápoje!" />
+		<text id="dialogwin_smoothiemaker_allserved_copy" name="Všechny porce jsou naservírované! Počkej, až bude Frosty prázdný, a připrav nové nápoje!" />
 		<text id="dialogwin_smoothiemaker_nofrosty_btn_toshop" name="Do obchodu" />
 		<text id="dialogwin_smoothiemaker_nofrosty_copy" name="Pokud chceš připravovat nápoje, musíš si nejdřív koupit Frosty!" />
 		<text id="dialogwin_smoothiemaker_nomoney_copy" name="Nemáš dostatek kavárenských dolarů/zlata na namíchání tohoto nápoje!" />
@@ -1005,7 +1005,7 @@
 		<text id="dialogwin_wheeloffortune_beforespin" name="Roztoč kolo štěstí a vyhraj skvělé ceny!" />
 		<text id="dialogwin_wheeloffortune_btn_go" name="Roztočit!" />
 		<text id="dialogwin_wheeloffortune_btn_towheel" name="Ke kolu štěstí" />
-		<text id="dialogwin_wheeloffortune_copy1" name="Roztočil jsi už dnes kolo štěstí?" />
+		<text id="dialogwin_wheeloffortune_copy1" name="Co takhle dnes roztočit kolo štěstí?" />
 		<text id="dialogwin_wheeloffortune_header" name="KOLO ŠTĚSTÍ!" />
 		<text id="dialogwin_wheeloffortune_info" name="První roztočení je zdarma!" />
 		<text id="dialogwin_wheeloffortune_info1" name="Každé další roztočení stojí jedno zlato!" />
@@ -1017,7 +1017,7 @@
 		<text id="dialogwin_wheeloffortune_wonbet" name="Gratulujeme! Tvá výhra:" />
 		<text id="dialogwin_wheeloffortune_woncash" name="Gratulujeme! Tvá výhra ti byla připsána na účet!" />
 		<text id="dialogwin_wheeloffortune_wonfood" name="Gratulujeme! Tvá výhra se nachází ve tvém boxu na dárky!" />
-		<text id="dialogwin_wheeloffortune_wongold" name="Vyhrál jsi zlatý hrnec!" />
+		<text id="dialogwin_wheeloffortune_wongold" name="Vyhráváš zlato!" />
 		<text id="dialogwin_wheeloffortune_wonitem" name="Gratulujeme! Tvá výhra se nachází ve tvém skladu!" />
 		<text id="dialogwin_cookbook_sort_default" name="Řazení: Výchozí" />
 		<text id="dialogwin_cookbook_sort_notmastered" name="Nejdřív nezvládnuté" />
@@ -1116,7 +1116,7 @@
 		<text id="login_errorcode_12" name="Uživatel je už zaregistrován." />
 		<text id="login_errorcode_13" name="Uživatel je už zaregistrován." />
 		<text id="login_errorcode_14" name="Uživatelské jméno nebo heslo je nesprávné!" />
-		<text id="login_errorcode_15" name="Jsi přihlášen." />
+		<text id="login_errorcode_15" name="Tento účet už je přihlášený." />
 		<text id="login_errorcode_16" name="Vyskytla se chyba s tvou postavou. Obrať se prosím na tým podpory." />
 		<text id="login_errorcode_wronglogin" name="Uživatelské jméno nebo heslo je nesprávné!" />
 		<text id="lostpassword_error" name="Pozor!" />
@@ -1133,7 +1133,7 @@
 		<text id="register_errorcode_1" name="Chyba" />
 		<text id="register_errorcode_10" name="Zadané heslo není správné." />
 		<text id="register_errorcode_13" name="Pod touto e-mailovou adresou je už registrovaný jiný hráč. Je nám to líto." />
-		<text id="register_errorcode_14" name="Zadaná e-mailová adresa není správná." />
+		<text id="register_errorcode_14" name="Zadaná e-mailová adresa není platná." />
 		<text id="server_msg_10" name="Server bude restartován. Za chvíli bude opět dostupný. Odhlas se prosím." />
 		<text id="server_msg_title" name="Serverová zpráva:" />
 		<text id="shopbuy_error" name="Není místo!" />
@@ -1141,7 +1141,7 @@
 		<text id="shopdelete_errorcode_41" name="Předmět není dostupný" />
 		<text id="smoothiemaker_error_alreadyserved" name="Tento host je už obsloužen!" />
 		<text id="useraction_error" name="Pozor!" />
-		<text id="useraction_errorcode_2" name="Padla! Už jsi pracoval dost!" />
+		<text id="useraction_errorcode_2" name="Padla! Pro dnešek máš odpracováno!" />
 		<text id="useraction_errorcode_62" name="Nejdřív musíš přinést jídlo z pultu." />
 		<text id="useraction_errorcode_63" name="Než budeš odklízet, přines jídlo hostovi nebo jej vrať zpět na pult." />
 		<text id="versioncheck_error" name="Stará verze!" />
@@ -1331,7 +1331,7 @@
 		<text id="panelwin_login_lostpassword" name="Zapomenuté heslo?" />
 		<text id="panelwin_login_password" name="Heslo" />
 		<text id="panelwin_login_play" name="HRÁT" />
-		<text id="panelwin_login_register" name="REGISTROVAT SE" />
+		<text id="panelwin_login_register" name="ZAREGISTROVAT SE" />
 		<text id="panelwin_login_rememberpassword" name="Uložit heslo" />
 		<text id="panelwin_name_cafe" name="KAVÁRNA" />
 		<text id="panelwin_social_bot" name="Hra" />
@@ -3073,9 +3073,9 @@
 			<text id="generic_comma" name="." />
 			<text id="generic_conningsoon" name="*Již brzy*" />
 			<text id="generic_date" name="Datum" />
-			<text id="generic_day" name="Den" />
+			<text id="generic_day" name="den" />
 			<text id="generic_dayformat" name="{0}.{1}" />
-			<text id="generic_days" name="Dny" />
+			<text id="generic_days" name="dní" />
 			<text id="generic_day_short" name="d" />
 			<text id="generic_decimalseparator" name="." />
 			<text id="generic_email" name="E-mail" />
@@ -3089,29 +3089,29 @@
 			<text id="generic_guest" name="Host" />
 			<text id="generic_help" name="Pomoc" />
 			<text id="generic_high" name="Vysoká" />
-			<text id="generic_hour" name="Hodina" />
-			<text id="generic_hours" name="Hodiny" />
+			<text id="generic_hour" name="hodina" />
+			<text id="generic_hours" name="hodin" />
 			<text id="generic_hour_short" name="hod." />
 			<text id="generic_limited" name="Limitované" />
 			<text id="generic_logout" name="Odhlásit" />
 			<text id="generic_low" name="Nízká" />
 			<text id="generic_medium" name="Střední" />
-			<text id="generic_minute" name="Minuta" />
-			<text id="generic_minutes" name="Minuty" />
+			<text id="generic_minute" name="minuta" />
+			<text id="generic_minutes" name="minut" />
 			<text id="generic_minute_short" name="min." />
 			<text id="generic_moderator" name="Moderátor" />
 			<text id="generic_month" name="měsíc" />
 			<text id="generic_months" name="měsíců" />
-			<text id="generic_music" name="Hudba zap./vyp." />
+			<text id="generic_music" name="Zapnout/vypnout hudbu" />
 			<text id="generic_name" name="Jméno" />
 			<text id="generic_news" name="Novinky" />
 			<text id="generic_options" name="Nastavení" />
 			<text id="generic_quality" name="Kvalita" />
 			<text id="generic_register" name="Uložit a zaregistrovat se" />
-			<text id="generic_second" name="Sekunda" />
-			<text id="generic_seconds" name="Sekundy" />
+			<text id="generic_second" name="sekunda" />
+			<text id="generic_seconds" name="sekund" />
 			<text id="generic_second_short" name="s" />
-			<text id="generic_sound" name="Zvuk zap./vyp." />
+			<text id="generic_sound" name="Zapnout/vypnout zvuk" />
 			<text id="generic_support" name="Podpora" />
 			<text id="generic_today" name="Dnes" />
 			<text id="generic_tomorrow" name="Zítra" />
@@ -3122,13 +3122,13 @@
 		</common>
 		<error>
 			<text id="generic_versioncheck_error" name="Stará verze!" />
-			<text id="generic_versioncheck_errorcode_1" name="Aktualizuj stránku." />
+			<text id="generic_versioncheck_errorcode_1" name="Obnov stránku." />
 		</error>
 		<feeds id="" />
 		<friends>
 			<text id="generic_friends_add_copy" name="Chceš přidat {0} mezi přátele?" />
 			<text id="generic_friends_add_title" name="Žádost o přátelství" />
-			<text id="generic_friends_buddy_btn_morefriends" name="Více přátel!" />
+			<text id="generic_friends_buddy_btn_morefriends" name="Víc přátel!" />
 			<text id="generic_friends_denied_copy" name="{0} odmítá tvou žádost. Au!" />
 			<text id="generic_friends_denied_title" name="Žádost odmítnuta!" />
 			<text id="generic_friends_invite_badword_copy" name="Zadané jméno není povoleno!" />
@@ -3174,7 +3174,7 @@
 			<text id="generic_login_loginname" name="Přihlašovací jméno / e-mail" />
 			<text id="generic_login_lostpassword" name="Zapomenuté heslo?" />
 			<text id="generic_login_lostpassword_copy" name="Zadej svoji e-mailovou adresu a my ti zašleme heslo." />
-			<text id="generic_login_lostpassword_title" name="Zapomenuté heslo" />
+			<text id="generic_login_lostpassword_title" name="Zapomenuté heslo?" />
 			<text id="generic_login_newplayer" name="Jsi tady nový?" />
 			<text id="generic_login_password" name="Heslo" />
 			<text id="generic_login_play" name="HRÁT" />
@@ -3199,7 +3199,7 @@
 			<text id="generic_change_password_copy_newpass" name="Nové heslo:" />
 			<text id="generic_change_password_copy_oldpass" name="Staré heslo:" />
 			<text id="generic_change_password_copy_send" name="Nové heslo ti bylo zasláno na tvou e-mailovou adresu." />
-			<text id="generic_change_password_error_failed" name="Promiň, ale tohle není tvoje staré heslo." />
+			<text id="generic_change_password_error_failed" name="Je nám líto, ale tohle není tvé staré heslo." />
 			<text id="generic_change_password_error_success" name="Heslo bylo úspěšně změněno!" />
 			<text id="generic_change_password_faild_copy" name="Nové heslo musí mít víc než 2 znaky a staré heslo musí být zadané správně!" />
 			<text id="generic_change_password_faild_specialcharacters" name="Heslo nesmí být prázdné ani obsahovat speciální znaky." />
@@ -3257,7 +3257,7 @@
 		<register>
 			<text id="generic_register_agb_copy" name="Nejdřív si musíš přečíst a přijmout podmínky použití! Potvrď je tlačítkem vlevo a můžeš začít!" />
 			<text id="generic_register_agb_read" name="Přečíst podmínky použití" />
-			<text id="generic_register_alreadyavatar" name="Uživatel už má postavu." />
+			<text id="generic_register_alreadyavatar" name="Tento uživatel už má postavu." />
 			<text id="generic_register_badword" name="Ve jménu nesmíš použít „{0}“." />
 			<text id="generic_register_btn_agb" name="Přijmout podmínky použití" />
 			<text id="generic_register_btn_later" name="Později" />
@@ -3269,7 +3269,7 @@
 			<text id="generic_register_emaillong_copy" name="Tvoje e-mailová adresa je bohužel příliš dlouhá." />
 			<text id="generic_register_emailwrong_copy" name="Zadaná e-mailová adresa není platná." />
 			<text id="generic_register_email_copy" name="E-mailová adresa nesmí být prázdná ani obsahovat speciální znaky." />
-			<text id="generic_register_error" name="Registrace selhala" />
+			<text id="generic_register_error" name="Registrace se nezdařila" />
 			<text id="generic_register_errormistake" name="Chyba" />
 			<text id="generic_register_error_accountalreadyexists" name="Pod touto e-mailovou adresou už je zaregistrovaný jiný hráč, promiň." />
 			<text id="generic_register_forfree" name="Zaregistruj se zdarma!" />
@@ -3279,7 +3279,7 @@
 			<text id="generic_register_namenotvalid" name="Zadané jméno je neplatné." />
 			<text id="generic_register_passwordshort_copy" name="Zadané heslo je příliš krátké. Musí se skládat nejméně ze 4 znaků." />
 			<text id="generic_register_passwordwrong_copy" name="Zadané heslo je neplatné." />
-			<text id="generic_register_password_copy" name="Tvé heslo nesmí být prázdné nebo obsahovat speciální znaky." />
+			<text id="generic_register_password_copy" name="Heslo nesmí být prázdné ani obsahovat speciální znaky." />
 			<text id="generic_register_receivenews" name="Dostávat novinky" />
 			<text id="generic_register_rememberdata" name="Zapamatovat údaje" />
 			<text id="generic_register_reward" name="Zaregistruj se zdarma a získáš {0} {1} jako dárek!" />
