@@ -1317,61 +1317,61 @@
 	<loggedin_msg id="" />
 	<panels>
 		<text id="panelwin_buddy_btn_morefriends" name="Víc přátel!" />
-		<text id="panelwin_deco_dragtip_copy" name="Aby si mohl použít tento předmět, vem ho do kavárny." />
-		<text id="panelwin_deco_dragtip_title" name="upozornění" />
-		<text id="panelwin_deco_nomore_expansion" name="Zatím nejsou k dispozici žádné další rozšíření." />
-		<text id="panelwin_deco_objectcount_counter" name="Aby sis mohl koupit nový pult, musíš dosáhnout level {0}.Nebo dej starý pult pryč z kavárny a kup jiný pult." />
-		<text id="panelwin_deco_objectcount_fridge" name="Aby sis mohl koupit novou lednici, músíš dosáhnout level {0}. Nebo dej starou lednici pryč z kavárny a kup jinou." />
-		<text id="panelwin_deco_objectcount_nomore_counter" name="Nemůžeš koupit žádný další pult!" />
-		<text id="panelwin_deco_objectcount_nomore_fridge" name="Nemůžeš koupit žádnou další lednici!" />
-		<text id="panelwin_deco_objectcount_nomore_stove" name="Nemůžeš koupit žádný další sporák!" />
-		<text id="panelwin_deco_objectcount_stove" name="Aby sis mohl koupit nový sporák, musíš dosáhnout level {0}. Nebo dej starý sporák pryč z kavárny a kup jiný sporák." />
-		<text id="panelwin_login_email" name="přihlasovací jméno/ e-mail" />
-		<text id="panelwin_login_login" name="přihlásit se" />
-		<text id="panelwin_login_lostpassword" name="zapomněli jste heslo?" />
-		<text id="panelwin_login_password" name="heslo" />
-		<text id="panelwin_login_play" name="okamžitě hrát" />
-		<text id="panelwin_login_register" name="registrovat se" />
-		<text id="panelwin_login_rememberpassword" name="uložit heslo" />
-		<text id="panelwin_name_cafe" name="kavárna" />
-		<text id="panelwin_social_bot" name="chat kavárny" />
-		<text id="panelwin_social_comein" name="vstoupil do kavárny" />
-		<text id="panelwin_social_comeinmarketplace" name="vstoupil na trh" />
-		<text id="panelwin_social_goout" name="opustil kavárnu" />
-		<text id="panelwin_social_gooutmarketplace" name="opustil trh" />
+		<text id="panelwin_deco_dragtip_copy" name="Pokud chceš tento předmět použít, přetáhni ho do kavárny." />
+		<text id="panelwin_deco_dragtip_title" name="Upozornění" />
+		<text id="panelwin_deco_nomore_expansion" name="Zatím nejsou k dispozici žádná další rozšíření." />
+		<text id="panelwin_deco_objectcount_counter" name="Na další pult potřebuješ úroveň {0}. Můžeš sem ale přetáhnout starý pult a koupit si místo něj nový." />
+		<text id="panelwin_deco_objectcount_fridge" name="Na další lednici potřebuješ úroveň {0}. Můžeš sem ale přetáhnout starou lednici a koupit si místo ní novou." />
+		<text id="panelwin_deco_objectcount_nomore_counter" name="Zatím si nemůžeš koupit žádný další pult!" />
+		<text id="panelwin_deco_objectcount_nomore_fridge" name="Zatím si nemůžeš koupit žádnou další lednici!" />
+		<text id="panelwin_deco_objectcount_nomore_stove" name="Zatím si nemůžeš koupit žádný další sporák!" />
+		<text id="panelwin_deco_objectcount_stove" name="Na další sporák potřebuješ úroveň {0}. Můžeš sem ale přetáhnout starý sporák a koupit si místo něj nový." />
+		<text id="panelwin_login_email" name="Přihlašovací jméno / e-mail" />
+		<text id="panelwin_login_login" name="PŘIHLÁSIT SE" />
+		<text id="panelwin_login_lostpassword" name="Zapomenuté heslo?" />
+		<text id="panelwin_login_password" name="Heslo" />
+		<text id="panelwin_login_play" name="HRÁT" />
+		<text id="panelwin_login_register" name="REGISTROVAT SE" />
+		<text id="panelwin_login_rememberpassword" name="Uložit heslo" />
+		<text id="panelwin_name_cafe" name="KAVÁRNA" />
+		<text id="panelwin_social_bot" name="Hra" />
+		<text id="panelwin_social_comein" name="přichází do kavárny" />
+		<text id="panelwin_social_comeinmarketplace" name="přichází na trh" />
+		<text id="panelwin_social_goout" name="odchází z kavárny" />
+		<text id="panelwin_social_gooutmarketplace" name="odchází z trhu" />
 		<text id="panelwin_social_noingamefriends" name="Ještě nemáš žádné přátele!" />
-		<text id="panelwin_social_noplayerincafe" name="Momentálně jsi tady sám." />
+		<text id="panelwin_social_noplayerincafe" name="Bohužel tu teď nikdo další není." />
 		<text id="panelwin_social_say" name=":" />
-		<text id="panelwin_social_standardanswer" name="Brzy tady budeš moct chatovat s ostatními hráči v tvé kavárně!" />
-		<text id="panelwin_social_welcome_marketplace" name="Vítej! Klikni na černou tabuli, jestli hledáš práci!" />
-		<text id="panelwin_social_welcome_mycafe" name="vítejte" />
-		<text id="panelwin_social_writeable" name="Jenom registrovaní hráči od levelu 1 mohou používat chat." />
+		<text id="panelwin_social_standardanswer" name="Brzy budeš moct ve své kavárně chatovat s ostatními hráči!" />
+		<text id="panelwin_social_welcome_marketplace" name="Vítej! Pokud hledáš práci, klikni na černou tabuli!" />
+		<text id="panelwin_social_welcome_mycafe" name="Vítej v kavárně! Přejeme ti skvělou zábavu. Pokud potřebuješ pomoc, chceš nahlásit hráče nebo máš dotaz, přidej se na náš Discord a ozvi se nám!" />
+		<text id="panelwin_social_writeable" name="Chat mohou používat jen zaregistrovaní hráči od úrovně 1." />
 		<text id="capp_cooking_confirm_cancel" name="Zrušit" />
-		<text id="capp_dekoshop_buy_multiple_copy" name="Purchase directly into your furniture inventory." />
-		<text id="capp_dekoshop_buy_multiple_title" name="Buy multiple" />
-		<text id="capp_dekoshop_buy_multiple_tooltip" name="Buy multiple into storage" />
-		<text id="capp_dekoshop_buy_multiple_unavailable_copy" name="Not enough currency or storage capacity for this purchase." />
-		<text id="capp_dekoshop_buy_multiple_unavailable_title" name="Cannot buy more" />
-		<text id="capp_dekoshop_exclusive_tooltip" name="Cappuccino Exclusive Item" />
-		<text id="capp_discarddish_confirm_button" name="Throw away" />
-		<text id="capp_discarddish_confirm_copy" name="Throw away “{0}”? This cannot be undone." />
-		<text id="capp_discarddish_confirm_title" name="Throw this dish away?" />
-		<text id="capp_instantcook_confirm_copy" name="Spend {1} gold to finish cooking “{0}” now?" />
-		<text id="capp_instantcook_confirm_title" name="Instant cooking" />
-		<text id="capp_instantcook_confirm_tooltip" name="Finish cooking now" />
-		<text id="capp_wheelx10_confirm_title" name="Wheel of Fortune" />
-		<text id="capp_wheelx10_confirm_copy" name="Sure to spin the wheel 10 times?" />
-		<text id="capp_wheelx10_confirm_note" name="(This will only appear once per session, and it&apos;s meant to prevent misclicks.)" />
-		<text id="capp_wheelx10_confirm_button" name="Spin x10" />
-		<text id="capp_wheelx10_confirm_cancel" name="Cancel" />
-		<text id="capp_wheelx10_needgold" name="You need {0} gold to spin x10" />
-		<text id="capp_mastery_cooked" name="Cooked: {0}" />
-		<text id="panelwin_deco_sort_default" name="Sort: Default" />
-		<text id="panelwin_deco_sort_newest" name="Newest released" />
-		<text id="panelwin_deco_sort_cash_asc" name="Price (Cash): low to high" />
-		<text id="panelwin_deco_sort_cash_desc" name="Price (Cash): high to low" />
-		<text id="panelwin_deco_sort_gold_asc" name="Price (Gold): low to high" />
-		<text id="panelwin_deco_sort_gold_desc" name="Price (Gold): high to low" />
+		<text id="capp_dekoshop_buy_multiple_copy" name="Nakup rovnou do svého skladu nábytku." />
+		<text id="capp_dekoshop_buy_multiple_title" name="Koupit více kusů" />
+		<text id="capp_dekoshop_buy_multiple_tooltip" name="Koupit více kusů do skladu" />
+		<text id="capp_dekoshop_buy_multiple_unavailable_copy" name="Na tento nákup nemáš dost peněz nebo místa ve skladu." />
+		<text id="capp_dekoshop_buy_multiple_unavailable_title" name="Víc kusů koupit nelze" />
+		<text id="capp_dekoshop_exclusive_tooltip" name="Exkluzivní předmět Cappuccino" />
+		<text id="capp_discarddish_confirm_button" name="Vyhodit" />
+		<text id="capp_discarddish_confirm_copy" name="Vyhodit „{0}“? Tuto akci nelze vrátit zpět." />
+		<text id="capp_discarddish_confirm_title" name="Vyhodit toto jídlo?" />
+		<text id="capp_instantcook_confirm_copy" name="Chceš za {1} zlata okamžitě dokončit vaření „{0}“?" />
+		<text id="capp_instantcook_confirm_title" name="Okamžité uvaření" />
+		<text id="capp_instantcook_confirm_tooltip" name="Okamžitě dokončit vaření" />
+		<text id="capp_wheelx10_confirm_title" name="Kolo štěstí" />
+		<text id="capp_wheelx10_confirm_copy" name="Opravdu chceš roztočit kolo 10×?" />
+		<text id="capp_wheelx10_confirm_note" name="(Tato otázka se zobrazí jen jednou za hru a má zabránit nechtěnému kliknutí.)" />
+		<text id="capp_wheelx10_confirm_button" name="Roztočit 10×" />
+		<text id="capp_wheelx10_confirm_cancel" name="Zrušit" />
+		<text id="capp_wheelx10_needgold" name="Na roztočení 10× potřebuješ {0} zlata." />
+		<text id="capp_mastery_cooked" name="Uvařeno: {0}" />
+		<text id="panelwin_deco_sort_default" name="Řazení: Výchozí" />
+		<text id="panelwin_deco_sort_newest" name="Nejnovější" />
+		<text id="panelwin_deco_sort_cash_asc" name="Cena v dolarech: od nejnižší" />
+		<text id="panelwin_deco_sort_cash_desc" name="Cena v dolarech: od nejvyšší" />
+		<text id="panelwin_deco_sort_gold_asc" name="Cena ve zlatě: od nejnižší" />
+		<text id="panelwin_deco_sort_gold_desc" name="Cena ve zlatě: od nejvyšší" />
 	</panels>
 	<preparestep>
 		<text id="preparestep_bananasplit_banana" name="oloupeš banány" />
