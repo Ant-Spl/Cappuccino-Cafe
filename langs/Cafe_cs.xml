@@ -301,8 +301,8 @@
 		<text id="cookstep_cheesedish2" name="Strouhání sýra" />
 		<text id="cookstep_cheesefondue1" name="Pečení chleba" />
 		<text id="cookstep_cheesefondue2" name="Ohřívání sýra" />
-		<text id="cookstep_cherriecake1" name="míchat přísady" />
-		<text id="cookstep_cherriecake2" name="Pečení koláče" />
+		<text id="cookstep_cherriecake1" name="Míchání přísad" />
+		<text id="cookstep_cherriecake2" name="Pečení dortu" />
 		<text id="cookstep_cherrycompote1" name="Vaření třešní" />
 		<text id="cookstep_cherrycompote2" name="Chladnutí" />
 		<text id="cookstep_chickenburger1" name="Smažení kuřete" />
@@ -322,7 +322,7 @@
 		<text id="cookstep_chocolatefondue1" name="Rozpouštění čokolády" />
 		<text id="cookstep_chocolatefondue2" name="Míchání smetany" />
 		<text id="cookstep_christmasturkey1" name="Vaření zeleniny v páře" />
-		<text id="cookstep_christmasturkey2" name="Pečení krocanu" />
+		<text id="cookstep_christmasturkey2" name="Pečení krocana" />
 		<text id="cookstep_cookieplate1" name="Vykrajování těsta" />
 		<text id="cookstep_cookieplate2" name="Pečení sušenek" />
 		<text id="cookstep_cornonthecob1" name="Vaření kukuřice" />
@@ -414,7 +414,7 @@
 		<text id="cookstep_stewedrhubarb1" name="Vaření rebarbory" />
 		<text id="cookstep_stewedrhubarb2" name="Chladnutí" />
 		<text id="cookstep_strawberrycake1" name="Pečení korpusu" />
-		<text id="cookstep_strawberrycake2" name="Zdobení koláče" />
+		<text id="cookstep_strawberrycake2" name="Zdobení dortu" />
 		<text id="cookstep_strawberrymousse1" name="Rozmixování jahod" />
 		<text id="cookstep_strawberrymousse2" name="Šlehání pěny" />
 		<text id="cookstep_stuffedpeppers1" name="Plnění paprik" />
@@ -453,7 +453,7 @@
 		<text id="cookstep_borschtsch2" name="Dokončení boršče" />
 		<text id="cookstep_strawberrysalad1" name="Míchání přísad" />
 		<text id="cookstep_strawberrysalad2" name="Vrstvení salátu" />
-		<text id="cookstep_fishnoodlesalad1" name="Vaření nudlí" />
+		<text id="cookstep_fishnoodlesalad1" name="Vaření těstovin" />
 		<text id="cookstep_fishnoodlesalad2" name="Přidávání rybích kousků" />
 		<text id="cookstep_croissant1" name="Míchání těsta" />
 		<text id="cookstep_croissant2" name="Pečení" />
@@ -841,7 +841,7 @@
 		<text id="dialogwin_decoshophelp_copy_1" name="Nábytek a dekorace mají úroveň luxusu. V součtu to zvýší úroveň tvé kavárny! Jak luxusní je tvoje kavárna?" />
 		<text id="dialogwin_decoshophelp_title" name="Uskladnit nábytek/dekorace?" />
 		<text id="dialogwin_decoshophelp_title_1" name="Úroveň luxusu?" />
-		<text id="dialogwin_dishmastery_copy_0" name="Za {0} jsi obdržel hvězdičku!" />
+		<text id="dialogwin_dishmastery_copy_0" name="Získáváš hvězdičku za „{0}“!" />
 		<text id="dialogwin_dishmastery_copy_1" name="Dej svým přátelům pár porcí navíc!" />
 		<text id="dialogwin_dishmastery_info" name="S každou hvězdičkou bude tvůj pokrm lepší!" />
 		<text id="dialogwin_dishmastery_title" name="Nová hvězdička!" />
@@ -1944,7 +1944,7 @@
 		<text id="preparestep_strawberrysalad_oil" name="pokapeš olivovým olejem" />
 		<text id="preparestep_fishnoodlesalad_fish" name="nakrájíš rybu" />
 		<text id="preparestep_fishnoodlesalad_oil" name="rozpálíš olej" />
-		<text id="preparestep_fishnoodlesalad_pasta" name="uvaříš nudle" />
+		<text id="preparestep_fishnoodlesalad_pasta" name="uvaříš těstoviny" />
 		<text id="preparestep_fishnoodlesalad_garlic" name="nasekáš česnek" />
 		<text id="preparestep_croissant_flour" name="připravíš těsto" />
 		<text id="preparestep_croissant_chocolate" name="připravíš čokoládový dip" />
@@ -2617,210 +2617,210 @@
 		<text id="preparestep_whitechocmousse_vanilla" name="vyškrábeš vanilku" />
 	</preparestep_fancy>
 	<recipe>
-		<text id="recipe_bananasplit" name="Bananasplit" />
+		<text id="recipe_bananasplit" name="Banana split" />
 		<text id="recipe_brigadeiro" name="Brigadeiro" />
-		<text id="recipe_beefstew" name="guláš" />
-		<text id="recipe_pizzasalad" name="Pizza with Salad" />
-		<text id="recipe_tripleomelette" name="Triple Omelette" />
-		<text id="recipe_chocolatewaffles" name="Chocolate Waffles" />
-		<text id="recipe_spanishomelette" name="Spanish Omelette" />
-		<text id="recipe_sausagepasta" name="Sausage Spaghetti" />
-		<text id="recipe_applepie" name="Apple Pie" />
+		<text id="recipe_beefstew" name="Dušené hovězí" />
+		<text id="recipe_pizzasalad" name="Pizza se salátem" />
+		<text id="recipe_tripleomelette" name="Trojitá omeleta" />
+		<text id="recipe_chocolatewaffles" name="Čokoládové vafle" />
+		<text id="recipe_spanishomelette" name="Španělská omeleta" />
+		<text id="recipe_sausagepasta" name="Špagety s párky" />
+		<text id="recipe_applepie" name="Jablečný koláč" />
 		<text id="recipe_ramen" name="Ramen" />
-		<text id="recipe_corncake" name="Corn Cake" />
+		<text id="recipe_corncake" name="Kukuřičný dort" />
 		<text id="recipe_feijoada" name="Feijoada" />
-		<text id="recipe_pinapjuice" name="Pineapple Juice" />
-		<text id="recipe_orangejuice" name="Orange Juice" />
-		<text id="recipe_discodrinks" name="Disco Drinks" />
-		<text id="recipe_applejuice" name="Apple Juice" />
-		<text id="recipe_rjuice" name="Rhubarb Juice" />
-		<text id="recipe_cherryjuice" name="Cherry Juice" />
-		<text id="recipe_strawberryjuice" name="Strawberry Juice" />
+		<text id="recipe_pinapjuice" name="Ananasový džus" />
+		<text id="recipe_orangejuice" name="Pomerančový džus" />
+		<text id="recipe_discodrinks" name="Disko nápoje" />
+		<text id="recipe_applejuice" name="Jablečný džus" />
+		<text id="recipe_rjuice" name="Rebarborový džus" />
+		<text id="recipe_cherryjuice" name="Třešňový džus" />
+		<text id="recipe_strawberryjuice" name="Jahodový džus" />
 		<text id="recipe_cappuccino" name="Cappuccino" />
-		<text id="recipe_duckalcitrus" name="Duck à l&apos;Citrus" />
-		<text id="recipe_ducktatters" name="Duck with Pasta Taters" />
+		<text id="recipe_duckalcitrus" name="Kachna na citrusech" />
+		<text id="recipe_ducktatters" name="Kachna s těstovinami a bramborami" />
 		<text id="recipe_langos" name="Lángos" />
 		<text id="recipe_nasilemak" name="Nasi Lemak" />
-		<text id="recipe_citrusjuice" name="Citrus Juice" />
-		<text id="recipe_carrotcake" name="Carrot Cake" />
-		<text id="recipe_carrotjuice" name="Carrot Juice" />
+		<text id="recipe_citrusjuice" name="Limonáda" />
+		<text id="recipe_carrotcake" name="Mrkvový dort" />
+		<text id="recipe_carrotjuice" name="Mrkvový džus" />
 		<text id="recipe_francesinha" name="Francesinha" />
 		<text id="recipe_dorayaki" name="Dorayaki" />
-		<text id="recipe_tiramisu" name="Tiramisù" />
-		<text id="recipe_pridecupcakes" name="Pride Cupcakes" />
+		<text id="recipe_tiramisu" name="Tiramisu" />
+		<text id="recipe_pridecupcakes" name="Duhové muffiny" />
 		<text id="recipe_ratatouille" name="Ratatouille" />
-		<text id="recipe_hotcherryricepudding" name="Rice Pudding with Hot Cherries" />
-		<text id="recipe_coconutcake" name="Coconut Cake" />
-		<text id="recipe_paodequeijo" name="Brazilian Cheese Bread" />
+		<text id="recipe_hotcherryricepudding" name="Mléčná rýže s horkými třešněmi" />
+		<text id="recipe_coconutcake" name="Kokosový dort" />
+		<text id="recipe_paodequeijo" name="Brazilské sýrové bochánky" />
 		<text id="recipe_baiaodedois" name="Baião de Dois" />
-		<text id="recipe_bakedalaska" name="Baked Alaska" />
-		<text id="recipe_butterchicken" name="Butter Chicken" />
-		<text id="recipe_chickenbiryani" name="Chicken Biriyani" />
-		<text id="recipe_cottagepotatoes" name="Cottage Potatoes" />
-		<text id="recipe_cuzcuzcomovo" name="Couscous with Egg" />
-		<text id="recipe_malaichickennaan" name="Malai Chicken Naan" />
-		<text id="recipe_veganplate" name="Vegan Plate" />
-		<text id="recipe_neapolitancake" name="Neapolitan Cake" />
-		<text id="recipe_strawberrycheesecake" name="Strawberry Cheesecake" />
-		<text id="recipe_combomeal" name="Combo Meal" />
-		<text id="recipe_zcordonbleu" name="Zagreb Cordon Bleu" />
-		<text id="recipe_brazilianpastel" name="Brazilian Pastel w/ Drink" />
+		<text id="recipe_bakedalaska" name="Pečená Aljaška" />
+		<text id="recipe_butterchicken" name="Máslové kuře" />
+		<text id="recipe_chickenbiryani" name="Kuřecí biryani" />
+		<text id="recipe_cottagepotatoes" name="Brambory s tvarohem" />
+		<text id="recipe_cuzcuzcomovo" name="Kuskus s vejcem" />
+		<text id="recipe_malaichickennaan" name="Naan s kuřetem malai" />
+		<text id="recipe_veganplate" name="Veganský talíř" />
+		<text id="recipe_neapolitancake" name="Neapolský dort" />
+		<text id="recipe_strawberrycheesecake" name="Jahodový cheesecake" />
+		<text id="recipe_combomeal" name="Burgerové menu" />
+		<text id="recipe_zcordonbleu" name="Záhřebský řízek" />
+		<text id="recipe_brazilianpastel" name="Brazilský pastel s nápojem" />
 		<text id="recipe_lechonkawali" name="Lechon Kawali" />
-		<text id="recipe_sweetpizza" name="Sweet Pizza" />
-		<text id="recipe_shakshuka" name="Shakshuka" />
-		<text id="recipe_matildacake" name="Matilda Cake" />
-		<text id="recipe_birthdaycake" name="Icy Birthday Cake" />
-		<text id="recipe_chickennuggets" name="Chicken Nuggets" />
-		<text id="recipe_lavenderlemoncake" name="Lavender Lemon Cake" />
-		<text id="recipe_potatosoup" name="Potato Soup" />
-		<text id="recipe_chocochipcake" name="Choco Chip Cake" />
-		<text id="recipe_cakewithtoy" name="Cake with Toy" />
-		<text id="recipe_goldencake" name="Golden Cake" />
-		<text id="recipe_tofusandwich" name="Tofu Sandwich" />
-		<text id="recipe_tofupizza" name="Tofu Pizza" />
-		<text id="recipe_orangecheesecake" name="Orange Cheesecake" />
-		<text id="recipe_goulash" name="Goulash" />
-		<text id="recipe_extravagantmeal" name="Extravagant Meal" />
-		<text id="recipe_trendymeal" name="Trendy Meal" />
-		<text id="recipe_instantnoodles" name="Instant Noodles" />
-		<text id="recipe_sausagesoup" name="Farmer&apos;s Sausage Soup" />
-		<text id="recipe_lemoncheesecake" name="Lemon Cheesecake" />
-		<text id="recipe_blackforestcherrycake" name="švarcvaldský višňový dort" />
-		<text id="recipe_cheeseburger" name="cheeseburger" />
-		<text id="recipe_cheesedish" name="sýrový talíř" />
-		<text id="recipe_cheesefondue" name="sýrové fondue" />
-		<text id="recipe_cherriecake" name="Třešňový koláč" />
-		<text id="recipe_cherrycompote" name="třešňový kompot" />
-		<text id="recipe_chickenburger" name="kuřecí burger" />
-		<text id="recipe_chickensalad" name="kuřecí salát" />
-		<text id="recipe_chickensoup" name="kuřecí polévka" />
-		<text id="recipe_chiliconcarne" name="chilli con carne" />
-		<text id="recipe_chocmousse" name="čokoládová pěna" />
-		<text id="recipe_chocolatecake" name="čokoládový koláč" />
-		<text id="recipe_chocolatecheesecake" name="tvarohovo čokoládový koláč" />
-		<text id="recipe_chocolatefondue" name="čokoládové fondue" />
-		<text id="recipe_christmasturkey" name="vánoční pečeně" />
-		<text id="recipe_cookieplate" name="tác sušenek" />
-		<text id="recipe_cornonthecob" name="kukuřičný klas" />
-		<text id="recipe_curry" name="kari" />
-		<text id="recipe_duckalorange" name="kachna na pomerančích" />
-		<text id="recipe_easterdish" name="gurmánský velikonoční talíř" />
-		<text id="recipe_englishbreakfast" name="anglická snídaně" />
-		<text id="recipe_fishandchips" name="fish and chips" />
-		<text id="recipe_friedpotatoes" name="opékané brambory" />
-		<text id="recipe_fruitpudding" name="ovocný koláč" />
-		<text id="recipe_fruitsalad" name="ovocný salát" />
-		<text id="recipe_greensalad" name="zahradní salát" />
+		<text id="recipe_sweetpizza" name="Sladká pizza" />
+		<text id="recipe_shakshuka" name="Šakšuka" />
+		<text id="recipe_matildacake" name="Matildin dort" />
+		<text id="recipe_birthdaycake" name="Narozeninový dort s polevou" />
+		<text id="recipe_chickennuggets" name="Kuřecí nugety" />
+		<text id="recipe_lavenderlemoncake" name="Levandulovo-citronový dort" />
+		<text id="recipe_potatosoup" name="Bramboračka" />
+		<text id="recipe_chocochipcake" name="Dortík s čokoládovými kousky" />
+		<text id="recipe_cakewithtoy" name="Dort s hračkou" />
+		<text id="recipe_goldencake" name="Zlatý dort" />
+		<text id="recipe_tofusandwich" name="Sendvič s tofu" />
+		<text id="recipe_tofupizza" name="Pizza s tofu" />
+		<text id="recipe_orangecheesecake" name="Pomerančový cheesecake" />
+		<text id="recipe_goulash" name="Guláš" />
+		<text id="recipe_extravagantmeal" name="Extravagantní jídlo" />
+		<text id="recipe_trendymeal" name="Trendy jídlo" />
+		<text id="recipe_instantnoodles" name="Instantní nudle" />
+		<text id="recipe_sausagesoup" name="Selská klobásová polévka" />
+		<text id="recipe_lemoncheesecake" name="Citronový cheesecake" />
+		<text id="recipe_blackforestcherrycake" name="Schwarzwaldský dort" />
+		<text id="recipe_cheeseburger" name="Cheeseburger" />
+		<text id="recipe_cheesedish" name="Sýrový talíř" />
+		<text id="recipe_cheesefondue" name="Sýrové fondue" />
+		<text id="recipe_cherriecake" name="Třešňový dort" />
+		<text id="recipe_cherrycompote" name="Třešňový kompot" />
+		<text id="recipe_chickenburger" name="Kuřecí burger" />
+		<text id="recipe_chickensalad" name="Kuřecí salát" />
+		<text id="recipe_chickensoup" name="Kuřecí polévka" />
+		<text id="recipe_chiliconcarne" name="Chilli con carne" />
+		<text id="recipe_chocmousse" name="Čokoládová pěna" />
+		<text id="recipe_chocolatecake" name="Čokoládový dort" />
+		<text id="recipe_chocolatecheesecake" name="Čokoládový cheesecake" />
+		<text id="recipe_chocolatefondue" name="Čokoládové fondue" />
+		<text id="recipe_christmasturkey" name="Vánoční krocan" />
+		<text id="recipe_cookieplate" name="Tác sušenek" />
+		<text id="recipe_cornonthecob" name="Kukuřičný klas" />
+		<text id="recipe_curry" name="Kari" />
+		<text id="recipe_duckalorange" name="Kachna na pomerančích" />
+		<text id="recipe_easterdish" name="Velikonoční košík" />
+		<text id="recipe_englishbreakfast" name="Anglická snídaně" />
+		<text id="recipe_fishandchips" name="Fish and chips" />
+		<text id="recipe_friedpotatoes" name="Opékané brambory" />
+		<text id="recipe_fruitpudding" name="Ovocný dort" />
+		<text id="recipe_fruitsalad" name="Ovocný salát" />
+		<text id="recipe_greensalad" name="Zahradní salát" />
 		<text id="recipe_gumbo" name="Gumbo" />
-		<text id="recipe_hamburger" name="hamburger" />
-		<text id="recipe_hotcherrywaffles" name="vafle s horkými třešněmi" />
-		<text id="recipe_jamspongepudding" name="meruňkový puding" />
-		<text id="recipe_lasagne" name="lasagne" />
-		<text id="recipe_macncheese" name="Mac&apos;n&apos;Cheese" />
-		<text id="recipe_maplepancakes" name="lívance s javorovým sirupem" />
-		<text id="recipe_marblecake" name="bábovka" />
-		<text id="recipe_mexicansalad" name="mexický fazolový salát" />
-		<text id="recipe_minestrone" name="minestrone" />
-		<text id="recipe_mixedsalad" name="míchaný salát" />
+		<text id="recipe_hamburger" name="Hamburger" />
+		<text id="recipe_hotcherrywaffles" name="Vafle s horkými třešněmi" />
+		<text id="recipe_jamspongepudding" name="Piškotový pudink s džemem" />
+		<text id="recipe_lasagne" name="Lasagne" />
+		<text id="recipe_macncheese" name="Mac and cheese" />
+		<text id="recipe_maplepancakes" name="Lívance s javorovým sirupem" />
+		<text id="recipe_marblecake" name="Bábovka" />
+		<text id="recipe_mexicansalad" name="Mexický fazolový salát" />
+		<text id="recipe_minestrone" name="Minestrone" />
+		<text id="recipe_mixedsalad" name="Míchaný salát" />
 		<text id="recipe_nasigoreng" name="Nasi Goreng" />
-		<text id="recipe_newyorkcheesecake" name="New York Cheescake" />
-		<text id="recipe_noodlesalad" name="těstovinový salát" />
+		<text id="recipe_newyorkcheesecake" name="Newyorský cheesecake" />
+		<text id="recipe_noodlesalad" name="Těstovinový salát" />
 		<text id="recipe_omelette" name="Omeleta" />
-		<text id="recipe_onionsoup" name="zapekaná cibulová polévka" />
-		<text id="recipe_goldenomelette" name="Golden Omelette" />
-		<text id="recipe_peasoup" name="hrášková polévka" />
-		<text id="recipe_pizza" name="pizza" />
-		<text id="recipe_pizzahawaii" name="pizza Hawai" />
-		<text id="recipe_pizzatonno" name="pizza Tonno" />
-		<text id="recipe_porkroastwithcrackling" name="pečeně" />
-		<text id="recipe_potatosalad" name="bramborový salát" />
-		<text id="recipe_redberrycompote" name="ovocný krém" />
-		<text id="recipe_ricepudding" name="mléčná rýže s jablečnou kaší" />
-		<text id="recipe_roastchicken" name="pečené kuře" />
-		<text id="recipe_sandwich" name="sendvič" />
-		<text id="recipe_scouse" name="labskaus" />
-		<text id="recipe_spagetti" name="boloňské špagety" />
-		<text id="recipe_spareribs" name="marinované žebírka" />
-		<text id="recipe_steak" name="steakové menu" />
-		<text id="recipe_steakkidneypie" name="steak a ledvinkový koláč" />
-		<text id="recipe_stewedrhubarb" name="rebarborový kompot" />
-		<text id="recipe_strawberrycake" name="jahodový koláč" />
-		<text id="recipe_strawberrymousse" name="jahodová pěna" />
-		<text id="recipe_stuffedpeppers" name="plněná paprika" />
-		<text id="recipe_sundayfeast" name="nedělní jídlo" />
-		<text id="recipe_sushi" name="sushi" />
-		<text id="recipe_toadinahole" name="hovězí v těstě" />
-		<text id="recipe_toast" name="toast Hawaii" />
-		<text id="recipe_tofuburger" name="tofu burger" />
-		<text id="recipe_tomatosoup" name="rajčatová polévka" />
+		<text id="recipe_onionsoup" name="Zapékaná cibulová polévka" />
+		<text id="recipe_goldenomelette" name="Zlatá omeleta" />
+		<text id="recipe_peasoup" name="Hrášková polévka" />
+		<text id="recipe_pizza" name="Pizza" />
+		<text id="recipe_pizzahawaii" name="Pizza Hawaii" />
+		<text id="recipe_pizzatonno" name="Pizza Tonno" />
+		<text id="recipe_porkroastwithcrackling" name="Vepřová pečeně s kůrčičkou" />
+		<text id="recipe_potatosalad" name="Bramborový salát" />
+		<text id="recipe_redberrycompote" name="Kompot z červeného ovoce" />
+		<text id="recipe_ricepudding" name="Mléčná rýže s jablečnou kaší" />
+		<text id="recipe_roastchicken" name="Pečené kuře" />
+		<text id="recipe_sandwich" name="Sendvič" />
+		<text id="recipe_scouse" name="Labskaus" />
+		<text id="recipe_spagetti" name="Boloňské špagety" />
+		<text id="recipe_spareribs" name="Marinovaná žebírka" />
+		<text id="recipe_steak" name="Steakové menu" />
+		<text id="recipe_steakkidneypie" name="Koláč s hovězím a ledvinkami" />
+		<text id="recipe_stewedrhubarb" name="Rebarborový kompot" />
+		<text id="recipe_strawberrycake" name="Jahodový dort" />
+		<text id="recipe_strawberrymousse" name="Jahodová pěna" />
+		<text id="recipe_stuffedpeppers" name="Plněné papriky" />
+		<text id="recipe_sundayfeast" name="Nedělní oběd" />
+		<text id="recipe_sushi" name="Sushi" />
+		<text id="recipe_toadinahole" name="Párky v těstíčku" />
+		<text id="recipe_toast" name="Toast Hawaii" />
+		<text id="recipe_tofuburger" name="Tofu burger" />
+		<text id="recipe_tomatosoup" name="Rajčatová polévka" />
 		<text id="recipe_trifle" name="Trifle" />
-		<text id="recipe_veganstirfry" name="vegánska pánvička" />
-		<text id="recipe_vegetablesoup" name="zeleninová polévka" />
-		<text id="recipe_veggiecurry" name="zelenina na kari" />
-		<text id="recipe_veggielasagne" name="zeleninové lasagne" />
-		<text id="recipe_whitechoccheesecake" name="cheesecake s bílou čokoládou" />
-		<text id="recipe_whitechocmousse" name="pěna z bílé čokolády" />
+		<text id="recipe_veganstirfry" name="Veganská pánvička" />
+		<text id="recipe_vegetablesoup" name="Zeleninová polévka" />
+		<text id="recipe_veggiecurry" name="Zeleninové kari" />
+		<text id="recipe_veggielasagne" name="Zeleninové lasagne" />
+		<text id="recipe_whitechoccheesecake" name="Cheesecake s bílou čokoládou" />
+		<text id="recipe_whitechocmousse" name="Pěna z bílé čokolády" />
 		<text id="recipe_coxinha" name="Coxinha" />
-		<text id="recipe_pinksoup" name="Pink Soup" />
-		<text id="recipe_borschtsch" name="Borschtsch" />
-		<text id="recipe_strawberrysalad" name="Strawberry Salad" />
-		<text id="recipe_fishnoodlesalad" name="Fish Noodle Salad" />
+		<text id="recipe_pinksoup" name="Růžová polévka" />
+		<text id="recipe_borschtsch" name="Boršč" />
+		<text id="recipe_strawberrysalad" name="Jahodový salát" />
+		<text id="recipe_fishnoodlesalad" name="Těstovinový salát s rybou" />
 		<text id="recipe_croissant" name="Croissant" />
-		<text id="recipe_vegetariansushi" name="Vegetarian Sushi" />
-		<text id="recipe_passionfruitmousse" name="Passion Fruit Mousse" />
-		<text id="recipe_passionfruitfondue" name="Passion Fruit Fondue" />
-		<text id="recipe_passionfruitjuice" name="Passion Fruit Juice" />
-		<text id="recipe_passionfruitcheesecake" name="Passion Fruit Cheesecake" />
-		<text id="recipe_pietray" name="Pie Banquet" />
-		<text id="recipe_meatstuffedpeppers" name="Meat Stuffed Peppers" />
-		<text id="recipe_gourmetcheesedish" name="Gourmet Cheese Table" />
-		<text id="recipe_bluecheesefondue" name="Blue Cheese Fondue" />
-		<text id="recipe_pumpkinpie" name="Pumpkin Pie" />
-		<text id="recipe_pumpkincake" name="Pumpkin Cake" />
-		<text id="recipe_sugarglazeroastchicken" name="Sugar Glaze R. Chicken" />
-		<text id="recipe_pumpkinsoup" name="Pumpkin Soup" />
-		<text id="recipe_pumpkinfondue" name="Pumpkin Fondue" />
-		<text id="recipe_krabbypatty" name="Krabby Patty" />
+		<text id="recipe_vegetariansushi" name="Vegetariánské sushi" />
+		<text id="recipe_passionfruitmousse" name="Marakujová pěna" />
+		<text id="recipe_passionfruitfondue" name="Marakujové fondue" />
+		<text id="recipe_passionfruitjuice" name="Marakujový džus" />
+		<text id="recipe_passionfruitcheesecake" name="Marakujový cheesecake" />
+		<text id="recipe_pietray" name="Koláčová hostina" />
+		<text id="recipe_meatstuffedpeppers" name="Papriky plněné masem" />
+		<text id="recipe_gourmetcheesedish" name="Gurmánský sýrový talíř" />
+		<text id="recipe_bluecheesefondue" name="Fondue s plísňovým sýrem" />
+		<text id="recipe_pumpkinpie" name="Dýňový koláč" />
+		<text id="recipe_pumpkincake" name="Dýňový dort" />
+		<text id="recipe_sugarglazeroastchicken" name="Glazované pečené kuře" />
+		<text id="recipe_pumpkinsoup" name="Dýňová polévka" />
+		<text id="recipe_pumpkinfondue" name="Dýňové fondue" />
+		<text id="recipe_krabbypatty" name="Krabí hambáč" />
 		<text id="recipe_pumpkinspicelatte" name="Pumpkin Spice Latte" />
-		<text id="recipe_spookymousse" name="Spooky Mousse" />
-		<text id="recipe_fallchips" name="Fall Chips" />
-		<text id="recipe_orangecompote" name="Orange Compote" />
-		<text id="recipe_citruscompote" name="Citrus Compote" />
-		<text id="recipe_pierogi" name="Pierogi" />
-		<text id="recipe_fourcheesepizza" name="Four Cheese Pizza" />
-		<text id="recipe_superchocolatecake" name="Super Chocolate Cake" />
-		<text id="recipe_chickencurry" name="Chicken Curry" />
-		<text id="recipe_spookyfondue" name="Spooky Fondue" />
-		<text id="recipe_simplefruitsalad" name="Simple Fruit Salad" />
-		<text id="recipe_whitechocpizza" name="White Choc Pizza" />
-		<text id="recipe_icecream" name="Ice Cream" />
-		<text id="recipe_cookieswithmilk" name="Cookies with Milk" />
-		<text id="recipe_bananasmoothie" name="Banana Smoothie" />
-		<text id="recipe_fourseasonspizza" name="4 Seasons Pizza" />
-		<text id="recipe_elegantcake" name="Elegant Cake" />
-		<text id="recipe_leolavacake" name="Spicy Leo Lava Cake" />
-		<text id="recipe_chocolatemilkshake" name="Chocolate Milkshake" />
-		<text id="recipe_coconutmilkshake" name="Coconut Milkshake" />
-		<text id="recipe_strawberrymilkshake" name="Strawberry Milkshake" />
-		<text id="recipe_neapolitanmilkshake" name="Neapolitan Milkshake" />
-		<text id="recipe_bluemoonmilkshake" name="Blue Moon Milkshake" />
+		<text id="recipe_spookymousse" name="Strašidelná pěna" />
+		<text id="recipe_fallchips" name="Podzimní chipsy" />
+		<text id="recipe_orangecompote" name="Pomerančový kompot" />
+		<text id="recipe_citruscompote" name="Citrusový kompot" />
+		<text id="recipe_pierogi" name="Pirohy" />
+		<text id="recipe_fourcheesepizza" name="Pizza Quattro formaggi" />
+		<text id="recipe_superchocolatecake" name="Super čokoládový dort" />
+		<text id="recipe_chickencurry" name="Kuřecí kari" />
+		<text id="recipe_spookyfondue" name="Strašidelné fondue" />
+		<text id="recipe_simplefruitsalad" name="Jednoduchý ovocný salát" />
+		<text id="recipe_whitechocpizza" name="Pizza s bílou čokoládou" />
+		<text id="recipe_icecream" name="Zmrzlina" />
+		<text id="recipe_cookieswithmilk" name="Sušenky s mlékem" />
+		<text id="recipe_bananasmoothie" name="Banánové smoothie" />
+		<text id="recipe_fourseasonspizza" name="Pizza Quattro stagioni" />
+		<text id="recipe_elegantcake" name="Elegantní dort" />
+		<text id="recipe_leolavacake" name="Pikantní lávový dortík Leo" />
+		<text id="recipe_chocolatemilkshake" name="Čokoládový milkshake" />
+		<text id="recipe_coconutmilkshake" name="Kokosový milkshake" />
+		<text id="recipe_strawberrymilkshake" name="Jahodový milkshake" />
+		<text id="recipe_neapolitanmilkshake" name="Neapolský milkshake" />
+		<text id="recipe_bluemoonmilkshake" name="Milkshake Blue Moon" />
 		<text id="recipe_toastwithjelly" name="Toast s medúzím želé" />
 		<text id="recipe_jellyfishjellypudding" name="Pudink z medúzího želé" />
 		<text id="recipe_ggcoffee" name="GG káva" />
 	</recipe>
 	<recipes_fastfood>
-		<text id="recipe_smoothiemaker_greensmoothie" name="Zelený smoothie" />
-		<text id="recipe_smoothiemaker_defensepotion" name="Defense Potion" />
-		<text id="recipe_smoothiemaker_milk" name="Milk" />
-		<text id="recipe_smoothiemaker_soymilk" name="Soy Milk" />
-		<text id="recipe_smoothiemaker_icedcoffee" name="Iced Coffee" />
-		<text id="recipe_smoothiemaker_kiba" name="Višňovo-babánový smoothie" />
+		<text id="recipe_smoothiemaker_greensmoothie" name="Zelené smoothie" />
+		<text id="recipe_smoothiemaker_defensepotion" name="Obranný lektvar" />
+		<text id="recipe_smoothiemaker_milk" name="Mléko" />
+		<text id="recipe_smoothiemaker_soymilk" name="Sójové mléko" />
+		<text id="recipe_smoothiemaker_icedcoffee" name="Ledová káva" />
+		<text id="recipe_smoothiemaker_kiba" name="Třešňovo-banánové smoothie" />
 		<text id="recipe_smoothiemaker_cola" name="Cappu-Cola" />
-		<text id="recipe_smoothiemaker_acai" name="Açaí Smoothie" />
+		<text id="recipe_smoothiemaker_acai" name="Açaí smoothie" />
 		<text id="recipe_smoothiemaker_orangesoda" name="Funta" />
-		<text id="recipe_smoothiemaker_guarana" name="Brazilian Guaraná" />
-		<text id="recipe_smoothiemaker_pinacolada" name="Virgin Colada" />
-		<text id="recipe_smoothiemaker_tomatojuice" name="rajčatová šťáva" />
+		<text id="recipe_smoothiemaker_guarana" name="Brazilská guarana" />
+		<text id="recipe_smoothiemaker_pinacolada" name="Piña colada" />
+		<text id="recipe_smoothiemaker_tomatojuice" name="Rajčatový džus" />
 		<text id="recipe_smoothiemaker_swimmingpool" name="Swimming Pool" />
 		<text id="recipe_smoothiemaker_caipirinha" name="Caipirinha" />
 		<text id="recipe_smoothiemaker_pinklady" name="Pink Lady" />
