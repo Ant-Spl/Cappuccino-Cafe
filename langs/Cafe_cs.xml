@@ -2854,153 +2854,153 @@
 		<text id="btn_text_yes" name="Ano" />
 	</std_buttons>
 	<tooltips>
-		<text id="tt_Basic_Achievement_Boughtdeco" name="počet koupených dekorací" />
-		<text id="tt_Basic_Achievement_Boughtingredients" name="počet koupených přísad" />
-		<text id="tt_Basic_Achievement_Cookingcount" name="počet uvařených pokrmů" />
-		<text id="tt_Basic_Achievement_Coopcount" name="počet realizovaných spoluprací" />
-		<text id="tt_Basic_Achievement_Coopgoldcount" name="počet realizovaných zlatých spoluprací" />
-		<text id="tt_Basic_Achievement_Curiercount" name="počet objednání kurýra" />
-		<text id="tt_Basic_Achievement_Differentdishes" name="počet uvařených pokrmů" />
-		<text id="tt_Basic_Achievement_Earnedchips" name="vydělané kavárenské dolary" />
-		<text id="tt_Basic_Achievement_Fancycount" name="počet použitých speciálních přísad" />
-		<text id="tt_Basic_Achievement_Firenpc" name="počet propuštených číšníků" />
-		<text id="tt_Basic_Achievement_Instantcount" name="počet ihned rychle uvařených pokrmů" />
-		<text id="tt_Basic_Achievement_Jobclean" name="talíř odklizen" />
-		<text id="tt_Basic_Achievement_Jobserve" name="talíř odklizen" />
-		<text id="tt_Basic_Achievement_Masteies" name="počet obdržených hvězdiček" />
-		<text id="tt_Basic_Achievement_Masteriesgold" name="počet obdržených zlatých hvězdiček" />
-		<text id="tt_Basic_Achievement_Muffinmancash" name="Vyhrát kavárenské dolary v pekárně muffinů" />
-		<text id="tt_Basic_Achievement_Muffinmangold" name="Vyhrál jsi zlato v pekárně muffinů" />
-		<text id="tt_Basic_Achievement_Overcookedfoods" name="počet pokažených jídel" />
-		<text id="tt_Basic_Achievement_Servingcountmeals" name="počet uvařených hlavních jídel" />
-		<text id="tt_Basic_Achievement_Servingcountsalads" name="počet připravených salátů" />
-		<text id="tt_Basic_Achievement_Servingcountsnacks" name="počet připravených svačin" />
-		<text id="tt_Basic_Achievement_Servingcountsoups" name="počet uvařených polévek" />
-		<text id="tt_Basic_Achievement_Servingcountsweets" name="počet uvařených sladkých jídel" />
-		<text id="tt_Basic_Achievement_Servingcountvegans" name="počet uvařených bezmasích pokrmů" />
-		<text id="tt_Basic_Achievement_Servingscount" name="počet prodaných porcí" />
-		<text id="tt_Basic_Achievement_Solditems" name="počet prodaných dekorací a nábytku" />
-		<text id="tt_Basic_Achievement_Spentchips" name="vynaložené kavárenské dolary" />
-		<text id="tt_Basic_Achievement_Spentgold" name="vynaložené zlato" />
-		<text id="tt_Basic_Achievement_Wheeloffortune" name="Počet výher na kole štěstí" />
+		<text id="tt_Basic_Achievement_Boughtdeco" name="Počet koupených dekorací" />
+		<text id="tt_Basic_Achievement_Boughtingredients" name="Počet koupených přísad" />
+		<text id="tt_Basic_Achievement_Cookingcount" name="Počet uvařených pokrmů" />
+		<text id="tt_Basic_Achievement_Coopcount" name="Počet dokončených spoluprací" />
+		<text id="tt_Basic_Achievement_Coopgoldcount" name="Počet spoluprací splněných ve zlatém čase" />
+		<text id="tt_Basic_Achievement_Curiercount" name="Počet doručení kurýrem" />
+		<text id="tt_Basic_Achievement_Differentdishes" name="Počet různých uvařených pokrmů" />
+		<text id="tt_Basic_Achievement_Earnedchips" name="Vydělané kavárenské dolary" />
+		<text id="tt_Basic_Achievement_Fancycount" name="Počet použitých speciálních přísad" />
+		<text id="tt_Basic_Achievement_Firenpc" name="Počet propuštěných číšníků" />
+		<text id="tt_Basic_Achievement_Instantcount" name="Počet okamžitě uvařených pokrmů" />
+		<text id="tt_Basic_Achievement_Jobclean" name="Počet uklizených talířů při práci číšníka" />
+		<text id="tt_Basic_Achievement_Jobserve" name="Počet naservírovaných jídel při práci číšníka" />
+		<text id="tt_Basic_Achievement_Masteies" name="Počet získaných hvězdiček" />
+		<text id="tt_Basic_Achievement_Masteriesgold" name="Počet získaných zlatých hvězdiček" />
+		<text id="tt_Basic_Achievement_Muffinmancash" name="Kavárenské dolary vyhrané v pekárně muffinů" />
+		<text id="tt_Basic_Achievement_Muffinmangold" name="Zlato vyhrané v pekárně muffinů" />
+		<text id="tt_Basic_Achievement_Overcookedfoods" name="Počet zkažených jídel" />
+		<text id="tt_Basic_Achievement_Servingcountmeals" name="Počet uvařených hlavních jídel" />
+		<text id="tt_Basic_Achievement_Servingcountsalads" name="Počet připravených salátů" />
+		<text id="tt_Basic_Achievement_Servingcountsnacks" name="Počet připravených svačin" />
+		<text id="tt_Basic_Achievement_Servingcountsoups" name="Počet uvařených polévek" />
+		<text id="tt_Basic_Achievement_Servingcountsweets" name="Počet připravených sladkých jídel" />
+		<text id="tt_Basic_Achievement_Servingcountvegans" name="Počet uvařených vegetariánských pokrmů" />
+		<text id="tt_Basic_Achievement_Servingscount" name="Počet prodaných porcí" />
+		<text id="tt_Basic_Achievement_Solditems" name="Počet prodaných dekorací a nábytku" />
+		<text id="tt_Basic_Achievement_Spentchips" name="Utracené kavárenské dolary" />
+		<text id="tt_Basic_Achievement_Spentgold" name="Utracené zlato" />
+		<text id="tt_Basic_Achievement_Wheeloffortune" name="Počet roztočení kola štěstí" />
 		<text id="tt_byAmount" name="{0} z {1}" />
-		<text id="tt_byLevel" name="od levelu {0}" />
-		<text id="tt_CafeActionPanel_btn_achievements" name="vyznamenání" />
-		<text id="tt_CafeActionPanel_btn_cookbook" name="kuchařská kniha" />
-		<text id="tt_CafeActionPanel_btn_coop" name="spolupráce" />
-		<text id="tt_CafeActionPanel_btn_decoshop" name="přestavět" />
-		<text id="tt_CafeActionPanel_btn_gifts" name="dárky" />
-		<text id="tt_CafeActionPanel_btn_ingredientshop" name="obchod s přísadami" />
-		<text id="tt_CafeActionPanel_btn_market" name="trh" />
-		<text id="tt_CafeActionPanel_btn_owncafe" name="moje kavárna" />
-		<text id="tt_CafeActionPanel_btn_staff" name="personál" />
-		<text id="tt_CafeAvatarCreationDialog_btn_bottoms" name="Dolné díly" />
+		<text id="tt_byLevel" name="Od úrovně {0}" />
+		<text id="tt_CafeActionPanel_btn_achievements" name="Vyznamenání" />
+		<text id="tt_CafeActionPanel_btn_cookbook" name="Kuchařská kniha" />
+		<text id="tt_CafeActionPanel_btn_coop" name="Spolupráce" />
+		<text id="tt_CafeActionPanel_btn_decoshop" name="Přestavba" />
+		<text id="tt_CafeActionPanel_btn_gifts" name="Dárky" />
+		<text id="tt_CafeActionPanel_btn_ingredientshop" name="Obchod s přísadami" />
+		<text id="tt_CafeActionPanel_btn_market" name="Trh" />
+		<text id="tt_CafeActionPanel_btn_owncafe" name="Moje kavárna" />
+		<text id="tt_CafeActionPanel_btn_staff" name="Personál" />
+		<text id="tt_CafeAvatarCreationDialog_btn_bottoms" name="Spodní díly" />
 		<text id="tt_CafeAvatarCreationDialog_btn_boy" name="Kluk" />
 		<text id="tt_CafeAvatarCreationDialog_btn_girl" name="Holka" />
 		<text id="tt_CafeAvatarCreationDialog_btn_hair" name="Barva vlasů" />
 		<text id="tt_CafeAvatarCreationDialog_btn_skin" name="Barva pleti" />
-		<text id="tt_CafeAvatarCreationDialog_btn_tops" name="Horné díly" />
-		<text id="tt_CafeClearStoveDialog_btn_instantcook" name="ihned uvařit" />
-		<text id="tt_CafeClearStoveDialog_btn_instantcook_na" name="Dnes už nemůžeš použít ´ihned uvařit&apos;" />
-		<text id="tt_CafeClearStoveDialog_instantButton" name="ihned uvařit" />
+		<text id="tt_CafeAvatarCreationDialog_btn_tops" name="Horní díly" />
+		<text id="tt_CafeClearStoveDialog_btn_instantcook" name="Okamžité uvaření" />
+		<text id="tt_CafeClearStoveDialog_btn_instantcook_na" name="Dnes už nemůžeš použít „Okamžité uvaření“." />
+		<text id="tt_CafeClearStoveDialog_instantButton" name="Okamžité uvaření" />
 		<text id="tt_CafeIngredientShopDialog_btn_bulkCappuccino" name="Hromadný nákup" />
-		<text id="tt_CafeCookBookDialog_0" name="sladké jídla" />
-		<text id="tt_CafeCookBookDialog_1" name="hlavní jídla" />
-		<text id="tt_CafeCookBookDialog_2" name="polévky" />
-		<text id="tt_CafeCookBookDialog_3" name="saláty" />
-		<text id="tt_CafeCookBookDialog_4" name="vegetariánske" />
-		<text id="tt_CafeCookBookDialog_5" name="svačiny" />
-		<text id="tt_CafeCookBookDialog_btn_cook" name="vařit" />
+		<text id="tt_CafeCookBookDialog_0" name="Sladká jídla" />
+		<text id="tt_CafeCookBookDialog_1" name="Hlavní jídla" />
+		<text id="tt_CafeCookBookDialog_2" name="Polévky" />
+		<text id="tt_CafeCookBookDialog_3" name="Saláty" />
+		<text id="tt_CafeCookBookDialog_4" name="Vegetariánská" />
+		<text id="tt_CafeCookBookDialog_5" name="Svačiny" />
+		<text id="tt_CafeCookBookDialog_btn_cook" name="Vařit" />
 		<text id="tt_CafeCookBookDialog_btn_cook_disabled" name="Chybí ti přísady!" />
-		<text id="tt_CafeCookBookDialog_btn_mastery" name="ještě {0} do hvězdičkového levelu {1} klikni pro detaily" />
-		<text id="tt_CafeCookBookDialog_btn_shop" name="obchod s přísadami" />
-		<text id="tt_CafeDekoShopPanel_btn_close" name="zpět do kavárny" />
-		<text id="tt_CafeDekoShopPanel_btn_deko" name="upravit" />
-		<text id="tt_CafeDekoShopPanel_btn_deko_Chair" name="židle" />
-		<text id="tt_CafeDekoShopPanel_btn_deko_Deko" name="dekorace" />
-		<text id="tt_CafeDekoShopPanel_btn_deko_Door" name="dveře" />
-		<text id="tt_CafeDekoShopPanel_btn_deko_Table" name="stoly" />
-		<text id="tt_CafeDekoShopPanel_btn_deko_Tiles" name="podlahy" />
-		<text id="tt_CafeDekoShopPanel_btn_deko_Wall" name="zdi" />
-		<text id="tt_CafeDekoShopPanel_btn_deko_Wallobject" name="nástenné dekorace" />
-		<text id="tt_CafeDekoShopPanel_btn_expansion" name="rozšíření" />
-		<text id="tt_CafeDekoShopPanel_btn_functional" name="spotřebiče" />
-		<text id="tt_CafeDekoShopPanel_btn_functional_Counter" name="pulty" />
+		<text id="tt_CafeCookBookDialog_btn_mastery" name="Ještě {0} do hvězdičky úrovně {1}. Kliknutím zobrazíš podrobnosti." />
+		<text id="tt_CafeCookBookDialog_btn_shop" name="Obchod s přísadami" />
+		<text id="tt_CafeDekoShopPanel_btn_close" name="Zpět do kavárny" />
+		<text id="tt_CafeDekoShopPanel_btn_deko" name="Upravit" />
+		<text id="tt_CafeDekoShopPanel_btn_deko_Chair" name="Židle" />
+		<text id="tt_CafeDekoShopPanel_btn_deko_Deko" name="Dekorace" />
+		<text id="tt_CafeDekoShopPanel_btn_deko_Door" name="Dveře" />
+		<text id="tt_CafeDekoShopPanel_btn_deko_Table" name="Stoly" />
+		<text id="tt_CafeDekoShopPanel_btn_deko_Tiles" name="Podlahy" />
+		<text id="tt_CafeDekoShopPanel_btn_deko_Wall" name="Zdi" />
+		<text id="tt_CafeDekoShopPanel_btn_deko_Wallobject" name="Nástěnné dekorace" />
+		<text id="tt_CafeDekoShopPanel_btn_expansion" name="Rozšíření" />
+		<text id="tt_CafeDekoShopPanel_btn_functional" name="Spotřebiče" />
+		<text id="tt_CafeDekoShopPanel_btn_functional_Counter" name="Pulty" />
 		<text id="tt_CafeDekoShopPanel_btn_functional_Extras" name="Extra" />
-		<text id="tt_CafeDekoShopPanel_btn_functional_Fridge" name="lednice" />
-		<text id="tt_CafeDekoShopPanel_btn_functional_Stove" name="sporáky" />
-		<text id="tt_CafeDekoShopPanel_btn_invitefriends" name="Jestli si chceš koupit toto rozšíření, potřebuješ ještě {0} síťových přátel!" />
-		<text id="tt_CafeDekoShopPanel_btn_sell" name="vzít předmět na prodej" />
-		<text id="tt_CafeDekoShopPanel_cashexpansion" name="Jestli si chceš koupit toto rozšíření za kavárenské dolary, musíš dosáhnout level {0}." />
-		<text id="tt_CafeDekoShopPanel_dragItem" name="vem mě do Kavárny" />
-		<text id="tt_CafeDekoShopPanel_invalidexpansion" name="Než si vyzvedneš další rozšíření, potřebuješ to předchozí." />
-		<text id="tt_CafeIngredientShopDialog_btn_addcash" name="přidat kavárenské dolary/zlato" />
-		<text id="tt_CafeIngredientShopDialog_btn_all" name="všechno" />
-		<text id="tt_CafeIngredientShopDialog_btn_buy" name="koupit" />
-		<text id="tt_CafeIngredientShopDialog_btn_cat1" name="syrové" />
-		<text id="tt_CafeIngredientShopDialog_btn_cat2" name="zelenina" />
-		<text id="tt_CafeIngredientShopDialog_btn_cat3" name="ovoce" />
-		<text id="tt_CafeIngredientShopDialog_btn_cat4" name="speciální přísady" />
-		<text id="tt_CafeIngredientShopDialog_btn_cat5" name="ostatní" />
-		<text id="tt_CafeIngredientShopDialog_btn_fridge" name="lednice" />
+		<text id="tt_CafeDekoShopPanel_btn_functional_Fridge" name="Lednice" />
+		<text id="tt_CafeDekoShopPanel_btn_functional_Stove" name="Sporáky" />
+		<text id="tt_CafeDekoShopPanel_btn_invitefriends" name="Na toto rozšíření potřebuješ ještě {0} přátel!" />
+		<text id="tt_CafeDekoShopPanel_btn_sell" name="Pokud chceš předmět prodat, přetáhni ho sem." />
+		<text id="tt_CafeDekoShopPanel_cashexpansion" name="Rozšíření za kavárenské dolary můžeš kupovat až od úrovně {0}." />
+		<text id="tt_CafeDekoShopPanel_dragItem" name="Přetáhni mě do kavárny" />
+		<text id="tt_CafeDekoShopPanel_invalidexpansion" name="Než si koupíš další rozšíření, potřebuješ to předchozí." />
+		<text id="tt_CafeIngredientShopDialog_btn_addcash" name="Přidat kavárenské dolary/zlato" />
+		<text id="tt_CafeIngredientShopDialog_btn_all" name="Vše" />
+		<text id="tt_CafeIngredientShopDialog_btn_buy" name="Koupit" />
+		<text id="tt_CafeIngredientShopDialog_btn_cat1" name="Maso a mléčné výrobky" />
+		<text id="tt_CafeIngredientShopDialog_btn_cat2" name="Zelenina" />
+		<text id="tt_CafeIngredientShopDialog_btn_cat3" name="Ovoce" />
+		<text id="tt_CafeIngredientShopDialog_btn_cat4" name="Speciální přísady" />
+		<text id="tt_CafeIngredientShopDialog_btn_cat5" name="Ostatní" />
+		<text id="tt_CafeIngredientShopDialog_btn_fridge" name="Lednice" />
 		<text id="tt_CafeIngredientShopDialog_btn_help" name="Co jsou speciální přísady?" />
-		<text id="tt_CafeIngredientShopDialog_btn_sell" name="prodat" />
-		<text id="tt_CafeIngredientShopDialog_btn_shop" name="obchod s přísadami" />
-		<text id="tt_CafeIngredientShopDialog_btn_unlock" name="kurýr" />
-		<text id="tt_CafeIngredientShopDialog_btn_wheel" name="K dostání jenom v kole štěstí!" />
-		<text id="tt_CafeMarketplaceBoardDialog_btn_help" name="výpomoc" />
-		<text id="tt_CafeMarketplaceBoardDialog_btn_refill" name="doplnit pracovné povolení" />
-		<text id="tt_CafeMarketplaceBoardDialog_btn_sign" name="příhlásit se/odhlásit se jako hledajíci práci" />
+		<text id="tt_CafeIngredientShopDialog_btn_sell" name="Prodat" />
+		<text id="tt_CafeIngredientShopDialog_btn_shop" name="Obchod s přísadami" />
+		<text id="tt_CafeIngredientShopDialog_btn_unlock" name="Kurýr" />
+		<text id="tt_CafeIngredientShopDialog_btn_wheel" name="K dostání jen v kole štěstí!" />
+		<text id="tt_CafeMarketplaceBoardDialog_btn_help" name="Výpomoc" />
+		<text id="tt_CafeMarketplaceBoardDialog_btn_refill" name="Doplnit pracovní povolení" />
+		<text id="tt_CafeMarketplaceBoardDialog_btn_sign" name="Hledat práci" />
 		<text id="tt_CafeMasteryDialog_broncestar" name="Uvař více porcí!" />
 		<text id="tt_CafeMasteryDialog_goldstar" name="Vař rychleji!" />
 		<text id="tt_CafeMasteryDialog_silverstar" name="Získej víc XP!" />
-		<text id="tt_CafeNamePanel_mc_luxury" name="luxusní úroveň tvojí kavárny" />
-		<text id="tt_CafeNamePanel_mc_rating" name="oblíbenost kavárny" />
-		<text id="tt_CafeOptionPanel_btn_blockfriends" name="blokovat žádosti o přátelství" />
-		<text id="tt_CafeOptionPanel_btn_bugreport" name="nahlaš nám chyby" />
-		<text id="tt_CafeOptionPanel_btn_changePass" name="změnit heslo" />
-		<text id="tt_CafeOptionPanel_btn_custom" name="Převlíknout postavu" />
-		<text id="tt_CafeOptionPanel_btn_faq" name="otázky a odpovědi" />
-		<text id="tt_CafeOptionPanel_btn_fullscreen" name="celá obrazovka" />
-		<text id="tt_CafeOptionPanel_btn_help" name="pomoc" />
-		<text id="tt_CafeOptionPanel_btn_logout" name="odhlásit" />
-		<text id="tt_CafeOptionPanel_btn_messages" name="zprávy" />
-		<text id="tt_CafeOptionPanel_btn_music" name="zapnout/vypnout hudbu" />
-		<text id="tt_CafeOptionPanel_btn_news" name="novinky" />
-		<text id="tt_CafeOptionPanel_btn_options" name="nastavení" />
-		<text id="tt_CafeOptionPanel_btn_screenshot" name="fotka" />
-		<text id="tt_CafeOptionPanel_btn_sfx" name="zapnout/vypnout efekty" />
-		<text id="tt_CafeOptionPanel_btn_socialgroup" name="skupina" />
-		<text id="tt_CafeOptionPanel_btn_sound" name="zvuk" />
-		<text id="tt_CafeOptionPanel_btn_support" name="podpora" />
+		<text id="tt_CafeNamePanel_mc_luxury" name="Úroveň luxusu tvé kavárny" />
+		<text id="tt_CafeNamePanel_mc_rating" name="Oblíbenost tvé kavárny" />
+		<text id="tt_CafeOptionPanel_btn_blockfriends" name="Blokovat žádosti o přátelství" />
+		<text id="tt_CafeOptionPanel_btn_bugreport" name="Nahlásit chybu" />
+		<text id="tt_CafeOptionPanel_btn_changePass" name="Změnit heslo" />
+		<text id="tt_CafeOptionPanel_btn_custom" name="Převléknout postavu" />
+		<text id="tt_CafeOptionPanel_btn_faq" name="Časté otázky" />
+		<text id="tt_CafeOptionPanel_btn_fullscreen" name="Celá obrazovka" />
+		<text id="tt_CafeOptionPanel_btn_help" name="Pomoc" />
+		<text id="tt_CafeOptionPanel_btn_logout" name="Odhlásit" />
+		<text id="tt_CafeOptionPanel_btn_messages" name="Novinky" />
+		<text id="tt_CafeOptionPanel_btn_music" name="Zapnout/vypnout hudbu" />
+		<text id="tt_CafeOptionPanel_btn_news" name="Fórum" />
+		<text id="tt_CafeOptionPanel_btn_options" name="Nastavení" />
+		<text id="tt_CafeOptionPanel_btn_screenshot" name="Fotka" />
+		<text id="tt_CafeOptionPanel_btn_sfx" name="Zapnout/vypnout efekty" />
+		<text id="tt_CafeOptionPanel_btn_socialgroup" name="Skupina" />
+		<text id="tt_CafeOptionPanel_btn_sound" name="Zvuk" />
+		<text id="tt_CafeOptionPanel_btn_support" name="Podpora" />
 		<text id="tt_CafeOptionPanel_btn_verifyemail" name="Vyzvednout odměnu" />
-		<text id="tt_CafeOptionPanel_btn_wantfriends" name="povolit žádosti o přátelství" />
-		<text id="tt_CafeOptionPanel_btn_zoom" name="přiblížit" />
-		<text id="tt_CafeOptionPanel_btn_zoomIn" name="zvětšit" />
-		<text id="tt_CafeOptionPanel_btn_zoomOut" name="zmenšit" />
-		<text id="tt_CafeRegisterPanel_btn_register" name="uložit a registrovat se" />
+		<text id="tt_CafeOptionPanel_btn_wantfriends" name="Povolit žádosti o přátelství" />
+		<text id="tt_CafeOptionPanel_btn_zoom" name="Přiblížení" />
+		<text id="tt_CafeOptionPanel_btn_zoomIn" name="Přiblížit" />
+		<text id="tt_CafeOptionPanel_btn_zoomOut" name="Oddálit" />
+		<text id="tt_CafeRegisterPanel_btn_register" name="Uložit a zaregistrovat se" />
 		<text id="tt_CafeSmoothiemaker_btn_mix" name="Namíchat" />
-		<text id="tt_CafeSmoothiemaker_serve" name="Podávat drink" />
-		<text id="tt_CafeSocialPanel_btn_buddies" name="přátelé" />
-		<text id="tt_CafeSocialPanel_btn_buddiesincafe" name="přítomní hráči" />
-		<text id="tt_CafeSocialPanel_btn_chat" name="chat" />
-		<text id="tt_CafeSocialPanel_btn_findbuddies" name="Pozvat přítely" />
-		<text id="tt_CafeSocialPanel_btn_muteplayer" name="ztišit" />
-		<text id="tt_CafeStaffDialog_rename" name="přejmenovat číšníka" />
-		<text id="tt_CafeUserStatePanel_btn_adddollar" name="přidat kavárenské dolary/zlato" />
-		<text id="tt_CafeUserStatePanel_btn_refill" name="doplnit pracovné povolení" />
-		<text id="tt_CafeUserStatePanel_xpMouseOverlay" name="{0} XP do postupu z levelu" />
+		<text id="tt_CafeSmoothiemaker_serve" name="Podávat nápoj" />
+		<text id="tt_CafeSocialPanel_btn_buddies" name="Přátelé" />
+		<text id="tt_CafeSocialPanel_btn_buddiesincafe" name="Přítomní hráči" />
+		<text id="tt_CafeSocialPanel_btn_chat" name="Chat" />
+		<text id="tt_CafeSocialPanel_btn_findbuddies" name="Pozvat přátele" />
+		<text id="tt_CafeSocialPanel_btn_muteplayer" name="Ztlumit" />
+		<text id="tt_CafeStaffDialog_rename" name="Nové jméno číšníka" />
+		<text id="tt_CafeUserStatePanel_btn_adddollar" name="Přidat kavárenské dolary/zlato" />
+		<text id="tt_CafeUserStatePanel_btn_refill" name="Doplnit pracovní povolení" />
+		<text id="tt_CafeUserStatePanel_xpMouseOverlay" name="{0} XP do další úrovně" />
 		<text id="tt_CafeUserStatePanel_xpMouseOverlay_2" name="XP" />
-		<text id="tt_highscore_luxury" name="Roztřídit podle úrovně luxusu" />
-		<text id="tt_highscore_xp" name="Roztřídit podle XP" />
-		<text id="tt_PlayerActionChoicesComponent_btn_achievements" name="vyznamenání" />
-		<text id="tt_PlayerActionChoicesComponent_btn_addfriend" name="žádost o přátelství" />
-		<text id="tt_PlayerActionChoicesComponent_btn_info" name="info" />
-		<text id="tt_PlayerActionChoicesComponent_btn_job" name="najmout" />
-		<text id="tt_PlayerActionChoicesComponent_btn_kick" name="kopnout" />
-		<text id="tt_PlayerActionChoicesComponent_btn_removebuddy" name="ukončit přátelství" />
-		<text id="tt_PlayerActionChoicesComponent_btn_visit" name="navštívit kavárnu" />
-		<text id="tt_Social_Achievement_Friendscount" name="počet síťových přátel" />
+		<text id="tt_highscore_luxury" name="Seřadit podle úrovně luxusu" />
+		<text id="tt_highscore_xp" name="Seřadit podle XP" />
+		<text id="tt_PlayerActionChoicesComponent_btn_achievements" name="Vyznamenání" />
+		<text id="tt_PlayerActionChoicesComponent_btn_addfriend" name="Žádost o přátelství" />
+		<text id="tt_PlayerActionChoicesComponent_btn_info" name="Info" />
+		<text id="tt_PlayerActionChoicesComponent_btn_job" name="Najmout" />
+		<text id="tt_PlayerActionChoicesComponent_btn_kick" name="Vyhodit" />
+		<text id="tt_PlayerActionChoicesComponent_btn_removebuddy" name="Ukončit přátelství" />
+		<text id="tt_PlayerActionChoicesComponent_btn_visit" name="Navštívit kavárnu" />
+		<text id="tt_Social_Achievement_Friendscount" name="Počet přátel" />
 	</tooltips>
 	<tutorial>
 		<text id="tut_buymissingingredient_copy" name="Podle &apos;0&apos; vedle malé lednice u cibule poznáš, že už v lednici žádnou nemáš.\n Dole vidíš její cenu.\nKup si cibuli!" />
