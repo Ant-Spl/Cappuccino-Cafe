@@ -1,356 +1,359 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version='1.0' encoding='UTF-8'?>
 <dishdex lang="nl">
-  <text id="actions" name="Acties" />
-  <text id="activeNote" name="Beste XP/min: 10 minuten of minder." />
-  <text id="activePlan" name="Actief" />
-  <text id="activeWord" name="actief" />
-  <text id="allCategories" name="Alle categorieën" />
-  <text id="alreadyMasteredBest" name="✓ Beste gerecht — Mastery-Level!" />
-  <text id="applyFancyBoost" name="Fancy toepassen?" />
-  <text id="assignedDishes" name="Toegewezen gerechten" />
-  <text id="assignmentComingSoon" name="Toewijzing: Volgende fase." />
-  <text id="assignmentCopied" name="Toewijzing gekopieerd!" />
-  <text id="assignmentCopyFailed" name="Kon niet kopiëren: toewijzing." />
-  <text id="assignmentPlanTitle" name="Gerecht toewijzing Plan" />
-  <text id="auto" name="Auto" />
-  <text id="availableDishDex" name="Beschikbaar DishDex" />
-  <text id="availableDishDexNote" name="Volledige gerecht lijst: XP, winst, Porties, Tijd, Categorie, Vereisten." />
-  <text id="availableStoves" name="Beschikbare voornuizen" />
-  <text id="avoidDuplicateSuggestions" name="Dubbele suggesties vermijden?" />
-  <text id="backButton" name="← Terug" />
-  <text id="baseRewards" name="Basisbeloningen" />
-  <text id="batches" name="Batches" />
-  <text id="benefit" name="Voordeel" />
-  <text id="bestActive" name="Beste actief" />
-  <text id="bestDayOff" name="Beste vrije dag" />
-  <text id="bestFast" name="Beste snel" />
-  <text id="bestLong" name="Beste lang" />
-  <text id="bestMedium" name="Beste gemiddeld" />
-  <text id="bestOver48h" name="Beste boven 48 uur" />
-  <text id="bestPortionsTitle" name="Beste gerechten (Porties)" />
-  <text id="bestProfitTitle" name="Beste Gerechten (Winst)" />
-  <text id="bestShort" name="Beste kort" />
-  <text id="bestSummaryPortionMin" name="Beste portie/min" />
-  <text id="bestSummaryProfitMin" name="Beste winst/min" />
-  <text id="bestSummaryRawPortion" name="Beste ruw portie" />
-  <text id="bestSummaryRawProfit" name="Beste ruw winst" />
-  <text id="bestSummaryRawXp" name="Beste ruw XP" />
-  <text id="bestSummaryTitle" name="Beste samenvatting" />
-  <text id="bestSummaryXpMin" name="Beste XP/min" />
-  <text id="bestVeryLong" name="Beste zeer lang" />
-  <text id="bestXpTitle" name="Beste Gerechten (XP)" />
-  <text id="bronze" name="Brons" />
-  <text id="bronzeDeadline" name="Brons deadline" />
-  <text id="cannotCookDish" name="Kan niet koken" />
-  <text id="cashReward" name="Cash" />
-  <text id="category" name="Categorie" />
-  <text id="category0" name="Dessert" />
-  <text id="category1" name="Hoofdgerecht" />
-  <text id="category2" name="Soep" />
-  <text id="category3" name="Salade" />
-  <text id="category4" name="Vegetarisch" />
-  <text id="category5" name="Snack" />
-  <text id="chef" name="Chef" />
-  <text id="chefCookTime" name="Cook tijd" />
-  <text id="chefFallback" name="Chef" />
-  <text id="chefName" name="Chef name" />
-  <text id="chooseMode" name="Kies een modus" />
-  <text id="chooseModeNote" name="Selecteer how you want to use DishDex." />
-  <text id="clearChef" name="Clear chef" />
-  <text id="clearCookTime" name="Clear cook tijd" />
-  <text id="clearMargin" name="Clear margin" />
-  <text id="compactView" name="Compacte weergave" />
-  <text id="completeDishList" name="Volledige gerecht lijst" />
-  <text id="confirmDelete" name="Verwijderen local data: Profiel, Meesterschappen, Co-Op Team." />
-  <text id="confirmDeleteTeam" name="Verwijderen Team?" />
-  <text id="contributionWarning" name="Chef: ≥ 1 vereiste gerecht = rewards." />
-  <text id="cookableDishes" name="Gerechten die je kunt bereiden" />
-  <text id="coopCanCookAll" name="Team kan alle benodigde gerechten koken" />
-  <text id="coopCanCookSome" name="Team kan minstens één gerecht koken" />
-  <text id="coopCompletionsToLevel" name="Voltooiingen tot het volgende level" />
-  <text id="coopEligibleOnly" name="Alleen co-ops die mijn team kan koken" />
-  <text id="coopEstimateDisclaimer" name="Schattingen zijn gebaseerd op toegewezen kooktijd en verwachte medaille; werkelijke voortgang kan afwijken." />
-  <text id="coopGoldOnlyNote" name="Gouden belonings-XP ÷ gouden deadline; kook-XP telt niet mee." />
-  <text id="coopIncludeChallenges" name="Uitdagings-Co-Ops opnemen?" />
-  <text id="coopListNote" name="Co-Op: Bladeren + plan." />
-  <text id="coopListTitle" name="Co-Op Planner" />
-  <text id="coopNumber" name="Co-Op" />
-  <text id="coopNumberLabel" name="Co-Op nr. " />
-  <text id="coopPlannerDescription" name="Co-Op: Bladeren + plan." />
-  <text id="coopPlannerEyebrow" name="Team cooking" />
-  <text id="coopPlannerTitle" name="Co-Op Planner" />
-  <text id="coopRateEstimateTooltip" name="Geschatte XP/min bij gouden voltooiing" />
-  <text id="coopRecommendCash" name="Meeste geld" />
-  <text id="coopRecommendGold" name="Meeste goud" />
-  <text id="coopRecommendLongest" name="Langste" />
-  <text id="coopRecommendQuickest" name="Snelste" />
-  <text id="coopRecommendSort" name="Aanbevelingen sorteren" />
-  <text id="coopRecommendXp" name="Beste XP" />
-  <text id="coopRequirements" name="Vereiste gerechten" />
-  <text id="coopScopeLabel" name="Teammogelijkheden" />
-  <text id="coopSearch" name="Zoeken co-op" />
-  <text id="coopSearchPlaceholder" name="Zoeken co-op..." />
-  <text id="coopShortDescription" name="Beschrijving" />
-  <text id="coopSortGoldXpMin" name="Goud-XP/min" />
-  <text id="coopSortLabel" name="Co-ops sorteren" />
-  <text id="coopSortMaxLevel" name="Hoogste vereiste gerechtniveau" />
-  <text id="coopSortNumber" name="Co-opnummer" />
-  <text id="coopTeamNote" name="Max 5 Chef; save up to 10 Team." />
-  <text id="coopTeamTitle" name="Co-Op Team" />
-  <text id="coopsToLevelUp" name="Co-ops met goud tot het volgende niveau" />
-  <text id="copyAssignment" name="Kopiëren toewijzing" />
-  <text id="cost" name="Kosten" />
-  <text id="couldNotLoadData" name="Kon Cafégegevens niet laden." />
-  <text id="counters" name="Counters" />
-  <text id="currentMastery" name="Huidig Mastery-Level" />
-  <text id="darkTheme" name="Donker thema" />
-  <text id="dataDeleted" name="Profiel, Meesterschappen, Co-Op Team: verwijderen." />
-  <text id="dataDownloaded" name="Gegevensbestand gedownload." />
-  <text id="dataLoadError" name="Data file: error." />
-  <text id="dataLoaded" name="Café data loaded!" />
-  <text id="dataLoadedMessage" name="Gegevens succesvol geladen." />
-  <text id="dayOffNote" name="Beste XP/min: 23 h 1 min of meer." />
-  <text id="dayOffPlan" name="Vrije dag" />
-  <text id="dayOffWord" name="vrije dag" />
-  <text id="deleteData" name="Verwijderen data" />
-  <text id="deleteTeam" name="Verwijderen team" />
-  <text id="dish" name="Gerecht" />
-  <text id="dishesNeeded" name="Gerechten Needed" />
-  <text id="dishesReady" name="gerechten ready" />
-  <text id="dishesRequired" name="gerechten vereiste" />
-  <text id="downloadData" name="Downloaden data" />
-  <text id="duration" name="Duur" />
-  <text id="editGoldMasteries" name="Goud Meesterschappen: edit" />
-  <text id="editManualDishes" name="Edit gerechten" />
-  <text id="effects" name="Effects" />
-  <text id="estimatedWithTeam" name="Team: estimate" />
-  <text id="exclude" name="Uitsluiten" />
-  <text id="fashionDexDescription" name="Open Cappuccigeen Fashion FashionDex." />
-  <text id="fastNote" name="Beste XP/min: 11 minuten – 1 uur." />
-  <text id="fastPlan" name="Snel" />
-  <text id="fastWord" name="snel" />
-  <text id="filterCategory" name="Filter op categorie" />
-  <text id="fridges" name="Fridges" />
-  <text id="fullDishDexDescription" name="DishDex: Volledige information." />
-  <text id="fullDishDexTitle" name="Full DishDex" />
-  <text id="fullTagChristmas" name="Kerstmis" />
-  <text id="fullTagEaster" name="Pasen" />
-  <text id="fullTagOver48h" name="Zeer lang (48 uur+)" />
-  <text id="fullTagSpecial" name="Speciaal" />
-  <text id="gameOrder" name="Volgorde in het spelkookboek (deels gecontroleerd)" />
-  <text id="gold" name="Goud" />
-  <text id="goldDeadline" name="Goud deadline" />
-  <text id="goldMasteries" name="Goud masteries" />
-  <text id="goldMasteriesNote" name="Goud Mastery-Level = shorter cooking time." />
-  <text id="goldReward" name="Goud" />
-  <text id="goldXpMin" name="Goud-XP/min" />
-  <text id="gridView" name="Raster" />
-  <text id="hideSection" name="Verbergen" />
-  <text id="highestRequiredLevel" name="Hoogste vereiste niveau" />
-  <text id="holiday" name="Feestdag" />
-  <text id="holidayActive" name="Feestdag: Active" />
-  <text id="holidayDishes" name="Feestgerechten" />
-  <text id="holidayDishesNote" name="Schakel Auto in om deze gerechten tijdens de juiste feestdagen automatisch mee te nemen." />
-  <text id="holidayInactive" name="Feestdag: Inactief" />
-  <text id="holidayMasteryCompletionProgress" name="Voortgang van meesterschap (feestgerechten):" />
-  <text id="holidayMode" name="Feestgerechten meenemen?" />
-  <text id="hoursShort" name="h" />
-  <text id="image" name="Afbeelding" />
-  <text id="impossibleMissingUnlock" name="Onmogelijk: Gerecht unlock missing" />
-  <text id="include" name="Meenemen" />
-  <text id="includeSpecialDishes" name="Speciaale gerechten meenemen?" />
-  <text id="ingredientCost" name="Ingrediëntkosten" />
-  <text id="ingredientDetails" name="Ingrediënten" />
-  <text id="instantCookings" name="Instant cookings" />
-  <text id="languageLabel" name="🌐 Taal" />
-  <text id="level" name="Level" />
-  <text id="listView" name="Lijst" />
-  <text id="loadData" name="Laden data" />
-  <text id="loadTeam" name="Laden team" />
-  <text id="loadingXml" name="Ladening Café XML..." />
-  <text id="longNote" name="Beste XP/min: 6 h 1 min – 12 h." />
-  <text id="longPlan" name="Lang" />
-  <text id="longWord" name="lang" />
-  <text id="mainSubtitle" name="Access invoormation about all gerechten!" />
-  <text id="manualAssignmentNote" name="Kies vereiste gerechten for this Chef; planner assigns remaining." />
-  <text id="manualAssignmentSaved" name="Handmatig toewijzing opgeslagen." />
-  <text id="manualAssignmentSummaryEmpty" name="Geen handmatig gerechten" />
-  <text id="manualAssignmentTitle" name="Handmatig toewijzing" />
-  <text id="manualAssignmentUnavailable" name="Co-Op first; then edit gerechten." />
-  <text id="manualCountWarning" name="Handmatig workload incomplete." />
-  <text id="manualDishes" name="Handmatig gerechten" />
-  <text id="manualDishesShort" name="gerechten" />
-  <text id="marginShort" name="Marge" />
-  <text id="masteriesEyebrow" name="Gerecht perks" />
-  <text id="mastery" name="Mastery-Level" />
-  <text id="masteryBookPage" name="Page" />
-  <text id="masteryCompletionProgress" name="Mastery-Level progress:" />
-  <text id="masteryCookbook" name="Cook Book (Legacy)" />
-  <text id="masteryListHorizontal" name="List (horizontal reader)" />
-  <text id="masteryListVertical" name="List (vertical reader)" />
-  <text id="masteryTotalForGold" name="Total: {0} gerechten → Goud" />
-  <text id="masteryView" name="View" />
-  <text id="maxMembers" name="Max members" />
-  <text id="maxRewardsYourLevel" name="Max rewards (level)" />
-  <text id="mediumNote" name="Beste XP/min: 3 h 1 min – 6 h." />
-  <text id="mediumPlan" name="Gemiddeld" />
-  <text id="mediumWord" name="gemiddeld" />
-  <text id="metricPortionMin" name="portie/min" />
-  <text id="metricProfitMin" name="winst/min" />
-  <text id="metricXpMin" name="XP/min" />
-  <text id="minimumDishLevel" name="Minimum gerecht level" />
-  <text id="minutesShort" name="min" />
-  <text id="myDexCoopTitle" name="Aanbevolen Co-Ops" />
-  <text id="myDexDescription" name="MyDex: Level, XP, beschikbaar tijd." />
-  <text id="myDexHint" name="Data → Aanbeveling." />
-  <text id="myDexSettings" name="MyDex Settings" />
-  <text id="myMasteriesActive" name="Using Mijn meesterschappen voor Chef 1" />
-  <text id="myMasteriesDescription" name="Registreren Gerecht Meesterschappen and apply to MyDex." />
-  <text id="myMasteriesTitle" name="Mijn meesterschappen" />
-  <text id="myProfileDescription" name="Chef name, Level, Fornuizen: opslaan." />
-  <text id="myProfileTitle" name="Mijn profiel" />
-  <text id="myTimeAllMatches" name="Alle matching gerechten" />
-  <text id="myTimeAllMatchesNote" name="Beschikbaar gerechten in this time window; sorted by level." />
-  <text id="myTimeBestMatches" name="Beste matches" />
-  <text id="myTimeBestMatchesNote" name="Beste gerechten in the chosen time window." />
-  <text id="myTimeDescription" name="Plan gerechten according to your tijd." />
-  <text id="myTimeEyebrow" name="Tijd planning" />
-  <text id="myTimeMargin" name="Marge" />
-  <text id="myTimeMarginLabel" name="Marge:" />
-  <text id="myTimeNoWindow" name="Target time: &gt; 0." />
-  <text id="myTimePlayerLevelLabel" name="Player level:" />
-  <text id="myTimeQuestion" name="Cooking time?" />
-  <text id="myTimeSettings" name="Mijn tijd Settings" />
-  <text id="myTimeTargetLabel" name="Doel:" />
-  <text id="myTimeTitle" name="Mijn tijd" />
-  <text id="myTimeWindowLabel" name="Gerechten: {0} – {1}." />
-  <text id="newTeam" name="New team" />
-  <text id="nextPage" name="Volgende →" />
-  <text id="noAssignedDishes" name="Geen toegewezen gerechten" />
-  <text id="noAvailableDish" name="Geen beschikbaar gerecht" />
-  <text id="noCoopSelected" name="Co-Op + Plannen!" />
-  <text id="noCoopsAvailable" name="Geen Co-Ops" />
-  <text id="noDishMatchesPlan" name="Geen gerecht matches plan." />
-  <text id="noDishesAvailable" name="Geen gerechten" />
-  <text id="noEligibleChef" name="Geen Chef: vereiste gerechten." />
-  <text id="noEligibleCoops" name="Geen geschikte co-ops voor dit team." />
-  <text id="noGoldMasteriesSelected" name="Geen Goud Meesterschappen selected." />
-  <text id="noMasteryRows" name="Geen gerechten in search." />
-  <text id="noPortionRecommendations" name="Geen Aanbeveling: Porties." />
-  <text id="noProfitRecommendations" name="Geen Aanbeveling: winst." />
-  <text id="noRecommendedMasteries" name="Geen Aanbevolen Meesterschappen." />
-  <text id="noRewardNoContribution" name="No contribution = no reward" />
-  <text id="noTeamMembers" name="Add ≥ 1 Chef." />
-  <text id="noTimeMatches" name="Geen gerechten in time window; increase marge." />
-  <text id="noXpRecommendations" name="Geen Aanbeveling: XP." />
-  <text id="notDoable" name="Niet haalbaar" />
-  <text id="note" name="Geente" />
-  <text id="over48hNote" name="Oorspronkelijke bereidingstijd langer dan 48 uur." />
-  <text id="over48hPlan" name="Plan voor 48 uur+" />
-  <text id="over48hWord" name="langer dan 48 uur" />
-  <text id="personalEstimatedXpMin" name="Geschatte kok-XP/min" />
-  <text id="personalRecommendations" name="Personal recommendations" />
-  <text id="plan" name="Plan" />
-  <text id="planCoop" name="Plannen!" />
-  <text id="playCafe" name="Speel Cappuccino Café!" />
-  <text id="playerLevel" name="Player Level" />
-  <text id="playerLevelShort" name="Player level" />
-  <text id="portions" name="Porties" />
-  <text id="portionsLower" name="portie(s)" />
-  <text id="portionsMin" name="Porties/min" />
-  <text id="predictedRewards" name="Team beloningen at predicted status" />
-  <text id="predictedStatus" name="Predicted Status" />
-  <text id="previousPage" name="← Vorige" />
-  <text id="profileLevelUnlocksTitle" name="Level {0} unlocks:" />
-  <text id="profileSaved" name="Profiel opgeslagen locally." />
-  <text id="profileSettingsNote" name="Level → Beschikbare fornuizen. MyDex: edit later." />
-  <text id="profileSettingsTitle" name="Chefprofiel" />
-  <text id="profit" name="Winst" />
-  <text id="profitLower" name="winst" />
-  <text id="profitMin" name="Winst/min" />
-  <text id="recommendVeryLong" name="Zeer lange gerechten (meer dan 48 uur) aanbevelen?" />
-  <text id="recommendation" name="Aanbeveling" />
-  <text id="recommendedMasteriesNote" name="De beste gerechten voor je volgende meesterschapsniveau!" />
-  <text id="recommendedMasteriesTitle" name="Aanbevolen volgende meesterschapsniveaus" />
-  <text id="recommendedStar" name="Aanbevolen Ster" />
-  <text id="regular" name="Geenrmaal" />
-  <text id="requirement" name="Vereiste" />
-  <text id="requirements" name="Vereisten" />
-  <text id="resetWorkloads" name="Reset workloads" />
-  <text id="revenue" name="Opbrengst" />
-  <text id="rewardDetails" name="Beloning Details" />
-  <text id="rewardEstimateAtYourLevel" name="XP estimate (level)" />
-  <text id="saveTeam" name="Opslaan team" />
-  <text id="searchDish" name="Zoeken gerecht" />
-  <text id="searchDishPlaceholder" name="Zoeken gerecht..." />
-  <text id="searchDishes" name="Zoeken gerechten" />
-  <text id="selectedCoopPlanTitle" name="Selected Co-Op plan" />
-  <text id="selectedTeam" name="Selecteered team" />
-  <text id="setXpAboveZero" name="XP &gt; 0." />
-  <text id="shortNote" name="Beste XP/min: 1 h 1 min – 3 h." />
-  <text id="shortPlan" name="Kort" />
-  <text id="shortWord" name="kort" />
-  <text id="showIngredients" name="Ingrediënten tonen?" />
-  <text id="showSection" name="Tonen" />
-  <text id="silver" name="Zilver" />
-  <text id="silverDeadline" name="Zilver deadline" />
-  <text id="sortBy" name="Sortereneren op" />
-  <text id="sortCategory" name="Categorie" />
-  <text id="sortDurationAsc" name="Tijd: kort naar lang" />
-  <text id="sortDurationDesc" name="Tijd: lang naar kort" />
-  <text id="sortFullDishDex" name="Sorteren Full DishDex" />
-  <text id="sortLevelAsc" name="Level: laag naar hoog" />
-  <text id="sortLevelDesc" name="Level: hoog naar laag" />
-  <text id="sortNameAsc" name="Alphabetical A-Z" />
-  <text id="sortNameDesc" name="Alphabetical Z-A" />
-  <text id="sortProfitAsc" name="Raw Winst: laag naar hoog" />
-  <text id="sortProfitDesc" name="Raw Winst: hoog naar laag" />
-  <text id="sortProfitPerMinAsc" name="Winst/min: laag naar hoog" />
-  <text id="sortProfitPerMinDesc" name="Winst/min: hoog naar laag" />
-  <text id="sortServingsAsc" name="Porties: laag naar hoog" />
-  <text id="sortServingsDesc" name="Porties: hoog naar laag" />
-  <text id="sortServingsPerMinAsc" name="Porties/min: laag naar hoog" />
-  <text id="sortServingsPerMinDesc" name="Porties/min: hoog naar laag" />
-  <text id="sortStandard" name="Kookboekvolgorde" />
-  <text id="sortXpAsc" name="Raw XP: laag naar hoog" />
-  <text id="sortXpDesc" name="Raw XP: hoog naar laag" />
-  <text id="sortXpPerMinAsc" name="XP/min: laag naar hoog" />
-  <text id="sortXpPerMinDesc" name="XP/min: hoog naar laag" />
-  <text id="special" name="Speciaal" />
-  <text id="specialDishes" name="Speciaale gerechten" />
-  <text id="specialDishesNote" name="Speciale gerechten: separate." />
-  <text id="stoves" name="Fornuizen" />
-  <text id="targetShort" name="Doel" />
-  <text id="targetTime" name="Doel tijd" />
-  <text id="teamDeleted" name="Team deleted." />
-  <text id="teamEstimatedXpMin" name="Geschatte team-XP/min" />
-  <text id="teamLimitReached" name="Max 10 Team." />
-  <text id="teamName" name="Team name" />
-  <text id="teamRewardsGold" name="Team: rewards if Goud" />
-  <text id="teamSaved" name="Team opgeslagen locally." />
-  <text id="toFashionDex" name="To FashionDex" />
-  <text id="totalCookTime" name="Total Cook Tijd" />
-  <text id="totalStoveHours" name="Total stove-uren" />
-  <text id="type" name="Type" />
-  <text id="unassignedDishes" name="Untoegewezen gerechten" />
-  <text id="useMyMasteriesForChef1" name="Chef 1: use my Goud Meesterschappen" />
-  <text id="useProfileForChef1" name="Chef 1: use My Profile" />
-  <text id="useRegisteredMasteries" name="Use my registered masteries" />
-  <text id="veryLongNote" name="Beste XP/min: 12 h 1 min – 23 h." />
-  <text id="veryLongPlan" name="Zeer lang" />
-  <text id="veryLongWord" name="zeer lang" />
-  <text id="viewDisplay" name="Weergave" />
-  <text id="waiters" name="Waiters" />
-  <text id="workload" name="Werklast" />
-  <text id="workloadEqual" name="Gelijk" />
-  <text id="workloadHigh" name="Hoog" />
-  <text id="workloadLow" name="Laag" />
-  <text id="workloadManual" name="Handmatig" />
-  <text id="workloadMinimum" name="Minimum" />
-  <text id="workloadVeryHigh" name="Zeer hoog" />
-  <text id="xpEach" name="XP Each" />
-  <text id="xpNeeded" name="XP Needed" />
-  <text id="xpPlansNote" name="Level-up plans: needs + availability." />
-  <text id="xpPlansTitle" name="XP Needed Plans" />
-  <text id="xpUpper" name="XP" />
+  <text id="actions" name="Acties"/>
+  <text id="activeNote" name="Beste XP/min: 10 minuten of minder."/>
+  <text id="activePlan" name="Actief"/>
+  <text id="activeWord" name="actief"/>
+  <text id="allCategories" name="Alle categorieën"/>
+  <text id="alreadyMasteredBest" name="✓ Beste gerecht — Mastery-Level!"/>
+  <text id="applyFancyBoost" name="Fancy toepassen?"/>
+  <text id="assignedDishes" name="Toegewezen gerechten"/>
+  <text id="assignmentComingSoon" name="Toewijzing: Volgende fase."/>
+  <text id="assignmentCopied" name="Toewijzing gekopieerd!"/>
+  <text id="assignmentCopyFailed" name="Kon niet kopiëren: toewijzing."/>
+  <text id="assignmentPlanTitle" name="Gerecht toewijzing Plan"/>
+  <text id="auto" name="Auto"/>
+  <text id="availableDishDex" name="Beschikbaar DishDex"/>
+  <text id="availableDishDexNote" name="Volledige gerecht lijst: XP, winst, Porties, Tijd, Categorie, Vereisten."/>
+  <text id="availableStoves" name="Beschikbare voornuizen"/>
+  <text id="avoidDuplicateSuggestions" name="Dubbele suggesties vermijden?"/>
+  <text id="backButton" name="← Terug"/>
+  <text id="baseRewards" name="Basisbeloningen"/>
+  <text id="batches" name="Batches"/>
+  <text id="benefit" name="Voordeel"/>
+  <text id="bestActive" name="Beste actief"/>
+  <text id="bestDayOff" name="Beste vrije dag"/>
+  <text id="bestFast" name="Beste snel"/>
+  <text id="bestLong" name="Beste lang"/>
+  <text id="bestMedium" name="Beste gemiddeld"/>
+  <text id="bestOver48h" name="Beste boven 48 uur"/>
+  <text id="bestPortionsTitle" name="Beste gerechten (Porties)"/>
+  <text id="bestProfitTitle" name="Beste Gerechten (Winst)"/>
+  <text id="bestShort" name="Beste kort"/>
+  <text id="bestSummaryPortionMin" name="Beste portie/min"/>
+  <text id="bestSummaryProfitMin" name="Beste winst/min"/>
+  <text id="bestSummaryRawPortion" name="Beste ruw portie"/>
+  <text id="bestSummaryRawProfit" name="Beste ruw winst"/>
+  <text id="bestSummaryRawXp" name="Beste ruw XP"/>
+  <text id="bestSummaryTitle" name="Beste samenvatting"/>
+  <text id="bestSummaryXpMin" name="Beste XP/min"/>
+  <text id="bestVeryLong" name="Beste zeer lang"/>
+  <text id="bestXpTitle" name="Beste Gerechten (XP)"/>
+  <text id="bronze" name="Brons"/>
+  <text id="bronzeDeadline" name="Brons deadline"/>
+  <text id="cannotCookDish" name="Kan niet koken"/>
+  <text id="cashReward" name="Cash"/>
+  <text id="category" name="Categorie"/>
+  <text id="category0" name="Dessert"/>
+  <text id="category1" name="Hoofdgerecht"/>
+  <text id="category2" name="Soep"/>
+  <text id="category3" name="Salade"/>
+  <text id="category4" name="Vegetarisch"/>
+  <text id="category5" name="Snack"/>
+  <text id="chef" name="Chef"/>
+  <text id="chefCookTime" name="Cook tijd"/>
+  <text id="chefFallback" name="Chef"/>
+  <text id="chefName" name="Chef name"/>
+  <text id="chooseMode" name="Kies een modus"/>
+  <text id="chooseModeNote" name="Selecteer how you want to use DishDex."/>
+  <text id="clearChef" name="Clear chef"/>
+  <text id="clearCookTime" name="Clear cook tijd"/>
+  <text id="clearMargin" name="Clear margin"/>
+  <text id="compactView" name="Compacte weergave"/>
+  <text id="completeDishList" name="Volledige gerecht lijst"/>
+  <text id="confirmDelete" name="Verwijderen local data: Profiel, Meesterschappen, Co-Op Team."/>
+  <text id="confirmDeleteTeam" name="Verwijderen Team?"/>
+  <text id="contributionWarning" name="Chef: ≥ 1 vereiste gerecht = rewards."/>
+  <text id="cookableDishes" name="Gerechten die je kunt bereiden"/>
+  <text id="coopCanCookAll" name="Team kan alle benodigde gerechten koken"/>
+  <text id="coopCanCookSome" name="Team kan minstens één gerecht koken"/>
+  <text id="coopCompletionsToLevel" name="Voltooiingen tot het volgende level"/>
+  <text id="coopEligibleOnly" name="Alleen co-ops die mijn team kan koken"/>
+  <text id="coopEstimateDisclaimer" name="Schattingen zijn gebaseerd op toegewezen kooktijd en verwachte medaille; werkelijke voortgang kan afwijken."/>
+  <text id="coopGoldOnlyNote" name="Gouden belonings-XP ÷ gouden deadline; kook-XP telt niet mee."/>
+  <text id="coopIncludeChallenges" name="Uitdagings-Co-Ops opnemen?"/>
+  <text id="coopListNote" name="Co-Op: Bladeren + plan."/>
+  <text id="coopListTitle" name="Co-Op Planner"/>
+  <text id="coopNumber" name="Co-Op"/>
+  <text id="coopNumberLabel" name="Co-Op nr. "/>
+  <text id="coopPlannerDescription" name="Co-Op: Bladeren + plan."/>
+  <text id="coopPlannerEyebrow" name="Team cooking"/>
+  <text id="coopPlannerTitle" name="Co-Op Planner"/>
+  <text id="coopRateEstimateTooltip" name="Geschatte XP/min bij gouden voltooiing"/>
+  <text id="coopRecommendCash" name="Meeste geld"/>
+  <text id="coopRecommendGold" name="Meeste goud"/>
+  <text id="coopRecommendLongest" name="Langste"/>
+  <text id="coopRecommendQuickest" name="Snelste"/>
+  <text id="coopRecommendSort" name="Aanbevelingen sorteren"/>
+  <text id="coopRecommendXp" name="Beste XP"/>
+  <text id="coopRequirements" name="Vereiste gerechten"/>
+  <text id="coopScopeLabel" name="Teammogelijkheden"/>
+  <text id="coopSearch" name="Zoeken co-op"/>
+  <text id="coopSearchPlaceholder" name="Zoeken co-op..."/>
+  <text id="coopShortDescription" name="Beschrijving"/>
+  <text id="coopSortGoldXpMin" name="Goud-XP/min"/>
+  <text id="coopSortLabel" name="Co-ops sorteren"/>
+  <text id="coopSortMaxLevel" name="Hoogste vereiste gerechtniveau"/>
+  <text id="coopSortNumber" name="Co-opnummer"/>
+  <text id="coopTeamNote" name="Max 5 Chef; save up to 10 Team."/>
+  <text id="coopTeamTitle" name="Co-Op Team"/>
+  <text id="coopsToLevelUp" name="Co-ops met goud tot het volgende niveau"/>
+  <text id="copyAssignment" name="Kopiëren toewijzing"/>
+  <text id="cost" name="Kosten"/>
+  <text id="couldNotLoadData" name="Kon Cafégegevens niet laden."/>
+  <text id="counters" name="Counters"/>
+  <text id="currentMastery" name="Huidig Mastery-Level"/>
+  <text id="darkTheme" name="Donker thema"/>
+  <text id="dataDeleted" name="Profiel, Meesterschappen, Co-Op Team: verwijderen."/>
+  <text id="dataDownloaded" name="Gegevensbestand gedownload."/>
+  <text id="dataLoadError" name="Data file: error."/>
+  <text id="dataLoaded" name="Café data loaded!"/>
+  <text id="dataLoadedMessage" name="Gegevens succesvol geladen."/>
+  <text id="dayOffNote" name="Beste XP/min: 23 h 1 min of meer."/>
+  <text id="dayOffPlan" name="Vrije dag"/>
+  <text id="dayOffWord" name="vrije dag"/>
+  <text id="deleteData" name="Verwijderen data"/>
+  <text id="deleteTeam" name="Verwijderen team"/>
+  <text id="dish" name="Gerecht"/>
+  <text id="dishesNeeded" name="Gerechten Needed"/>
+  <text id="dishesReady" name="gerechten ready"/>
+  <text id="dishesRequired" name="gerechten vereiste"/>
+  <text id="downloadData" name="Downloaden data"/>
+  <text id="duration" name="Duur"/>
+  <text id="editGoldMasteries" name="Goud Meesterschappen: edit"/>
+  <text id="editManualDishes" name="Edit gerechten"/>
+  <text id="effects" name="Effects"/>
+  <text id="estimatedWithTeam" name="Team: estimate"/>
+  <text id="exclude" name="Uitsluiten"/>
+  <text id="fashionDexDescription" name="Open Cappuccigeen Fashion FashionDex."/>
+  <text id="fastNote" name="Beste XP/min: 11 minuten – 1 uur."/>
+  <text id="fastPlan" name="Snel"/>
+  <text id="fastWord" name="snel"/>
+  <text id="filterCategory" name="Filter op categorie"/>
+  <text id="fridges" name="Fridges"/>
+  <text id="fullDishDexDescription" name="DishDex: Volledige information."/>
+  <text id="fullDishDexTitle" name="Full DishDex"/>
+  <text id="fullTagChristmas" name="Kerstmis"/>
+  <text id="fullTagEaster" name="Pasen"/>
+  <text id="fullTagOver48h" name="Zeer lang (48 uur+)"/>
+  <text id="fullTagSpecial" name="Speciaal"/>
+  <text id="gameOrder" name="Volgorde in het spelkookboek"/>
+  <text id="gold" name="Goud"/>
+  <text id="goldDeadline" name="Goud deadline"/>
+  <text id="goldMasteries" name="Goud masteries"/>
+  <text id="goldMasteriesNote" name="Goud Mastery-Level = shorter cooking time."/>
+  <text id="goldReward" name="Goud"/>
+  <text id="goldXpMin" name="Goud-XP/min"/>
+  <text id="gridView" name="Raster"/>
+  <text id="hideSection" name="Verbergen"/>
+  <text id="highestRequiredLevel" name="Hoogste vereiste niveau"/>
+  <text id="holiday" name="Feestdag"/>
+  <text id="holidayActive" name="Feestdag: Active"/>
+  <text id="holidayDishes" name="Feestgerechten"/>
+  <text id="holidayDishesNote" name="Schakel Auto in om deze gerechten tijdens de juiste feestdagen automatisch mee te nemen."/>
+  <text id="holidayInactive" name="Feestdag: Inactief"/>
+  <text id="holidayMasteryCompletionProgress" name="Voortgang van meesterschap (feestgerechten):"/>
+  <text id="holidayMode" name="Feestgerechten meenemen?"/>
+  <text id="hoursShort" name="h"/>
+  <text id="image" name="Afbeelding"/>
+  <text id="impossibleMissingUnlock" name="Onmogelijk: Gerecht unlock missing"/>
+  <text id="include" name="Meenemen"/>
+  <text id="includeSpecialDishes" name="Speciaale gerechten meenemen?"/>
+  <text id="ingredientCost" name="Ingrediëntkosten"/>
+  <text id="ingredientDetails" name="Ingrediënten"/>
+  <text id="instantCookings" name="Instant cookings"/>
+  <text id="languageLabel" name="🌐 Taal"/>
+  <text id="level" name="Level"/>
+  <text id="listView" name="Lijst"/>
+  <text id="loadData" name="Laden data"/>
+  <text id="loadTeam" name="Laden team"/>
+  <text id="loadingXml" name="Ladening Café XML..."/>
+  <text id="longNote" name="Beste XP/min: 6 h 1 min – 12 h."/>
+  <text id="longPlan" name="Lang"/>
+  <text id="longWord" name="lang"/>
+  <text id="mainSubtitle" name="Access invoormation about all gerechten!"/>
+  <text id="manualAssignmentNote" name="Kies vereiste gerechten for this Chef; planner assigns remaining."/>
+  <text id="manualAssignmentSaved" name="Handmatig toewijzing opgeslagen."/>
+  <text id="manualAssignmentSummaryEmpty" name="Geen handmatig gerechten"/>
+  <text id="manualAssignmentTitle" name="Handmatig toewijzing"/>
+  <text id="manualAssignmentUnavailable" name="Co-Op first; then edit gerechten."/>
+  <text id="manualCountWarning" name="Handmatig workload incomplete."/>
+  <text id="manualDishes" name="Handmatig gerechten"/>
+  <text id="manualDishesShort" name="gerechten"/>
+  <text id="marginShort" name="Marge"/>
+  <text id="masteriesEyebrow" name="Gerecht perks"/>
+  <text id="mastery" name="Mastery-Level"/>
+  <text id="masteryBookPage" name="Page"/>
+  <text id="masteryCompletionProgress" name="Mastery-Level progress:"/>
+  <text id="masteryCookbook" name="Cook Book (Legacy)"/>
+  <text id="masteryListHorizontal" name="List (horizontal reader)"/>
+  <text id="masteryListVertical" name="List (vertical reader)"/>
+  <text id="masteryTotalForGold" name="Total: {0} gerechten → Goud"/>
+  <text id="masteryView" name="View"/>
+  <text id="maxMembers" name="Max members"/>
+  <text id="maxRewardsYourLevel" name="Max rewards (level)"/>
+  <text id="mediumNote" name="Beste XP/min: 3 h 1 min – 6 h."/>
+  <text id="mediumPlan" name="Gemiddeld"/>
+  <text id="mediumWord" name="gemiddeld"/>
+  <text id="metricPortionMin" name="portie/min"/>
+  <text id="metricProfitMin" name="winst/min"/>
+  <text id="metricXpMin" name="XP/min"/>
+  <text id="minimumDishLevel" name="Minimum gerecht level"/>
+  <text id="minutesShort" name="min"/>
+  <text id="myDexCoopTitle" name="Aanbevolen Co-Ops"/>
+  <text id="myDexDescription" name="MyDex: Level, XP, beschikbaar tijd."/>
+  <text id="myDexHint" name="Data → Aanbeveling."/>
+  <text id="myDexSettings" name="MyDex Settings"/>
+  <text id="myMasteriesActive" name="Using Mijn meesterschappen voor Chef 1"/>
+  <text id="myMasteriesDescription" name="Registreren Gerecht Meesterschappen and apply to MyDex."/>
+  <text id="myMasteriesTitle" name="Mijn meesterschappen"/>
+  <text id="myProfileDescription" name="Chef name, Level, Fornuizen: opslaan."/>
+  <text id="myProfileTitle" name="Mijn profiel"/>
+  <text id="myTimeAllMatches" name="Alle matching gerechten"/>
+  <text id="myTimeAllMatchesNote" name="Beschikbaar gerechten in this time window; sorted by level."/>
+  <text id="myTimeBestMatches" name="Beste matches"/>
+  <text id="myTimeBestMatchesNote" name="Beste gerechten in the chosen time window."/>
+  <text id="myTimeDescription" name="Plan gerechten according to your tijd."/>
+  <text id="myTimeEyebrow" name="Tijd planning"/>
+  <text id="myTimeMargin" name="Marge"/>
+  <text id="myTimeMarginLabel" name="Marge:"/>
+  <text id="myTimeNoWindow" name="Target time: &gt; 0."/>
+  <text id="myTimePlayerLevelLabel" name="Player level:"/>
+  <text id="myTimeQuestion" name="Cooking time?"/>
+  <text id="myTimeSettings" name="Mijn tijd Settings"/>
+  <text id="myTimeTargetLabel" name="Doel:"/>
+  <text id="myTimeTitle" name="Mijn tijd"/>
+  <text id="myTimeWindowLabel" name="Gerechten: {0} – {1}."/>
+  <text id="newTeam" name="New team"/>
+  <text id="nextPage" name="Volgende →"/>
+  <text id="noAssignedDishes" name="Geen toegewezen gerechten"/>
+  <text id="noAvailableDish" name="Geen beschikbaar gerecht"/>
+  <text id="noCoopSelected" name="Co-Op + Plannen!"/>
+  <text id="noCoopsAvailable" name="Geen Co-Ops"/>
+  <text id="noDishMatchesPlan" name="Geen gerecht matches plan."/>
+  <text id="noDishesAvailable" name="Geen gerechten"/>
+  <text id="noEligibleChef" name="Geen Chef: vereiste gerechten."/>
+  <text id="noEligibleCoops" name="Geen geschikte co-ops voor dit team."/>
+  <text id="noGoldMasteriesSelected" name="Geen Goud Meesterschappen selected."/>
+  <text id="noMasteryRows" name="Geen gerechten in search."/>
+  <text id="noPortionRecommendations" name="Geen Aanbeveling: Porties."/>
+  <text id="noProfitRecommendations" name="Geen Aanbeveling: winst."/>
+  <text id="noRecommendedMasteries" name="Geen Aanbevolen Meesterschappen."/>
+  <text id="noRewardNoContribution" name="No contribution = no reward"/>
+  <text id="noTeamMembers" name="Add ≥ 1 Chef."/>
+  <text id="noTimeMatches" name="Geen gerechten in time window; increase marge."/>
+  <text id="noXpRecommendations" name="Geen Aanbeveling: XP."/>
+  <text id="notDoable" name="Niet haalbaar"/>
+  <text id="note" name="Geente"/>
+  <text id="over48hNote" name="Oorspronkelijke bereidingstijd langer dan 48 uur."/>
+  <text id="over48hPlan" name="Plan voor 48 uur+"/>
+  <text id="over48hWord" name="langer dan 48 uur"/>
+  <text id="personalEstimatedXpMin" name="Geschatte kok-XP/min"/>
+  <text id="personalRecommendations" name="Personal recommendations"/>
+  <text id="plan" name="Plan"/>
+  <text id="planCoop" name="Plannen!"/>
+  <text id="playCafe" name="Speel Cappuccino Café!"/>
+  <text id="playerLevel" name="Player Level"/>
+  <text id="playerLevelShort" name="Player level"/>
+  <text id="portions" name="Porties"/>
+  <text id="portionsLower" name="portie(s)"/>
+  <text id="portionsMin" name="Porties/min"/>
+  <text id="predictedRewards" name="Team beloningen at predicted status"/>
+  <text id="predictedStatus" name="Predicted Status"/>
+  <text id="previousPage" name="← Vorige"/>
+  <text id="profileLevelUnlocksTitle" name="Level {0} unlocks:"/>
+  <text id="profileSaved" name="Profiel opgeslagen locally."/>
+  <text id="profileSettingsNote" name="Level → Beschikbare fornuizen. MyDex: edit later."/>
+  <text id="profileSettingsTitle" name="Chefprofiel"/>
+  <text id="profit" name="Winst"/>
+  <text id="profitLower" name="winst"/>
+  <text id="profitMin" name="Winst/min"/>
+  <text id="recommendVeryLong" name="Zeer lange gerechten (meer dan 48 uur) aanbevelen?"/>
+  <text id="recommendation" name="Aanbeveling"/>
+  <text id="recommendedMasteriesNote" name="De beste gerechten voor je volgende meesterschapsniveau!"/>
+  <text id="recommendedMasteriesTitle" name="Aanbevolen volgende meesterschapsniveaus"/>
+  <text id="recommendedStar" name="Aanbevolen Ster"/>
+  <text id="regular" name="Geenrmaal"/>
+  <text id="requirement" name="Vereiste"/>
+  <text id="requirements" name="Vereisten"/>
+  <text id="resetWorkloads" name="Reset workloads"/>
+  <text id="revenue" name="Opbrengst"/>
+  <text id="rewardDetails" name="Beloning Details"/>
+  <text id="rewardEstimateAtYourLevel" name="XP estimate (level)"/>
+  <text id="saveTeam" name="Opslaan team"/>
+  <text id="searchDish" name="Zoeken gerecht"/>
+  <text id="searchDishPlaceholder" name="Zoeken gerecht..."/>
+  <text id="searchDishes" name="Zoeken gerechten"/>
+  <text id="selectedCoopPlanTitle" name="Selected Co-Op plan"/>
+  <text id="selectedTeam" name="Selecteered team"/>
+  <text id="setXpAboveZero" name="XP &gt; 0."/>
+  <text id="shortNote" name="Beste XP/min: 1 h 1 min – 3 h."/>
+  <text id="shortPlan" name="Kort"/>
+  <text id="shortWord" name="kort"/>
+  <text id="showIngredients" name="Ingrediënten tonen?"/>
+  <text id="showSection" name="Tonen"/>
+  <text id="silver" name="Zilver"/>
+  <text id="silverDeadline" name="Zilver deadline"/>
+  <text id="sortBy" name="Sortereneren op"/>
+  <text id="sortCategory" name="Categorie"/>
+  <text id="sortDurationAsc" name="Tijd: kort naar lang"/>
+  <text id="sortDurationDesc" name="Tijd: lang naar kort"/>
+  <text id="sortFullDishDex" name="Sorteren Full DishDex"/>
+  <text id="sortLevelAsc" name="Level: laag naar hoog"/>
+  <text id="sortLevelDesc" name="Level: hoog naar laag"/>
+  <text id="sortNameAsc" name="Alphabetical A-Z"/>
+  <text id="sortNameDesc" name="Alphabetical Z-A"/>
+  <text id="sortProfitAsc" name="Raw Winst: laag naar hoog"/>
+  <text id="sortProfitDesc" name="Raw Winst: hoog naar laag"/>
+  <text id="sortProfitPerMinAsc" name="Winst/min: laag naar hoog"/>
+  <text id="sortProfitPerMinDesc" name="Winst/min: hoog naar laag"/>
+  <text id="sortServingsAsc" name="Porties: laag naar hoog"/>
+  <text id="sortServingsDesc" name="Porties: hoog naar laag"/>
+  <text id="sortServingsPerMinAsc" name="Porties/min: laag naar hoog"/>
+  <text id="sortServingsPerMinDesc" name="Porties/min: hoog naar laag"/>
+  <text id="sortStandard" name="Kookboekvolgorde"/>
+  <text id="sortXpAsc" name="Raw XP: laag naar hoog"/>
+  <text id="sortXpDesc" name="Raw XP: hoog naar laag"/>
+  <text id="sortXpPerMinAsc" name="XP/min: laag naar hoog"/>
+  <text id="sortXpPerMinDesc" name="XP/min: hoog naar laag"/>
+  <text id="special" name="Speciaal"/>
+  <text id="specialDishes" name="Speciaale gerechten"/>
+  <text id="specialDishesNote" name="Speciale gerechten: separate."/>
+  <text id="stoves" name="Fornuizen"/>
+  <text id="targetShort" name="Doel"/>
+  <text id="targetTime" name="Doel tijd"/>
+  <text id="teamDeleted" name="Team deleted."/>
+  <text id="teamEstimatedXpMin" name="Geschatte team-XP/min"/>
+  <text id="teamLimitReached" name="Max 10 Team."/>
+  <text id="teamName" name="Team name"/>
+  <text id="teamRewardsGold" name="Team: rewards if Goud"/>
+  <text id="teamSaved" name="Team opgeslagen locally."/>
+  <text id="toFashionDex" name="To FashionDex"/>
+  <text id="totalCookTime" name="Total Cook Tijd"/>
+  <text id="totalStoveHours" name="Total stove-uren"/>
+  <text id="type" name="Type"/>
+  <text id="unassignedDishes" name="Untoegewezen gerechten"/>
+  <text id="useMyMasteriesForChef1" name="Chef 1: use my Goud Meesterschappen"/>
+  <text id="useProfileForChef1" name="Chef 1: use My Profile"/>
+  <text id="useRegisteredMasteries" name="Use my registered masteries"/>
+  <text id="veryLongNote" name="Beste XP/min: 12 h 1 min – 23 h."/>
+  <text id="veryLongPlan" name="Zeer lang"/>
+  <text id="veryLongWord" name="zeer lang"/>
+  <text id="viewDisplay" name="Weergave"/>
+  <text id="waiters" name="Waiters"/>
+  <text id="workload" name="Werklast"/>
+  <text id="workloadEqual" name="Gelijk"/>
+  <text id="workloadHigh" name="Hoog"/>
+  <text id="workloadLow" name="Laag"/>
+  <text id="workloadManual" name="Handmatig"/>
+  <text id="workloadMinimum" name="Minimum"/>
+  <text id="workloadVeryHigh" name="Zeer hoog"/>
+  <text id="xpEach" name="XP Each"/>
+  <text id="xpNeeded" name="XP Needed"/>
+  <text id="xpPlansNote" name="Level-up plans: needs + availability."/>
+  <text id="xpPlansTitle" name="XP Needed Plans"/>
+  <text id="xpUpper" name="XP"/>
+  <text id="masteryOgProgress" name="Voortgang van meesterschap (OG):"/>
+  <text id="masteryExclusiveProgress" name="Voortgang van meesterschap (Cappuccino-exclusief):"/>
+  <text id="classicDishTooltip" name="Een klassiek gerecht van vroeger."/>
 </dishdex>

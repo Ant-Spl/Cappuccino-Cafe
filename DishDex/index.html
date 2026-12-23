@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261113-dishdex-community-update-6-1">
+  <link rel="stylesheet" href="style.css?v=20261222-dishdex-classics-7">
 </head>
 <body class="dark-theme">
   <main class="page">
@@ -25,9 +25,9 @@
           </div>
           <p class="subtitle" data-i18n="mainSubtitle">Access information about all dishes!</p>
         </div>
-        <div class="status-card">
-          <span id="loadStatus">Loading Café data...</span>
-          <small id="dataSummary"></small>
+        <div class="home-shortcuts">
+          <span id="loadStatus" class="home-load-status hidden" role="status" aria-live="polite"></span>
+          <small id="dataSummary" class="home-load-details hidden"></small>
           <a id="openFashionDexShortcut" class="data-shortcut fashiondex-shortcut" href="https://ant-spl.github.io/Cappuccino-Fashion/fashiondex/#home" target="_blank" rel="noopener noreferrer">
             <img src="fashiondex.png" alt="" onerror="this.style.display='none'">
             <span data-i18n="toFashionDex">To FashionDex</span>
@@ -722,16 +722,27 @@
         <p id="masteryDataStatus" class="hint"></p>
 
         <div id="masteryCompletionProgress" class="mastery-completion-card">
-          <div class="mastery-completion-header">
-            <span data-i18n="masteryCompletionProgress">Mastery completion progress:</span>
-            <strong id="masteryCompletionText">0 / 0 (0%)</strong>
-          </div>
-          <div class="mastery-progress-track" aria-hidden="true">
-            <div id="masteryCompletionFill" class="mastery-progress-fill"></div>
-          </div>
-          <div id="holidayMasteryCompletionProgress" class="holiday-mastery-progress hidden">
+          <div class="mastery-progress-group">
             <div class="mastery-completion-header">
-              <span data-i18n="holidayMasteryCompletionProgress">Mastery completion progress (holiday):</span>
+              <span data-i18n="masteryOgProgress">Mastery completion progress (OG):</span>
+              <strong id="masteryCompletionText">0 / 156 (0%)</strong>
+            </div>
+            <div class="mastery-progress-track" aria-hidden="true">
+              <div id="masteryCompletionFill" class="mastery-progress-fill"></div>
+            </div>
+          </div>
+          <div class="mastery-progress-group">
+            <div class="mastery-completion-header">
+              <span data-i18n="masteryExclusiveProgress">Mastery completion progress (Cappuccino Exclusive):</span>
+              <strong id="exclusiveMasteryCompletionText">0 / 0 (0%)</strong>
+            </div>
+            <div class="mastery-progress-track" aria-hidden="true">
+              <div id="exclusiveMasteryCompletionFill" class="mastery-progress-fill exclusive-mastery-progress-fill"></div>
+            </div>
+          </div>
+          <div id="holidayMasteryCompletionProgress" class="mastery-progress-group holiday-mastery-progress">
+            <div class="mastery-completion-header">
+              <span data-i18n="holidayMasteryCompletionProgress">Mastery completion progress (Holiday):</span>
               <strong id="holidayMasteryCompletionText">0 / 0 (0%)</strong>
             </div>
             <div class="mastery-progress-track" aria-hidden="true">
@@ -751,7 +762,7 @@
             <select id="masterySortSelect">
               <option value="level-asc" data-i18n="sortLevelAsc">Level: low to high</option>
               <option value="level-desc" data-i18n="sortLevelDesc">Level: high to low</option>
-              <option value="game-order" data-i18n="gameOrder">Game cookbook order (partially verified)</option>
+              <option value="game-order" data-i18n="gameOrder">Cookbook order</option>
             </select>
           </label>
 
@@ -970,6 +981,6 @@
 
   </main>
 
-  <script src="script.js?v=20261113-dishdex-community-update-6" defer></script>
+  <script src="script.js?v=20261222-dishdex-classics-7" defer></script>
 </body>
 </html>

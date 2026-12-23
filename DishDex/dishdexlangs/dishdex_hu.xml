@@ -1,356 +1,359 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version='1.0' encoding='UTF-8'?>
 <dishdex lang="hu">
-  <text id="actions" name="Műveletek" />
-  <text id="activeNote" name="Legjobb XP/min: 10 perc vagy kevesebb." />
-  <text id="activePlan" name="Aktív" />
-  <text id="activeWord" name="aktív" />
-  <text id="allCategories" name="Összes kategória" />
-  <text id="alreadyMasteredBest" name="✓ Legjobb étel — Csillag szint!" />
-  <text id="applyFancyBoost" name="Fancy alkalmazása?" />
-  <text id="assignedDishes" name="Kiosztott ételek" />
-  <text id="assignmentComingSoon" name="Kiosztás: Következő fázis." />
-  <text id="assignmentCopied" name="Kiosztás másolva!" />
-  <text id="assignmentCopyFailed" name="Nem sikerült másolni: kiosztás." />
-  <text id="assignmentPlanTitle" name="Étel kiosztás Terv" />
-  <text id="auto" name="Auto" />
-  <text id="availableDishDex" name="Elérhető DishDex" />
-  <text id="availableDishDexNote" name="Teljes étel lista: XP, profit, Adagok, Idő, Kategória, Követelmények." />
-  <text id="availableStoves" name="Elérhető tűzhelyek" />
-  <text id="avoidDuplicateSuggestions" name="Ismétlődő ajánlások elkerülése?" />
-  <text id="backButton" name="← Vissza" />
-  <text id="baseRewards" name="Alap jutalmak" />
-  <text id="batches" name="Adagok" />
-  <text id="benefit" name="Előny" />
-  <text id="bestActive" name="Legjobb aktív" />
-  <text id="bestDayOff" name="Legjobb szabadnap" />
-  <text id="bestFast" name="Legjobb gyors" />
-  <text id="bestLong" name="Legjobb hosszú" />
-  <text id="bestMedium" name="Legjobb közepes" />
-  <text id="bestOver48h" name="Legjobb 48 óra felett" />
-  <text id="bestPortionsTitle" name="Legjobb ételek (Adagok)" />
-  <text id="bestProfitTitle" name="Legjobb Ételek (Profit)" />
-  <text id="bestShort" name="Legjobb rövid" />
-  <text id="bestSummaryPortionMin" name="Legjobb adag/min" />
-  <text id="bestSummaryProfitMin" name="Legjobb profit/min" />
-  <text id="bestSummaryRawPortion" name="Legjobb nyers adag" />
-  <text id="bestSummaryRawProfit" name="Legjobb nyers profit" />
-  <text id="bestSummaryRawXp" name="Legjobb nyers XP" />
-  <text id="bestSummaryTitle" name="Legjobb összegzés" />
-  <text id="bestSummaryXpMin" name="Legjobb XP/min" />
-  <text id="bestVeryLong" name="Legjobb nagyon hosszú" />
-  <text id="bestXpTitle" name="Legjobb Ételek (XP)" />
-  <text id="bronze" name="Bronz" />
-  <text id="bronzeDeadline" name="Bronz deadline" />
-  <text id="cannotCookDish" name="Nem főzhető" />
-  <text id="cashReward" name="Cash" />
-  <text id="category" name="Kategória" />
-  <text id="category0" name="Desszert" />
-  <text id="category1" name="Főétel" />
-  <text id="category2" name="Leves" />
-  <text id="category3" name="Saláta" />
-  <text id="category4" name="Vegetáriánus" />
-  <text id="category5" name="Harapnivaló" />
-  <text id="chef" name="Séf" />
-  <text id="chefCookTime" name="Cook idő" />
-  <text id="chefFallback" name="Séf" />
-  <text id="chefName" name="Séf name" />
-  <text id="chooseMode" name="Válassz módot" />
-  <text id="chooseModeNote" name="Válassz how you want to use DishDex." />
-  <text id="clearChef" name="Clear chef" />
-  <text id="clearCookTime" name="Clear cook idő" />
-  <text id="clearMargin" name="Clear margin" />
-  <text id="compactView" name="Kompakt nézet" />
-  <text id="completeDishList" name="Teljes étel lista" />
-  <text id="confirmDelete" name="Törlés local data: Profil, Mesterfokok, Co-Op Csapat." />
-  <text id="confirmDeleteTeam" name="Törlés Csapat?" />
-  <text id="contributionWarning" name="Séf: ≥ 1 szükséges étel = rewards." />
-  <text id="cookableDishes" name="Elkészíthető ételek" />
-  <text id="coopCanCookAll" name="A csapat minden szükséges ételt elkészíthet" />
-  <text id="coopCanCookSome" name="A csapat legalább egy ételt elkészíthet" />
-  <text id="coopCompletionsToLevel" name="Teljesítések a szintlépéshez" />
-  <text id="coopEligibleOnly" name="Csak a csapat által elkészíthető kooperációk" />
-  <text id="coopEstimateDisclaimer" name="A becslés a kiosztott főzési időn és a várható érmen alapul; a tényleges haladás eltérhet." />
-  <text id="coopGoldOnlyNote" name="Aranyjutalom XP ÷ arany határideje; főzési XP nélkül." />
-  <text id="coopIncludeChallenges" name="Kihívás Co-Opok megjelenítése?" />
-  <text id="coopListNote" name="Co-Op: Böngészés + terv." />
-  <text id="coopListTitle" name="Co-Op Tervner" />
-  <text id="coopNumber" name="Co-Op" />
-  <text id="coopNumberLabel" name="Co-Op sz. " />
-  <text id="coopPlannerDescription" name="Co-Op: Böngészés + terv." />
-  <text id="coopPlannerEyebrow" name="Csapat cooking" />
-  <text id="coopPlannerTitle" name="Co-Op Tervner" />
-  <text id="coopRateEstimateTooltip" name="Becsült XP/perc arany teljesítés esetén" />
-  <text id="coopRecommendCash" name="Legtöbb pénz" />
-  <text id="coopRecommendGold" name="Legtöbb arany" />
-  <text id="coopRecommendLongest" name="Leghosszabb" />
-  <text id="coopRecommendQuickest" name="Leggyorsabb" />
-  <text id="coopRecommendSort" name="Ajánlások rendezése" />
-  <text id="coopRecommendXp" name="Legjobb XP" />
-  <text id="coopRequirements" name="Szükséges ételek" />
-  <text id="coopScopeLabel" name="Csapat képességei" />
-  <text id="coopSearch" name="Keresés co-op" />
-  <text id="coopSearchPlaceholder" name="Keresés co-op..." />
-  <text id="coopShortDescription" name="Leírás" />
-  <text id="coopSortGoldXpMin" name="Arany XP/perc" />
-  <text id="coopSortLabel" name="Kooperációk rendezése" />
-  <text id="coopSortMaxLevel" name="Legmagasabb szükséges ételszint" />
-  <text id="coopSortNumber" name="Kooperáció száma" />
-  <text id="coopTeamNote" name="Max 5 Séf; save up to 10 Csapat." />
-  <text id="coopTeamTitle" name="Co-Op Csapat" />
-  <text id="coopsToLevelUp" name="Arany fokozatú kooperációk a következő szintig" />
-  <text id="copyAssignment" name="Másolás kiosztás" />
-  <text id="cost" name="Költség" />
-  <text id="couldNotLoadData" name="Nem sikerült betölteni a Café adatokat." />
-  <text id="counters" name="Counters" />
-  <text id="currentMastery" name="Jelenlegi Csillag szint" />
-  <text id="darkTheme" name="Sötét téma" />
-  <text id="dataDeleted" name="Profil, Mesterfokok, Co-Op Csapat: törlés." />
-  <text id="dataDownloaded" name="Adatfájl letöltve." />
-  <text id="dataLoadError" name="Data file: error." />
-  <text id="dataLoaded" name="Café data loaded!" />
-  <text id="dataLoadedMessage" name="Adatok sikeresen betöltve." />
-  <text id="dayOffNote" name="Legjobb XP/min: 23 h 1 min vagy több." />
-  <text id="dayOffPlan" name="Szabadnap" />
-  <text id="dayOffWord" name="szabadnap" />
-  <text id="deleteData" name="Törlés data" />
-  <text id="deleteTeam" name="Törlés team" />
-  <text id="dish" name="Étel" />
-  <text id="dishesNeeded" name="Ételek Needed" />
-  <text id="dishesReady" name="ételek ready" />
-  <text id="dishesRequired" name="ételek szükséges" />
-  <text id="downloadData" name="Letöltés data" />
-  <text id="duration" name="Időtartam" />
-  <text id="editGoldMasteries" name="Arany Mesterfokok: edit" />
-  <text id="editManualDishes" name="Edit ételek" />
-  <text id="effects" name="Effects" />
-  <text id="estimatedWithTeam" name="Csapat: estimate" />
-  <text id="exclude" name="Kizárás" />
-  <text id="fashionDexDescription" name="Open Cappuccinincs Fashion FashionDex." />
-  <text id="fastNote" name="Legjobb XP/min: 11 perc – 1 óra." />
-  <text id="fastPlan" name="Gyors" />
-  <text id="fastWord" name="gyors" />
-  <text id="filterCategory" name="Szűrés kategória szerint" />
-  <text id="fridges" name="Fridges" />
-  <text id="fullDishDexDescription" name="DishDex: Teljes information." />
-  <text id="fullDishDexTitle" name="Full DishDex" />
-  <text id="fullTagChristmas" name="Karácsony" />
-  <text id="fullTagEaster" name="Húsvét" />
-  <text id="fullTagOver48h" name="Nagyon hosszú (48 óra+)" />
-  <text id="fullTagSpecial" name="Speciális" />
-  <text id="gameOrder" name="A játék szakácskönyvének sorrendje (részben ellenőrzött)" />
-  <text id="gold" name="Arany" />
-  <text id="goldDeadline" name="Arany deadline" />
-  <text id="goldMasteries" name="Arany masteries" />
-  <text id="goldMasteriesNote" name="Arany Csillag szint = shorter cooking time." />
-  <text id="goldReward" name="Arany" />
-  <text id="goldXpMin" name="Arany XP/perc" />
-  <text id="gridView" name="Rács" />
-  <text id="hideSection" name="Elrejtés" />
-  <text id="highestRequiredLevel" name="Legmagasabb szükséges szint" />
-  <text id="holiday" name="Ünnepi" />
-  <text id="holidayActive" name="Ünnepi: Active" />
-  <text id="holidayDishes" name="Ünnepi ételek" />
-  <text id="holidayDishesNote" name="Kapcsold be az automatikus módot, hogy ezek az ételek az ünnepi időszakban megjelenjenek." />
-  <text id="holidayInactive" name="Ünnepi: Inaktív" />
-  <text id="holidayMasteryCompletionProgress" name="Mesterszint teljesítése (ünnepi ételek):" />
-  <text id="holidayMode" name="Ünnepi ételek is?" />
-  <text id="hoursShort" name="h" />
-  <text id="image" name="Kép" />
-  <text id="impossibleMissingUnlock" name="Lehetetlen: Étel unlock missing" />
-  <text id="include" name="Benne legyen" />
-  <text id="includeSpecialDishes" name="Speciális ételek is?" />
-  <text id="ingredientCost" name="Hozzávalók költsége" />
-  <text id="ingredientDetails" name="Hozzávalók" />
-  <text id="instantCookings" name="Instant cookings" />
-  <text id="languageLabel" name="🌐 Nyelv" />
-  <text id="level" name="Szint" />
-  <text id="listView" name="Lista" />
-  <text id="loadData" name="Betöltés data" />
-  <text id="loadTeam" name="Betöltés team" />
-  <text id="loadingXml" name="Betöltésing Café XML..." />
-  <text id="longNote" name="Legjobb XP/min: 6 h 1 min – 12 h." />
-  <text id="longPlan" name="Hosszú" />
-  <text id="longWord" name="hosszú" />
-  <text id="mainSubtitle" name="Access inehhezmation about all ételek!" />
-  <text id="manualAssignmentNote" name="Válassz szükséges ételek for this Séf; planner assigns remaining." />
-  <text id="manualAssignmentSaved" name="Kézi kiosztás mentve." />
-  <text id="manualAssignmentSummaryEmpty" name="Nincs kézi ételek" />
-  <text id="manualAssignmentTitle" name="Kézi kiosztás" />
-  <text id="manualAssignmentUnavailable" name="Co-Op first; then edit ételek." />
-  <text id="manualCountWarning" name="Kézi workload incomplete." />
-  <text id="manualDishes" name="Kézi ételek" />
-  <text id="manualDishesShort" name="ételek" />
-  <text id="marginShort" name="Margó" />
-  <text id="masteriesEyebrow" name="Étel perks" />
-  <text id="mastery" name="Csillag szint" />
-  <text id="masteryBookPage" name="Page" />
-  <text id="masteryCompletionProgress" name="Csillag szint progress:" />
-  <text id="masteryCookbook" name="Cook Book (Legacy)" />
-  <text id="masteryListHorizontal" name="List (horizontal reader)" />
-  <text id="masteryListVertical" name="List (vertical reader)" />
-  <text id="masteryTotalForGold" name="Total: {0} ételek → Arany" />
-  <text id="masteryView" name="View" />
-  <text id="maxMembers" name="Max members" />
-  <text id="maxRewardsYourLevel" name="Max rewards (szint)" />
-  <text id="mediumNote" name="Legjobb XP/min: 3 h 1 min – 6 h." />
-  <text id="mediumPlan" name="Közepes" />
-  <text id="mediumWord" name="közepes" />
-  <text id="metricPortionMin" name="adag/min" />
-  <text id="metricProfitMin" name="profit/min" />
-  <text id="metricXpMin" name="XP/min" />
-  <text id="minimumDishLevel" name="Minimum étel level" />
-  <text id="minutesShort" name="min" />
-  <text id="myDexCoopTitle" name="Ajánlott Co-Opok" />
-  <text id="myDexDescription" name="MyDex: Szint, XP, elérhető idő." />
-  <text id="myDexHint" name="Data → Ajánlás." />
-  <text id="myDexSettings" name="MyDex Settings" />
-  <text id="myMasteriesActive" name="Using Mesterfokaim ehhez Séf 1" />
-  <text id="myMasteriesDescription" name="Mentés Étel Mesterfokok and apply to MyDex." />
-  <text id="myMasteriesTitle" name="Mesterfokaim" />
-  <text id="myProfileDescription" name="Séf name, Szint, Tűzhelyek: mentés." />
-  <text id="myProfileTitle" name="Profilom" />
-  <text id="myTimeAllMatches" name="Összes matching ételek" />
-  <text id="myTimeAllMatchesNote" name="Elérhető ételek in this time window; sorted by szint." />
-  <text id="myTimeBestMatches" name="Legjobb matches" />
-  <text id="myTimeBestMatchesNote" name="Legjobb ételek in the chosen time window." />
-  <text id="myTimeDescription" name="Terv ételek according to your idő." />
-  <text id="myTimeEyebrow" name="Idő planning" />
-  <text id="myTimeMargin" name="Margó" />
-  <text id="myTimeMarginLabel" name="Margó:" />
-  <text id="myTimeNoWindow" name="Target time: &gt; 0." />
-  <text id="myTimePlayerLevelLabel" name="Player level:" />
-  <text id="myTimeQuestion" name="Cooking time?" />
-  <text id="myTimeSettings" name="Időm Settings" />
-  <text id="myTimeTargetLabel" name="Cél:" />
-  <text id="myTimeTitle" name="Időm" />
-  <text id="myTimeWindowLabel" name="Ételek: {0} – {1}." />
-  <text id="newTeam" name="New team" />
-  <text id="nextPage" name="Következő →" />
-  <text id="noAssignedDishes" name="Nincs kiosztott ételek" />
-  <text id="noAvailableDish" name="Nincs elérhető étel" />
-  <text id="noCoopSelected" name="Co-Op + Tervezés!" />
-  <text id="noCoopsAvailable" name="Nincs Co-Ops" />
-  <text id="noDishMatchesPlan" name="Nincs étel matches plan." />
-  <text id="noDishesAvailable" name="Nincs ételek" />
-  <text id="noEligibleChef" name="Nincs Séf: szükséges ételek." />
-  <text id="noEligibleCoops" name="Nincs megfelelő kooperáció ehhez a csapathoz." />
-  <text id="noGoldMasteriesSelected" name="Nincs Arany Mesterfokok selected." />
-  <text id="noMasteryRows" name="Nincs ételek in search." />
-  <text id="noPortionRecommendations" name="Nincs Ajánlás: Adagok." />
-  <text id="noProfitRecommendations" name="Nincs Ajánlás: profit." />
-  <text id="noRecommendedMasteries" name="Nincs Ajánlott Mesterfokok." />
-  <text id="noRewardNoContribution" name="No contribution = no reward" />
-  <text id="noTeamMembers" name="Add ≥ 1 Séf." />
-  <text id="noTimeMatches" name="Nincs ételek in time window; increase margó." />
-  <text id="noXpRecommendations" name="Nincs Ajánlás: XP." />
-  <text id="notDoable" name="Nem teljesíthető" />
-  <text id="note" name="Nincste" />
-  <text id="over48hNote" name="Az eredeti főzési idő több mint 48 óra." />
-  <text id="over48hPlan" name="48 órás terv" />
-  <text id="over48hWord" name="48 óra felett" />
-  <text id="personalEstimatedXpMin" name="Becsült szakács XP/perc" />
-  <text id="personalRecommendations" name="Personal recommendations" />
-  <text id="plan" name="Terv" />
-  <text id="planCoop" name="Tervezés!" />
-  <text id="playCafe" name="Cappuccino Café játék!" />
-  <text id="playerLevel" name="Player Szint" />
-  <text id="playerLevelShort" name="Player level" />
-  <text id="portions" name="Adagok" />
-  <text id="portionsLower" name="adag(s)" />
-  <text id="portionsMin" name="Adagok/min" />
-  <text id="predictedRewards" name="Csapat jutalmak at predicted status" />
-  <text id="predictedStatus" name="Predicted Status" />
-  <text id="previousPage" name="← Előző" />
-  <text id="profileLevelUnlocksTitle" name="Szint {0} unlocks:" />
-  <text id="profileSaved" name="Profil mentve locally." />
-  <text id="profileSettingsNote" name="Szint → Elérhető tűzhelyek. MyDex: edit later." />
-  <text id="profileSettingsTitle" name="Séf profil" />
-  <text id="profit" name="Profit" />
-  <text id="profitLower" name="profit" />
-  <text id="profitMin" name="Profit/min" />
-  <text id="recommendVeryLong" name="Nagyon hosszú ételek ajánlása (48 órán túl)?" />
-  <text id="recommendation" name="Ajánlás" />
-  <text id="recommendedMasteriesNote" name="A legjobb ételek a következő mesterszintedhez!" />
-  <text id="recommendedMasteriesTitle" name="Ajánlott következő mesterszintek" />
-  <text id="recommendedStar" name="Ajánlott Csillag" />
-  <text id="regular" name="Nincsrmál" />
-  <text id="requirement" name="Követelmény" />
-  <text id="requirements" name="Követelmények" />
-  <text id="resetWorkloads" name="Reset workloads" />
-  <text id="revenue" name="Bevétel" />
-  <text id="rewardDetails" name="Jutalom Details" />
-  <text id="rewardEstimateAtYourLevel" name="XP estimate (szint)" />
-  <text id="saveTeam" name="Mentés team" />
-  <text id="searchDish" name="Keresés étel" />
-  <text id="searchDishPlaceholder" name="Keresés étel..." />
-  <text id="searchDishes" name="Keresés ételek" />
-  <text id="selectedCoopPlanTitle" name="Selected Co-Op plan" />
-  <text id="selectedTeam" name="Válasszed team" />
-  <text id="setXpAboveZero" name="XP &gt; 0." />
-  <text id="shortNote" name="Legjobb XP/min: 1 h 1 min – 3 h." />
-  <text id="shortPlan" name="Rövid" />
-  <text id="shortWord" name="rövid" />
-  <text id="showIngredients" name="Hozzávalók mutatása?" />
-  <text id="showSection" name="Megjelenítés" />
-  <text id="silver" name="Ezüst" />
-  <text id="silverDeadline" name="Ezüst deadline" />
-  <text id="sortBy" name="Rendezés" />
-  <text id="sortCategory" name="Kategória" />
-  <text id="sortDurationAsc" name="Idő: rövidtől hosszúig" />
-  <text id="sortDurationDesc" name="Idő: hosszútól rövidig" />
-  <text id="sortFullDishDex" name="Rendezés Full DishDex" />
-  <text id="sortLevelAsc" name="Szint: növekvő" />
-  <text id="sortLevelDesc" name="Szint: csökkenő" />
-  <text id="sortNameAsc" name="Alphabetical A-Z" />
-  <text id="sortNameDesc" name="Alphabetical Z-A" />
-  <text id="sortProfitAsc" name="Raw Profit: növekvő" />
-  <text id="sortProfitDesc" name="Raw Profit: csökkenő" />
-  <text id="sortProfitPerMinAsc" name="Profit/min: növekvő" />
-  <text id="sortProfitPerMinDesc" name="Profit/min: csökkenő" />
-  <text id="sortServingsAsc" name="Adagok: növekvő" />
-  <text id="sortServingsDesc" name="Adagok: csökkenő" />
-  <text id="sortServingsPerMinAsc" name="Adagok/min: növekvő" />
-  <text id="sortServingsPerMinDesc" name="Adagok/min: csökkenő" />
-  <text id="sortStandard" name="Szakácskönyv sorrend" />
-  <text id="sortXpAsc" name="Raw XP: növekvő" />
-  <text id="sortXpDesc" name="Raw XP: csökkenő" />
-  <text id="sortXpPerMinAsc" name="XP/min: növekvő" />
-  <text id="sortXpPerMinDesc" name="XP/min: csökkenő" />
-  <text id="special" name="Speciális" />
-  <text id="specialDishes" name="Speciális ételek" />
-  <text id="specialDishesNote" name="Speciális ételek: separate." />
-  <text id="stoves" name="Tűzhelyek" />
-  <text id="targetShort" name="Cél" />
-  <text id="targetTime" name="Cél idő" />
-  <text id="teamDeleted" name="Csapat deleted." />
-  <text id="teamEstimatedXpMin" name="Becsült csapat XP/perc" />
-  <text id="teamLimitReached" name="Max 10 Csapat." />
-  <text id="teamName" name="Csapat name" />
-  <text id="teamRewardsGold" name="Csapat: rewards if Arany" />
-  <text id="teamSaved" name="Csapat mentve locally." />
-  <text id="toFashionDex" name="To FashionDex" />
-  <text id="totalCookTime" name="Total Cook Idő" />
-  <text id="totalStoveHours" name="Total stove-óra" />
-  <text id="type" name="Type" />
-  <text id="unassignedDishes" name="Unkiosztott ételek" />
-  <text id="useMyMasteriesForChef1" name="Séf 1: use my Arany Mesterfokok" />
-  <text id="useProfileForChef1" name="Séf 1: use My Profile" />
-  <text id="useRegisteredMasteries" name="Use my registered masteries" />
-  <text id="veryLongNote" name="Legjobb XP/min: 12 h 1 min – 23 h." />
-  <text id="veryLongPlan" name="Nagyon hosszú" />
-  <text id="veryLongWord" name="nagyon hosszú" />
-  <text id="viewDisplay" name="Nézet" />
-  <text id="waiters" name="Waiters" />
-  <text id="workload" name="Terhelés" />
-  <text id="workloadEqual" name="Egyenlő" />
-  <text id="workloadHigh" name="Magas" />
-  <text id="workloadLow" name="Alacsony" />
-  <text id="workloadManual" name="Kézi" />
-  <text id="workloadMinimum" name="Minimum" />
-  <text id="workloadVeryHigh" name="Nagyon magas" />
-  <text id="xpEach" name="XP Each" />
-  <text id="xpNeeded" name="XP Needed" />
-  <text id="xpPlansNote" name="Level-up plans: needs + availability." />
-  <text id="xpPlansTitle" name="XP Needed Tervs" />
-  <text id="xpUpper" name="XP" />
+  <text id="actions" name="Műveletek"/>
+  <text id="activeNote" name="Legjobb XP/min: 10 perc vagy kevesebb."/>
+  <text id="activePlan" name="Aktív"/>
+  <text id="activeWord" name="aktív"/>
+  <text id="allCategories" name="Összes kategória"/>
+  <text id="alreadyMasteredBest" name="✓ Legjobb étel — Csillag szint!"/>
+  <text id="applyFancyBoost" name="Fancy alkalmazása?"/>
+  <text id="assignedDishes" name="Kiosztott ételek"/>
+  <text id="assignmentComingSoon" name="Kiosztás: Következő fázis."/>
+  <text id="assignmentCopied" name="Kiosztás másolva!"/>
+  <text id="assignmentCopyFailed" name="Nem sikerült másolni: kiosztás."/>
+  <text id="assignmentPlanTitle" name="Étel kiosztás Terv"/>
+  <text id="auto" name="Auto"/>
+  <text id="availableDishDex" name="Elérhető DishDex"/>
+  <text id="availableDishDexNote" name="Teljes étel lista: XP, profit, Adagok, Idő, Kategória, Követelmények."/>
+  <text id="availableStoves" name="Elérhető tűzhelyek"/>
+  <text id="avoidDuplicateSuggestions" name="Ismétlődő ajánlások elkerülése?"/>
+  <text id="backButton" name="← Vissza"/>
+  <text id="baseRewards" name="Alap jutalmak"/>
+  <text id="batches" name="Adagok"/>
+  <text id="benefit" name="Előny"/>
+  <text id="bestActive" name="Legjobb aktív"/>
+  <text id="bestDayOff" name="Legjobb szabadnap"/>
+  <text id="bestFast" name="Legjobb gyors"/>
+  <text id="bestLong" name="Legjobb hosszú"/>
+  <text id="bestMedium" name="Legjobb közepes"/>
+  <text id="bestOver48h" name="Legjobb 48 óra felett"/>
+  <text id="bestPortionsTitle" name="Legjobb ételek (Adagok)"/>
+  <text id="bestProfitTitle" name="Legjobb Ételek (Profit)"/>
+  <text id="bestShort" name="Legjobb rövid"/>
+  <text id="bestSummaryPortionMin" name="Legjobb adag/min"/>
+  <text id="bestSummaryProfitMin" name="Legjobb profit/min"/>
+  <text id="bestSummaryRawPortion" name="Legjobb nyers adag"/>
+  <text id="bestSummaryRawProfit" name="Legjobb nyers profit"/>
+  <text id="bestSummaryRawXp" name="Legjobb nyers XP"/>
+  <text id="bestSummaryTitle" name="Legjobb összegzés"/>
+  <text id="bestSummaryXpMin" name="Legjobb XP/min"/>
+  <text id="bestVeryLong" name="Legjobb nagyon hosszú"/>
+  <text id="bestXpTitle" name="Legjobb Ételek (XP)"/>
+  <text id="bronze" name="Bronz"/>
+  <text id="bronzeDeadline" name="Bronz deadline"/>
+  <text id="cannotCookDish" name="Nem főzhető"/>
+  <text id="cashReward" name="Cash"/>
+  <text id="category" name="Kategória"/>
+  <text id="category0" name="Desszert"/>
+  <text id="category1" name="Főétel"/>
+  <text id="category2" name="Leves"/>
+  <text id="category3" name="Saláta"/>
+  <text id="category4" name="Vegetáriánus"/>
+  <text id="category5" name="Harapnivaló"/>
+  <text id="chef" name="Séf"/>
+  <text id="chefCookTime" name="Cook idő"/>
+  <text id="chefFallback" name="Séf"/>
+  <text id="chefName" name="Séf name"/>
+  <text id="chooseMode" name="Válassz módot"/>
+  <text id="chooseModeNote" name="Válassz how you want to use DishDex."/>
+  <text id="clearChef" name="Clear chef"/>
+  <text id="clearCookTime" name="Clear cook idő"/>
+  <text id="clearMargin" name="Clear margin"/>
+  <text id="compactView" name="Kompakt nézet"/>
+  <text id="completeDishList" name="Teljes étel lista"/>
+  <text id="confirmDelete" name="Törlés local data: Profil, Mesterfokok, Co-Op Csapat."/>
+  <text id="confirmDeleteTeam" name="Törlés Csapat?"/>
+  <text id="contributionWarning" name="Séf: ≥ 1 szükséges étel = rewards."/>
+  <text id="cookableDishes" name="Elkészíthető ételek"/>
+  <text id="coopCanCookAll" name="A csapat minden szükséges ételt elkészíthet"/>
+  <text id="coopCanCookSome" name="A csapat legalább egy ételt elkészíthet"/>
+  <text id="coopCompletionsToLevel" name="Teljesítések a szintlépéshez"/>
+  <text id="coopEligibleOnly" name="Csak a csapat által elkészíthető kooperációk"/>
+  <text id="coopEstimateDisclaimer" name="A becslés a kiosztott főzési időn és a várható érmen alapul; a tényleges haladás eltérhet."/>
+  <text id="coopGoldOnlyNote" name="Aranyjutalom XP ÷ arany határideje; főzési XP nélkül."/>
+  <text id="coopIncludeChallenges" name="Kihívás Co-Opok megjelenítése?"/>
+  <text id="coopListNote" name="Co-Op: Böngészés + terv."/>
+  <text id="coopListTitle" name="Co-Op Tervner"/>
+  <text id="coopNumber" name="Co-Op"/>
+  <text id="coopNumberLabel" name="Co-Op sz. "/>
+  <text id="coopPlannerDescription" name="Co-Op: Böngészés + terv."/>
+  <text id="coopPlannerEyebrow" name="Csapat cooking"/>
+  <text id="coopPlannerTitle" name="Co-Op Tervner"/>
+  <text id="coopRateEstimateTooltip" name="Becsült XP/perc arany teljesítés esetén"/>
+  <text id="coopRecommendCash" name="Legtöbb pénz"/>
+  <text id="coopRecommendGold" name="Legtöbb arany"/>
+  <text id="coopRecommendLongest" name="Leghosszabb"/>
+  <text id="coopRecommendQuickest" name="Leggyorsabb"/>
+  <text id="coopRecommendSort" name="Ajánlások rendezése"/>
+  <text id="coopRecommendXp" name="Legjobb XP"/>
+  <text id="coopRequirements" name="Szükséges ételek"/>
+  <text id="coopScopeLabel" name="Csapat képességei"/>
+  <text id="coopSearch" name="Keresés co-op"/>
+  <text id="coopSearchPlaceholder" name="Keresés co-op..."/>
+  <text id="coopShortDescription" name="Leírás"/>
+  <text id="coopSortGoldXpMin" name="Arany XP/perc"/>
+  <text id="coopSortLabel" name="Kooperációk rendezése"/>
+  <text id="coopSortMaxLevel" name="Legmagasabb szükséges ételszint"/>
+  <text id="coopSortNumber" name="Kooperáció száma"/>
+  <text id="coopTeamNote" name="Max 5 Séf; save up to 10 Csapat."/>
+  <text id="coopTeamTitle" name="Co-Op Csapat"/>
+  <text id="coopsToLevelUp" name="Arany fokozatú kooperációk a következő szintig"/>
+  <text id="copyAssignment" name="Másolás kiosztás"/>
+  <text id="cost" name="Költség"/>
+  <text id="couldNotLoadData" name="Nem sikerült betölteni a Café adatokat."/>
+  <text id="counters" name="Counters"/>
+  <text id="currentMastery" name="Jelenlegi Csillag szint"/>
+  <text id="darkTheme" name="Sötét téma"/>
+  <text id="dataDeleted" name="Profil, Mesterfokok, Co-Op Csapat: törlés."/>
+  <text id="dataDownloaded" name="Adatfájl letöltve."/>
+  <text id="dataLoadError" name="Data file: error."/>
+  <text id="dataLoaded" name="Café data loaded!"/>
+  <text id="dataLoadedMessage" name="Adatok sikeresen betöltve."/>
+  <text id="dayOffNote" name="Legjobb XP/min: 23 h 1 min vagy több."/>
+  <text id="dayOffPlan" name="Szabadnap"/>
+  <text id="dayOffWord" name="szabadnap"/>
+  <text id="deleteData" name="Törlés data"/>
+  <text id="deleteTeam" name="Törlés team"/>
+  <text id="dish" name="Étel"/>
+  <text id="dishesNeeded" name="Ételek Needed"/>
+  <text id="dishesReady" name="ételek ready"/>
+  <text id="dishesRequired" name="ételek szükséges"/>
+  <text id="downloadData" name="Letöltés data"/>
+  <text id="duration" name="Időtartam"/>
+  <text id="editGoldMasteries" name="Arany Mesterfokok: edit"/>
+  <text id="editManualDishes" name="Edit ételek"/>
+  <text id="effects" name="Effects"/>
+  <text id="estimatedWithTeam" name="Csapat: estimate"/>
+  <text id="exclude" name="Kizárás"/>
+  <text id="fashionDexDescription" name="Open Cappuccinincs Fashion FashionDex."/>
+  <text id="fastNote" name="Legjobb XP/min: 11 perc – 1 óra."/>
+  <text id="fastPlan" name="Gyors"/>
+  <text id="fastWord" name="gyors"/>
+  <text id="filterCategory" name="Szűrés kategória szerint"/>
+  <text id="fridges" name="Fridges"/>
+  <text id="fullDishDexDescription" name="DishDex: Teljes information."/>
+  <text id="fullDishDexTitle" name="Full DishDex"/>
+  <text id="fullTagChristmas" name="Karácsony"/>
+  <text id="fullTagEaster" name="Húsvét"/>
+  <text id="fullTagOver48h" name="Nagyon hosszú (48 óra+)"/>
+  <text id="fullTagSpecial" name="Speciális"/>
+  <text id="gameOrder" name="A játék szakácskönyvének sorrendje"/>
+  <text id="gold" name="Arany"/>
+  <text id="goldDeadline" name="Arany deadline"/>
+  <text id="goldMasteries" name="Arany masteries"/>
+  <text id="goldMasteriesNote" name="Arany Csillag szint = shorter cooking time."/>
+  <text id="goldReward" name="Arany"/>
+  <text id="goldXpMin" name="Arany XP/perc"/>
+  <text id="gridView" name="Rács"/>
+  <text id="hideSection" name="Elrejtés"/>
+  <text id="highestRequiredLevel" name="Legmagasabb szükséges szint"/>
+  <text id="holiday" name="Ünnepi"/>
+  <text id="holidayActive" name="Ünnepi: Active"/>
+  <text id="holidayDishes" name="Ünnepi ételek"/>
+  <text id="holidayDishesNote" name="Kapcsold be az automatikus módot, hogy ezek az ételek az ünnepi időszakban megjelenjenek."/>
+  <text id="holidayInactive" name="Ünnepi: Inaktív"/>
+  <text id="holidayMasteryCompletionProgress" name="Mesterszint teljesítése (ünnepi ételek):"/>
+  <text id="holidayMode" name="Ünnepi ételek is?"/>
+  <text id="hoursShort" name="h"/>
+  <text id="image" name="Kép"/>
+  <text id="impossibleMissingUnlock" name="Lehetetlen: Étel unlock missing"/>
+  <text id="include" name="Benne legyen"/>
+  <text id="includeSpecialDishes" name="Speciális ételek is?"/>
+  <text id="ingredientCost" name="Hozzávalók költsége"/>
+  <text id="ingredientDetails" name="Hozzávalók"/>
+  <text id="instantCookings" name="Instant cookings"/>
+  <text id="languageLabel" name="🌐 Nyelv"/>
+  <text id="level" name="Szint"/>
+  <text id="listView" name="Lista"/>
+  <text id="loadData" name="Betöltés data"/>
+  <text id="loadTeam" name="Betöltés team"/>
+  <text id="loadingXml" name="Betöltésing Café XML..."/>
+  <text id="longNote" name="Legjobb XP/min: 6 h 1 min – 12 h."/>
+  <text id="longPlan" name="Hosszú"/>
+  <text id="longWord" name="hosszú"/>
+  <text id="mainSubtitle" name="Access inehhezmation about all ételek!"/>
+  <text id="manualAssignmentNote" name="Válassz szükséges ételek for this Séf; planner assigns remaining."/>
+  <text id="manualAssignmentSaved" name="Kézi kiosztás mentve."/>
+  <text id="manualAssignmentSummaryEmpty" name="Nincs kézi ételek"/>
+  <text id="manualAssignmentTitle" name="Kézi kiosztás"/>
+  <text id="manualAssignmentUnavailable" name="Co-Op first; then edit ételek."/>
+  <text id="manualCountWarning" name="Kézi workload incomplete."/>
+  <text id="manualDishes" name="Kézi ételek"/>
+  <text id="manualDishesShort" name="ételek"/>
+  <text id="marginShort" name="Margó"/>
+  <text id="masteriesEyebrow" name="Étel perks"/>
+  <text id="mastery" name="Csillag szint"/>
+  <text id="masteryBookPage" name="Page"/>
+  <text id="masteryCompletionProgress" name="Csillag szint progress:"/>
+  <text id="masteryCookbook" name="Cook Book (Legacy)"/>
+  <text id="masteryListHorizontal" name="List (horizontal reader)"/>
+  <text id="masteryListVertical" name="List (vertical reader)"/>
+  <text id="masteryTotalForGold" name="Total: {0} ételek → Arany"/>
+  <text id="masteryView" name="View"/>
+  <text id="maxMembers" name="Max members"/>
+  <text id="maxRewardsYourLevel" name="Max rewards (szint)"/>
+  <text id="mediumNote" name="Legjobb XP/min: 3 h 1 min – 6 h."/>
+  <text id="mediumPlan" name="Közepes"/>
+  <text id="mediumWord" name="közepes"/>
+  <text id="metricPortionMin" name="adag/min"/>
+  <text id="metricProfitMin" name="profit/min"/>
+  <text id="metricXpMin" name="XP/min"/>
+  <text id="minimumDishLevel" name="Minimum étel level"/>
+  <text id="minutesShort" name="min"/>
+  <text id="myDexCoopTitle" name="Ajánlott Co-Opok"/>
+  <text id="myDexDescription" name="MyDex: Szint, XP, elérhető idő."/>
+  <text id="myDexHint" name="Data → Ajánlás."/>
+  <text id="myDexSettings" name="MyDex Settings"/>
+  <text id="myMasteriesActive" name="Using Mesterfokaim ehhez Séf 1"/>
+  <text id="myMasteriesDescription" name="Mentés Étel Mesterfokok and apply to MyDex."/>
+  <text id="myMasteriesTitle" name="Mesterfokaim"/>
+  <text id="myProfileDescription" name="Séf name, Szint, Tűzhelyek: mentés."/>
+  <text id="myProfileTitle" name="Profilom"/>
+  <text id="myTimeAllMatches" name="Összes matching ételek"/>
+  <text id="myTimeAllMatchesNote" name="Elérhető ételek in this time window; sorted by szint."/>
+  <text id="myTimeBestMatches" name="Legjobb matches"/>
+  <text id="myTimeBestMatchesNote" name="Legjobb ételek in the chosen time window."/>
+  <text id="myTimeDescription" name="Terv ételek according to your idő."/>
+  <text id="myTimeEyebrow" name="Idő planning"/>
+  <text id="myTimeMargin" name="Margó"/>
+  <text id="myTimeMarginLabel" name="Margó:"/>
+  <text id="myTimeNoWindow" name="Target time: &gt; 0."/>
+  <text id="myTimePlayerLevelLabel" name="Player level:"/>
+  <text id="myTimeQuestion" name="Cooking time?"/>
+  <text id="myTimeSettings" name="Időm Settings"/>
+  <text id="myTimeTargetLabel" name="Cél:"/>
+  <text id="myTimeTitle" name="Időm"/>
+  <text id="myTimeWindowLabel" name="Ételek: {0} – {1}."/>
+  <text id="newTeam" name="New team"/>
+  <text id="nextPage" name="Következő →"/>
+  <text id="noAssignedDishes" name="Nincs kiosztott ételek"/>
+  <text id="noAvailableDish" name="Nincs elérhető étel"/>
+  <text id="noCoopSelected" name="Co-Op + Tervezés!"/>
+  <text id="noCoopsAvailable" name="Nincs Co-Ops"/>
+  <text id="noDishMatchesPlan" name="Nincs étel matches plan."/>
+  <text id="noDishesAvailable" name="Nincs ételek"/>
+  <text id="noEligibleChef" name="Nincs Séf: szükséges ételek."/>
+  <text id="noEligibleCoops" name="Nincs megfelelő kooperáció ehhez a csapathoz."/>
+  <text id="noGoldMasteriesSelected" name="Nincs Arany Mesterfokok selected."/>
+  <text id="noMasteryRows" name="Nincs ételek in search."/>
+  <text id="noPortionRecommendations" name="Nincs Ajánlás: Adagok."/>
+  <text id="noProfitRecommendations" name="Nincs Ajánlás: profit."/>
+  <text id="noRecommendedMasteries" name="Nincs Ajánlott Mesterfokok."/>
+  <text id="noRewardNoContribution" name="No contribution = no reward"/>
+  <text id="noTeamMembers" name="Add ≥ 1 Séf."/>
+  <text id="noTimeMatches" name="Nincs ételek in time window; increase margó."/>
+  <text id="noXpRecommendations" name="Nincs Ajánlás: XP."/>
+  <text id="notDoable" name="Nem teljesíthető"/>
+  <text id="note" name="Nincste"/>
+  <text id="over48hNote" name="Az eredeti főzési idő több mint 48 óra."/>
+  <text id="over48hPlan" name="48 órás terv"/>
+  <text id="over48hWord" name="48 óra felett"/>
+  <text id="personalEstimatedXpMin" name="Becsült szakács XP/perc"/>
+  <text id="personalRecommendations" name="Personal recommendations"/>
+  <text id="plan" name="Terv"/>
+  <text id="planCoop" name="Tervezés!"/>
+  <text id="playCafe" name="Cappuccino Café játék!"/>
+  <text id="playerLevel" name="Player Szint"/>
+  <text id="playerLevelShort" name="Player level"/>
+  <text id="portions" name="Adagok"/>
+  <text id="portionsLower" name="adag(s)"/>
+  <text id="portionsMin" name="Adagok/min"/>
+  <text id="predictedRewards" name="Csapat jutalmak at predicted status"/>
+  <text id="predictedStatus" name="Predicted Status"/>
+  <text id="previousPage" name="← Előző"/>
+  <text id="profileLevelUnlocksTitle" name="Szint {0} unlocks:"/>
+  <text id="profileSaved" name="Profil mentve locally."/>
+  <text id="profileSettingsNote" name="Szint → Elérhető tűzhelyek. MyDex: edit later."/>
+  <text id="profileSettingsTitle" name="Séf profil"/>
+  <text id="profit" name="Profit"/>
+  <text id="profitLower" name="profit"/>
+  <text id="profitMin" name="Profit/min"/>
+  <text id="recommendVeryLong" name="Nagyon hosszú ételek ajánlása (48 órán túl)?"/>
+  <text id="recommendation" name="Ajánlás"/>
+  <text id="recommendedMasteriesNote" name="A legjobb ételek a következő mesterszintedhez!"/>
+  <text id="recommendedMasteriesTitle" name="Ajánlott következő mesterszintek"/>
+  <text id="recommendedStar" name="Ajánlott Csillag"/>
+  <text id="regular" name="Nincsrmál"/>
+  <text id="requirement" name="Követelmény"/>
+  <text id="requirements" name="Követelmények"/>
+  <text id="resetWorkloads" name="Reset workloads"/>
+  <text id="revenue" name="Bevétel"/>
+  <text id="rewardDetails" name="Jutalom Details"/>
+  <text id="rewardEstimateAtYourLevel" name="XP estimate (szint)"/>
+  <text id="saveTeam" name="Mentés team"/>
+  <text id="searchDish" name="Keresés étel"/>
+  <text id="searchDishPlaceholder" name="Keresés étel..."/>
+  <text id="searchDishes" name="Keresés ételek"/>
+  <text id="selectedCoopPlanTitle" name="Selected Co-Op plan"/>
+  <text id="selectedTeam" name="Válasszed team"/>
+  <text id="setXpAboveZero" name="XP &gt; 0."/>
+  <text id="shortNote" name="Legjobb XP/min: 1 h 1 min – 3 h."/>
+  <text id="shortPlan" name="Rövid"/>
+  <text id="shortWord" name="rövid"/>
+  <text id="showIngredients" name="Hozzávalók mutatása?"/>
+  <text id="showSection" name="Megjelenítés"/>
+  <text id="silver" name="Ezüst"/>
+  <text id="silverDeadline" name="Ezüst deadline"/>
+  <text id="sortBy" name="Rendezés"/>
+  <text id="sortCategory" name="Kategória"/>
+  <text id="sortDurationAsc" name="Idő: rövidtől hosszúig"/>
+  <text id="sortDurationDesc" name="Idő: hosszútól rövidig"/>
+  <text id="sortFullDishDex" name="Rendezés Full DishDex"/>
+  <text id="sortLevelAsc" name="Szint: növekvő"/>
+  <text id="sortLevelDesc" name="Szint: csökkenő"/>
+  <text id="sortNameAsc" name="Alphabetical A-Z"/>
+  <text id="sortNameDesc" name="Alphabetical Z-A"/>
+  <text id="sortProfitAsc" name="Raw Profit: növekvő"/>
+  <text id="sortProfitDesc" name="Raw Profit: csökkenő"/>
+  <text id="sortProfitPerMinAsc" name="Profit/min: növekvő"/>
+  <text id="sortProfitPerMinDesc" name="Profit/min: csökkenő"/>
+  <text id="sortServingsAsc" name="Adagok: növekvő"/>
+  <text id="sortServingsDesc" name="Adagok: csökkenő"/>
+  <text id="sortServingsPerMinAsc" name="Adagok/min: növekvő"/>
+  <text id="sortServingsPerMinDesc" name="Adagok/min: csökkenő"/>
+  <text id="sortStandard" name="Szakácskönyv sorrend"/>
+  <text id="sortXpAsc" name="Raw XP: növekvő"/>
+  <text id="sortXpDesc" name="Raw XP: csökkenő"/>
+  <text id="sortXpPerMinAsc" name="XP/min: növekvő"/>
+  <text id="sortXpPerMinDesc" name="XP/min: csökkenő"/>
+  <text id="special" name="Speciális"/>
+  <text id="specialDishes" name="Speciális ételek"/>
+  <text id="specialDishesNote" name="Speciális ételek: separate."/>
+  <text id="stoves" name="Tűzhelyek"/>
+  <text id="targetShort" name="Cél"/>
+  <text id="targetTime" name="Cél idő"/>
+  <text id="teamDeleted" name="Csapat deleted."/>
+  <text id="teamEstimatedXpMin" name="Becsült csapat XP/perc"/>
+  <text id="teamLimitReached" name="Max 10 Csapat."/>
+  <text id="teamName" name="Csapat name"/>
+  <text id="teamRewardsGold" name="Csapat: rewards if Arany"/>
+  <text id="teamSaved" name="Csapat mentve locally."/>
+  <text id="toFashionDex" name="To FashionDex"/>
+  <text id="totalCookTime" name="Total Cook Idő"/>
+  <text id="totalStoveHours" name="Total stove-óra"/>
+  <text id="type" name="Type"/>
+  <text id="unassignedDishes" name="Unkiosztott ételek"/>
+  <text id="useMyMasteriesForChef1" name="Séf 1: use my Arany Mesterfokok"/>
+  <text id="useProfileForChef1" name="Séf 1: use My Profile"/>
+  <text id="useRegisteredMasteries" name="Use my registered masteries"/>
+  <text id="veryLongNote" name="Legjobb XP/min: 12 h 1 min – 23 h."/>
+  <text id="veryLongPlan" name="Nagyon hosszú"/>
+  <text id="veryLongWord" name="nagyon hosszú"/>
+  <text id="viewDisplay" name="Nézet"/>
+  <text id="waiters" name="Waiters"/>
+  <text id="workload" name="Terhelés"/>
+  <text id="workloadEqual" name="Egyenlő"/>
+  <text id="workloadHigh" name="Magas"/>
+  <text id="workloadLow" name="Alacsony"/>
+  <text id="workloadManual" name="Kézi"/>
+  <text id="workloadMinimum" name="Minimum"/>
+  <text id="workloadVeryHigh" name="Nagyon magas"/>
+  <text id="xpEach" name="XP Each"/>
+  <text id="xpNeeded" name="XP Needed"/>
+  <text id="xpPlansNote" name="Level-up plans: needs + availability."/>
+  <text id="xpPlansTitle" name="XP Needed Tervs"/>
+  <text id="xpUpper" name="XP"/>
+  <text id="masteryOgProgress" name="Mesterszint teljesítése (OG):"/>
+  <text id="masteryExclusiveProgress" name="Mesterszint teljesítése (Cappuccino-exkluzív):"/>
+  <text id="classicDishTooltip" name="Klasszikus étel a régi időkből."/>
 </dishdex>

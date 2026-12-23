@@ -3798,7 +3798,7 @@ body.dark-theme .coop-suggestion-card .coop-level-count strong { color: #26602d;
 .assignment-card { display: flex; flex-direction: column; }
 .assignment-xp-rate { margin: auto 0 0; padding-top: 13px; font-weight: 900; color: var(--text); }
 body.dark-theme .assignment-card .assignment-xp-rate { color: #fff4e8; }
-.holiday-mastery-progress { margin-top: 16px; padding-top: 14px; border-top: 1px dashed var(--border); }
+.holiday-mastery-progress { }
 .holiday-mastery-progress-fill { background: linear-gradient(90deg, #778393, #c0c9d3, #ecf0f4); }
 .mastery-toolbar { grid-template-columns: minmax(200px, 1.35fr) repeat(3, minmax(170px, 1fr)); }
 .mastery-holiday-label { margin-bottom: 14px; }
@@ -4245,3 +4245,31 @@ body.dark-theme .coop-suggestion-card .coop-rate-tooltip {background:#f5e2bc; co
     grid-column: 1 / -1;
   }
 }
+
+
+/* DishDex v7: classic OG recipe markers and three independent mastery goals. */
+#welcomeScreen .home-shortcuts { display: flex; align-items: end; justify-content: center; flex-direction: column; min-width: 0; }
+#welcomeScreen .home-shortcuts .data-shortcut { margin-top: 0; }
+#welcomeScreen .home-load-status, #welcomeScreen .home-load-details { max-width: 280px; font-size: .8rem; font-weight: 800; }
+#welcomeScreen .home-load-error, #welcomeScreen .home-load-details:not(.hidden) { color: #dc4444; }
+@media (max-width: 640px) { #welcomeScreen .home-shortcuts { align-items: start; } }
+.mastery-progress-group + .mastery-progress-group { margin-top: 15px; padding-top: 13px; border-top: 1px dashed var(--border); }
+.mastery-progress-group .mastery-completion-header { margin-bottom: 7px; }
+.exclusive-mastery-progress-fill { background: linear-gradient(90deg, #901728 0%, #cc3341 52%, #f17b74 100%); }
+.holiday-mastery-progress { margin-top: 15px; padding-top: 13px; }
+.classic-dish-badge {
+  display: inline-flex; align-items: center; justify-content: center; vertical-align: baseline;
+  margin: 0 0 0 2px; padding: 1px; border: 0; border-radius: 6px;
+  background: transparent; font: inherit; font-size: .95em; line-height: 1.1; cursor: help;
+  white-space: nowrap; color: inherit; box-shadow: none;
+}
+.classic-dish-badge:is(:hover, :focus-visible, [aria-expanded="true"]) { background: rgba(182, 147, 67, .17); outline-offset: 2px; }
+.classic-dish-badge:focus-visible { outline: 2px solid #dfaf58; }
+.classic-dish-tooltip {
+  position: fixed; z-index: 10000; max-width: min(270px, calc(100vw - 16px));
+  padding: 8px 11px; border: 1px solid #ddbe8a; border-radius: 10px;
+  background: #292019; color: #fff6e9; font-size: .83rem; line-height: 1.25;
+  font-weight: 700; text-align: center; box-shadow: 0 5px 18px #0004;
+  pointer-events: none;
+}
+.classic-dish-tooltip.hidden { display: none; }

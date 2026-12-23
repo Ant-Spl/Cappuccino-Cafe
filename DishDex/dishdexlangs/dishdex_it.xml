@@ -1,356 +1,359 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version='1.0' encoding='UTF-8'?>
 <dishdex lang="it">
-  <text id="actions" name="Operazioni" />
-  <text id="activeNote" name="Miglior XP/min in 10 minuti o meno." />
-  <text id="activePlan" name="All'attivo" />
-  <text id="activeWord" name="attivo" />
-  <text id="allCategories" name="Tutte le categorie" />
-  <text id="alreadyMasteredBest" name="Hai già raggiunto il massimo di stelle per questo piatto! Pazzesco!" />
-  <text id="applyFancyBoost" name="Applicare Fancy?" />
-  <text id="assignedDishes" name="Piatti assegnati" />
-  <text id="assignmentComingSoon" name="Potrai assegnare i piatti nella fase seguente." />
-  <text id="assignmentCopied" name="Assegnazione copiata!" />
-  <text id="assignmentCopyFailed" name="Non è stato possibile copiare l'assegnazione." />
-  <text id="assignmentPlanTitle" name="Assegnazione piatti" />
-  <text id="auto" name="Mod. Automatica" />
-  <text id="availableDishDex" name="DishDex disponibile" />
-  <text id="availableDishDexNote" name="Lista dei piatti - completa di XP, profitti, porzioni, tempi, categorie e requisiti." />
-  <text id="availableStoves" name="Fornelli disponibili" />
-  <text id="avoidDuplicateSuggestions" name="Evitare suggerimenti duplicati?" />
-  <text id="backButton" name="← Indietro" />
-  <text id="baseRewards" name="Ricompense di base" />
-  <text id="batches" name="Infornate" />
-  <text id="benefit" name="Benefit" />
-  <text id="bestActive" name="Miglior &lt;all'attivo&gt; per" />
-  <text id="bestDayOff" name="Miglior &lt;giornaliero&gt; per" />
-  <text id="bestFast" name="Miglior &lt;veloce&gt; per" />
-  <text id="bestLong" name="Miglior &lt;lento&gt; per" />
-  <text id="bestMedium" name="Miglior &lt;medio&gt; per" />
-  <text id="bestOver48h" name="Migliore oltre 48 ore" />
-  <text id="bestPortionsTitle" name="Piatti migliori (Porzioni)" />
-  <text id="bestProfitTitle" name="Piatti migliori (Profitti)" />
-  <text id="bestShort" name="Miglior &lt;breve&gt; per" />
-  <text id="bestSummaryPortionMin" name="Migliore per porzioni/min" />
-  <text id="bestSummaryProfitMin" name="Migliore per profitti/min" />
-  <text id="bestSummaryRawPortion" name="Migliore per porzioni totali" />
-  <text id="bestSummaryRawProfit" name="Migliore per profitti totali" />
-  <text id="bestSummaryRawXp" name="Migliore per XP totali" />
-  <text id="bestSummaryTitle" name="Riassunto dei piatti migliori" />
-  <text id="bestSummaryXpMin" name="Migliore per XP/min" />
-  <text id="bestVeryLong" name="Miglior &lt;lentissimo&gt; per" />
-  <text id="bestXpTitle" name="Piatti migliori (XP)" />
-  <text id="bronze" name="Bronzo" />
-  <text id="bronzeDeadline" name="Tempo per il Bronzo" />
-  <text id="cannotCookDish" name="Non si può cucinare" />
-  <text id="cashReward" name="CaféDollar" />
-  <text id="category" name="Categoria" />
-  <text id="category0" name="Dolce" />
-  <text id="category1" name="Piatto principale" />
-  <text id="category2" name="Zuppa" />
-  <text id="category3" name="Insalata" />
-  <text id="category4" name="Vegetariano" />
-  <text id="category5" name="Spuntino" />
-  <text id="chef" name="Chef" />
-  <text id="chefCookTime" name="Tempo di cottura" />
-  <text id="chefFallback" name="Chef" />
-  <text id="chefName" name="Nome dello Chef" />
-  <text id="chooseMode" name="Scegli una modalità" />
-  <text id="chooseModeNote" name="Seleziona in che modo vuoi usare DishDex." />
-  <text id="clearChef" name="Reimposta Chef" />
-  <text id="clearCookTime" name="Reimposta" />
-  <text id="clearMargin" name="Reimposta" />
-  <text id="compactView" name="Vista compatta" />
-  <text id="completeDishList" name="Lista completa dei piatti" />
-  <text id="confirmDelete" name="Sei sicuro? Procedendo, eliminerai il tuo profilo, le stelle e i team Co-Op memorizzati." />
-  <text id="confirmDeleteTeam" name="Sei sicuro di voler eliminare questo team?" />
-  <text id="contributionWarning" name="Per ricevere le ricompense, ogni Chef deve cucinare almeno un piatto richiesto." />
-  <text id="cookableDishes" name="Piatti che puoi cucinare" />
-  <text id="coopCanCookAll" name="La squadra può cucinare tutti i piatti" />
-  <text id="coopCanCookSome" name="La squadra può cucinare almeno un piatto" />
-  <text id="coopCompletionsToLevel" name="Completamenti per salire di livello" />
-  <text id="coopEligibleOnly" name="Solo coop cucinabili dalla mia squadra" />
-  <text id="coopEstimateDisclaimer" name="Le stime usano i tempi di cottura assegnati e la medaglia prevista; i progressi reali possono variare." />
-  <text id="coopGoldOnlyNote" name="XP premio oro ÷ scadenza oro; esclusi gli XP della cucina." />
-  <text id="coopIncludeChallenges" name="Includere le Co-Op sfida?" />
-  <text id="coopListNote" name="Ricerca e pianifica i tuoi prossimi Co-Op!" />
-  <text id="coopListTitle" name="Pianificatore Co-Op" />
-  <text id="coopNumber" name="Co-Op" />
-  <text id="coopNumberLabel" name="Co-Op n. " />
-  <text id="coopPlannerDescription" name="Ricerca e pianifica i tuoi prossimi Co-Op." />
-  <text id="coopPlannerEyebrow" name="Tutti per uno, uno per tutti!" />
-  <text id="coopPlannerTitle" name="Pianificatore Co-Op" />
-  <text id="coopRateEstimateTooltip" name="XP/min stimati con completamento oro" />
-  <text id="coopRecommendCash" name="Più denaro" />
-  <text id="coopRecommendGold" name="Più oro" />
-  <text id="coopRecommendLongest" name="Più lunghe" />
-  <text id="coopRecommendQuickest" name="Più veloci" />
-  <text id="coopRecommendSort" name="Ordina i consigli" />
-  <text id="coopRecommendXp" name="Migliori XP" />
-  <text id="coopRequirements" name="Piatti richiesti" />
-  <text id="coopScopeLabel" name="Copertura della squadra" />
-  <text id="coopSearch" name="Cerca Co-Op" />
-  <text id="coopSearchPlaceholder" name="Digita il titolo del Co-Op..." />
-  <text id="coopShortDescription" name="Descrizione" />
-  <text id="coopSortGoldXpMin" name="XP/min oro" />
-  <text id="coopSortLabel" name="Ordina le coop" />
-  <text id="coopSortMaxLevel" name="Livello più alto richiesto dai piatti" />
-  <text id="coopSortNumber" name="Numero coop" />
-  <text id="coopTeamNote" name="Memorizza fino a cinque Chef e salva fino a dieci team." />
-  <text id="coopTeamTitle" name="Team Co-Op" />
-  <text id="coopsToLevelUp" name="Co-op da completare con oro per salire di livello" />
-  <text id="copyAssignment" name="Copia assegnazione" />
-  <text id="cost" name="Costo" />
-  <text id="couldNotLoadData" name="Non è stato possibile caricare dati Café." />
-  <text id="counters" name="Banchi" />
-  <text id="currentMastery" name="Stelle possedute" />
-  <text id="darkTheme" name="Tema Scuro" />
-  <text id="dataDeleted" name="Profilo, stelle e team Co-Op sono stati eliminati." />
-  <text id="dataDownloaded" name="File dati scaricato." />
-  <text id="dataLoadError" name="Non è stato possibile caricare questo file dati." />
-  <text id="dataLoaded" name="Dati Café caricati!" />
-  <text id="dataLoadedMessage" name="Dati caricati con successo." />
-  <text id="dayOffNote" name="Miglior XP/min in 23 ore o più." />
-  <text id="dayOffPlan" name="Giornaliero" />
-  <text id="dayOffWord" name="giornaliero" />
-  <text id="deleteData" name="Elimina dati" />
-  <text id="deleteTeam" name="Elimina team" />
-  <text id="dish" name="Piatto" />
-  <text id="dishesNeeded" name="Piatti da cucinare" />
-  <text id="dishesReady" name="piatti" />
-  <text id="dishesRequired" name="piatti da cucinare" />
-  <text id="downloadData" name="Scarica dati" />
-  <text id="duration" name="Durata" />
-  <text id="editGoldMasteries" name="Modifica le stelle d'oro" />
-  <text id="editManualDishes" name="Imposta piatti" />
-  <text id="effects" name="Vantaggi" />
-  <text id="estimatedWithTeam" name="Tempo stimato con questo team" />
-  <text id="exclude" name="Escludi" />
-  <text id="fashionDexDescription" name="Apri il FashionDex di Cappuccino Fashion" />
-  <text id="fastNote" name="Miglior XP/min tra gli 11 minuti e l'1 ora." />
-  <text id="fastPlan" name="Veloce" />
-  <text id="fastWord" name="veloce" />
-  <text id="filterCategory" name="Filtra per categoria" />
-  <text id="fridges" name="Frigoriferi" />
-  <text id="fullDishDexDescription" name="Accedi al DishDex completo di tutte le informazioni." />
-  <text id="fullDishDexTitle" name="DishDex completo" />
-  <text id="fullTagChristmas" name="Natale" />
-  <text id="fullTagEaster" name="Pasqua" />
-  <text id="fullTagOver48h" name="Molto lungo (48 ore+)" />
-  <text id="fullTagSpecial" name="Speciale" />
-  <text id="gameOrder" name="Ordine del ricettario del gioco (verificato in parte)" />
-  <text id="gold" name="Oro" />
-  <text id="goldDeadline" name="Tempo per l'oro" />
-  <text id="goldMasteries" name="Stelle d'oro" />
-  <text id="goldMasteriesNote" name="Qui sono utili solo le stelle d'oro poichè riducono i tempi di cottura." />
-  <text id="goldReward" name="Oro" />
-  <text id="goldXpMin" name="XP/min oro" />
-  <text id="gridView" name="Griglia" />
-  <text id="hideSection" name="Nascondi" />
-  <text id="highestRequiredLevel" name="Livello massimo richiesto" />
-  <text id="holiday" name="Festa" />
-  <text id="holidayActive" name="Festa: attiva" />
-  <text id="holidayDishes" name="Piatti festivi" />
-  <text id="holidayDishesNote" name="Attiva la modalità Auto per includere automaticamente questi piatti durante le festività." />
-  <text id="holidayInactive" name="Festa: non attiva" />
-  <text id="holidayMasteryCompletionProgress" name="Progresso maestria (piatti delle feste):" />
-  <text id="holidayMode" name="Includi piatti festivi?" />
-  <text id="hoursShort" name="h" />
-  <text id="image" name="Immagine" />
-  <text id="impossibleMissingUnlock" name="Impossibile: piatto da sbloccare mancante" />
-  <text id="include" name="Includi" />
-  <text id="includeSpecialDishes" name="Includi piatti speciali?" />
-  <text id="ingredientCost" name="Costo ingredienti" />
-  <text id="ingredientDetails" name="Ingredienti" />
-  <text id="instantCookings" name="Instant cooking disp." />
-  <text id="languageLabel" name="🌐 Lingua" />
-  <text id="level" name="Livello" />
-  <text id="listView" name="Elenco" />
-  <text id="loadData" name="Carica dati" />
-  <text id="loadTeam" name="Carica team" />
-  <text id="loadingXml" name="Caricando l'XML Café..." />
-  <text id="longNote" name="Miglior XP/min tra le 6 ore e le 12 ore." />
-  <text id="longPlan" name="Lento" />
-  <text id="longWord" name="lento" />
-  <text id="mainSubtitle" name="Accedi alle info di tutti i piatti!" />
-  <text id="manualAssignmentNote" name="Scegli esattamente quali piatti questo Chef dovrebbe cucinare. Il pianificatore assegnerà da solo i piatti rimanenti." />
-  <text id="manualAssignmentSaved" name="Assegnazione manuale salvata." />
-  <text id="manualAssignmentSummaryEmpty" name="Nessun piatto è stato impostato." />
-  <text id="manualAssignmentTitle" name="Assegnazione manuale" />
-  <text id="manualAssignmentUnavailable" name="Per impostare manualmente i piatti, prima scegli un Co-Op." />
-  <text id="manualCountWarning" name="Uno o più carichi di lavoro non può essere riempito al completo." />
-  <text id="manualDishes" name="Piatti impostati manualmente" />
-  <text id="manualDishesShort" name="piatti" />
-  <text id="marginShort" name="Margine" />
-  <text id="masteriesEyebrow" name="Vantaggi per i piatti" />
-  <text id="mastery" name="Stelle" />
-  <text id="masteryBookPage" name="Pagina" />
-  <text id="masteryCompletionProgress" name="Progresso nell'ottenimento delle stelle:" />
-  <text id="masteryCookbook" name="Ricettario (Legacy)" />
-  <text id="masteryListHorizontal" name="Lista (lettura orizzontale)" />
-  <text id="masteryListVertical" name="Lista (lettura verticale)" />
-  <text id="masteryTotalForGold" name="Totale: {0} piatti richiesti per l'Oro" />
-  <text id="masteryView" name="Visualizza" />
-  <text id="maxMembers" name="Membri massimi" />
-  <text id="maxRewardsYourLevel" name="Ricompense massime (tuo livello)" />
-  <text id="mediumNote" name="Miglior XP/min tra le 3 ore e le 6 ore." />
-  <text id="mediumPlan" name="Medio" />
-  <text id="mediumWord" name="medio" />
-  <text id="metricPortionMin" name="porzioni/min" />
-  <text id="metricProfitMin" name="profitti/min" />
-  <text id="metricXpMin" name="XP/min" />
-  <text id="minimumDishLevel" name="Livello minimo richiesto" />
-  <text id="minutesShort" name="min" />
-  <text id="myDexCoopTitle" name="Co-Op consigliate" />
-  <text id="myDexDescription" name="Accedi al tuo DishDex personale, in base al tuo livello, XP e tempi." />
-  <text id="myDexHint" name="Inserisci i tuoi dati per raccomandazioni personalizzate." />
-  <text id="myDexSettings" name="Impostazioni MyDex" />
-  <text id="myMasteriesActive" name="Usando le mie stelle per lo Chef 1" />
-  <text id="myMasteriesDescription" name="Memorizza le tue stelle ottenute ed applicale al MyDex." />
-  <text id="myMasteriesTitle" name="Le mie stelle" />
-  <text id="myProfileDescription" name="Memorizza il tuo nome, livello e numero di fornelli." />
-  <text id="myProfileTitle" name="Profilo" />
-  <text id="myTimeAllMatches" name="Tutti i piatti corrispondenti" />
-  <text id="myTimeAllMatchesNote" name="Tutti i piatti disponibili, nella finestra temporale scelta, ordinati per livello." />
-  <text id="myTimeBestMatches" name="Corrispondenze migliori" />
-  <text id="myTimeBestMatchesNote" name="I piatti migliori nella finestra temporale scelta." />
-  <text id="myTimeDescription" name="Pianifica i piatti in base ai tuoi tempi." />
-  <text id="myTimeEyebrow" name="Pianificatore dei tempi" />
-  <text id="myTimeMargin" name="Margine" />
-  <text id="myTimeMarginLabel" name="Margine:" />
-  <text id="myTimeNoWindow" name="Imposta un obiettivo con un tempo oltre lo 0." />
-  <text id="myTimePlayerLevelLabel" name="Livello:" />
-  <text id="myTimeQuestion" name="Per quanto tempo vuoi cucinare?" />
-  <text id="myTimeSettings" name="Impostazioni del MyTime" />
-  <text id="myTimeTargetLabel" name="Obiettivo:" />
-  <text id="myTimeTitle" name="MyTime" />
-  <text id="myTimeWindowLabel" name="Mostrando i piatti disponibili tra {0} e {1}." />
-  <text id="newTeam" name="Nuovo team" />
-  <text id="nextPage" name="Avanti →" />
-  <text id="noAssignedDishes" name="Nessun piatto assegnato" />
-  <text id="noAvailableDish" name="Nessun piatto disponibile" />
-  <text id="noCoopSelected" name="Scegli un Co-Op e clicca su Pianifica!" />
-  <text id="noCoopsAvailable" name="Nessun Co-Op disponibile." />
-  <text id="noDishMatchesPlan" name="Nessun piatto corrispondente." />
-  <text id="noDishesAvailable" name="Nessun piatto disponibile." />
-  <text id="noEligibleChef" name="Non c'è nessuno Chef disponibile a cucinare uno o più piatti richiesti." />
-  <text id="noEligibleCoops" name="Nessuna coop compatibile con questa squadra." />
-  <text id="noGoldMasteriesSelected" name="Non sono state ancora selezionate stelle d'oro." />
-  <text id="noMasteryRows" name="Nessun piatto corrisponde alla ricerca." />
-  <text id="noPortionRecommendations" name="Nessuna porzione consigliabile è disponibile per questo livello/settaggio." />
-  <text id="noProfitRecommendations" name="Nessun profitto consigliabile è disponibile per questo livello/settaggio." />
-  <text id="noRecommendedMasteries" name="Nessuna stella consigliabile è disponibile per questo livello/settaggio." />
-  <text id="noRewardNoContribution" name="Nessuna ricompensa se non si contribuisce!" />
-  <text id="noTeamMembers" name="Aggiungi almeno uno Chef a questo team." />
-  <text id="noTimeMatches" name="Nessun piatto rientra in questa finestra temporale. Prova ad incrementare il margine!" />
-  <text id="noXpRecommendations" name="Nessun XP consigliabile è disponibile per questo livello/settaggio." />
-  <text id="notDoable" name="Impossibile da realizzare" />
-  <text id="note" name="Note" />
-  <text id="over48hNote" name="Durata di cottura originale superiore a 48 ore." />
-  <text id="over48hPlan" name="Piano 48 ore+" />
-  <text id="over48hWord" name="oltre 48 ore" />
-  <text id="personalEstimatedXpMin" name="XP/min stimati del cuoco" />
-  <text id="personalRecommendations" name="Raccomandazioni personali" />
-  <text id="plan" name="Piano" />
-  <text id="planCoop" name="Pianifica!" />
-  <text id="playCafe" name="Gioca a Cappuccino Café!" />
-  <text id="playerLevel" name="Livello Chef" />
-  <text id="playerLevelShort" name="Livello" />
-  <text id="portions" name="Porzioni" />
-  <text id="portionsLower" name="porzione/i" />
-  <text id="portionsMin" name="Porzioni/min" />
-  <text id="predictedRewards" name="Ricompense del team con questa previsione" />
-  <text id="predictedStatus" name="Stato previsto" />
-  <text id="previousPage" name="← Indietro" />
-  <text id="profileLevelUnlocksTitle" name="Il tuo livello {0} ti dà accesso a:" />
-  <text id="profileSaved" name="Profilo salvato in locale." />
-  <text id="profileSettingsNote" name="Il tuo livello permette al DishDex di impostare automaticamente il numero di fornelli disponibili. Questo potrai anche cambiarlo nel MyDex." />
-  <text id="profileSettingsTitle" name="Profilo Chef" />
-  <text id="profit" name="Profitti" />
-  <text id="profitLower" name="profitti" />
-  <text id="profitMin" name="Profitti/min" />
-  <text id="recommendVeryLong" name="Consigliare piatti molto lunghi (oltre 48 ore)?" />
-  <text id="recommendation" name="Tipologia" />
-  <text id="recommendedMasteriesNote" name="I piatti migliori per la tua prossima stella!" />
-  <text id="recommendedMasteriesTitle" name="Prossime stelle consigliate" />
-  <text id="recommendedStar" name="Stella consigliata" />
-  <text id="regular" name="Regolare" />
-  <text id="requirement" name="Requisito" />
-  <text id="requirements" name="Requisiti" />
-  <text id="resetWorkloads" name="Reimposta carichi di lavoro" />
-  <text id="revenue" name="Guadagno" />
-  <text id="rewardDetails" name="Ricompense" />
-  <text id="rewardEstimateAtYourLevel" name="XP stimati al tuo livello" />
-  <text id="saveTeam" name="Salva team" />
-  <text id="searchDish" name="Cerca piatto" />
-  <text id="searchDishPlaceholder" name="Digita il nome del piatto..." />
-  <text id="searchDishes" name="Cerca piatto" />
-  <text id="selectedCoopPlanTitle" name="Piano Co-Op selezionato" />
-  <text id="selectedTeam" name="Team selezionato" />
-  <text id="setXpAboveZero" name="Imposta l'XP richiesto ad un valore oltre lo 0." />
-  <text id="shortNote" name="Miglior XP/min tra 1 ora e le 3 ore." />
-  <text id="shortPlan" name="Breve" />
-  <text id="shortWord" name="breve" />
-  <text id="showIngredients" name="Mostra ingredienti?" />
-  <text id="showSection" name="Mostra" />
-  <text id="silver" name="Argento" />
-  <text id="silverDeadline" name="Tempo per l'argento" />
-  <text id="sortBy" name="Ordina per" />
-  <text id="sortCategory" name="Categoria" />
-  <text id="sortDurationAsc" name="Tempo: da Breve a Lento" />
-  <text id="sortDurationDesc" name="Tempo: da Lento a Breve" />
-  <text id="sortFullDishDex" name="Ordina l'intero DishDex" />
-  <text id="sortLevelAsc" name="Livello: crescente" />
-  <text id="sortLevelDesc" name="Livello: decrescente" />
-  <text id="sortNameAsc" name="Ordine alfabetico A-Z" />
-  <text id="sortNameDesc" name="Ordine alfabetico Z-A" />
-  <text id="sortProfitAsc" name="Profitti puri: crescente" />
-  <text id="sortProfitDesc" name="Profitti puri: decrescente" />
-  <text id="sortProfitPerMinAsc" name="Profitti/min: crescente" />
-  <text id="sortProfitPerMinDesc" name="Profitti/min: decrescente" />
-  <text id="sortServingsAsc" name="Porzioni: crescente" />
-  <text id="sortServingsDesc" name="Porzioni: decrescente" />
-  <text id="sortServingsPerMinAsc" name="Porzioni/min: crescente" />
-  <text id="sortServingsPerMinDesc" name="Porzioni/min: decrescente" />
-  <text id="sortStandard" name="Ordine del ricettario" />
-  <text id="sortXpAsc" name="XP puro: crescente" />
-  <text id="sortXpDesc" name="XP puro: decrescente" />
-  <text id="sortXpPerMinAsc" name="XP/min: crescente" />
-  <text id="sortXpPerMinDesc" name="XP/min: decrescente" />
-  <text id="special" name="Speciale" />
-  <text id="specialDishes" name="Piatti speciali" />
-  <text id="specialDishesNote" name="I piatti speciali hanno una sezione a sé." />
-  <text id="stoves" name="Fornelli" />
-  <text id="targetShort" name="Obiettivo" />
-  <text id="targetTime" name="Obiettivo di tempo" />
-  <text id="teamDeleted" name="Team eliminato." />
-  <text id="teamEstimatedXpMin" name="XP/min stimati della squadra" />
-  <text id="teamLimitReached" name="Puoi avere massimo 10 team salvati." />
-  <text id="teamName" name="Nome del Team" />
-  <text id="teamRewardsGold" name="Ricompense del team con l'oro" />
-  <text id="teamSaved" name="Team salvato in locale." />
-  <text id="toFashionDex" name="Vai al FashionDex" />
-  <text id="totalCookTime" name="Tempo tot. richiesto" />
-  <text id="totalStoveHours" name="Tempi di cottura totali" />
-  <text id="type" name="Tipo" />
-  <text id="unassignedDishes" name="Piatti non assegnati" />
-  <text id="useMyMasteriesForChef1" name="Usa le mie stelle d'oro per lo Chef 1" />
-  <text id="useProfileForChef1" name="Usa il mio profilo per lo Chef 1" />
-  <text id="useRegisteredMasteries" name="Usa le mie stelle memorizzate" />
-  <text id="veryLongNote" name="Miglior XP/min tra le 12 ore e le 23 ore." />
-  <text id="veryLongPlan" name="Lentissimo" />
-  <text id="veryLongWord" name="Lentissimo" />
-  <text id="viewDisplay" name="Visualizzazione" />
-  <text id="waiters" name="Camerieri" />
-  <text id="workload" name="Carico di lavoro" />
-  <text id="workloadEqual" name="Nella media" />
-  <text id="workloadHigh" name="Alto" />
-  <text id="workloadLow" name="Basso" />
-  <text id="workloadManual" name="A scelta" />
-  <text id="workloadMinimum" name="Minimo" />
-  <text id="workloadVeryHigh" name="Molto alto" />
-  <text id="xpEach" name="XP Cadauno" />
-  <text id="xpNeeded" name="XP Richiesto" />
-  <text id="xpPlansNote" name="Il piano migliore per incrementare di livello, in base ai tuoi bisogni e alle tue disponibilità." />
-  <text id="xpPlansTitle" name="Pianificazione basata sugli XP richiesti" />
-  <text id="xpUpper" name="XP" />
+  <text id="actions" name="Operazioni"/>
+  <text id="activeNote" name="Miglior XP/min in 10 minuti o meno."/>
+  <text id="activePlan" name="All'attivo"/>
+  <text id="activeWord" name="attivo"/>
+  <text id="allCategories" name="Tutte le categorie"/>
+  <text id="alreadyMasteredBest" name="Hai già raggiunto il massimo di stelle per questo piatto! Pazzesco!"/>
+  <text id="applyFancyBoost" name="Applicare Fancy?"/>
+  <text id="assignedDishes" name="Piatti assegnati"/>
+  <text id="assignmentComingSoon" name="Potrai assegnare i piatti nella fase seguente."/>
+  <text id="assignmentCopied" name="Assegnazione copiata!"/>
+  <text id="assignmentCopyFailed" name="Non è stato possibile copiare l'assegnazione."/>
+  <text id="assignmentPlanTitle" name="Assegnazione piatti"/>
+  <text id="auto" name="Mod. Automatica"/>
+  <text id="availableDishDex" name="DishDex disponibile"/>
+  <text id="availableDishDexNote" name="Lista dei piatti - completa di XP, profitti, porzioni, tempi, categorie e requisiti."/>
+  <text id="availableStoves" name="Fornelli disponibili"/>
+  <text id="avoidDuplicateSuggestions" name="Evitare suggerimenti duplicati?"/>
+  <text id="backButton" name="← Indietro"/>
+  <text id="baseRewards" name="Ricompense di base"/>
+  <text id="batches" name="Infornate"/>
+  <text id="benefit" name="Benefit"/>
+  <text id="bestActive" name="Miglior &lt;all'attivo&gt; per"/>
+  <text id="bestDayOff" name="Miglior &lt;giornaliero&gt; per"/>
+  <text id="bestFast" name="Miglior &lt;veloce&gt; per"/>
+  <text id="bestLong" name="Miglior &lt;lento&gt; per"/>
+  <text id="bestMedium" name="Miglior &lt;medio&gt; per"/>
+  <text id="bestOver48h" name="Migliore oltre 48 ore"/>
+  <text id="bestPortionsTitle" name="Piatti migliori (Porzioni)"/>
+  <text id="bestProfitTitle" name="Piatti migliori (Profitti)"/>
+  <text id="bestShort" name="Miglior &lt;breve&gt; per"/>
+  <text id="bestSummaryPortionMin" name="Migliore per porzioni/min"/>
+  <text id="bestSummaryProfitMin" name="Migliore per profitti/min"/>
+  <text id="bestSummaryRawPortion" name="Migliore per porzioni totali"/>
+  <text id="bestSummaryRawProfit" name="Migliore per profitti totali"/>
+  <text id="bestSummaryRawXp" name="Migliore per XP totali"/>
+  <text id="bestSummaryTitle" name="Riassunto dei piatti migliori"/>
+  <text id="bestSummaryXpMin" name="Migliore per XP/min"/>
+  <text id="bestVeryLong" name="Miglior &lt;lentissimo&gt; per"/>
+  <text id="bestXpTitle" name="Piatti migliori (XP)"/>
+  <text id="bronze" name="Bronzo"/>
+  <text id="bronzeDeadline" name="Tempo per il Bronzo"/>
+  <text id="cannotCookDish" name="Non si può cucinare"/>
+  <text id="cashReward" name="CaféDollar"/>
+  <text id="category" name="Categoria"/>
+  <text id="category0" name="Dolce"/>
+  <text id="category1" name="Piatto principale"/>
+  <text id="category2" name="Zuppa"/>
+  <text id="category3" name="Insalata"/>
+  <text id="category4" name="Vegetariano"/>
+  <text id="category5" name="Spuntino"/>
+  <text id="chef" name="Chef"/>
+  <text id="chefCookTime" name="Tempo di cottura"/>
+  <text id="chefFallback" name="Chef"/>
+  <text id="chefName" name="Nome dello Chef"/>
+  <text id="chooseMode" name="Scegli una modalità"/>
+  <text id="chooseModeNote" name="Seleziona in che modo vuoi usare DishDex."/>
+  <text id="clearChef" name="Reimposta Chef"/>
+  <text id="clearCookTime" name="Reimposta"/>
+  <text id="clearMargin" name="Reimposta"/>
+  <text id="compactView" name="Vista compatta"/>
+  <text id="completeDishList" name="Lista completa dei piatti"/>
+  <text id="confirmDelete" name="Sei sicuro? Procedendo, eliminerai il tuo profilo, le stelle e i team Co-Op memorizzati."/>
+  <text id="confirmDeleteTeam" name="Sei sicuro di voler eliminare questo team?"/>
+  <text id="contributionWarning" name="Per ricevere le ricompense, ogni Chef deve cucinare almeno un piatto richiesto."/>
+  <text id="cookableDishes" name="Piatti che puoi cucinare"/>
+  <text id="coopCanCookAll" name="La squadra può cucinare tutti i piatti"/>
+  <text id="coopCanCookSome" name="La squadra può cucinare almeno un piatto"/>
+  <text id="coopCompletionsToLevel" name="Completamenti per salire di livello"/>
+  <text id="coopEligibleOnly" name="Solo coop cucinabili dalla mia squadra"/>
+  <text id="coopEstimateDisclaimer" name="Le stime usano i tempi di cottura assegnati e la medaglia prevista; i progressi reali possono variare."/>
+  <text id="coopGoldOnlyNote" name="XP premio oro ÷ scadenza oro; esclusi gli XP della cucina."/>
+  <text id="coopIncludeChallenges" name="Includere le Co-Op sfida?"/>
+  <text id="coopListNote" name="Ricerca e pianifica i tuoi prossimi Co-Op!"/>
+  <text id="coopListTitle" name="Pianificatore Co-Op"/>
+  <text id="coopNumber" name="Co-Op"/>
+  <text id="coopNumberLabel" name="Co-Op n. "/>
+  <text id="coopPlannerDescription" name="Ricerca e pianifica i tuoi prossimi Co-Op."/>
+  <text id="coopPlannerEyebrow" name="Tutti per uno, uno per tutti!"/>
+  <text id="coopPlannerTitle" name="Pianificatore Co-Op"/>
+  <text id="coopRateEstimateTooltip" name="XP/min stimati con completamento oro"/>
+  <text id="coopRecommendCash" name="Più denaro"/>
+  <text id="coopRecommendGold" name="Più oro"/>
+  <text id="coopRecommendLongest" name="Più lunghe"/>
+  <text id="coopRecommendQuickest" name="Più veloci"/>
+  <text id="coopRecommendSort" name="Ordina i consigli"/>
+  <text id="coopRecommendXp" name="Migliori XP"/>
+  <text id="coopRequirements" name="Piatti richiesti"/>
+  <text id="coopScopeLabel" name="Copertura della squadra"/>
+  <text id="coopSearch" name="Cerca Co-Op"/>
+  <text id="coopSearchPlaceholder" name="Digita il titolo del Co-Op..."/>
+  <text id="coopShortDescription" name="Descrizione"/>
+  <text id="coopSortGoldXpMin" name="XP/min oro"/>
+  <text id="coopSortLabel" name="Ordina le coop"/>
+  <text id="coopSortMaxLevel" name="Livello più alto richiesto dai piatti"/>
+  <text id="coopSortNumber" name="Numero coop"/>
+  <text id="coopTeamNote" name="Memorizza fino a cinque Chef e salva fino a dieci team."/>
+  <text id="coopTeamTitle" name="Team Co-Op"/>
+  <text id="coopsToLevelUp" name="Co-op da completare con oro per salire di livello"/>
+  <text id="copyAssignment" name="Copia assegnazione"/>
+  <text id="cost" name="Costo"/>
+  <text id="couldNotLoadData" name="Non è stato possibile caricare dati Café."/>
+  <text id="counters" name="Banchi"/>
+  <text id="currentMastery" name="Stelle possedute"/>
+  <text id="darkTheme" name="Tema Scuro"/>
+  <text id="dataDeleted" name="Profilo, stelle e team Co-Op sono stati eliminati."/>
+  <text id="dataDownloaded" name="File dati scaricato."/>
+  <text id="dataLoadError" name="Non è stato possibile caricare questo file dati."/>
+  <text id="dataLoaded" name="Dati Café caricati!"/>
+  <text id="dataLoadedMessage" name="Dati caricati con successo."/>
+  <text id="dayOffNote" name="Miglior XP/min in 23 ore o più."/>
+  <text id="dayOffPlan" name="Giornaliero"/>
+  <text id="dayOffWord" name="giornaliero"/>
+  <text id="deleteData" name="Elimina dati"/>
+  <text id="deleteTeam" name="Elimina team"/>
+  <text id="dish" name="Piatto"/>
+  <text id="dishesNeeded" name="Piatti da cucinare"/>
+  <text id="dishesReady" name="piatti"/>
+  <text id="dishesRequired" name="piatti da cucinare"/>
+  <text id="downloadData" name="Scarica dati"/>
+  <text id="duration" name="Durata"/>
+  <text id="editGoldMasteries" name="Modifica le stelle d'oro"/>
+  <text id="editManualDishes" name="Imposta piatti"/>
+  <text id="effects" name="Vantaggi"/>
+  <text id="estimatedWithTeam" name="Tempo stimato con questo team"/>
+  <text id="exclude" name="Escludi"/>
+  <text id="fashionDexDescription" name="Apri il FashionDex di Cappuccino Fashion"/>
+  <text id="fastNote" name="Miglior XP/min tra gli 11 minuti e l'1 ora."/>
+  <text id="fastPlan" name="Veloce"/>
+  <text id="fastWord" name="veloce"/>
+  <text id="filterCategory" name="Filtra per categoria"/>
+  <text id="fridges" name="Frigoriferi"/>
+  <text id="fullDishDexDescription" name="Accedi al DishDex completo di tutte le informazioni."/>
+  <text id="fullDishDexTitle" name="DishDex completo"/>
+  <text id="fullTagChristmas" name="Natale"/>
+  <text id="fullTagEaster" name="Pasqua"/>
+  <text id="fullTagOver48h" name="Molto lungo (48 ore+)"/>
+  <text id="fullTagSpecial" name="Speciale"/>
+  <text id="gameOrder" name="Ordine del ricettario del gioco"/>
+  <text id="gold" name="Oro"/>
+  <text id="goldDeadline" name="Tempo per l'oro"/>
+  <text id="goldMasteries" name="Stelle d'oro"/>
+  <text id="goldMasteriesNote" name="Qui sono utili solo le stelle d'oro poichè riducono i tempi di cottura."/>
+  <text id="goldReward" name="Oro"/>
+  <text id="goldXpMin" name="XP/min oro"/>
+  <text id="gridView" name="Griglia"/>
+  <text id="hideSection" name="Nascondi"/>
+  <text id="highestRequiredLevel" name="Livello massimo richiesto"/>
+  <text id="holiday" name="Festa"/>
+  <text id="holidayActive" name="Festa: attiva"/>
+  <text id="holidayDishes" name="Piatti festivi"/>
+  <text id="holidayDishesNote" name="Attiva la modalità Auto per includere automaticamente questi piatti durante le festività."/>
+  <text id="holidayInactive" name="Festa: non attiva"/>
+  <text id="holidayMasteryCompletionProgress" name="Progresso maestria (piatti delle feste):"/>
+  <text id="holidayMode" name="Includi piatti festivi?"/>
+  <text id="hoursShort" name="h"/>
+  <text id="image" name="Immagine"/>
+  <text id="impossibleMissingUnlock" name="Impossibile: piatto da sbloccare mancante"/>
+  <text id="include" name="Includi"/>
+  <text id="includeSpecialDishes" name="Includi piatti speciali?"/>
+  <text id="ingredientCost" name="Costo ingredienti"/>
+  <text id="ingredientDetails" name="Ingredienti"/>
+  <text id="instantCookings" name="Instant cooking disp."/>
+  <text id="languageLabel" name="🌐 Lingua"/>
+  <text id="level" name="Livello"/>
+  <text id="listView" name="Elenco"/>
+  <text id="loadData" name="Carica dati"/>
+  <text id="loadTeam" name="Carica team"/>
+  <text id="loadingXml" name="Caricando l'XML Café..."/>
+  <text id="longNote" name="Miglior XP/min tra le 6 ore e le 12 ore."/>
+  <text id="longPlan" name="Lento"/>
+  <text id="longWord" name="lento"/>
+  <text id="mainSubtitle" name="Accedi alle info di tutti i piatti!"/>
+  <text id="manualAssignmentNote" name="Scegli esattamente quali piatti questo Chef dovrebbe cucinare. Il pianificatore assegnerà da solo i piatti rimanenti."/>
+  <text id="manualAssignmentSaved" name="Assegnazione manuale salvata."/>
+  <text id="manualAssignmentSummaryEmpty" name="Nessun piatto è stato impostato."/>
+  <text id="manualAssignmentTitle" name="Assegnazione manuale"/>
+  <text id="manualAssignmentUnavailable" name="Per impostare manualmente i piatti, prima scegli un Co-Op."/>
+  <text id="manualCountWarning" name="Uno o più carichi di lavoro non può essere riempito al completo."/>
+  <text id="manualDishes" name="Piatti impostati manualmente"/>
+  <text id="manualDishesShort" name="piatti"/>
+  <text id="marginShort" name="Margine"/>
+  <text id="masteriesEyebrow" name="Vantaggi per i piatti"/>
+  <text id="mastery" name="Stelle"/>
+  <text id="masteryBookPage" name="Pagina"/>
+  <text id="masteryCompletionProgress" name="Progresso nell'ottenimento delle stelle:"/>
+  <text id="masteryCookbook" name="Ricettario (Legacy)"/>
+  <text id="masteryListHorizontal" name="Lista (lettura orizzontale)"/>
+  <text id="masteryListVertical" name="Lista (lettura verticale)"/>
+  <text id="masteryTotalForGold" name="Totale: {0} piatti richiesti per l'Oro"/>
+  <text id="masteryView" name="Visualizza"/>
+  <text id="maxMembers" name="Membri massimi"/>
+  <text id="maxRewardsYourLevel" name="Ricompense massime (tuo livello)"/>
+  <text id="mediumNote" name="Miglior XP/min tra le 3 ore e le 6 ore."/>
+  <text id="mediumPlan" name="Medio"/>
+  <text id="mediumWord" name="medio"/>
+  <text id="metricPortionMin" name="porzioni/min"/>
+  <text id="metricProfitMin" name="profitti/min"/>
+  <text id="metricXpMin" name="XP/min"/>
+  <text id="minimumDishLevel" name="Livello minimo richiesto"/>
+  <text id="minutesShort" name="min"/>
+  <text id="myDexCoopTitle" name="Co-Op consigliate"/>
+  <text id="myDexDescription" name="Accedi al tuo DishDex personale, in base al tuo livello, XP e tempi."/>
+  <text id="myDexHint" name="Inserisci i tuoi dati per raccomandazioni personalizzate."/>
+  <text id="myDexSettings" name="Impostazioni MyDex"/>
+  <text id="myMasteriesActive" name="Usando le mie stelle per lo Chef 1"/>
+  <text id="myMasteriesDescription" name="Memorizza le tue stelle ottenute ed applicale al MyDex."/>
+  <text id="myMasteriesTitle" name="Le mie stelle"/>
+  <text id="myProfileDescription" name="Memorizza il tuo nome, livello e numero di fornelli."/>
+  <text id="myProfileTitle" name="Profilo"/>
+  <text id="myTimeAllMatches" name="Tutti i piatti corrispondenti"/>
+  <text id="myTimeAllMatchesNote" name="Tutti i piatti disponibili, nella finestra temporale scelta, ordinati per livello."/>
+  <text id="myTimeBestMatches" name="Corrispondenze migliori"/>
+  <text id="myTimeBestMatchesNote" name="I piatti migliori nella finestra temporale scelta."/>
+  <text id="myTimeDescription" name="Pianifica i piatti in base ai tuoi tempi."/>
+  <text id="myTimeEyebrow" name="Pianificatore dei tempi"/>
+  <text id="myTimeMargin" name="Margine"/>
+  <text id="myTimeMarginLabel" name="Margine:"/>
+  <text id="myTimeNoWindow" name="Imposta un obiettivo con un tempo oltre lo 0."/>
+  <text id="myTimePlayerLevelLabel" name="Livello:"/>
+  <text id="myTimeQuestion" name="Per quanto tempo vuoi cucinare?"/>
+  <text id="myTimeSettings" name="Impostazioni del MyTime"/>
+  <text id="myTimeTargetLabel" name="Obiettivo:"/>
+  <text id="myTimeTitle" name="MyTime"/>
+  <text id="myTimeWindowLabel" name="Mostrando i piatti disponibili tra {0} e {1}."/>
+  <text id="newTeam" name="Nuovo team"/>
+  <text id="nextPage" name="Avanti →"/>
+  <text id="noAssignedDishes" name="Nessun piatto assegnato"/>
+  <text id="noAvailableDish" name="Nessun piatto disponibile"/>
+  <text id="noCoopSelected" name="Scegli un Co-Op e clicca su Pianifica!"/>
+  <text id="noCoopsAvailable" name="Nessun Co-Op disponibile."/>
+  <text id="noDishMatchesPlan" name="Nessun piatto corrispondente."/>
+  <text id="noDishesAvailable" name="Nessun piatto disponibile."/>
+  <text id="noEligibleChef" name="Non c'è nessuno Chef disponibile a cucinare uno o più piatti richiesti."/>
+  <text id="noEligibleCoops" name="Nessuna coop compatibile con questa squadra."/>
+  <text id="noGoldMasteriesSelected" name="Non sono state ancora selezionate stelle d'oro."/>
+  <text id="noMasteryRows" name="Nessun piatto corrisponde alla ricerca."/>
+  <text id="noPortionRecommendations" name="Nessuna porzione consigliabile è disponibile per questo livello/settaggio."/>
+  <text id="noProfitRecommendations" name="Nessun profitto consigliabile è disponibile per questo livello/settaggio."/>
+  <text id="noRecommendedMasteries" name="Nessuna stella consigliabile è disponibile per questo livello/settaggio."/>
+  <text id="noRewardNoContribution" name="Nessuna ricompensa se non si contribuisce!"/>
+  <text id="noTeamMembers" name="Aggiungi almeno uno Chef a questo team."/>
+  <text id="noTimeMatches" name="Nessun piatto rientra in questa finestra temporale. Prova ad incrementare il margine!"/>
+  <text id="noXpRecommendations" name="Nessun XP consigliabile è disponibile per questo livello/settaggio."/>
+  <text id="notDoable" name="Impossibile da realizzare"/>
+  <text id="note" name="Note"/>
+  <text id="over48hNote" name="Durata di cottura originale superiore a 48 ore."/>
+  <text id="over48hPlan" name="Piano 48 ore+"/>
+  <text id="over48hWord" name="oltre 48 ore"/>
+  <text id="personalEstimatedXpMin" name="XP/min stimati del cuoco"/>
+  <text id="personalRecommendations" name="Raccomandazioni personali"/>
+  <text id="plan" name="Piano"/>
+  <text id="planCoop" name="Pianifica!"/>
+  <text id="playCafe" name="Gioca a Cappuccino Café!"/>
+  <text id="playerLevel" name="Livello Chef"/>
+  <text id="playerLevelShort" name="Livello"/>
+  <text id="portions" name="Porzioni"/>
+  <text id="portionsLower" name="porzione/i"/>
+  <text id="portionsMin" name="Porzioni/min"/>
+  <text id="predictedRewards" name="Ricompense del team con questa previsione"/>
+  <text id="predictedStatus" name="Stato previsto"/>
+  <text id="previousPage" name="← Indietro"/>
+  <text id="profileLevelUnlocksTitle" name="Il tuo livello {0} ti dà accesso a:"/>
+  <text id="profileSaved" name="Profilo salvato in locale."/>
+  <text id="profileSettingsNote" name="Il tuo livello permette al DishDex di impostare automaticamente il numero di fornelli disponibili. Questo potrai anche cambiarlo nel MyDex."/>
+  <text id="profileSettingsTitle" name="Profilo Chef"/>
+  <text id="profit" name="Profitti"/>
+  <text id="profitLower" name="profitti"/>
+  <text id="profitMin" name="Profitti/min"/>
+  <text id="recommendVeryLong" name="Consigliare piatti molto lunghi (oltre 48 ore)?"/>
+  <text id="recommendation" name="Tipologia"/>
+  <text id="recommendedMasteriesNote" name="I piatti migliori per la tua prossima stella!"/>
+  <text id="recommendedMasteriesTitle" name="Prossime stelle consigliate"/>
+  <text id="recommendedStar" name="Stella consigliata"/>
+  <text id="regular" name="Regolare"/>
+  <text id="requirement" name="Requisito"/>
+  <text id="requirements" name="Requisiti"/>
+  <text id="resetWorkloads" name="Reimposta carichi di lavoro"/>
+  <text id="revenue" name="Guadagno"/>
+  <text id="rewardDetails" name="Ricompense"/>
+  <text id="rewardEstimateAtYourLevel" name="XP stimati al tuo livello"/>
+  <text id="saveTeam" name="Salva team"/>
+  <text id="searchDish" name="Cerca piatto"/>
+  <text id="searchDishPlaceholder" name="Digita il nome del piatto..."/>
+  <text id="searchDishes" name="Cerca piatto"/>
+  <text id="selectedCoopPlanTitle" name="Piano Co-Op selezionato"/>
+  <text id="selectedTeam" name="Team selezionato"/>
+  <text id="setXpAboveZero" name="Imposta l'XP richiesto ad un valore oltre lo 0."/>
+  <text id="shortNote" name="Miglior XP/min tra 1 ora e le 3 ore."/>
+  <text id="shortPlan" name="Breve"/>
+  <text id="shortWord" name="breve"/>
+  <text id="showIngredients" name="Mostra ingredienti?"/>
+  <text id="showSection" name="Mostra"/>
+  <text id="silver" name="Argento"/>
+  <text id="silverDeadline" name="Tempo per l'argento"/>
+  <text id="sortBy" name="Ordina per"/>
+  <text id="sortCategory" name="Categoria"/>
+  <text id="sortDurationAsc" name="Tempo: da Breve a Lento"/>
+  <text id="sortDurationDesc" name="Tempo: da Lento a Breve"/>
+  <text id="sortFullDishDex" name="Ordina l'intero DishDex"/>
+  <text id="sortLevelAsc" name="Livello: crescente"/>
+  <text id="sortLevelDesc" name="Livello: decrescente"/>
+  <text id="sortNameAsc" name="Ordine alfabetico A-Z"/>
+  <text id="sortNameDesc" name="Ordine alfabetico Z-A"/>
+  <text id="sortProfitAsc" name="Profitti puri: crescente"/>
+  <text id="sortProfitDesc" name="Profitti puri: decrescente"/>
+  <text id="sortProfitPerMinAsc" name="Profitti/min: crescente"/>
+  <text id="sortProfitPerMinDesc" name="Profitti/min: decrescente"/>
+  <text id="sortServingsAsc" name="Porzioni: crescente"/>
+  <text id="sortServingsDesc" name="Porzioni: decrescente"/>
+  <text id="sortServingsPerMinAsc" name="Porzioni/min: crescente"/>
+  <text id="sortServingsPerMinDesc" name="Porzioni/min: decrescente"/>
+  <text id="sortStandard" name="Ordine del ricettario"/>
+  <text id="sortXpAsc" name="XP puro: crescente"/>
+  <text id="sortXpDesc" name="XP puro: decrescente"/>
+  <text id="sortXpPerMinAsc" name="XP/min: crescente"/>
+  <text id="sortXpPerMinDesc" name="XP/min: decrescente"/>
+  <text id="special" name="Speciale"/>
+  <text id="specialDishes" name="Piatti speciali"/>
+  <text id="specialDishesNote" name="I piatti speciali hanno una sezione a sé."/>
+  <text id="stoves" name="Fornelli"/>
+  <text id="targetShort" name="Obiettivo"/>
+  <text id="targetTime" name="Obiettivo di tempo"/>
+  <text id="teamDeleted" name="Team eliminato."/>
+  <text id="teamEstimatedXpMin" name="XP/min stimati della squadra"/>
+  <text id="teamLimitReached" name="Puoi avere massimo 10 team salvati."/>
+  <text id="teamName" name="Nome del Team"/>
+  <text id="teamRewardsGold" name="Ricompense del team con l'oro"/>
+  <text id="teamSaved" name="Team salvato in locale."/>
+  <text id="toFashionDex" name="Vai al FashionDex"/>
+  <text id="totalCookTime" name="Tempo tot. richiesto"/>
+  <text id="totalStoveHours" name="Tempi di cottura totali"/>
+  <text id="type" name="Tipo"/>
+  <text id="unassignedDishes" name="Piatti non assegnati"/>
+  <text id="useMyMasteriesForChef1" name="Usa le mie stelle d'oro per lo Chef 1"/>
+  <text id="useProfileForChef1" name="Usa il mio profilo per lo Chef 1"/>
+  <text id="useRegisteredMasteries" name="Usa le mie stelle memorizzate"/>
+  <text id="veryLongNote" name="Miglior XP/min tra le 12 ore e le 23 ore."/>
+  <text id="veryLongPlan" name="Lentissimo"/>
+  <text id="veryLongWord" name="Lentissimo"/>
+  <text id="viewDisplay" name="Visualizzazione"/>
+  <text id="waiters" name="Camerieri"/>
+  <text id="workload" name="Carico di lavoro"/>
+  <text id="workloadEqual" name="Nella media"/>
+  <text id="workloadHigh" name="Alto"/>
+  <text id="workloadLow" name="Basso"/>
+  <text id="workloadManual" name="A scelta"/>
+  <text id="workloadMinimum" name="Minimo"/>
+  <text id="workloadVeryHigh" name="Molto alto"/>
+  <text id="xpEach" name="XP Cadauno"/>
+  <text id="xpNeeded" name="XP Richiesto"/>
+  <text id="xpPlansNote" name="Il piano migliore per incrementare di livello, in base ai tuoi bisogni e alle tue disponibilità."/>
+  <text id="xpPlansTitle" name="Pianificazione basata sugli XP richiesti"/>
+  <text id="xpUpper" name="XP"/>
+  <text id="masteryOgProgress" name="Progresso maestria (OG):"/>
+  <text id="masteryExclusiveProgress" name="Progresso maestria (Esclusivi Cappuccino):"/>
+  <text id="classicDishTooltip" name="Un piatto classico dei vecchi tempi."/>
 </dishdex>

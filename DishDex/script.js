@@ -89,6 +89,9 @@ let activeCoopGoldMasteryMemberIndex = null;
 let coopGoldMasterySearchTerm = '';
 let activeCoopManualAssignmentMemberSlot = null;
 
+// Original Goodgame Café's 55 recipes. Source: CafeItemsOG.xml (dish IDs 1201–1255).
+// Holiday dishes retain their classic marker, but count toward Holiday progress.
+const OG_DISH_IDS = new Set(Array.from({ length: 55 }, (_, index) => String(1201 + index)));
 const SPECIAL_DISH_KEYS = ['Superchocolatecake'];
 const HOLIDAY_EVENT_TYPES = { 2: 'Halloween', 3: 'Christmas', 5: 'Easter' };
 const VERY_LONG_DISH_MINUTES = 48 * 60;
@@ -124,9 +127,16 @@ const SUPPORTED_LANGUAGE_CODES = [
 ];
 
 const NEW_UI_FALLBACK = {
-  en: {coopRecommendSort: 'Sort recommendations', coopRecommendXp: 'Best XP', coopRecommendGold: 'Best Gold', coopRecommendCash: 'Best Cash', coopRecommendQuickest: 'Quickest', coopRecommendLongest: 'Longest', coopIncludeChallenges: 'Include challenge Co-Ops?', coopNumberLabel: 'Co-Op nº', coopRateEstimateTooltip: 'XP/min estimate based on Gold status completion', coopCompletionsToLevel: 'Completions to level up', avoidDuplicateSuggestions: 'Avoid duplicate suggestions?', showSection: 'Show', hideSection: 'Hide', holidayMasteryCompletionProgress: 'Mastery completion progress (holiday):', coopsToLevelUp: 'Gold completions to level up', cookableDishes: 'Dishes you can cook', applyFancyBoost: 'Apply Fancy?', recommendVeryLong: 'Recommend very long dishes (over 48h)?', filterCategory: 'Filter by category', allCategories: 'All categories', viewDisplay: 'Display', listView: 'List', gridView: 'Grid', compactView: 'Compact view', gameOrder: 'Game cookbook order (partially verified)', coopEligibleOnly: 'Only co-ops my team can cook', coopSortLabel: 'Sort co-ops', coopSortNumber: 'Co-op number', coopSortMaxLevel: 'Highest required dish level', coopSortGoldXpMin: 'Gold XP/min', myDexCoopTitle: 'Recommended Co-Ops', coopGoldOnlyNote: 'Gold reward XP ÷ Gold deadline; cooking XP excluded.', coopScopeLabel: 'Team coverage', coopCanCookAll: 'Team can cook every required dish', coopCanCookSome: 'Team can cook at least one required dish', highestRequiredLevel: 'Highest required level', goldXpMin: 'Gold XP/min', noEligibleCoops: 'No compatible co-ops for the selected team.', teamEstimatedXpMin: 'Estimated team XP/min', personalEstimatedXpMin: 'Estimated chef XP/min', coopEstimateDisclaimer: 'Estimates use assigned cooking time and predicted medal; actual game progress may differ.', playCafe: 'Play Cappuccino Café!', category0: 'Dessert', category1: 'Main dish', category2: 'Soup', category3: 'Salad', category4: 'Vegetarian', category5: 'Snack', fullTagOver48h: 'Very long (48h+)', bestOver48h: 'Best 48h+', over48hWord: 'over 48h', over48hPlan: '48h+ plan', over48hNote: 'Original cooking duration over 48 hours.'},
-  pt: {coopRecommendSort: 'Ordenar recomendações', coopRecommendXp: 'Melhor XP', coopRecommendGold: 'Mais ouro', coopRecommendCash: 'Mais dinheiro', coopRecommendQuickest: 'Mais rápidas', coopRecommendLongest: 'Mais demoradas', coopIncludeChallenges: 'Incluir Co-Ops de desafio?', coopNumberLabel: 'Co-Op nº', coopRateEstimateTooltip: 'Estimativa de XP/min com conclusão em ouro', coopCompletionsToLevel: 'Conclusões para subir de nível', avoidDuplicateSuggestions: 'Evitar sugestões repetidas?', showSection: 'Mostrar', hideSection: 'Ocultar', holidayMasteryCompletionProgress: 'Progresso de maestrias (festivos):', coopsToLevelUp: 'Conclusões com ouro para subir de nível', cookableDishes: 'Pratos que você pode preparar', applyFancyBoost: 'Aplicar Fancy?', recommendVeryLong: 'Recomendar pratos muito demorados (mais de 48h)?', filterCategory: 'Filtrar por categoria', allCategories: 'Todas as categorias', viewDisplay: 'Visualização', listView: 'Lista', gridView: 'Grade', compactView: 'Visualização compacta', gameOrder: 'Ordem do livro de receitas (parcialmente verificada)', coopEligibleOnly: 'Apenas Co-Ops que minha equipe consegue cozinhar', coopSortLabel: 'Ordenar Co-Ops', coopSortNumber: 'Número da Co-Op', coopSortMaxLevel: 'Maior nível exigido pelos pratos', coopSortGoldXpMin: 'XP/min de ouro', myDexCoopTitle: 'Co-Ops recomendadas', coopGoldOnlyNote: 'XP da recompensa de ouro ÷ prazo para ouro; XP do preparo não incluído.', coopScopeLabel: 'Capacidade da equipe', coopCanCookAll: 'Equipe consegue cozinhar todos os pratos', coopCanCookSome: 'Equipe consegue cozinhar ao menos um prato', highestRequiredLevel: 'Maior nível exigido', goldXpMin: 'XP/min de ouro', noEligibleCoops: 'Nenhuma Co-Op compatível com a equipe escolhida.', teamEstimatedXpMin: 'XP/min estimado da equipe', personalEstimatedXpMin: 'XP/min estimado do chef', coopEstimateDisclaimer: 'Estimativas usam o tempo de preparo atribuído e a medalha prevista; o progresso real pode ser diferente.', playCafe: 'Jogar Cappuccino Café!', category0: 'Sobremesa', category1: 'Prato principal', category2: 'Sopa', category3: 'Salada', category4: 'Vegetariano', category5: 'Lanche', fullTagOver48h: 'Muito demorado (48h+)', bestOver48h: 'Melhor acima de 48h', over48hWord: 'acima de 48h', over48hPlan: 'Plano 48h+', over48hNote: 'Tempo original de preparo acima de 48 horas.'},
+  en: {coopRecommendSort: 'Sort recommendations', coopRecommendXp: 'Best XP', coopRecommendGold: 'Best Gold', coopRecommendCash: 'Best Cash', coopRecommendQuickest: 'Quickest', coopRecommendLongest: 'Longest', coopIncludeChallenges: 'Include challenge Co-Ops?', coopNumberLabel: 'Co-Op nº', coopRateEstimateTooltip: 'XP/min estimate based on Gold status completion', coopCompletionsToLevel: 'Completions to level up', avoidDuplicateSuggestions: 'Avoid duplicate suggestions?', showSection: 'Show', hideSection: 'Hide', holidayMasteryCompletionProgress: 'Mastery completion progress (holiday):', coopsToLevelUp: 'Gold completions to level up', cookableDishes: 'Dishes you can cook', applyFancyBoost: 'Apply Fancy?', recommendVeryLong: 'Recommend very long dishes (over 48h)?', filterCategory: 'Filter by category', allCategories: 'All categories', viewDisplay: 'Display', listView: 'List', gridView: 'Grid', compactView: 'Compact view', gameOrder: 'Cookbook order', coopEligibleOnly: 'Only co-ops my team can cook', coopSortLabel: 'Sort co-ops', coopSortNumber: 'Co-op number', coopSortMaxLevel: 'Highest required dish level', coopSortGoldXpMin: 'Gold XP/min', myDexCoopTitle: 'Recommended Co-Ops', coopGoldOnlyNote: 'Gold reward XP ÷ Gold deadline; cooking XP excluded.', coopScopeLabel: 'Team coverage', coopCanCookAll: 'Team can cook every required dish', coopCanCookSome: 'Team can cook at least one required dish', highestRequiredLevel: 'Highest required level', goldXpMin: 'Gold XP/min', noEligibleCoops: 'No compatible co-ops for the selected team.', teamEstimatedXpMin: 'Estimated team XP/min', personalEstimatedXpMin: 'Estimated chef XP/min', coopEstimateDisclaimer: 'Estimates use assigned cooking time and predicted medal; actual game progress may differ.', playCafe: 'Play Cappuccino Café!', category0: 'Dessert', category1: 'Main dish', category2: 'Soup', category3: 'Salad', category4: 'Vegetarian', category5: 'Snack', fullTagOver48h: 'Very long (48h+)', bestOver48h: 'Best 48h+', over48hWord: 'over 48h', over48hPlan: '48h+ plan', over48hNote: 'Original cooking duration over 48 hours.'},
+  pt: {coopRecommendSort: 'Ordenar recomendações', coopRecommendXp: 'Melhor XP', coopRecommendGold: 'Mais ouro', coopRecommendCash: 'Mais dinheiro', coopRecommendQuickest: 'Mais rápidas', coopRecommendLongest: 'Mais demoradas', coopIncludeChallenges: 'Incluir Co-Ops de desafio?', coopNumberLabel: 'Co-Op nº', coopRateEstimateTooltip: 'Estimativa de XP/min com conclusão em ouro', coopCompletionsToLevel: 'Conclusões para subir de nível', avoidDuplicateSuggestions: 'Evitar sugestões repetidas?', showSection: 'Mostrar', hideSection: 'Ocultar', holidayMasteryCompletionProgress: 'Progresso de maestrias (festivos):', coopsToLevelUp: 'Conclusões com ouro para subir de nível', cookableDishes: 'Pratos que você pode preparar', applyFancyBoost: 'Aplicar Fancy?', recommendVeryLong: 'Recomendar pratos muito demorados (mais de 48h)?', filterCategory: 'Filtrar por categoria', allCategories: 'Todas as categorias', viewDisplay: 'Visualização', listView: 'Lista', gridView: 'Grade', compactView: 'Visualização compacta', gameOrder: 'Ordem do livro de receitas', coopEligibleOnly: 'Apenas Co-Ops que minha equipe consegue cozinhar', coopSortLabel: 'Ordenar Co-Ops', coopSortNumber: 'Número da Co-Op', coopSortMaxLevel: 'Maior nível exigido pelos pratos', coopSortGoldXpMin: 'XP/min de ouro', myDexCoopTitle: 'Co-Ops recomendadas', coopGoldOnlyNote: 'XP da recompensa de ouro ÷ prazo para ouro; XP do preparo não incluído.', coopScopeLabel: 'Capacidade da equipe', coopCanCookAll: 'Equipe consegue cozinhar todos os pratos', coopCanCookSome: 'Equipe consegue cozinhar ao menos um prato', highestRequiredLevel: 'Maior nível exigido', goldXpMin: 'XP/min de ouro', noEligibleCoops: 'Nenhuma Co-Op compatível com a equipe escolhida.', teamEstimatedXpMin: 'XP/min estimado da equipe', personalEstimatedXpMin: 'XP/min estimado do chef', coopEstimateDisclaimer: 'Estimativas usam o tempo de preparo atribuído e a medalha prevista; o progresso real pode ser diferente.', playCafe: 'Jogar Cappuccino Café!', category0: 'Sobremesa', category1: 'Prato principal', category2: 'Sopa', category3: 'Salada', category4: 'Vegetariano', category5: 'Lanche', fullTagOver48h: 'Muito demorado (48h+)', bestOver48h: 'Melhor acima de 48h', over48hWord: 'acima de 48h', over48hPlan: 'Plano 48h+', over48hNote: 'Tempo original de preparo acima de 48 horas.'},
 };
+
+NEW_UI_FALLBACK.en.masteryOgProgress = 'Mastery completion progress (OG):';
+NEW_UI_FALLBACK.en.masteryExclusiveProgress = 'Mastery completion progress (Cappuccino Exclusive):';
+NEW_UI_FALLBACK.en.classicDishTooltip = 'Classic dish from the old days.';
+NEW_UI_FALLBACK.pt.masteryOgProgress = 'Progresso de maestrias (OG):';
+NEW_UI_FALLBACK.pt.masteryExclusiveProgress = 'Progresso de maestrias (Exclusivos do Cappuccino):';
+NEW_UI_FALLBACK.pt.classicDishTooltip = 'Prato clássico dos velhos tempos.';
 
 const CAFE_LANGUAGE_CODES = new Set(SUPPORTED_LANGUAGE_CODES);
 
@@ -795,6 +805,7 @@ async function main() {
     await loadDishDexUiLanguage(currentLanguage);
     setupNavigation();
     setupDataActions();
+    setupClassicDishTooltip();
     setupDishCalculator();
     applyUiLanguage();
 
@@ -1269,7 +1280,12 @@ function t(key) {
 }
 
 function updateDataSummary() {
-  document.getElementById('dataSummary').textContent = `${allDishRecords.length} ${t('dishesReady')} · ${allCoopRecords.length} Co-Ops`;
+  // The loaded counts are internal diagnostics, not player-facing homepage content.
+  const summary = document.getElementById('dataSummary');
+  if (summary) {
+    summary.textContent = '';
+    summary.classList.add('hidden');
+  }
 }
 
 function showScreen(screenId) {
@@ -1680,7 +1696,7 @@ function renderRecommendedMasteries(records) {
       <tr class="${rowClass}">
         <td>${imageHtml(record)}</td>
         <td>${escapeHtml(label)}</td>
-        <td class="dish-name">${escapeHtml(record.dishName)}</td>
+        <td class="dish-name">${dishNameWithClassicBadgeHtml(record)}</td>
         <td>${masteryStarsReadOnlyHtml(record)}</td>
         <td>${escapeHtml(starTitle(targetLevel))}</td>
         <td class="effects-cell">${recommendedMasteryBenefitHtml(record, targetLevel)}</td>
@@ -1768,7 +1784,7 @@ function summaryRowHtml(label, record, rowClass) {
     <tr class="${rowClass}">
       <td>${imageHtml(record)}</td>
       <td>${escapeHtml(label)}</td>
-      <td class="dish-name">${escapeHtml(record.dishName)}</td>
+      <td class="dish-name">${dishNameWithClassicBadgeHtml(record)}</td>
       <td>${number(record.level)}</td>
       <td>${metricStackHtml('xp', record.xp, record.xpPerMin)}</td>
       <td>${metricStackHtml('cash', record.profit, record.profitPerMin)}</td>
@@ -1823,7 +1839,7 @@ function renderBestXp(items) {
     <tr class="${rowClass}">
       <td>${imageHtml(record)}</td>
       <td>${escapeHtml(label)}</td>
-      <td class="dish-name">${escapeHtml(record.dishName)}</td>
+      <td class="dish-name">${dishNameWithClassicBadgeHtml(record)}</td>
       <td>${number(record.level)}</td>
       <td>${metricStackHtml('xp', record.xp, record.xpPerMin)}</td>
       <td>${escapeHtml(record.durationText)}</td>
@@ -1844,7 +1860,7 @@ function renderBestProfit(items) {
     <tr class="${rowClass}">
       <td>${imageHtml(record)}</td>
       <td>${escapeHtml(label)}</td>
-      <td class="dish-name">${escapeHtml(record.dishName)}</td>
+      <td class="dish-name">${dishNameWithClassicBadgeHtml(record)}</td>
       <td>${number(record.level)}</td>
       <td>${metricStackHtml('cash', record.profit, record.profitPerMin)}</td>
       <td>${escapeHtml(record.durationText)}</td>
@@ -1865,7 +1881,7 @@ function renderBestPortions(items) {
     <tr class="${rowClass}">
       <td>${imageHtml(record)}</td>
       <td>${escapeHtml(label)}</td>
-      <td class="dish-name">${escapeHtml(record.dishName)}</td>
+      <td class="dish-name">${dishNameWithClassicBadgeHtml(record)}</td>
       <td>${number(record.level)}</td>
       <td>${portionMetricStackHtml(record.servings, record.servingsPerMin)}</td>
       <td>${escapeHtml(record.durationText)}</td>
@@ -1899,7 +1915,7 @@ function renderPlans(settings, planItems) {
       <tr class="${rowClass}">
         <td>${imageHtml(record)}</td>
         <td>${escapeHtml(planName)}</td>
-        <td class="dish-name">${escapeHtml(record.dishName)}</td>
+        <td class="dish-name">${dishNameWithClassicBadgeHtml(record)}</td>
         <td>${valueWithIconHtml('xp', record.xp)}</td>
         <td>${escapeHtml(record.durationText)}</td>
         <td>${number(dishesNeeded)}</td>
@@ -1932,7 +1948,7 @@ function renderDishCards(containerId, records, fallbackType) {
       <article class="dish-card ${categoryClass(record.categoryId)}">
         <div>${imageHtml(record)}</div>
         <div>
-          <h3>${escapeHtml(record.dishName)}</h3>
+          <h3>${dishNameWithClassicBadgeHtml(record)}</h3>
           <p><span class="dish-card-type-label">${escapeHtml(typeLabel)}</span> · ${t('level')} ${number(record.level)} · ${valueWithIconHtml('xp', record.xp)} · ${escapeHtml(record.durationText)}</p>
           <p>${valueWithIconHtml('cash', record.profit)} · ${decimalWithIconHtml('xp', record.xpPerMin)}/min</p>
           ${ingredientLine}
@@ -3200,7 +3216,7 @@ function renderMasteries() {
     return `
       <tr class="${categoryClass(record.categoryId)}">
         <td>${imageHtml(record)}</td>
-        <td class="dish-name">${escapeHtml(record.dishName)}</td>
+        <td class="dish-name">${dishNameWithClassicBadgeHtml(record)}</td>
         <td>${masteryStarsHtml(record)}</td>
         <td class="effects-cell">${masteryEffectsHtml(record)}</td>
         <td>${number(record.level)}</td>
@@ -3217,7 +3233,8 @@ function getMasteryHolidayMode() {
 function renderMasteryCompletionProgress() {
   const regularText = document.getElementById('masteryCompletionText');
   const regularFill = document.getElementById('masteryCompletionFill');
-  const holidayContainer = document.getElementById('holidayMasteryCompletionProgress');
+  const exclusiveText = document.getElementById('exclusiveMasteryCompletionText');
+  const exclusiveFill = document.getElementById('exclusiveMasteryCompletionFill');
   const holidayText = document.getElementById('holidayMasteryCompletionText');
   const holidayFill = document.getElementById('holidayMasteryCompletionFill');
   if (!regularText || !regularFill) return;
@@ -3232,9 +3249,9 @@ function renderMasteryCompletionProgress() {
     return earnedStars;
   };
 
-  updateProgress(allDishRecords.filter(record => record.dishType !== 'Holiday'), regularText, regularFill);
-  const holidayEarned = updateProgress(allDishRecords.filter(record => record.dishType === 'Holiday'), holidayText, holidayFill);
-  holidayContainer?.classList.toggle('hidden', holidayEarned <= 0);
+  updateProgress(allDishRecords.filter(record => record.dishType !== 'Holiday' && isClassicDish(record)), regularText, regularFill);
+  updateProgress(allDishRecords.filter(record => record.dishType !== 'Holiday' && !isClassicDish(record)), exclusiveText, exclusiveFill);
+  updateProgress(allDishRecords.filter(record => record.dishType === 'Holiday'), holidayText, holidayFill);
 }
 
 function renderMasteriesCookbook(records) {
@@ -3280,7 +3297,7 @@ function masteryCookbookCardHtml(record, index) {
       <div class="cookbook-dish-main">
         <div>${imageHtml(record)}</div>
         <div>
-          <h3>${escapeHtml(record.dishName)}</h3>
+          <h3>${dishNameWithClassicBadgeHtml(record)}</h3>
           <p>${t('level')} ${number(record.level)}</p>
         </div>
       </div>
@@ -5322,7 +5339,7 @@ function renderDishCalculatorCurrentList() {
     <tr class="${categoryClass(record.categoryId)}">
       <td>${imageHtml(record)}</td>
       <td class="dish-name dish-calc-dish-cell">
-        <strong>${escapeHtml(record.dishName)}</strong>
+        <strong>${dishNameWithClassicBadgeHtml(record)}</strong>
         <small>${escapeHtml(`Basic_Dish_${record.dishKey}`)} · ID ${escapeHtml(record.dishId)}</small>
       </td>
       <td><button type="button" class="plan-button dish-calc-load-button" data-dish-calc-load-id="${escapeHtml(record.dishId)}">Load</button></td>
@@ -5634,8 +5651,81 @@ function getHolidayType(recordOrKey) {
   return record ? (HOLIDAY_EVENT_TYPES[Number(record.events)] || null) : null;
 }
 
+
+function isClassicDish(record) {
+  return Boolean(record && OG_DISH_IDS.has(String(record.dishId)));
+}
+
+function classicDishBadgeHtml(record) {
+  if (!isClassicDish(record)) return '';
+  const label = escapeHtml(t('classicDishTooltip'));
+  return ` <button type="button" class="classic-dish-badge" data-classic-dish-badge aria-label="${label}" aria-expanded="false">🕰️</button>`;
+}
+
+function dishNameWithClassicBadgeHtml(record) {
+  return `${escapeHtml(record.dishName)}${classicDishBadgeHtml(record)}`;
+}
+
+function setupClassicDishTooltip() {
+  const tooltip = document.createElement('div');
+  tooltip.id = 'classicDishTooltip';
+  tooltip.className = 'classic-dish-tooltip hidden';
+  tooltip.setAttribute('role', 'tooltip');
+  document.body.appendChild(tooltip);
+  let activeBadge = null;
+  let pinned = false;
+
+  const close = () => {
+    if (activeBadge) activeBadge.setAttribute('aria-expanded', 'false');
+    activeBadge = null;
+    pinned = false;
+    tooltip.classList.add('hidden');
+  };
+  const show = (badge, lock = false) => {
+    if (activeBadge && activeBadge !== badge) activeBadge.setAttribute('aria-expanded', 'false');
+    activeBadge = badge;
+    pinned = lock;
+    tooltip.textContent = t('classicDishTooltip');
+    tooltip.classList.remove('hidden');
+    badge.setAttribute('aria-expanded', 'true');
+    const rect = badge.getBoundingClientRect();
+    const bubble = tooltip.getBoundingClientRect();
+    const left = Math.max(8, Math.min(window.innerWidth - bubble.width - 8, rect.left + rect.width / 2 - bubble.width / 2));
+    const above = rect.top - bubble.height - 10;
+    tooltip.style.left = `${left}px`;
+    tooltip.style.top = `${above >= 8 ? above : Math.min(window.innerHeight - bubble.height - 8, rect.bottom + 10)}px`;
+  };
+
+  document.addEventListener('pointerover', event => {
+    const badge = event.target.closest?.('[data-classic-dish-badge]');
+    if (badge && !pinned) show(badge);
+  });
+  document.addEventListener('pointerout', event => {
+    const badge = event.target.closest?.('[data-classic-dish-badge]');
+    if (badge && activeBadge === badge && !pinned && !badge.contains(event.relatedTarget)) close();
+  });
+  document.addEventListener('focusin', event => {
+    const badge = event.target.closest?.('[data-classic-dish-badge]');
+    if (badge && !pinned) show(badge);
+  });
+  document.addEventListener('focusout', event => {
+    if (activeBadge && event.target === activeBadge && !pinned) close();
+  });
+  document.addEventListener('click', event => {
+    const badge = event.target.closest?.('[data-classic-dish-badge]');
+    if (!badge) { if (pinned) close(); return; }
+    if (activeBadge === badge && pinned) close();
+    else show(badge, true);
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && activeBadge) close();
+  });
+  window.addEventListener('scroll', () => { if (activeBadge) close(); }, true);
+  window.addEventListener('resize', () => { if (activeBadge) close(); });
+}
+
 function fullDishNameHtml(record) {
-  const baseName = escapeHtml(record.dishName);
+  const baseName = dishNameWithClassicBadgeHtml(record);
   const tag = fullDishTypeTag(record);
   return tag ? `${baseName} <span class="dish-type-tag">(${escapeHtml(tag)})</span>` : baseName;
 }
@@ -5781,8 +5871,15 @@ function emptyRow(colspan, text) {
 
 function setStatus(message, type) {
   const status = document.getElementById('loadStatus');
-  status.textContent = message;
-  status.className = type || '';
+  if (!status) return;
+  const isError = type === 'bad';
+  status.textContent = isError ? message : '';
+  status.className = isError ? 'home-load-status home-load-error' : 'home-load-status hidden';
+  const details = document.getElementById('dataSummary');
+  if (details) {
+    if (isError) details.classList.remove('hidden');
+    else { details.classList.add('hidden'); details.textContent = ''; }
+  }
 }
 
 function sanitizeFilename(name) {

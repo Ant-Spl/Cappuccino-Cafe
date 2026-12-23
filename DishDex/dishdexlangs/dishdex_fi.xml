@@ -1,356 +1,359 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version='1.0' encoding='UTF-8'?>
 <dishdex lang="fi">
-  <text id="actions" name="Toimineit" />
-  <text id="activeNote" name="Paras XP/min: 10 minuuttia tai vähemmän." />
-  <text id="activePlan" name="Aktiivinen" />
-  <text id="activeWord" name="aktiivinen" />
-  <text id="allCategories" name="Kaikki luokat" />
-  <text id="alreadyMasteredBest" name="✓ Paras ruoka — Tähtitaso!" />
-  <text id="applyFancyBoost" name="Käytä Fancyä?" />
-  <text id="assignedDishes" name="Määrätyt ruoat" />
-  <text id="assignmentComingSoon" name="Jako: Seuraava vaihe." />
-  <text id="assignmentCopied" name="Jako kopioitu!" />
-  <text id="assignmentCopyFailed" name="Ei voitu kopioida: jako." />
-  <text id="assignmentPlanTitle" name="Ruoka jako Suunnitelma" />
-  <text id="auto" name="Auto" />
-  <text id="availableDishDex" name="Saatavilla DishDex" />
-  <text id="availableDishDexNote" name="Täydellinen ruoka lista: XP, voitto, Annokset, Aika, Kategoria, Vaatimukset." />
-  <text id="availableStoves" name="Käytettävissä olevat liedet" />
-  <text id="avoidDuplicateSuggestions" name="Vältä samoja suosituksia?" />
-  <text id="backButton" name="← Takaisin" />
-  <text id="baseRewards" name="Peruspalkineit" />
-  <text id="batches" name="Erät" />
-  <text id="benefit" name="Hyöty" />
-  <text id="bestActive" name="Paras aktiivinen" />
-  <text id="bestDayOff" name="Paras vapaapäivä" />
-  <text id="bestFast" name="Paras eipea" />
-  <text id="bestLong" name="Paras pitkä" />
-  <text id="bestMedium" name="Paras keskipitkä" />
-  <text id="bestOver48h" name="Paras yli 48 h" />
-  <text id="bestPortionsTitle" name="Paras ruoat (Aneikset)" />
-  <text id="bestProfitTitle" name="Paras Ruoat (Voitto)" />
-  <text id="bestShort" name="Paras lyhyt" />
-  <text id="bestSummaryPortionMin" name="Paras aneis/min" />
-  <text id="bestSummaryProfitMin" name="Paras voitto/min" />
-  <text id="bestSummaryRawPortion" name="Paras raaka annos" />
-  <text id="bestSummaryRawProfit" name="Paras raaka voitto" />
-  <text id="bestSummaryRawXp" name="Paras raaka XP" />
-  <text id="bestSummaryTitle" name="Paras yhteenveto" />
-  <text id="bestSummaryXpMin" name="Paras XP/min" />
-  <text id="bestVeryLong" name="Paras erittäin pitkä" />
-  <text id="bestXpTitle" name="Paras Ruoat (XP)" />
-  <text id="bronze" name="Pronssi" />
-  <text id="bronzeDeadline" name="Pronssiraja" />
-  <text id="cannotCookDish" name="Ei voi kokata" />
-  <text id="cashReward" name="Raha" />
-  <text id="category" name="Kategoria" />
-  <text id="category0" name="Jälkiruoka" />
-  <text id="category1" name="Pääruoka" />
-  <text id="category2" name="Keitto" />
-  <text id="category3" name="Salaatti" />
-  <text id="category4" name="Kasvisruoka" />
-  <text id="category5" name="Välipala" />
-  <text id="chef" name="Kokki" />
-  <text id="chefCookTime" name="Cook time" />
-  <text id="chefFallback" name="Kokki" />
-  <text id="chefName" name="Kokin nimi" />
-  <text id="chooseMode" name="Valitse tila" />
-  <text id="chooseModeNote" name="Valitse, miten haluat käyttää DishDexiä." />
-  <text id="clearChef" name="Clear chef" />
-  <text id="clearCookTime" name="Clear cook time" />
-  <text id="clearMargin" name="Clear margin" />
-  <text id="compactView" name="Tiivis näkymä" />
-  <text id="completeDishList" name="Täydellinen ruokalistaa" />
-  <text id="confirmDelete" name="Delete local data: Profile, Masteries, Co-Op Team." />
-  <text id="confirmDeleteTeam" name="Delete Team?" />
-  <text id="contributionWarning" name="Jokaisen kokin täytyy valmistaa vähintään yksi vaadittu ruoka saadakseen palkintoja." />
-  <text id="cookableDishes" name="Ruoat, joita voit valmistaa" />
-  <text id="coopCanCookAll" name="Tiimi pystyy valmistamaan kaikki ruoat" />
-  <text id="coopCanCookSome" name="Tiimi pystyy valmistamaan ainakin yhden ruoan" />
-  <text id="coopCompletionsToLevel" name="Suorituksia seuraavalle tasolle" />
-  <text id="coopEligibleOnly" name="Vain yhteistyötehtävät, joihin tiimini pystyy" />
-  <text id="coopEstimateDisclaimer" name="Arviot perustuvat jaettuihin valmistusaikoihin ja ennustettuun mitaliin; todellinen edistyminen voi poiketa." />
-  <text id="coopGoldOnlyNote" name="Kultapalkinnon XP ÷ kultaraja; valmistuksen XP ei mukana." />
-  <text id="coopIncludeChallenges" name="Näytä myös haaste-Co-Opit?" />
-  <text id="coopListNote" name="Co-Op: Selaa + suunnitelma." />
-  <text id="coopListTitle" name="Co-Op Suunnitelmaner" />
-  <text id="coopNumber" name="Co-Op" />
-  <text id="coopNumberLabel" name="Co-Op nro " />
-  <text id="coopPlannerDescription" name="Co-Op: Selaa + suunnitelma." />
-  <text id="coopPlannerEyebrow" name="Team cooking" />
-  <text id="coopPlannerTitle" name="Co-Op Suunnitelmaner" />
-  <text id="coopRateEstimateTooltip" name="Arvioitu XP/min kultasuorituksella" />
-  <text id="coopRecommendCash" name="Eniten rahaa" />
-  <text id="coopRecommendGold" name="Eniten kultaa" />
-  <text id="coopRecommendLongest" name="Pisimmät" />
-  <text id="coopRecommendQuickest" name="Nopeimmat" />
-  <text id="coopRecommendSort" name="Järjestä suositukset" />
-  <text id="coopRecommendXp" name="Paras XP" />
-  <text id="coopRequirements" name="Vaaditut ruoat" />
-  <text id="coopScopeLabel" name="Tiimin osaaminen" />
-  <text id="coopSearch" name="Etsi Co-Op" />
-  <text id="coopSearchPlaceholder" name="Etsi Co-Op..." />
-  <text id="coopShortDescription" name="Kuvaus" />
-  <text id="coopSortGoldXpMin" name="Kulta-XP/min" />
-  <text id="coopSortLabel" name="Lajittele yhteistyötehtävät" />
-  <text id="coopSortMaxLevel" name="Ruoan korkein vaadittu taso" />
-  <text id="coopSortNumber" name="Yhteistyötehtävän numero" />
-  <text id="coopTeamNote" name="Max 5 Kokki; save up to 10 Team." />
-  <text id="coopTeamTitle" name="Co-Op Team" />
-  <text id="coopsToLevelUp" name="Kultatason co-op-suorituksia seuraavaan tasoon" />
-  <text id="copyAssignment" name="Copy jako" />
-  <text id="cost" name="Hinta" />
-  <text id="couldNotLoadData" name="Café-dataa ei voitu ladata." />
-  <text id="counters" name="Tiskit" />
-  <text id="currentMastery" name="Nykyinen mestaruus" />
-  <text id="darkTheme" name="Tumma teema" />
-  <text id="dataDeleted" name="Profile, Masteries, Co-Op Team: deleted." />
-  <text id="dataDownloaded" name="Datatiedosto ladattu." />
-  <text id="dataLoadError" name="Data file: error." />
-  <text id="dataLoaded" name="Café data loaded!" />
-  <text id="dataLoadedMessage" name="Data ladattu onnistuneesti." />
-  <text id="dayOffNote" name="Paras XP/min: 23 h 1 min tai enemmän." />
-  <text id="dayOffPlan" name="Vapaapäivä" />
-  <text id="dayOffWord" name="vapaapäivä" />
-  <text id="deleteData" name="Poista data" />
-  <text id="deleteTeam" name="Poista tiimi" />
-  <text id="dish" name="Ruoka" />
-  <text id="dishesNeeded" name="Ruoat Needed" />
-  <text id="dishesReady" name="ruoat ready" />
-  <text id="dishesRequired" name="ruoat vaaditut" />
-  <text id="downloadData" name="Lataa data" />
-  <text id="duration" name="Kesto" />
-  <text id="editGoldMasteries" name="Kulta Masteries: edit" />
-  <text id="editManualDishes" name="Edit ruoat" />
-  <text id="effects" name="Vaikutukset" />
-  <text id="estimatedWithTeam" name="Team: estimate" />
-  <text id="exclude" name="Exclude" />
-  <text id="fashionDexDescription" name="Open Cappucciei Fashion FashionDex." />
-  <text id="fastNote" name="Paras XP/min: 11 minuuttia – 1 tunti." />
-  <text id="fastPlan" name="Nopea" />
-  <text id="fastWord" name="nopea" />
-  <text id="filterCategory" name="Suodata luokan mukaan" />
-  <text id="fridges" name="Jääkaapit" />
-  <text id="fullDishDexDescription" name="Avaa täydellinen DishDex kaikilla tiedoilla." />
-  <text id="fullDishDexTitle" name="Full DishDex" />
-  <text id="fullTagChristmas" name="Joulu" />
-  <text id="fullTagEaster" name="Pääsiäinen" />
-  <text id="fullTagOver48h" name="Erittäin pitkä (48 h+)" />
-  <text id="fullTagSpecial" name="Erikoinen" />
-  <text id="gameOrder" name="Pelin keittokirjan järjestys (osittain tarkistettu)" />
-  <text id="gold" name="Kulta" />
-  <text id="goldDeadline" name="Kultaraja" />
-  <text id="goldMasteries" name="Kultamestaruudet" />
-  <text id="goldMasteriesNote" name="Kulta Tähtitaso = shorter cooking time." />
-  <text id="goldReward" name="Kulta" />
-  <text id="goldXpMin" name="Kulta-XP/min" />
-  <text id="gridView" name="Ruudukko" />
-  <text id="hideSection" name="Piilota" />
-  <text id="highestRequiredLevel" name="Korkein vaadittu taso" />
-  <text id="holiday" name="Juhla" />
-  <text id="holidayActive" name="Juhla: Aktiivinen" />
-  <text id="holidayDishes" name="Juhlaruoat" />
-  <text id="holidayDishesNote" name="Ota automaattinen tila käyttöön, jotta nämä ruoat lisätään oikeaan juhla-aikaan." />
-  <text id="holidayInactive" name="Juhla: Ei aktiivinen" />
-  <text id="holidayMasteryCompletionProgress" name="Mestaruuden edistyminen (juhlaruoat):" />
-  <text id="holidayMode" name="Sisällytä juhlaruoat?" />
-  <text id="hoursShort" name="h" />
-  <text id="image" name="Kuva" />
-  <text id="impossibleMissingUnlock" name="Mahdoton: Ruoka unlock missing" />
-  <text id="include" name="Include" />
-  <text id="includeSpecialDishes" name="Sisällytä erikoisruoat?" />
-  <text id="ingredientCost" name="Ainesten hinta" />
-  <text id="ingredientDetails" name="Ainekset" />
-  <text id="instantCookings" name="Pikakokkaukset" />
-  <text id="languageLabel" name="🌐 Kieli" />
-  <text id="level" name="Taso" />
-  <text id="listView" name="Luettelo" />
-  <text id="loadData" name="Lataa data" />
-  <text id="loadTeam" name="Lataa tiimi" />
-  <text id="loadingXml" name="Loading Café XML..." />
-  <text id="longNote" name="Paras XP/min: 6 h 1 min – 12 h." />
-  <text id="longPlan" name="Pitkä" />
-  <text id="longWord" name="pitkä" />
-  <text id="mainSubtitle" name="Katso tiedot kaikista ruoista!" />
-  <text id="manualAssignmentNote" name="Valitse tarkasti, mitkä vaaditut ruoat tämän kokin tulee valmistaa. Suunnittelija jakaa loput sen jälkeen." />
-  <text id="manualAssignmentSaved" name="Manuaalinen jako tallennettu." />
-  <text id="manualAssignmentSummaryEmpty" name="Ei manuaalinen ruoat" />
-  <text id="manualAssignmentTitle" name="Manuaalinen jako" />
-  <text id="manualAssignmentUnavailable" name="Co-Op first; then edit ruoat." />
-  <text id="manualCountWarning" name="Manuaalinen workload incomplete." />
-  <text id="manualDishes" name="Manuaalinen ruoat" />
-  <text id="manualDishesShort" name="ruoat" />
-  <text id="marginShort" name="Marginaali" />
-  <text id="masteriesEyebrow" name="Ruoka perks" />
-  <text id="mastery" name="Tähtitaso" />
-  <text id="masteryBookPage" name="Sivu" />
-  <text id="masteryCompletionProgress" name="Tähtitaso progress:" />
-  <text id="masteryCookbook" name="Cook Book (Legacy)" />
-  <text id="masteryListHorizontal" name="List (horizontal reader)" />
-  <text id="masteryListVertical" name="List (vertical reader)" />
-  <text id="masteryTotalForGold" name="Total: {0} ruoat → Kulta" />
-  <text id="masteryView" name="Näkymä" />
-  <text id="maxMembers" name="Maks. jäsenet" />
-  <text id="maxRewardsYourLevel" name="Max rewards (taso)" />
-  <text id="mediumNote" name="Paras XP/min: 3 h 1 min – 6 h." />
-  <text id="mediumPlan" name="Keskipitkä" />
-  <text id="mediumWord" name="keskipitkä" />
-  <text id="metricPortionMin" name="aneis/min" />
-  <text id="metricProfitMin" name="voitto/min" />
-  <text id="metricXpMin" name="XP/min" />
-  <text id="minimumDishLevel" name="Minimi ruoka level" />
-  <text id="minutesShort" name="min" />
-  <text id="myDexCoopTitle" name="Suositellut Co-Opit" />
-  <text id="myDexDescription" name="Avaa henkilökohtainen DishDex tasosi, XP:n ja käytettävissä olevan aikasi mukaan." />
-  <text id="myDexHint" name="Syötä tietosi henkilökohtaisia suosituksia varten." />
-  <text id="myDexSettings" name="MyDex Settings" />
-  <text id="myMasteriesActive" name="Using My Masteries kohteelle Kokki 1" />
-  <text id="myMasteriesDescription" name="Rekisteröi Ruoka Masteries and apply to MyDex." />
-  <text id="myMasteriesTitle" name="My Masteries" />
-  <text id="myProfileDescription" name="Kokki name, Taso, Liedet: save." />
-  <text id="myProfileTitle" name="My Profile" />
-  <text id="myTimeAllMatches" name="Kaikki sopivat ruoat" />
-  <text id="myTimeAllMatchesNote" name="Saatavilla ruoat in this time window; sorted by taso." />
-  <text id="myTimeBestMatches" name="Parhaat osumat" />
-  <text id="myTimeBestMatchesNote" name="Paras ruoat in the chosen time window." />
-  <text id="myTimeDescription" name="Suunnittele ruoat aikasi mukaan." />
-  <text id="myTimeEyebrow" name="Aika planning" />
-  <text id="myTimeMargin" name="Marginaali" />
-  <text id="myTimeMarginLabel" name="Marginaali:" />
-  <text id="myTimeNoWindow" name="Tavoiteaika: &gt; 0." />
-  <text id="myTimePlayerLevelLabel" name="Player level:" />
-  <text id="myTimeQuestion" name="Cooking time?" />
-  <text id="myTimeSettings" name="My Aika Settings" />
-  <text id="myTimeTargetLabel" name="Tavoite:" />
-  <text id="myTimeTitle" name="My Aika" />
-  <text id="myTimeWindowLabel" name="Ruoat: {0} – {1}." />
-  <text id="newTeam" name="Uusi tiimi" />
-  <text id="nextPage" name="Seuraava →" />
-  <text id="noAssignedDishes" name="Ei määrätyt ruoat" />
-  <text id="noAvailableDish" name="Ei saatavilla ruoka" />
-  <text id="noCoopSelected" name="Co-Op + Suunnittele!" />
-  <text id="noCoopsAvailable" name="Ei Co-Ops" />
-  <text id="noDishMatchesPlan" name="Ei ruoka matches plan." />
-  <text id="noDishesAvailable" name="Ei ruoat" />
-  <text id="noEligibleChef" name="Ei Kokki: vaaditut ruoat." />
-  <text id="noEligibleCoops" name="Ei sopivia yhteistyötehtäviä tälle tiimille." />
-  <text id="noGoldMasteriesSelected" name="Ei Kulta Masteries selected." />
-  <text id="noMasteryRows" name="Ei ruoat in search." />
-  <text id="noPortionRecommendations" name="Ei Suositus: Annokset." />
-  <text id="noProfitRecommendations" name="Ei Suositus: voitto." />
-  <text id="noRecommendedMasteries" name="Ei Recommended Masteries." />
-  <text id="noRewardNoContribution" name="No contribution = no reward" />
-  <text id="noTeamMembers" name="Add ≥ 1 Kokki." />
-  <text id="noTimeMatches" name="Ei ruoat in time window; increase marginaali." />
-  <text id="noXpRecommendations" name="Ei Suositus: XP." />
-  <text id="notDoable" name="Ei onnistu" />
-  <text id="note" name="Huomio" />
-  <text id="over48hNote" name="Alkuperäinen valmistusaika yli 48 tuntia." />
-  <text id="over48hPlan" name="48 h+ -suunnitelma" />
-  <text id="over48hWord" name="yli 48 h" />
-  <text id="personalEstimatedXpMin" name="Kokin arvioitu XP/min" />
-  <text id="personalRecommendations" name="Personal recommendations" />
-  <text id="plan" name="Suunnitelma" />
-  <text id="planCoop" name="Suunnittele!" />
-  <text id="playCafe" name="Pelaa Cappuccino Caféa!" />
-  <text id="playerLevel" name="Pelaajan taso" />
-  <text id="playerLevelShort" name="Player level" />
-  <text id="portions" name="Aneikset" />
-  <text id="portionsLower" name="aneis(ta)" />
-  <text id="portionsMin" name="Aneikset/min" />
-  <text id="predictedRewards" name="Tiimin palkineit at predicted status" />
-  <text id="predictedStatus" name="Predicted Status" />
-  <text id="previousPage" name="← Edellinen" />
-  <text id="profileLevelUnlocksTitle" name="Taso {0} unlocks:" />
-  <text id="profileSaved" name="Profiili tallennettu paikallisesti." />
-  <text id="profileSettingsNote" name="Tasosi auttaa työkalua asettamaan nykyisen käytettävissä olevien liesien määrän. Voit muuttaa tätä myöhemmin MyDexissä." />
-  <text id="profileSettingsTitle" name="Kokin profiili" />
-  <text id="profit" name="Voitto" />
-  <text id="profitLower" name="voitto" />
-  <text id="profitMin" name="Voitto/min" />
-  <text id="recommendVeryLong" name="Suositellaanko erittäin pitkiä ruokia (yli 48 h)?" />
-  <text id="recommendation" name="Suositus" />
-  <text id="recommendedMasteriesNote" name="Parhaat ruoat seuraavaa mestaruustasoasi varten!" />
-  <text id="recommendedMasteriesTitle" name="Suositellut seuraavat mestaruustasot" />
-  <text id="recommendedStar" name="Suositeltu tähti" />
-  <text id="regular" name="Tavallinen" />
-  <text id="requirement" name="Vaatimus" />
-  <text id="requirements" name="Vaatimukset" />
-  <text id="resetWorkloads" name="Reset workloads" />
-  <text id="revenue" name="Tulot" />
-  <text id="rewardDetails" name="Palkintotiedot" />
-  <text id="rewardEstimateAtYourLevel" name="XP estimate (taso)" />
-  <text id="saveTeam" name="Tallenna tiimi" />
-  <text id="searchDish" name="Etsi ruoka" />
-  <text id="searchDishPlaceholder" name="Etsi ruoka..." />
-  <text id="searchDishes" name="Etsi ruokia" />
-  <text id="selectedCoopPlanTitle" name="Selected Co-Op plan" />
-  <text id="selectedTeam" name="Valittu tiimi" />
-  <text id="setXpAboveZero" name="Tarvittava XP &gt; 0." />
-  <text id="shortNote" name="Paras XP/min: 1 h 1 min – 3 h." />
-  <text id="shortPlan" name="Lyhyt" />
-  <text id="shortWord" name="lyhyt" />
-  <text id="showIngredients" name="Näytä ainekset?" />
-  <text id="showSection" name="Näytä" />
-  <text id="silver" name="Hopea" />
-  <text id="silverDeadline" name="Hopearaja" />
-  <text id="sortBy" name="Lajittele" />
-  <text id="sortCategory" name="Kategoria" />
-  <text id="sortDurationAsc" name="Aika: lyhyestä pitkään" />
-  <text id="sortDurationDesc" name="Aika: pitkästä lyhyeen" />
-  <text id="sortFullDishDex" name="Sort Full DishDex" />
-  <text id="sortLevelAsc" name="Taso: matalasta korkeaan" />
-  <text id="sortLevelDesc" name="Taso: korkeasta matalaan" />
-  <text id="sortNameAsc" name="Alphabetical A-Z" />
-  <text id="sortNameDesc" name="Alphabetical Z-A" />
-  <text id="sortProfitAsc" name="Raakavoitto: matalasta korkeaan" />
-  <text id="sortProfitDesc" name="Raakavoitto: korkeasta matalaan" />
-  <text id="sortProfitPerMinAsc" name="Voitto/min: matalasta korkeaan" />
-  <text id="sortProfitPerMinDesc" name="Voitto/min: korkeasta matalaan" />
-  <text id="sortServingsAsc" name="Aneikset: matalasta korkeaan" />
-  <text id="sortServingsDesc" name="Aneikset: korkeasta matalaan" />
-  <text id="sortServingsPerMinAsc" name="Aneikset/min: matalasta korkeaan" />
-  <text id="sortServingsPerMinDesc" name="Aneikset/min: korkeasta matalaan" />
-  <text id="sortStandard" name="Keittokirjan järjestys" />
-  <text id="sortXpAsc" name="Raw XP: matalasta korkeaan" />
-  <text id="sortXpDesc" name="Raw XP: korkeasta matalaan" />
-  <text id="sortXpPerMinAsc" name="XP/min: matalasta korkeaan" />
-  <text id="sortXpPerMinDesc" name="XP/min: korkeasta matalaan" />
-  <text id="special" name="Erikoinen" />
-  <text id="specialDishes" name="Erikoisruoat" />
-  <text id="specialDishesNote" name="Erikoisruoat: separate." />
-  <text id="stoves" name="Liedet" />
-  <text id="targetShort" name="Tavoite" />
-  <text id="targetTime" name="Tavoiteaika" />
-  <text id="teamDeleted" name="Tiimi poistettu." />
-  <text id="teamEstimatedXpMin" name="Tiimin arvioitu XP/min" />
-  <text id="teamLimitReached" name="Max 10 Team." />
-  <text id="teamName" name="Tiimin nimi" />
-  <text id="teamRewardsGold" name="Team: rewards if Kulta" />
-  <text id="teamSaved" name="Tiimi tallennettu paikallisesti." />
-  <text id="toFashionDex" name="To FashionDex" />
-  <text id="totalCookTime" name="Kokonaiskokkausaika" />
-  <text id="totalStoveHours" name="Liesitunnit yhteensä" />
-  <text id="type" name="Tyyppi" />
-  <text id="unassignedDishes" name="Unmäärätyt ruoat" />
-  <text id="useMyMasteriesForChef1" name="Kokki 1: use my Kulta Masteries" />
-  <text id="useProfileForChef1" name="Kokki 1: use My Profile" />
-  <text id="useRegisteredMasteries" name="Käytä tallennettuja mestaruuksiani" />
-  <text id="veryLongNote" name="Paras XP/min: 12 h 1 min – 23 h." />
-  <text id="veryLongPlan" name="Erittäin pitkä" />
-  <text id="veryLongWord" name="erittäin pitkä" />
-  <text id="viewDisplay" name="Näkymä" />
-  <text id="waiters" name="Tarjoilijat" />
-  <text id="workload" name="Työmäärä" />
-  <text id="workloadEqual" name="Tasainen" />
-  <text id="workloadHigh" name="Korkea" />
-  <text id="workloadLow" name="Matala" />
-  <text id="workloadManual" name="Manuaalinen" />
-  <text id="workloadMinimum" name="Minimi" />
-  <text id="workloadVeryHigh" name="Erittäin korkea" />
-  <text id="xpEach" name="XP Each" />
-  <text id="xpNeeded" name="XP Needed" />
-  <text id="xpPlansNote" name="Parhaat level-up-suunnitelmat tarpeidesi ja aikasi mukaan." />
-  <text id="xpPlansTitle" name="XP Needed Suunnitelmas" />
-  <text id="xpUpper" name="XP" />
+  <text id="actions" name="Toimineit"/>
+  <text id="activeNote" name="Paras XP/min: 10 minuuttia tai vähemmän."/>
+  <text id="activePlan" name="Aktiivinen"/>
+  <text id="activeWord" name="aktiivinen"/>
+  <text id="allCategories" name="Kaikki luokat"/>
+  <text id="alreadyMasteredBest" name="✓ Paras ruoka — Tähtitaso!"/>
+  <text id="applyFancyBoost" name="Käytä Fancyä?"/>
+  <text id="assignedDishes" name="Määrätyt ruoat"/>
+  <text id="assignmentComingSoon" name="Jako: Seuraava vaihe."/>
+  <text id="assignmentCopied" name="Jako kopioitu!"/>
+  <text id="assignmentCopyFailed" name="Ei voitu kopioida: jako."/>
+  <text id="assignmentPlanTitle" name="Ruoka jako Suunnitelma"/>
+  <text id="auto" name="Auto"/>
+  <text id="availableDishDex" name="Saatavilla DishDex"/>
+  <text id="availableDishDexNote" name="Täydellinen ruoka lista: XP, voitto, Annokset, Aika, Kategoria, Vaatimukset."/>
+  <text id="availableStoves" name="Käytettävissä olevat liedet"/>
+  <text id="avoidDuplicateSuggestions" name="Vältä samoja suosituksia?"/>
+  <text id="backButton" name="← Takaisin"/>
+  <text id="baseRewards" name="Peruspalkineit"/>
+  <text id="batches" name="Erät"/>
+  <text id="benefit" name="Hyöty"/>
+  <text id="bestActive" name="Paras aktiivinen"/>
+  <text id="bestDayOff" name="Paras vapaapäivä"/>
+  <text id="bestFast" name="Paras eipea"/>
+  <text id="bestLong" name="Paras pitkä"/>
+  <text id="bestMedium" name="Paras keskipitkä"/>
+  <text id="bestOver48h" name="Paras yli 48 h"/>
+  <text id="bestPortionsTitle" name="Paras ruoat (Aneikset)"/>
+  <text id="bestProfitTitle" name="Paras Ruoat (Voitto)"/>
+  <text id="bestShort" name="Paras lyhyt"/>
+  <text id="bestSummaryPortionMin" name="Paras aneis/min"/>
+  <text id="bestSummaryProfitMin" name="Paras voitto/min"/>
+  <text id="bestSummaryRawPortion" name="Paras raaka annos"/>
+  <text id="bestSummaryRawProfit" name="Paras raaka voitto"/>
+  <text id="bestSummaryRawXp" name="Paras raaka XP"/>
+  <text id="bestSummaryTitle" name="Paras yhteenveto"/>
+  <text id="bestSummaryXpMin" name="Paras XP/min"/>
+  <text id="bestVeryLong" name="Paras erittäin pitkä"/>
+  <text id="bestXpTitle" name="Paras Ruoat (XP)"/>
+  <text id="bronze" name="Pronssi"/>
+  <text id="bronzeDeadline" name="Pronssiraja"/>
+  <text id="cannotCookDish" name="Ei voi kokata"/>
+  <text id="cashReward" name="Raha"/>
+  <text id="category" name="Kategoria"/>
+  <text id="category0" name="Jälkiruoka"/>
+  <text id="category1" name="Pääruoka"/>
+  <text id="category2" name="Keitto"/>
+  <text id="category3" name="Salaatti"/>
+  <text id="category4" name="Kasvisruoka"/>
+  <text id="category5" name="Välipala"/>
+  <text id="chef" name="Kokki"/>
+  <text id="chefCookTime" name="Cook time"/>
+  <text id="chefFallback" name="Kokki"/>
+  <text id="chefName" name="Kokin nimi"/>
+  <text id="chooseMode" name="Valitse tila"/>
+  <text id="chooseModeNote" name="Valitse, miten haluat käyttää DishDexiä."/>
+  <text id="clearChef" name="Clear chef"/>
+  <text id="clearCookTime" name="Clear cook time"/>
+  <text id="clearMargin" name="Clear margin"/>
+  <text id="compactView" name="Tiivis näkymä"/>
+  <text id="completeDishList" name="Täydellinen ruokalistaa"/>
+  <text id="confirmDelete" name="Delete local data: Profile, Masteries, Co-Op Team."/>
+  <text id="confirmDeleteTeam" name="Delete Team?"/>
+  <text id="contributionWarning" name="Jokaisen kokin täytyy valmistaa vähintään yksi vaadittu ruoka saadakseen palkintoja."/>
+  <text id="cookableDishes" name="Ruoat, joita voit valmistaa"/>
+  <text id="coopCanCookAll" name="Tiimi pystyy valmistamaan kaikki ruoat"/>
+  <text id="coopCanCookSome" name="Tiimi pystyy valmistamaan ainakin yhden ruoan"/>
+  <text id="coopCompletionsToLevel" name="Suorituksia seuraavalle tasolle"/>
+  <text id="coopEligibleOnly" name="Vain yhteistyötehtävät, joihin tiimini pystyy"/>
+  <text id="coopEstimateDisclaimer" name="Arviot perustuvat jaettuihin valmistusaikoihin ja ennustettuun mitaliin; todellinen edistyminen voi poiketa."/>
+  <text id="coopGoldOnlyNote" name="Kultapalkinnon XP ÷ kultaraja; valmistuksen XP ei mukana."/>
+  <text id="coopIncludeChallenges" name="Näytä myös haaste-Co-Opit?"/>
+  <text id="coopListNote" name="Co-Op: Selaa + suunnitelma."/>
+  <text id="coopListTitle" name="Co-Op Suunnitelmaner"/>
+  <text id="coopNumber" name="Co-Op"/>
+  <text id="coopNumberLabel" name="Co-Op nro "/>
+  <text id="coopPlannerDescription" name="Co-Op: Selaa + suunnitelma."/>
+  <text id="coopPlannerEyebrow" name="Team cooking"/>
+  <text id="coopPlannerTitle" name="Co-Op Suunnitelmaner"/>
+  <text id="coopRateEstimateTooltip" name="Arvioitu XP/min kultasuorituksella"/>
+  <text id="coopRecommendCash" name="Eniten rahaa"/>
+  <text id="coopRecommendGold" name="Eniten kultaa"/>
+  <text id="coopRecommendLongest" name="Pisimmät"/>
+  <text id="coopRecommendQuickest" name="Nopeimmat"/>
+  <text id="coopRecommendSort" name="Järjestä suositukset"/>
+  <text id="coopRecommendXp" name="Paras XP"/>
+  <text id="coopRequirements" name="Vaaditut ruoat"/>
+  <text id="coopScopeLabel" name="Tiimin osaaminen"/>
+  <text id="coopSearch" name="Etsi Co-Op"/>
+  <text id="coopSearchPlaceholder" name="Etsi Co-Op..."/>
+  <text id="coopShortDescription" name="Kuvaus"/>
+  <text id="coopSortGoldXpMin" name="Kulta-XP/min"/>
+  <text id="coopSortLabel" name="Lajittele yhteistyötehtävät"/>
+  <text id="coopSortMaxLevel" name="Ruoan korkein vaadittu taso"/>
+  <text id="coopSortNumber" name="Yhteistyötehtävän numero"/>
+  <text id="coopTeamNote" name="Max 5 Kokki; save up to 10 Team."/>
+  <text id="coopTeamTitle" name="Co-Op Team"/>
+  <text id="coopsToLevelUp" name="Kultatason co-op-suorituksia seuraavaan tasoon"/>
+  <text id="copyAssignment" name="Copy jako"/>
+  <text id="cost" name="Hinta"/>
+  <text id="couldNotLoadData" name="Café-dataa ei voitu ladata."/>
+  <text id="counters" name="Tiskit"/>
+  <text id="currentMastery" name="Nykyinen mestaruus"/>
+  <text id="darkTheme" name="Tumma teema"/>
+  <text id="dataDeleted" name="Profile, Masteries, Co-Op Team: deleted."/>
+  <text id="dataDownloaded" name="Datatiedosto ladattu."/>
+  <text id="dataLoadError" name="Data file: error."/>
+  <text id="dataLoaded" name="Café data loaded!"/>
+  <text id="dataLoadedMessage" name="Data ladattu onnistuneesti."/>
+  <text id="dayOffNote" name="Paras XP/min: 23 h 1 min tai enemmän."/>
+  <text id="dayOffPlan" name="Vapaapäivä"/>
+  <text id="dayOffWord" name="vapaapäivä"/>
+  <text id="deleteData" name="Poista data"/>
+  <text id="deleteTeam" name="Poista tiimi"/>
+  <text id="dish" name="Ruoka"/>
+  <text id="dishesNeeded" name="Ruoat Needed"/>
+  <text id="dishesReady" name="ruoat ready"/>
+  <text id="dishesRequired" name="ruoat vaaditut"/>
+  <text id="downloadData" name="Lataa data"/>
+  <text id="duration" name="Kesto"/>
+  <text id="editGoldMasteries" name="Kulta Masteries: edit"/>
+  <text id="editManualDishes" name="Edit ruoat"/>
+  <text id="effects" name="Vaikutukset"/>
+  <text id="estimatedWithTeam" name="Team: estimate"/>
+  <text id="exclude" name="Exclude"/>
+  <text id="fashionDexDescription" name="Open Cappucciei Fashion FashionDex."/>
+  <text id="fastNote" name="Paras XP/min: 11 minuuttia – 1 tunti."/>
+  <text id="fastPlan" name="Nopea"/>
+  <text id="fastWord" name="nopea"/>
+  <text id="filterCategory" name="Suodata luokan mukaan"/>
+  <text id="fridges" name="Jääkaapit"/>
+  <text id="fullDishDexDescription" name="Avaa täydellinen DishDex kaikilla tiedoilla."/>
+  <text id="fullDishDexTitle" name="Full DishDex"/>
+  <text id="fullTagChristmas" name="Joulu"/>
+  <text id="fullTagEaster" name="Pääsiäinen"/>
+  <text id="fullTagOver48h" name="Erittäin pitkä (48 h+)"/>
+  <text id="fullTagSpecial" name="Erikoinen"/>
+  <text id="gameOrder" name="Pelin keittokirjan järjestys"/>
+  <text id="gold" name="Kulta"/>
+  <text id="goldDeadline" name="Kultaraja"/>
+  <text id="goldMasteries" name="Kultamestaruudet"/>
+  <text id="goldMasteriesNote" name="Kulta Tähtitaso = shorter cooking time."/>
+  <text id="goldReward" name="Kulta"/>
+  <text id="goldXpMin" name="Kulta-XP/min"/>
+  <text id="gridView" name="Ruudukko"/>
+  <text id="hideSection" name="Piilota"/>
+  <text id="highestRequiredLevel" name="Korkein vaadittu taso"/>
+  <text id="holiday" name="Juhla"/>
+  <text id="holidayActive" name="Juhla: Aktiivinen"/>
+  <text id="holidayDishes" name="Juhlaruoat"/>
+  <text id="holidayDishesNote" name="Ota automaattinen tila käyttöön, jotta nämä ruoat lisätään oikeaan juhla-aikaan."/>
+  <text id="holidayInactive" name="Juhla: Ei aktiivinen"/>
+  <text id="holidayMasteryCompletionProgress" name="Mestaruuden edistyminen (juhlaruoat):"/>
+  <text id="holidayMode" name="Sisällytä juhlaruoat?"/>
+  <text id="hoursShort" name="h"/>
+  <text id="image" name="Kuva"/>
+  <text id="impossibleMissingUnlock" name="Mahdoton: Ruoka unlock missing"/>
+  <text id="include" name="Include"/>
+  <text id="includeSpecialDishes" name="Sisällytä erikoisruoat?"/>
+  <text id="ingredientCost" name="Ainesten hinta"/>
+  <text id="ingredientDetails" name="Ainekset"/>
+  <text id="instantCookings" name="Pikakokkaukset"/>
+  <text id="languageLabel" name="🌐 Kieli"/>
+  <text id="level" name="Taso"/>
+  <text id="listView" name="Luettelo"/>
+  <text id="loadData" name="Lataa data"/>
+  <text id="loadTeam" name="Lataa tiimi"/>
+  <text id="loadingXml" name="Loading Café XML..."/>
+  <text id="longNote" name="Paras XP/min: 6 h 1 min – 12 h."/>
+  <text id="longPlan" name="Pitkä"/>
+  <text id="longWord" name="pitkä"/>
+  <text id="mainSubtitle" name="Katso tiedot kaikista ruoista!"/>
+  <text id="manualAssignmentNote" name="Valitse tarkasti, mitkä vaaditut ruoat tämän kokin tulee valmistaa. Suunnittelija jakaa loput sen jälkeen."/>
+  <text id="manualAssignmentSaved" name="Manuaalinen jako tallennettu."/>
+  <text id="manualAssignmentSummaryEmpty" name="Ei manuaalinen ruoat"/>
+  <text id="manualAssignmentTitle" name="Manuaalinen jako"/>
+  <text id="manualAssignmentUnavailable" name="Co-Op first; then edit ruoat."/>
+  <text id="manualCountWarning" name="Manuaalinen workload incomplete."/>
+  <text id="manualDishes" name="Manuaalinen ruoat"/>
+  <text id="manualDishesShort" name="ruoat"/>
+  <text id="marginShort" name="Marginaali"/>
+  <text id="masteriesEyebrow" name="Ruoka perks"/>
+  <text id="mastery" name="Tähtitaso"/>
+  <text id="masteryBookPage" name="Sivu"/>
+  <text id="masteryCompletionProgress" name="Tähtitaso progress:"/>
+  <text id="masteryCookbook" name="Cook Book (Legacy)"/>
+  <text id="masteryListHorizontal" name="List (horizontal reader)"/>
+  <text id="masteryListVertical" name="List (vertical reader)"/>
+  <text id="masteryTotalForGold" name="Total: {0} ruoat → Kulta"/>
+  <text id="masteryView" name="Näkymä"/>
+  <text id="maxMembers" name="Maks. jäsenet"/>
+  <text id="maxRewardsYourLevel" name="Max rewards (taso)"/>
+  <text id="mediumNote" name="Paras XP/min: 3 h 1 min – 6 h."/>
+  <text id="mediumPlan" name="Keskipitkä"/>
+  <text id="mediumWord" name="keskipitkä"/>
+  <text id="metricPortionMin" name="aneis/min"/>
+  <text id="metricProfitMin" name="voitto/min"/>
+  <text id="metricXpMin" name="XP/min"/>
+  <text id="minimumDishLevel" name="Minimi ruoka level"/>
+  <text id="minutesShort" name="min"/>
+  <text id="myDexCoopTitle" name="Suositellut Co-Opit"/>
+  <text id="myDexDescription" name="Avaa henkilökohtainen DishDex tasosi, XP:n ja käytettävissä olevan aikasi mukaan."/>
+  <text id="myDexHint" name="Syötä tietosi henkilökohtaisia suosituksia varten."/>
+  <text id="myDexSettings" name="MyDex Settings"/>
+  <text id="myMasteriesActive" name="Using My Masteries kohteelle Kokki 1"/>
+  <text id="myMasteriesDescription" name="Rekisteröi Ruoka Masteries and apply to MyDex."/>
+  <text id="myMasteriesTitle" name="My Masteries"/>
+  <text id="myProfileDescription" name="Kokki name, Taso, Liedet: save."/>
+  <text id="myProfileTitle" name="My Profile"/>
+  <text id="myTimeAllMatches" name="Kaikki sopivat ruoat"/>
+  <text id="myTimeAllMatchesNote" name="Saatavilla ruoat in this time window; sorted by taso."/>
+  <text id="myTimeBestMatches" name="Parhaat osumat"/>
+  <text id="myTimeBestMatchesNote" name="Paras ruoat in the chosen time window."/>
+  <text id="myTimeDescription" name="Suunnittele ruoat aikasi mukaan."/>
+  <text id="myTimeEyebrow" name="Aika planning"/>
+  <text id="myTimeMargin" name="Marginaali"/>
+  <text id="myTimeMarginLabel" name="Marginaali:"/>
+  <text id="myTimeNoWindow" name="Tavoiteaika: &gt; 0."/>
+  <text id="myTimePlayerLevelLabel" name="Player level:"/>
+  <text id="myTimeQuestion" name="Cooking time?"/>
+  <text id="myTimeSettings" name="My Aika Settings"/>
+  <text id="myTimeTargetLabel" name="Tavoite:"/>
+  <text id="myTimeTitle" name="My Aika"/>
+  <text id="myTimeWindowLabel" name="Ruoat: {0} – {1}."/>
+  <text id="newTeam" name="Uusi tiimi"/>
+  <text id="nextPage" name="Seuraava →"/>
+  <text id="noAssignedDishes" name="Ei määrätyt ruoat"/>
+  <text id="noAvailableDish" name="Ei saatavilla ruoka"/>
+  <text id="noCoopSelected" name="Co-Op + Suunnittele!"/>
+  <text id="noCoopsAvailable" name="Ei Co-Ops"/>
+  <text id="noDishMatchesPlan" name="Ei ruoka matches plan."/>
+  <text id="noDishesAvailable" name="Ei ruoat"/>
+  <text id="noEligibleChef" name="Ei Kokki: vaaditut ruoat."/>
+  <text id="noEligibleCoops" name="Ei sopivia yhteistyötehtäviä tälle tiimille."/>
+  <text id="noGoldMasteriesSelected" name="Ei Kulta Masteries selected."/>
+  <text id="noMasteryRows" name="Ei ruoat in search."/>
+  <text id="noPortionRecommendations" name="Ei Suositus: Annokset."/>
+  <text id="noProfitRecommendations" name="Ei Suositus: voitto."/>
+  <text id="noRecommendedMasteries" name="Ei Recommended Masteries."/>
+  <text id="noRewardNoContribution" name="No contribution = no reward"/>
+  <text id="noTeamMembers" name="Add ≥ 1 Kokki."/>
+  <text id="noTimeMatches" name="Ei ruoat in time window; increase marginaali."/>
+  <text id="noXpRecommendations" name="Ei Suositus: XP."/>
+  <text id="notDoable" name="Ei onnistu"/>
+  <text id="note" name="Huomio"/>
+  <text id="over48hNote" name="Alkuperäinen valmistusaika yli 48 tuntia."/>
+  <text id="over48hPlan" name="48 h+ -suunnitelma"/>
+  <text id="over48hWord" name="yli 48 h"/>
+  <text id="personalEstimatedXpMin" name="Kokin arvioitu XP/min"/>
+  <text id="personalRecommendations" name="Personal recommendations"/>
+  <text id="plan" name="Suunnitelma"/>
+  <text id="planCoop" name="Suunnittele!"/>
+  <text id="playCafe" name="Pelaa Cappuccino Caféa!"/>
+  <text id="playerLevel" name="Pelaajan taso"/>
+  <text id="playerLevelShort" name="Player level"/>
+  <text id="portions" name="Aneikset"/>
+  <text id="portionsLower" name="aneis(ta)"/>
+  <text id="portionsMin" name="Aneikset/min"/>
+  <text id="predictedRewards" name="Tiimin palkineit at predicted status"/>
+  <text id="predictedStatus" name="Predicted Status"/>
+  <text id="previousPage" name="← Edellinen"/>
+  <text id="profileLevelUnlocksTitle" name="Taso {0} unlocks:"/>
+  <text id="profileSaved" name="Profiili tallennettu paikallisesti."/>
+  <text id="profileSettingsNote" name="Tasosi auttaa työkalua asettamaan nykyisen käytettävissä olevien liesien määrän. Voit muuttaa tätä myöhemmin MyDexissä."/>
+  <text id="profileSettingsTitle" name="Kokin profiili"/>
+  <text id="profit" name="Voitto"/>
+  <text id="profitLower" name="voitto"/>
+  <text id="profitMin" name="Voitto/min"/>
+  <text id="recommendVeryLong" name="Suositellaanko erittäin pitkiä ruokia (yli 48 h)?"/>
+  <text id="recommendation" name="Suositus"/>
+  <text id="recommendedMasteriesNote" name="Parhaat ruoat seuraavaa mestaruustasoasi varten!"/>
+  <text id="recommendedMasteriesTitle" name="Suositellut seuraavat mestaruustasot"/>
+  <text id="recommendedStar" name="Suositeltu tähti"/>
+  <text id="regular" name="Tavallinen"/>
+  <text id="requirement" name="Vaatimus"/>
+  <text id="requirements" name="Vaatimukset"/>
+  <text id="resetWorkloads" name="Reset workloads"/>
+  <text id="revenue" name="Tulot"/>
+  <text id="rewardDetails" name="Palkintotiedot"/>
+  <text id="rewardEstimateAtYourLevel" name="XP estimate (taso)"/>
+  <text id="saveTeam" name="Tallenna tiimi"/>
+  <text id="searchDish" name="Etsi ruoka"/>
+  <text id="searchDishPlaceholder" name="Etsi ruoka..."/>
+  <text id="searchDishes" name="Etsi ruokia"/>
+  <text id="selectedCoopPlanTitle" name="Selected Co-Op plan"/>
+  <text id="selectedTeam" name="Valittu tiimi"/>
+  <text id="setXpAboveZero" name="Tarvittava XP &gt; 0."/>
+  <text id="shortNote" name="Paras XP/min: 1 h 1 min – 3 h."/>
+  <text id="shortPlan" name="Lyhyt"/>
+  <text id="shortWord" name="lyhyt"/>
+  <text id="showIngredients" name="Näytä ainekset?"/>
+  <text id="showSection" name="Näytä"/>
+  <text id="silver" name="Hopea"/>
+  <text id="silverDeadline" name="Hopearaja"/>
+  <text id="sortBy" name="Lajittele"/>
+  <text id="sortCategory" name="Kategoria"/>
+  <text id="sortDurationAsc" name="Aika: lyhyestä pitkään"/>
+  <text id="sortDurationDesc" name="Aika: pitkästä lyhyeen"/>
+  <text id="sortFullDishDex" name="Sort Full DishDex"/>
+  <text id="sortLevelAsc" name="Taso: matalasta korkeaan"/>
+  <text id="sortLevelDesc" name="Taso: korkeasta matalaan"/>
+  <text id="sortNameAsc" name="Alphabetical A-Z"/>
+  <text id="sortNameDesc" name="Alphabetical Z-A"/>
+  <text id="sortProfitAsc" name="Raakavoitto: matalasta korkeaan"/>
+  <text id="sortProfitDesc" name="Raakavoitto: korkeasta matalaan"/>
+  <text id="sortProfitPerMinAsc" name="Voitto/min: matalasta korkeaan"/>
+  <text id="sortProfitPerMinDesc" name="Voitto/min: korkeasta matalaan"/>
+  <text id="sortServingsAsc" name="Aneikset: matalasta korkeaan"/>
+  <text id="sortServingsDesc" name="Aneikset: korkeasta matalaan"/>
+  <text id="sortServingsPerMinAsc" name="Aneikset/min: matalasta korkeaan"/>
+  <text id="sortServingsPerMinDesc" name="Aneikset/min: korkeasta matalaan"/>
+  <text id="sortStandard" name="Keittokirjan järjestys"/>
+  <text id="sortXpAsc" name="Raw XP: matalasta korkeaan"/>
+  <text id="sortXpDesc" name="Raw XP: korkeasta matalaan"/>
+  <text id="sortXpPerMinAsc" name="XP/min: matalasta korkeaan"/>
+  <text id="sortXpPerMinDesc" name="XP/min: korkeasta matalaan"/>
+  <text id="special" name="Erikoinen"/>
+  <text id="specialDishes" name="Erikoisruoat"/>
+  <text id="specialDishesNote" name="Erikoisruoat: separate."/>
+  <text id="stoves" name="Liedet"/>
+  <text id="targetShort" name="Tavoite"/>
+  <text id="targetTime" name="Tavoiteaika"/>
+  <text id="teamDeleted" name="Tiimi poistettu."/>
+  <text id="teamEstimatedXpMin" name="Tiimin arvioitu XP/min"/>
+  <text id="teamLimitReached" name="Max 10 Team."/>
+  <text id="teamName" name="Tiimin nimi"/>
+  <text id="teamRewardsGold" name="Team: rewards if Kulta"/>
+  <text id="teamSaved" name="Tiimi tallennettu paikallisesti."/>
+  <text id="toFashionDex" name="To FashionDex"/>
+  <text id="totalCookTime" name="Kokonaiskokkausaika"/>
+  <text id="totalStoveHours" name="Liesitunnit yhteensä"/>
+  <text id="type" name="Tyyppi"/>
+  <text id="unassignedDishes" name="Unmäärätyt ruoat"/>
+  <text id="useMyMasteriesForChef1" name="Kokki 1: use my Kulta Masteries"/>
+  <text id="useProfileForChef1" name="Kokki 1: use My Profile"/>
+  <text id="useRegisteredMasteries" name="Käytä tallennettuja mestaruuksiani"/>
+  <text id="veryLongNote" name="Paras XP/min: 12 h 1 min – 23 h."/>
+  <text id="veryLongPlan" name="Erittäin pitkä"/>
+  <text id="veryLongWord" name="erittäin pitkä"/>
+  <text id="viewDisplay" name="Näkymä"/>
+  <text id="waiters" name="Tarjoilijat"/>
+  <text id="workload" name="Työmäärä"/>
+  <text id="workloadEqual" name="Tasainen"/>
+  <text id="workloadHigh" name="Korkea"/>
+  <text id="workloadLow" name="Matala"/>
+  <text id="workloadManual" name="Manuaalinen"/>
+  <text id="workloadMinimum" name="Minimi"/>
+  <text id="workloadVeryHigh" name="Erittäin korkea"/>
+  <text id="xpEach" name="XP Each"/>
+  <text id="xpNeeded" name="XP Needed"/>
+  <text id="xpPlansNote" name="Parhaat level-up-suunnitelmat tarpeidesi ja aikasi mukaan."/>
+  <text id="xpPlansTitle" name="XP Needed Suunnitelmas"/>
+  <text id="xpUpper" name="XP"/>
+  <text id="masteryOgProgress" name="Mestaruuden edistyminen (OG):"/>
+  <text id="masteryExclusiveProgress" name="Mestaruuden edistyminen (vain Cappuccinossa):"/>
+  <text id="classicDishTooltip" name="Klassikkoannos vanhoilta ajoilta."/>
 </dishdex>
