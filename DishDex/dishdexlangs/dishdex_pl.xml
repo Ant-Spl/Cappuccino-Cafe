@@ -356,4 +356,17 @@
   <text id="masteryOgProgress" name="Postęp mistrzostwa (OG):"/>
   <text id="masteryExclusiveProgress" name="Postęp mistrzostwa (tylko Cappuccino):"/>
   <text id="classicDishTooltip" name="Klasyczne danie z dawnych lat."/>
+  <text id="cafeLink" name="Café Link"/>
+  <text id="syncFromCafe" name="Synchronizuj z Cappuccino Café"/>
+  <text id="cafeSyncSuccess" name="Zsynchronizowano z Café"/>
+  <text id="cafeSyncUndo" name="Cofnij"/>
+  <text id="cafeSyncUndone" name="Cofnięto synchronizację Café."/>
+  <text id="cafeSyncError" name="Nie udało się zweryfikować synchronizacji. Spróbuj ponownie."/>
+  <text id="cafeSyncStartError" name="Nie udało się rozpocząć synchronizacji. Spróbuj ponownie."/>
+  <text id="cafeNeverSynced" name="Nigdy nie synchronizowano"/>
+  <text id="cafeLastSynced" name="Ostatnia synchronizacja: {0}"/>
+  <text id="cafeJustNow" name="Przed chwilą"/>
+  <text id="cafeMinutesAgo" name="{0} min temu"/>
+  <text id="cafeHoursAgo" name="{0} godz. temu"/>
+  <text id="cafeDaysAgo" name="{0} dni temu"/>
 </dishdex>

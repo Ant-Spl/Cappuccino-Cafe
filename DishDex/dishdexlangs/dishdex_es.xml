@@ -356,4 +356,17 @@
   <text id="masteryOgProgress" name="Progreso de maestrías (OG):"/>
   <text id="masteryExclusiveProgress" name="Progreso de maestrías (Exclusivos de Cappuccino):"/>
   <text id="classicDishTooltip" name="Plato clásico de los viejos tiempos."/>
+  <text id="cafeLink" name="Café Link"/>
+  <text id="syncFromCafe" name="Sincronizar con Cappuccino Café"/>
+  <text id="cafeSyncSuccess" name="Sincronizado desde Café"/>
+  <text id="cafeSyncUndo" name="Deshacer"/>
+  <text id="cafeSyncUndone" name="Sincronización con Café deshecha."/>
+  <text id="cafeSyncError" name="No se pudo verificar la sincronización. Pulsa Sincronizar de nuevo."/>
+  <text id="cafeSyncStartError" name="No se pudo iniciar la sincronización. Inténtalo de nuevo."/>
+  <text id="cafeNeverSynced" name="Nunca sincronizado"/>
+  <text id="cafeLastSynced" name="Última sincronización: {0}"/>
+  <text id="cafeJustNow" name="Ahora mismo"/>
+  <text id="cafeMinutesAgo" name="hace {0} min"/>
+  <text id="cafeHoursAgo" name="hace {0} h"/>
+  <text id="cafeDaysAgo" name="hace {0} d"/>
 </dishdex>

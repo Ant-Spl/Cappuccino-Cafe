@@ -356,4 +356,17 @@
   <text id="masteryOgProgress" name="マスタリー達成率（OG）："/>
   <text id="masteryExclusiveProgress" name="マスタリー達成率（カプチーノ限定）："/>
   <text id="classicDishTooltip" name="昔ながらのクラシック料理。"/>
+  <text id="cafeLink" name="Café Link"/>
+  <text id="syncFromCafe" name="Cappuccino Caféから同期"/>
+  <text id="cafeSyncSuccess" name="Caféと同期しました"/>
+  <text id="cafeSyncUndo" name="元に戻す"/>
+  <text id="cafeSyncUndone" name="Caféの同期を元に戻しました。"/>
+  <text id="cafeSyncError" name="同期を確認できませんでした。もう一度お試しください。"/>
+  <text id="cafeSyncStartError" name="同期を開始できませんでした。もう一度お試しください。"/>
+  <text id="cafeNeverSynced" name="未同期"/>
+  <text id="cafeLastSynced" name="最終同期：{0}"/>
+  <text id="cafeJustNow" name="たった今"/>
+  <text id="cafeMinutesAgo" name="{0}分前"/>
+  <text id="cafeHoursAgo" name="{0}時間前"/>
+  <text id="cafeDaysAgo" name="{0}日前"/>
 </dishdex>

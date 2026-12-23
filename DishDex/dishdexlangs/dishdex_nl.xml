@@ -356,4 +356,17 @@
   <text id="masteryOgProgress" name="Voortgang van meesterschap (OG):"/>
   <text id="masteryExclusiveProgress" name="Voortgang van meesterschap (Cappuccino-exclusief):"/>
   <text id="classicDishTooltip" name="Een klassiek gerecht van vroeger."/>
+  <text id="cafeLink" name="Café Link"/>
+  <text id="syncFromCafe" name="Synchroniseren met Cappuccino Café"/>
+  <text id="cafeSyncSuccess" name="Gesynchroniseerd vanuit Café"/>
+  <text id="cafeSyncUndo" name="Ongedaan maken"/>
+  <text id="cafeSyncUndone" name="Café-synchronisatie ongedaan gemaakt."/>
+  <text id="cafeSyncError" name="Café-synchronisatie kon niet worden geverifieerd. Probeer opnieuw."/>
+  <text id="cafeSyncStartError" name="Kan Café-synchronisatie niet starten. Probeer opnieuw."/>
+  <text id="cafeNeverSynced" name="Nog nooit gesynchroniseerd"/>
+  <text id="cafeLastSynced" name="Laatst gesynchroniseerd: {0}"/>
+  <text id="cafeJustNow" name="Zojuist"/>
+  <text id="cafeMinutesAgo" name="{0} min geleden"/>
+  <text id="cafeHoursAgo" name="{0} u geleden"/>
+  <text id="cafeDaysAgo" name="{0} d geleden"/>
 </dishdex>

@@ -356,4 +356,17 @@
   <text id="masteryOgProgress" name="Postup mistrovství (OG):"/>
   <text id="masteryExclusiveProgress" name="Postup mistrovství (exkluzivní Cappuccino):"/>
   <text id="classicDishTooltip" name="Klasické jídlo ze starých časů."/>
+  <text id="cafeLink" name="Café Link"/>
+  <text id="syncFromCafe" name="Synchronizovat s Cappuccino Café"/>
+  <text id="cafeSyncSuccess" name="Synchronizováno z Café"/>
+  <text id="cafeSyncUndo" name="Zpět"/>
+  <text id="cafeSyncUndone" name="Synchronizace Café vrácena zpět."/>
+  <text id="cafeSyncError" name="Synchronizaci nelze ověřit. Zkuste to znovu."/>
+  <text id="cafeSyncStartError" name="Synchronizaci nelze spustit. Zkuste to znovu."/>
+  <text id="cafeNeverSynced" name="Dosud nesynchronizováno"/>
+  <text id="cafeLastSynced" name="Poslední synchronizace: {0}"/>
+  <text id="cafeJustNow" name="Právě teď"/>
+  <text id="cafeMinutesAgo" name="před {0} min"/>
+  <text id="cafeHoursAgo" name="před {0} h"/>
+  <text id="cafeDaysAgo" name="před {0} d"/>
 </dishdex>

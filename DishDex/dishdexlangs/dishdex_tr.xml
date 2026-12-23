@@ -356,4 +356,17 @@
   <text id="masteryOgProgress" name="Ustalık ilerlemesi (OG):"/>
   <text id="masteryExclusiveProgress" name="Ustalık ilerlemesi (Cappuccino özel):"/>
   <text id="classicDishTooltip" name="Eski günlerden klasik bir yemek."/>
+  <text id="cafeLink" name="Café Link"/>
+  <text id="syncFromCafe" name="Cappuccino Café ile eşitle"/>
+  <text id="cafeSyncSuccess" name="Café ile eşitlendi"/>
+  <text id="cafeSyncUndo" name="Geri al"/>
+  <text id="cafeSyncUndone" name="Café eşitlemesi geri alındı."/>
+  <text id="cafeSyncError" name="Café eşitlemesi doğrulanamadı. Tekrar deneyin."/>
+  <text id="cafeSyncStartError" name="Café eşitlemesi başlatılamadı. Tekrar deneyin."/>
+  <text id="cafeNeverSynced" name="Henüz eşitlenmedi"/>
+  <text id="cafeLastSynced" name="Son eşitleme: {0}"/>
+  <text id="cafeJustNow" name="Az önce"/>
+  <text id="cafeMinutesAgo" name="{0} dk önce"/>
+  <text id="cafeHoursAgo" name="{0} sa önce"/>
+  <text id="cafeDaysAgo" name="{0} gün önce"/>
 </dishdex>

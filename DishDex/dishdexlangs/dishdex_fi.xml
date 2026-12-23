@@ -356,4 +356,17 @@
   <text id="masteryOgProgress" name="Mestaruuden edistyminen (OG):"/>
   <text id="masteryExclusiveProgress" name="Mestaruuden edistyminen (vain Cappuccinossa):"/>
   <text id="classicDishTooltip" name="Klassikkoannos vanhoilta ajoilta."/>
+  <text id="cafeLink" name="Café Link"/>
+  <text id="syncFromCafe" name="Synkronoi Cappuccino Cafésta"/>
+  <text id="cafeSyncSuccess" name="Synkronoitu Cafésta"/>
+  <text id="cafeSyncUndo" name="Kumoa"/>
+  <text id="cafeSyncUndone" name="Café-synkronointi kumottu."/>
+  <text id="cafeSyncError" name="Café-synkronointia ei voitu vahvistaa. Yritä uudelleen."/>
+  <text id="cafeSyncStartError" name="Café-synkronointia ei voitu aloittaa. Yritä uudelleen."/>
+  <text id="cafeNeverSynced" name="Ei koskaan synkronoitu"/>
+  <text id="cafeLastSynced" name="Viimeisin synkronointi: {0}"/>
+  <text id="cafeJustNow" name="Juuri nyt"/>
+  <text id="cafeMinutesAgo" name="{0} min sitten"/>
+  <text id="cafeHoursAgo" name="{0} h sitten"/>
+  <text id="cafeDaysAgo" name="{0} pv sitten"/>
 </dishdex>

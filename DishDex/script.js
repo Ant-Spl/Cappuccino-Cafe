@@ -39,6 +39,11 @@ const PATHS = {
 };
 
 const STORAGE_KEY = 'dishDexUserDataV1';
+const CAFE_SYNC_BASE_URL = 'https://cappuccino.gabrb.net/sync/dishdex/';
+const CAFE_SYNC_STATE_KEY = 'dishDexCafeSyncState';
+// Capture and erase the callback before any hash navigation or asynchronous loading.
+const pendingCafeSyncReturn = captureCafeSyncReturn();
+let cafeSyncUndoSnapshot = null;
 const MASTERY_VIEW_STORAGE_KEY = 'dishDexMasteryViewMode';
 const MASTERY_SORT_STORAGE_KEY = 'dishDexMasterySortMode';
 const MASTERY_HOLIDAY_STORAGE_KEY = 'dishDexMasteryHolidayMode';
@@ -137,6 +142,27 @@ NEW_UI_FALLBACK.en.classicDishTooltip = 'Classic dish from the old days.';
 NEW_UI_FALLBACK.pt.masteryOgProgress = 'Progresso de maestrias (OG):';
 NEW_UI_FALLBACK.pt.masteryExclusiveProgress = 'Progresso de maestrias (Exclusivos do Cappuccino):';
 NEW_UI_FALLBACK.pt.classicDishTooltip = 'Prato clássico dos velhos tempos.';
+
+Object.assign(NEW_UI_FALLBACK.en, {
+  cafeLink: 'Café Link', syncFromCafe: 'Sync from Cappuccino Café',
+  cafeSyncSuccess: 'Synced from Café', cafeSyncUndo: 'Undo',
+  cafeSyncUndone: 'Café sync undone.',
+  cafeSyncError: 'Café sync could not be verified. Please press Sync again.',
+  cafeSyncStartError: 'Could not start Café sync. Please try again.',
+  cafeNeverSynced: 'Never synced', cafeLastSynced: 'Last synced: {0}',
+  cafeJustNow: 'Just now', cafeMinutesAgo: '{0} min ago',
+  cafeHoursAgo: '{0}h ago', cafeDaysAgo: '{0}d ago'
+});
+Object.assign(NEW_UI_FALLBACK.pt, {
+  cafeLink: 'Café Link', syncFromCafe: 'Sincronizar com Cappuccino Café',
+  cafeSyncSuccess: 'Sincronizado com o Café', cafeSyncUndo: 'Desfazer',
+  cafeSyncUndone: 'Sincronização com o Café desfeita.',
+  cafeSyncError: 'Não foi possível verificar a sincronização com o Café. Clique em Sincronizar novamente.',
+  cafeSyncStartError: 'Não foi possível iniciar a sincronização com o Café. Tente novamente.',
+  cafeNeverSynced: 'Nunca sincronizado', cafeLastSynced: 'Última sincronização: {0}',
+  cafeJustNow: 'Agora mesmo', cafeMinutesAgo: 'há {0} min',
+  cafeHoursAgo: 'há {0} h', cafeDaysAgo: 'há {0} d'
+});
 
 const CAFE_LANGUAGE_CODES = new Set(SUPPORTED_LANGUAGE_CODES);
 
@@ -833,6 +859,7 @@ async function main() {
     restoreLastCoopPlanPreview();
     renderMasteries();
     refreshDishCalculator();
+    if (pendingCafeSyncReturn) finishCafeSyncReturn(pendingCafeSyncReturn);
     if (!window.location.hash) {
       history.replaceState(null, '', '#home');
     }
@@ -844,6 +871,165 @@ async function main() {
   }
 }
 
+
+// The Café site performs login and consent. DishDex only generates a one-time
+// state and accepts a validated JSON profile on the return redirect.
+function startCafeSync() {
+  try {
+    const bytes = new Uint8Array(32);
+    crypto.getRandomValues(bytes);
+    const state = btoa(String.fromCharCode(...bytes))
+      .replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/g, '');
+    sessionStorage.setItem(CAFE_SYNC_STATE_KEY, state);
+    window.location.assign(`${CAFE_SYNC_BASE_URL}?state=${encodeURIComponent(state)}`);
+  } catch (error) {
+    navigateToScreen('profileScreen');
+    showCafeSyncFeedback('error', t('cafeSyncStartError'));
+  }
+}
+
+function captureCafeSyncReturn() {
+  const hash = window.location.hash.slice(1);
+  if (!hash.startsWith('cafe-sync=')) return null;
+
+  // Remove the private payload from the address bar immediately, even if malformed.
+  history.replaceState(history.state, '', `${window.location.pathname}${window.location.search}#profile`);
+
+  let expectedState = null;
+  try {
+    expectedState = sessionStorage.getItem(CAFE_SYNC_STATE_KEY);
+    sessionStorage.removeItem(CAFE_SYNC_STATE_KEY); // Single use, including failures.
+  } catch (_) {
+    // Storage is unavailable: fail closed.
+  }
+  const params = new URLSearchParams(hash);
+  return {
+    expectedState,
+    receivedStates: params.getAll('state'),
+    encodedPayloads: params.getAll('cafe-sync')
+  };
+}
+
+function parseCafeSyncProfile(encoded) {
+  if (typeof encoded !== 'string' || !encoded || encoded.length > 20000 ||
+      !/^[A-Za-z0-9_-]+$/.test(encoded) || encoded.length % 4 === 1) {
+    throw new Error('Invalid Café sync encoding');
+  }
+  const binary = atob(encoded.replace(/-/g, '+').replace(/_/g, '/'));
+  const bytes = Uint8Array.from(binary, ch => ch.charCodeAt(0));
+  const profile = JSON.parse(new TextDecoder('utf-8', { fatal: true }).decode(bytes));
+  const plain = obj => obj !== null && typeof obj === 'object' &&
+    !Array.isArray(obj) && Object.getPrototypeOf(obj) === Object.prototype;
+
+  if (!plain(profile) || profile.type !== 'cappuccino-dishdex-profile' ||
+      profile.version !== 1 || typeof profile.chefName !== 'string' ||
+      profile.chefName.length < 1 || profile.chefName.length > 50 ||
+      !Number.isInteger(profile.level) || profile.level < 0 || profile.level > 999 ||
+      (Object.hasOwn(profile, 'xpNeeded') &&
+        (typeof profile.xpNeeded !== 'number' || !Number.isFinite(profile.xpNeeded) || profile.xpNeeded < 0)) ||
+      !plain(profile.masteries)) {
+    throw new Error('Invalid Café sync profile');
+  }
+
+  const entries = Object.entries(profile.masteries);
+  if (entries.length > 1000 || entries.some(([id, level]) =>
+      !/^\d{1,6}$/.test(id) || !Number.isInteger(level) || level < 1 || level > 3)) {
+    throw new Error('Invalid Café sync masteries');
+  }
+  const masteries = Object.fromEntries(entries);
+  return {
+    chefName: profile.chefName,
+    level: profile.level,
+    masteries,
+    ...(Object.hasOwn(profile, 'xpNeeded') ? { xpNeeded: profile.xpNeeded } : {})
+  };
+}
+
+// Display only the age of the last successful manual Café Link.
+function updateCafeSyncStatus() {
+  const element = document.getElementById('cafeLinkLastSynced');
+  if (!element) return;
+  const timestamp = userData.cafeLastSyncedAt;
+  if (!Number.isFinite(timestamp) || timestamp <= 0) {
+    element.textContent = t('cafeNeverSynced');
+    return;
+  }
+
+  const age = Math.max(0, Date.now() - timestamp);
+  let relative;
+  if (age < 60 * 1000) relative = t('cafeJustNow');
+  else if (age < 60 * 60 * 1000) relative = t('cafeMinutesAgo').replace('{0}', String(Math.floor(age / 60000)));
+  else if (age < 24 * 60 * 60 * 1000) relative = t('cafeHoursAgo').replace('{0}', String(Math.floor(age / 3600000)));
+  else relative = t('cafeDaysAgo').replace('{0}', String(Math.floor(age / 86400000)));
+  element.textContent = t('cafeLastSynced').replace('{0}', relative);
+}
+
+function refreshAfterCafeSync() {
+  updateCafeSyncStatus();
+  // Match the screens and inputs refreshed by the existing JSON importer.
+  syncProfileInputs(false);
+  syncMyDexInputs(true);
+  syncMyTimeInputs(false);
+  renderCoopTeamEditor();
+  renderCoopPlanner();
+  restoreLastCoopPlanPreview();
+  renderMasteries();
+  renderMyDex();
+  renderFullDishDex();
+  renderMyTime();
+}
+
+function finishCafeSyncReturn(callback) {
+  const [receivedState] = callback.receivedStates;
+  if (!callback.expectedState || callback.receivedStates.length !== 1 ||
+      receivedState !== callback.expectedState || callback.encodedPayloads.length !== 1) {
+    showCafeSyncFeedback('error', t('cafeSyncError'));
+    return;
+  }
+
+  let profile;
+  try {
+    profile = parseCafeSyncProfile(callback.encodedPayloads[0]);
+  } catch (_) {
+    showCafeSyncFeedback('error', t('cafeSyncError'));
+    return;
+  }
+
+  const snapshot = JSON.parse(JSON.stringify(userData));
+  const oldLevel = userData.level;
+  const usedDefaultStoves = userData.availableStoves === getDefaultStovesForLevel(oldLevel);
+  userData.chefName = profile.chefName;
+  userData.level = profile.level;
+  userData.masteries = profile.masteries; // Full replacement removes old stars.
+  if (Object.hasOwn(profile, 'xpNeeded')) userData.xpNeeded = profile.xpNeeded;
+  userData.myTime.playerLevel = profile.level;
+  if (usedDefaultStoves) userData.availableStoves = getDefaultStovesForLevel(profile.level);
+  userData.cafeLastSyncedAt = Date.now();
+  saveUserData();
+  cafeSyncUndoSnapshot = snapshot;
+  refreshAfterCafeSync();
+  showCafeSyncFeedback('success', t('cafeSyncSuccess'));
+}
+
+function showCafeSyncFeedback(status, message) {
+  const feedback = document.getElementById('cafeSyncFeedback');
+  const label = document.getElementById('cafeSyncMessage');
+  const undo = document.getElementById('cafeSyncUndoButton');
+  if (!feedback || !label || !undo) return;
+  label.textContent = message; // Never interpolate received text as HTML.
+  feedback.dataset.status = status;
+  feedback.classList.remove('hidden');
+  undo.classList.toggle('hidden', status !== 'success' || !cafeSyncUndoSnapshot);
+}
+
+function undoCafeSync() {
+  if (!cafeSyncUndoSnapshot) return;
+  userData = cafeSyncUndoSnapshot;
+  cafeSyncUndoSnapshot = null;
+  saveUserData();
+  refreshAfterCafeSync();
+  showCafeSyncFeedback('undo', t('cafeSyncUndone'));
+}
 
 function setupTimeBackground() {
   applyTimeBackground();
@@ -1068,6 +1254,15 @@ function handleHashNavigation() {
 }
 
 function setupDataActions() {
+  ['homeCafeLinkButton', 'profileCafeSyncButton'].forEach(id => {
+    document.getElementById(id)?.addEventListener('click', startCafeSync);
+  });
+  document.getElementById('cafeSyncUndoButton')?.addEventListener('click', undoCafeSync);
+  window.setInterval(updateCafeSyncStatus, 60 * 1000);
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden) updateCafeSyncStatus();
+  });
+
   const dataFileInput = document.getElementById('dataFileInput');
   ['loadDataButton', 'profileLoadDataButton'].forEach(id => {
     const button = document.getElementById(id);
@@ -1238,6 +1433,7 @@ function applyUiLanguage() {
   populateSortSelect();
   syncSearchPlaceholder();
   syncMyDexExtraSections();
+  updateCafeSyncStatus();
 }
 
 function syncSearchPlaceholder() {
@@ -3660,12 +3856,14 @@ function normalizeUserData(raw) {
   return {
     version: 1,
     chefName: typeof data.chefName === 'string' ? data.chefName : '',
-    level: clampNumber(Number(data.level || 1), 0, 999),
+    level: clampNumber(Number(data.level ?? 1), 0, 999),
     xpNeeded: Math.max(0, Number(data.xpNeeded ?? 1000)),
+    cafeLastSyncedAt: Number.isFinite(data.cafeLastSyncedAt) && data.cafeLastSyncedAt > 0
+      ? data.cafeLastSyncedAt : null,
     availableStoves: Number(data.availableStoves || 0),
     includeSpecialDishes: Boolean(data.includeSpecialDishes),
     showIngredients: Boolean(data.showIngredients),
-    myTime: normalizeMyTimeSettings(data.myTime, clampNumber(Number(data.level || 1), 0, 999)),
+    myTime: normalizeMyTimeSettings(data.myTime, clampNumber(Number(data.level ?? 1), 0, 999)),
     masteries: normalizeMasteries(data.masteries),
     coopTeams: normalizeCoopTeams(data.coopTeams),
     selectedCoopTeamId: typeof data.selectedCoopTeamId === 'string' ? data.selectedCoopTeamId : '',
@@ -4051,7 +4249,7 @@ const FALLBACK_LEVEL_LIMITS = {
 };
 
 function getLevelLimitsForLevel(level) {
-  const numericLevel = clampNumber(Number(level || 1), 0, 999);
+  const numericLevel = clampNumber(Number(level ?? 1), 0, 999);
   if (levelLimitsByLevel.has(numericLevel)) {
     return { ...FALLBACK_LEVEL_LIMITS, ...levelLimitsByLevel.get(numericLevel) };
   }
@@ -4095,14 +4293,14 @@ function renderProfileUnlocks() {
 
 function syncProfileInputs(clearStatus = true) {
   document.getElementById('profileChefName').value = userData.chefName || '';
-  document.getElementById('profileLevel').value = Number(userData.level || 1);
+  document.getElementById('profileLevel').value = Number(userData.level ?? 1);
   document.getElementById('profileStoves').value = Number(userData.availableStoves || getDefaultStovesForLevel(userData.level));
   renderProfileUnlocks();
   if (clearStatus) setProfileStatus('');
 }
 
 function syncMyDexInputs(updateStoves = true) {
-  document.getElementById('playerLevel').value = Number(userData.level || 1);
+  document.getElementById('playerLevel').value = Number(userData.level ?? 1);
   document.getElementById('xpNeeded').value = Math.max(0, Number(userData.xpNeeded ?? 1000));
   if (updateStoves) {
     document.getElementById('stoveCount').value = Number(userData.availableStoves || getDefaultStovesForLevel(userData.level));
@@ -4121,7 +4319,7 @@ function syncMyTimeInputs(clearSummary = true) {
   userData.myTime = normalizeMyTimeSettings(userData.myTime);
   const settings = userData.myTime;
   const pairs = {
-    myTimePlayerLevel: settings.playerLevel || userData.level || 1,
+    myTimePlayerLevel: settings.playerLevel ?? userData.level ?? 1,
     myTimeHours: settings.hours,
     myTimeMinutes: settings.minutes,
     myTimeMarginPlusHours: settings.marginPlusHours,
@@ -4346,6 +4544,7 @@ function deleteUserData() {
   localStorage.removeItem(STORAGE_KEY);
   userData = normalizeUserData({});
   ensureUserDefaults();
+  updateCafeSyncStatus();
   ensureCoopTeamDefaults();
   syncProfileInputs(false);
   syncMyDexInputs(true);

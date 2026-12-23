@@ -356,4 +356,17 @@
   <text id="masteryOgProgress" name="Fremskridt i mestring (OG):"/>
   <text id="masteryExclusiveProgress" name="Fremskridt i mestring (Cappuccino-eksklusiv):"/>
   <text id="classicDishTooltip" name="En klassisk ret fra gamle dage."/>
+  <text id="cafeLink" name="Café Link"/>
+  <text id="syncFromCafe" name="Synkroniser med Cappuccino Café"/>
+  <text id="cafeSyncSuccess" name="Synkroniseret fra Café"/>
+  <text id="cafeSyncUndo" name="Fortryd"/>
+  <text id="cafeSyncUndone" name="Café-synkronisering fortrudt."/>
+  <text id="cafeSyncError" name="Café-synkronisering kunne ikke bekræftes. Prøv igen."/>
+  <text id="cafeSyncStartError" name="Kunne ikke starte Café-synkronisering. Prøv igen."/>
+  <text id="cafeNeverSynced" name="Aldrig synkroniseret"/>
+  <text id="cafeLastSynced" name="Sidst synkroniseret: {0}"/>
+  <text id="cafeJustNow" name="Lige nu"/>
+  <text id="cafeMinutesAgo" name="for {0} min siden"/>
+  <text id="cafeHoursAgo" name="for {0} t siden"/>
+  <text id="cafeDaysAgo" name="for {0} d siden"/>
 </dishdex>

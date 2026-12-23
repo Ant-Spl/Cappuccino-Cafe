@@ -356,4 +356,17 @@
   <text id="masteryOgProgress" name="精通完成進度（OG）："/>
   <text id="masteryExclusiveProgress" name="精通完成進度（Cappuccino 獨家）："/>
   <text id="classicDishTooltip" name="經典老食譜，來自昔日時光。"/>
+  <text id="cafeLink" name="Café Link"/>
+  <text id="syncFromCafe" name="從 Cappuccino Café 同步"/>
+  <text id="cafeSyncSuccess" name="已從 Café 同步"/>
+  <text id="cafeSyncUndo" name="復原"/>
+  <text id="cafeSyncUndone" name="已復原 Café 同步。"/>
+  <text id="cafeSyncError" name="無法驗證同步，請重新同步。"/>
+  <text id="cafeSyncStartError" name="無法開始同步，請重試。"/>
+  <text id="cafeNeverSynced" name="從未同步"/>
+  <text id="cafeLastSynced" name="上次同步：{0}"/>
+  <text id="cafeJustNow" name="剛剛"/>
+  <text id="cafeMinutesAgo" name="{0} 分鐘前"/>
+  <text id="cafeHoursAgo" name="{0} 小時前"/>
+  <text id="cafeDaysAgo" name="{0} 天前"/>
 </dishdex>

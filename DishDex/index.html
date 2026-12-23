@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261223-dishdex-classics-badge-7-1">
+  <link rel="stylesheet" href="style.css?v=20261223-dishdex-cafe-link-v8-1">
 </head>
 <body class="dark-theme">
   <main class="page">
@@ -112,7 +112,13 @@
             <span class="mode-description" data-i18n="myMasteriesDescription">Register your dish mastery stars and apply them to MyDex.</span>
           </button>
         </div>
-        <a class="cafe-shortcut" href="https://cappuccino.gabrb.net/cafe/game" target="_blank" rel="noopener noreferrer"><img src="cappred.png" alt="" class="cafe-shortcut-icon" onerror="this.style.display='none'"><span data-i18n="playCafe">Play Cappuccino Café!</span></a>
+        <div class="cafe-shortcut-row">
+          <a class="cafe-shortcut" href="https://cappuccino.gabrb.net/cafe/game" target="_blank" rel="noopener noreferrer"><img src="cappred.png" alt="" class="cafe-shortcut-icon" onerror="this.style.display='none'"><span data-i18n="playCafe">Play Cappuccino Café!</span></a>
+          <div class="cafe-link-group">
+            <button id="homeCafeLinkButton" type="button" class="cafe-shortcut cafe-link-shortcut"><span aria-hidden="true">🔗</span><span data-i18n="cafeLink">Café Link</span></button>
+            <small id="cafeLinkLastSynced" class="cafe-link-last-synced">Never synced</small>
+          </div>
+        </div>
       </section>
     </section>
 
@@ -656,11 +662,11 @@
         <div class="input-grid profile-grid profile-grid-wide">
           <label>
             <span data-i18n="chefName">Chef name</span>
-            <input id="profileChefName" type="text" maxlength="40" autocomplete="off">
+            <input id="profileChefName" type="text" maxlength="50" autocomplete="off">
           </label>
           <label>
             <span data-i18n="playerLevel">Player Level</span>
-            <input id="profileLevel" type="number" min="0" max="200" value="1">
+            <input id="profileLevel" type="number" min="0" max="999" value="1">
           </label>
           <label>
             <span data-i18n="availableStoves">Available Stoves</span>
@@ -669,8 +675,13 @@
         </div>
         <div class="data-actions profile-data-actions">
           <button id="profileLoadDataButton" type="button" class="action-button" data-i18n="loadData">Load data</button>
+          <button id="profileCafeSyncButton" type="button" class="action-button cafe-sync-button"><span aria-hidden="true">🔗</span> <span data-i18n="syncFromCafe">Sync from Cappuccino Café</span></button>
           <button id="profileDownloadDataButton" type="button" class="action-button" data-i18n="downloadData">Download data</button>
           <button id="profileDeleteDataButton" type="button" class="action-button danger-button" data-i18n="deleteData">Delete data</button>
+        </div>
+        <div id="cafeSyncFeedback" class="cafe-sync-feedback hidden" role="status" aria-live="polite">
+          <span id="cafeSyncMessage"></span>
+          <button id="cafeSyncUndoButton" type="button" class="action-button hidden" data-i18n="cafeSyncUndo">Undo</button>
         </div>
         <section class="profile-unlocks-panel" aria-live="polite">
           <h3 id="profileUnlocksTitle">Level 1 unlocks:</h3>
@@ -981,6 +992,6 @@
 
   </main>
 
-  <script src="script.js?v=20261223-dishdex-classics-badge-7-1" defer></script>
+  <script src="script.js?v=20261223-dishdex-cafe-link-v8-1" defer></script>
 </body>
 </html>

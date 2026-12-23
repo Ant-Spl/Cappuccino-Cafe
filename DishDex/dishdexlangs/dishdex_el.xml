@@ -356,4 +356,17 @@
   <text id="masteryOgProgress" name="Πρόοδος μαεστρίας (OG):"/>
   <text id="masteryExclusiveProgress" name="Πρόοδος μαεστρίας (αποκλειστικά Cappuccino):"/>
   <text id="classicDishTooltip" name="Κλασικό πιάτο από τα παλιά."/>
+  <text id="cafeLink" name="Café Link"/>
+  <text id="syncFromCafe" name="Συγχρονισμός από το Cappuccino Café"/>
+  <text id="cafeSyncSuccess" name="Συγχρονίστηκε από το Café"/>
+  <text id="cafeSyncUndo" name="Αναίρεση"/>
+  <text id="cafeSyncUndone" name="Ο συγχρονισμός Café αναιρέθηκε."/>
+  <text id="cafeSyncError" name="Δεν ήταν δυνατή η επαλήθευση του συγχρονισμού. Δοκιμάστε ξανά."/>
+  <text id="cafeSyncStartError" name="Δεν ήταν δυνατή η έναρξη συγχρονισμού. Δοκιμάστε ξανά."/>
+  <text id="cafeNeverSynced" name="Δεν έχει συγχρονιστεί"/>
+  <text id="cafeLastSynced" name="Τελευταίος συγχρονισμός: {0}"/>
+  <text id="cafeJustNow" name="Μόλις τώρα"/>
+  <text id="cafeMinutesAgo" name="πριν {0} λεπτά"/>
+  <text id="cafeHoursAgo" name="πριν {0} ώρες"/>
+  <text id="cafeDaysAgo" name="πριν {0} ημέρες"/>
 </dishdex>

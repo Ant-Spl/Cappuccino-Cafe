@@ -356,4 +356,17 @@
   <text id="masteryOgProgress" name="마스터리 달성 진행도(OG):"/>
   <text id="masteryExclusiveProgress" name="마스터리 달성 진행도(카푸치노 한정):"/>
   <text id="classicDishTooltip" name="옛 시절의 클래식 요리입니다."/>
+  <text id="cafeLink" name="Café Link"/>
+  <text id="syncFromCafe" name="Cappuccino Café에서 동기화"/>
+  <text id="cafeSyncSuccess" name="Café에서 동기화됨"/>
+  <text id="cafeSyncUndo" name="실행 취소"/>
+  <text id="cafeSyncUndone" name="Café 동기화를 취소했습니다."/>
+  <text id="cafeSyncError" name="동기화를 확인할 수 없습니다. 다시 시도하세요."/>
+  <text id="cafeSyncStartError" name="동기화를 시작할 수 없습니다. 다시 시도하세요."/>
+  <text id="cafeNeverSynced" name="동기화한 적 없음"/>
+  <text id="cafeLastSynced" name="마지막 동기화: {0}"/>
+  <text id="cafeJustNow" name="방금 전"/>
+  <text id="cafeMinutesAgo" name="{0}분 전"/>
+  <text id="cafeHoursAgo" name="{0}시간 전"/>
+  <text id="cafeDaysAgo" name="{0}일 전"/>
 </dishdex>

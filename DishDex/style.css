@@ -4300,3 +4300,29 @@ body.dark-theme .coop-suggestion-card .coop-rate-tooltip {background:#f5e2bc; co
   pointer-events: none;
 }
 .classic-dish-tooltip.hidden { display: none; }
+
+
+/* Café Link: keep the homepage shortcuts side-by-side without overflowing mobile. */
+.cafe-shortcut-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.cafe-shortcut-row .cafe-shortcut { margin-top: 14px; }
+.cafe-link-shortcut { font: inherit; font-weight: 900; cursor: pointer; }
+.cafe-link-shortcut:hover { text-decoration: underline; }
+.cafe-sync-button { display: inline-flex; align-items: center; gap: 5px; }
+.cafe-sync-feedback { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; margin: 6px 0 14px; padding: 10px 13px; border: 1px solid var(--border); border-radius: 12px; background: var(--plain-cell); color: var(--text); font-weight: 800; }
+.cafe-sync-feedback.hidden, .cafe-sync-feedback .hidden { display: none !important; }
+.cafe-sync-feedback[data-status="error"] { border-color: #cf6d58; }
+.cafe-sync-feedback[data-status="success"] { border-color: #5fa571; }
+body.dark-theme .cafe-link-shortcut { background: #fffce5; border-color: #b9945c; color: #3b2618; }
+@media (max-height: 820px) { #welcomeScreen .cafe-shortcut-row .cafe-shortcut { margin-top: 10px; } }
+@media (max-width: 480px) { .cafe-shortcut-row { gap: 6px; } .cafe-shortcut-row .cafe-shortcut { font-size: .86rem; padding: 7px 10px; } }
+
+
+/* Café Link freshness: a quiet, non-wrapping status below its button. */
+.cafe-link-group { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; }
+.cafe-link-last-synced {
+  display: block; margin: 4px 0 0 2px; font-size: .74rem;
+  line-height: 1.2; font-weight: 700; color: var(--muted);
+  max-width: min(270px, calc(100vw - 56px)); overflow-wrap: anywhere;
+}
+@media (max-width: 480px) { .cafe-link-last-synced { font-size: .68rem; } }
+.cafe-shortcut-row { align-items: flex-start; }

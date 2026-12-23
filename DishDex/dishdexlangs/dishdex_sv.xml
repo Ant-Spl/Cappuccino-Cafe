@@ -356,4 +356,17 @@
   <text id="masteryOgProgress" name="Framsteg i mästerskap (OG):"/>
   <text id="masteryExclusiveProgress" name="Framsteg i mästerskap (exklusivt för Cappuccino):"/>
   <text id="classicDishTooltip" name="En klassisk rätt från förr."/>
+  <text id="cafeLink" name="Café Link"/>
+  <text id="syncFromCafe" name="Synkronisera från Cappuccino Café"/>
+  <text id="cafeSyncSuccess" name="Synkroniserat från Café"/>
+  <text id="cafeSyncUndo" name="Ångra"/>
+  <text id="cafeSyncUndone" name="Café-synkronisering ångrades."/>
+  <text id="cafeSyncError" name="Café-synkroniseringen kunde inte verifieras. Försök igen."/>
+  <text id="cafeSyncStartError" name="Kunde inte starta Café-synkronisering. Försök igen."/>
+  <text id="cafeNeverSynced" name="Aldrig synkroniserad"/>
+  <text id="cafeLastSynced" name="Senast synkroniserad: {0}"/>
+  <text id="cafeJustNow" name="Nyss"/>
+  <text id="cafeMinutesAgo" name="för {0} min sedan"/>
+  <text id="cafeHoursAgo" name="för {0} tim sedan"/>
+  <text id="cafeDaysAgo" name="för {0} d sedan"/>
 </dishdex>

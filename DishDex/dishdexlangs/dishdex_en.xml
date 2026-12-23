@@ -356,4 +356,17 @@
   <text id="masteryOgProgress" name="Mastery completion progress (OG):"/>
   <text id="masteryExclusiveProgress" name="Mastery completion progress (Cappuccino Exclusive):"/>
   <text id="classicDishTooltip" name="Classic dish from the old days."/>
+  <text id="cafeLink" name="Café Link"/>
+  <text id="syncFromCafe" name="Sync from Cappuccino Café"/>
+  <text id="cafeSyncSuccess" name="Synced from Café"/>
+  <text id="cafeSyncUndo" name="Undo"/>
+  <text id="cafeSyncUndone" name="Café sync undone."/>
+  <text id="cafeSyncError" name="Café sync could not be verified. Please press Sync again."/>
+  <text id="cafeSyncStartError" name="Could not start Café sync. Please try again."/>
+  <text id="cafeNeverSynced" name="Never synced"/>
+  <text id="cafeLastSynced" name="Last synced: {0}"/>
+  <text id="cafeJustNow" name="Just now"/>
+  <text id="cafeMinutesAgo" name="{0} min ago"/>
+  <text id="cafeHoursAgo" name="{0}h ago"/>
+  <text id="cafeDaysAgo" name="{0}d ago"/>
 </dishdex>

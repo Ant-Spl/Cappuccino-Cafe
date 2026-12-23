@@ -356,4 +356,17 @@
   <text id="masteryOgProgress" name="Mesterszint teljesítése (OG):"/>
   <text id="masteryExclusiveProgress" name="Mesterszint teljesítése (Cappuccino-exkluzív):"/>
   <text id="classicDishTooltip" name="Klasszikus étel a régi időkből."/>
+  <text id="cafeLink" name="Café Link"/>
+  <text id="syncFromCafe" name="Szinkronizálás a Cappuccino Caféval"/>
+  <text id="cafeSyncSuccess" name="Szinkronizálva a Caféból"/>
+  <text id="cafeSyncUndo" name="Visszavonás"/>
+  <text id="cafeSyncUndone" name="Café-szinkronizálás visszavonva."/>
+  <text id="cafeSyncError" name="A Café-szinkronizálás nem ellenőrizhető. Próbáld újra."/>
+  <text id="cafeSyncStartError" name="A Café-szinkronizálás nem indítható. Próbáld újra."/>
+  <text id="cafeNeverSynced" name="Még nem szinkronizált"/>
+  <text id="cafeLastSynced" name="Utolsó szinkronizálás: {0}"/>
+  <text id="cafeJustNow" name="Most"/>
+  <text id="cafeMinutesAgo" name="{0} perce"/>
+  <text id="cafeHoursAgo" name="{0} órája"/>
+  <text id="cafeDaysAgo" name="{0} napja"/>
 </dishdex>
