@@ -3618,13 +3618,16 @@ function imageHtml(record) {
   const alt = escapeHtml(record.dishName);
   const src = escapeHtml(record.imageUrl);
   return `
-    <img
-      class="dish-img"
-      src="${src}"
-      alt="${alt}"
-      loading="lazy"
-      onerror="this.outerHTML='<div class=&quot;missing-img&quot;>No image</div>'"
-    >
+    <span class="dish-image-frame">
+      <img
+        class="dish-img"
+        src="${src}"
+        alt="${alt}"
+        loading="lazy"
+        onerror="this.outerHTML='<div class=&quot;missing-img&quot;>No image</div>'"
+      >
+      ${classicDishBadgeHtml(record)}
+    </span>
   `;
 }
 
@@ -5659,11 +5662,12 @@ function isClassicDish(record) {
 function classicDishBadgeHtml(record) {
   if (!isClassicDish(record)) return '';
   const label = escapeHtml(t('classicDishTooltip'));
-  return ` <button type="button" class="classic-dish-badge" data-classic-dish-badge aria-label="${label}" aria-expanded="false">🕰️</button>`;
+  return `<button type="button" class="classic-dish-badge" data-classic-dish-badge aria-label="${label}" aria-expanded="false">🕰️</button>`;
 }
 
 function dishNameWithClassicBadgeHtml(record) {
-  return `${escapeHtml(record.dishName)}${classicDishBadgeHtml(record)}`;
+  // Keep titles free of decorations: the classic badge lives inside the image frame.
+  return escapeHtml(record.dishName);
 }
 
 function setupClassicDishTooltip() {
