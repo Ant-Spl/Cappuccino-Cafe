@@ -423,6 +423,10 @@
 	<wod id="9537" n="Basic" g="Deco" t="Orangedisplay" walkable="0" rotatetype="2" cash="0" gold="15" friends="0" goldNoFriends="0" releaseDate="1797562800" world="0" events="4" xp="0" level="0" isCappEx="1"/>
 	<wod id="9538" n="Basic" g="Deco" t="Goldenxmastree" walkable="0" rotatetype="2" cash="0" gold="25" friends="0" goldNoFriends="0" releaseDate="1797562800" world="0" events="4" xp="0" level="0" isCappEx="1"/>
 	<wod id="9539" n="Basic" g="Deco" t="Xmastreestar" walkable="0" rotatetype="2" cash="0" gold="5" friends="0" goldNoFriends="0" releaseDate="1797562800" world="0" events="3" xp="0" level="1" isCappEx="1" />
+	<wod id="9540" n="Basic" g="Deco" t="Xmastreeminiature" walkable="0" rotatetype="2" cash="0" gold="25" friends="0" goldNoFriends="0" releaseDate="1797822000" world="0" events="3" xp="0" level="1" isCappEx="1" />
+	<wod id="9541" n="Basic" g="Deco" t="Christmastreespecial" walkable="0" rotatetype="0" />
+	<wod id="9542" n="Basic" g="Wallobject" t="Modernart" cash="9999999" gold="0" friends="0" goldNoFriends="0" releaseDate="1797994800" world="0" events="0" xp="0" level="9" isCappEx="1" />
+	<wod id="9543" n="Basic" g="Wallobject" t="Chefontheshelf" cash="0" gold="5" friends="0" goldNoFriends="0" releaseDate="1797994800" world="0" events="3" xp="0" level="1" isCappEx="1" />
 	<wod id="1" n="Static" g="Tile" t="Stonemediumgrey" walkable="1" rotatetype="0" cash="20" gold="0" friends="0" goldNoFriends="0" releaseDate="0" world="0" events="0" xp="0" level="0" />
 	<wod id="2" n="Static" g="Tile" t="Wooddarkbrown" walkable="1" rotatetype="0" cash="20" gold="0" friends="0" goldNoFriends="0" releaseDate="0" world="0" events="0" xp="0" level="1" />
 	<wod id="3" n="Static" g="Tile" t="Blank" walkable="1" rotatetype="0" />
