@@ -741,7 +741,7 @@
 	<wod id="2295" n="Basic" g="Dish" t="Gourmetcheesedish" events="0" xp="2319" incomePerServing="1" servings="2496" duration="720" level="45" dishcategory="4" requirements="1305+6#1403+1" />
 	<wod id="2296" n="Basic" g="Dish" t="Bluecheesefondue" events="0" xp="2888" incomePerServing="2" servings="1528" duration="999" level="42" dishcategory="5" requirements="1305+5#1313+1#1406+1" />
 	<wod id="2217" n="Basic" g="Dish" t="Cookieplate" events="0" xp="508" incomePerServing="5" servings="485" duration="240" level="13" dishcategory="0" requirements="1337+1#1307+1#1312+1#1325+1#1409+1" />
-	<wod id="1220" n="Basic" g="Dish" t="Stewedrhubarb" events="0" xp="1651" incomePerServing="2" servings="2340" duration="1080" level="13" dishcategory="0" requirements="1323+1#1325+1#1408+1" />
+	<wod id="1220" n="Basic" g="Dish" t="Stewedrhubarb" events="0" xp="1651" incomePerServing="4" servings="2340" duration="1080" level="13" dishcategory="0" requirements="1323+2#1325+2#1408+2" />
 	<wod id="2258" n="Basic" g="Dish" t="Combomeal" events="0" xp="15" incomePerServing="95" servings="25" duration="5" level="13" dishcategory="5" requirements="1312+1#1316+1#1305+1#1322+1#1317+2#1402+1" />
 	<wod id="2218" n="Basic" g="Dish" t="Onionsoup" events="0" xp="137" incomePerServing="10" servings="145" duration="60" level="14" dishcategory="2" requirements="1305+1#1313+1#1318+1#1402+1" />
 	<wod id="1213" n="Basic" g="Dish" t="Cheesefondue" events="0" xp="1315" incomePerServing="1" servings="1560" duration="720" level="14" dishcategory="4" requirements="1305+1#1313+1#1312+1#1402+1" />
@@ -785,7 +785,7 @@
 	<wod id="2285" n="Basic" g="Dish" t="Strawberrysalad" events="0" xp="29" incomePerServing="13" servings="73" duration="10" level="26" dishcategory="3" requirements="1328+2#1314+1#1317+1#1401+1" />
 	<wod id="1225" n="Basic" g="Dish" t="Sushi" events="0" xp="2153" incomePerServing="1" servings="2000" duration="960" level="27" dishcategory="5" requirements="1405+1#1324+1#1329+1#1309+1" />
 	<wod id="2245" n="Basic" g="Dish" t="Dorayaki" events="0" xp="44" incomePerServing="39" servings="50" duration="15" level="27" dishcategory="0" requirements="1312+1#1311+1#1303+1#1325+1#1408+1" />
-	<wod id="1240" n="Basic" g="Dish" t="Redberrycompote" events="0" xp="1649" incomePerServing="3" servings="1400" duration="660" level="28" dishcategory="0" requirements="1325+1#1339+1#1328+1#1323+1#1408+1" />
+	<wod id="1240" n="Basic" g="Dish" t="Redberrycompote" events="0" xp="1649" incomePerServing="6" servings="1400" duration="660" level="28" dishcategory="0" requirements="1325+2#1339+2#1328+2#1323+2#1408+2" />
 	<wod id="2250" n="Basic" g="Dish" t="Butterchicken" events="0" xp="345" incomePerServing="12" servings="278" duration="120" level="28" dishcategory="1" requirements="1327+1#1306+1#1308+1#1337+1#1349+1#1403+1" />
 	<wod id="1226" n="Basic" g="Dish" t="Chocolatecake" events="0" xp="2030" incomePerServing="1" servings="1500" duration="840" level="29" dishcategory="0" requirements="1312+1#1307+1#1308+1#1311+1#1408+1" />
 	<wod id="2249" n="Basic" g="Dish" t="Bakedalaska" events="0" xp="2598" incomePerServing="1" servings="2295" duration="1200" level="29" dishcategory="0" requirements="1308+1#1311+1#1325+1#1408+1" />
@@ -831,7 +831,7 @@
 	<wod id="2269" n="Basic" g="Dish" t="Potatosoup" events="0" xp="2907" incomePerServing="2" servings="1892" duration="900" level="48" dishcategory="2" requirements="1322+3#1318+1#1304+1#1308+1#1338+1#1402+1" />
 	<wod id="1244" n="Basic" g="Dish" t="Chickenburger" events="0" xp="570" incomePerServing="6" servings="325" duration="150" level="49" dishcategory="5" requirements="1306+1#1309+1#1312+1#1327+1#1402+1" />
 	<wod id="2286" n="Basic" g="Dish" t="Fishnoodlesalad" events="0" xp="908" incomePerServing="5" servings="598" duration="240" level="50" dishcategory="3" requirements="1329+1#1317+1#1319+1#1313+1#1403+1" />
-	<wod id="1239" n="Basic" g="Dish" t="Cherrycompote" events="0" xp="1347" incomePerServing="2" servings="800" duration="360" level="51" dishcategory="0" requirements="1325+1#1339+1#1408+1" />
+	<wod id="1239" n="Basic" g="Dish" t="Cherrycompote" events="0" xp="1347" incomePerServing="4" servings="800" duration="360" level="51" dishcategory="0" requirements="1325+2#1339+2#1408+2" />
 	<wod id="1246" n="Basic" g="Dish" t="Chiliconcarne" events="0" xp="2578" incomePerServing="1" servings="1600" duration="720" level="53" dishcategory="1" requirements="1301+1#1303+1#1316+1#1318+1#1327+1#1402+1" />
 	<wod id="1253" n="Basic" g="Dish" t="Marblecake" events="0" xp="1076" incomePerServing="4" servings="600" duration="270" level="55" dishcategory="0" requirements="1307+1#1312+1#1325+1#1337+1#1408+1" />
 	<wod id="1248" n="Basic" g="Dish" t="Pizzahawaii" events="0" xp="259" incomePerServing="12" servings="130" duration="60" level="59" dishcategory="5" requirements="1301+1#1305+1#1312+1#1321+1#1327+1#1402+1" />
@@ -946,8 +946,8 @@
 	<wod id="1817" n="Basic" g="Expansion" t="Gold6" cash="0" gold="0" friends="20" goldNoFriends="50" releaseDate="0" world="2" events="0" xp="0" level="0" expansionID="6" sizeX="14" sizeY="14" />
 	<wod id="1818" n="Basic" g="Expansion" t="Cash7" cash="2000000" gold="0" friends="0" goldNoFriends="0" releaseDate="0" world="1" events="0" xp="0" level="45" expansionID="7" sizeX="15" sizeY="15" />
 	<wod id="1819" n="Basic" g="Expansion" t="Gold7" cash="0" gold="0" friends="24" goldNoFriends="60" releaseDate="0" world="2" events="0" xp="0" level="0" expansionID="7" sizeX="15" sizeY="15" />
-	<wod id="1820" n="Basic" g="Expansion" t="Cash8" cash="4000000" gold="0" friends="0" goldNoFriends="0" releaseDate="0" world="1" events="0" xp="0" level="60" expansionID="8" sizeX="16" sizeY="16" />
-	<wod id="1821" n="Basic" g="Expansion" t="Gold8" cash="0" gold="0" friends="28" goldNoFriends="70" releaseDate="0" world="2" events="0" xp="0" level="0" expansionID="8" sizeX="16" sizeY="16" />
+	<wod id="1820" n="Basic" g="Expansion" t="Cash8" cash="6000000" gold="0" friends="0" goldNoFriends="0" releaseDate="0" world="1" events="0" xp="0" level="65" expansionID="8" sizeX="16" sizeY="16" />
+	<wod id="1821" n="Basic" g="Expansion" t="Gold8" cash="0" gold="0" friends="32" goldNoFriends="100" releaseDate="0" world="2" events="0" xp="0" level="0" expansionID="8" sizeX="16" sizeY="16" />
 	<wod id="1822" n="Basic" g="Expansion" t="Gold1" cash="0" gold="5" friends="0" goldNoFriends="5" releaseDate="0" world="1" events="0" xp="0" level="0" expansionID="1" sizeX="9" sizeY="9" />
 	<wod id="1823" n="Basic" g="Expansion" t="Gold2" cash="0" gold="10" friends="0" goldNoFriends="10" releaseDate="0" world="1" events="0" xp="0" level="0" expansionID="2" sizeX="10" sizeY="10" />
 	<wod id="1824" n="Basic" g="Expansion" t="Gold3" cash="0" gold="20" friends="0" goldNoFriends="20" releaseDate="0" world="1" events="0" xp="0" level="0" expansionID="3" sizeX="11" sizeY="11" />
@@ -955,7 +955,34 @@
 	<wod id="1826" n="Basic" g="Expansion" t="Gold5" cash="0" gold="40" friends="0" goldNoFriends="40" releaseDate="0" world="1" events="0" xp="0" level="0" expansionID="5" sizeX="13" sizeY="13" />
 	<wod id="1827" n="Basic" g="Expansion" t="Gold6" cash="0" gold="50" friends="0" goldNoFriends="50" releaseDate="0" world="1" events="0" xp="0" level="0" expansionID="6" sizeX="14" sizeY="14" />
 	<wod id="1828" n="Basic" g="Expansion" t="Gold7" cash="0" gold="60" friends="0" goldNoFriends="60" releaseDate="0" world="1" events="0" xp="0" level="0" expansionID="7" sizeX="15" sizeY="15" />
-	<wod id="1829" n="Basic" g="Expansion" t="Gold8" cash="0" gold="70" friends="0" goldNoFriends="70" releaseDate="0" world="1" events="0" xp="0" level="0" expansionID="8" sizeX="16" sizeY="16" />
+	<wod id="1829" n="Basic" g="Expansion" t="Gold8" cash="0" gold="100" friends="0" goldNoFriends="100" releaseDate="0" world="1" events="0" xp="0" level="0" expansionID="8" sizeX="16" sizeY="16" />
+	<wod id="1833" n="Basic" g="Expansion" t="Cash9" cash="9000000" gold="0" friends="0" goldNoFriends="0" releaseDate="0" world="1" events="0" xp="0" level="70" expansionID="9" sizeX="17" sizeY="17" />
+	<wod id="1834" n="Basic" g="Expansion" t="Gold9" cash="0" gold="0" friends="36" goldNoFriends="125" releaseDate="0" world="2" events="0" xp="0" level="0" expansionID="9" sizeX="17" sizeY="17" />
+	<wod id="1835" n="Basic" g="Expansion" t="Gold9" cash="0" gold="125" friends="0" goldNoFriends="125" releaseDate="0" world="1" events="0" xp="0" level="0" expansionID="9" sizeX="17" sizeY="17" />
+	<wod id="1836" n="Basic" g="Expansion" t="Cash10" cash="13000000" gold="0" friends="0" goldNoFriends="0" releaseDate="0" world="1" events="0" xp="0" level="75" expansionID="10" sizeX="18" sizeY="18" />
+	<wod id="1837" n="Basic" g="Expansion" t="Gold10" cash="0" gold="0" friends="40" goldNoFriends="150" releaseDate="0" world="2" events="0" xp="0" level="0" expansionID="10" sizeX="18" sizeY="18" />
+	<wod id="1838" n="Basic" g="Expansion" t="Gold10" cash="0" gold="150" friends="0" goldNoFriends="150" releaseDate="0" world="1" events="0" xp="0" level="0" expansionID="10" sizeX="18" sizeY="18" />
+	<wod id="1839" n="Basic" g="Expansion" t="Cash11" cash="18000000" gold="0" friends="0" goldNoFriends="0" releaseDate="0" world="1" events="0" xp="0" level="80" expansionID="11" sizeX="19" sizeY="19" />
+	<wod id="1840" n="Basic" g="Expansion" t="Gold11" cash="0" gold="0" friends="44" goldNoFriends="175" releaseDate="0" world="2" events="0" xp="0" level="0" expansionID="11" sizeX="19" sizeY="19" />
+	<wod id="1841" n="Basic" g="Expansion" t="Gold11" cash="0" gold="175" friends="0" goldNoFriends="175" releaseDate="0" world="1" events="0" xp="0" level="0" expansionID="11" sizeX="19" sizeY="19" />
+	<wod id="1842" n="Basic" g="Expansion" t="Cash12" cash="25000000" gold="0" friends="0" goldNoFriends="0" releaseDate="0" world="1" events="0" xp="0" level="85" expansionID="12" sizeX="20" sizeY="20" />
+	<wod id="1843" n="Basic" g="Expansion" t="Gold12" cash="0" gold="0" friends="48" goldNoFriends="200" releaseDate="0" world="2" events="0" xp="0" level="0" expansionID="12" sizeX="20" sizeY="20" />
+	<wod id="1844" n="Basic" g="Expansion" t="Gold12" cash="0" gold="200" friends="0" goldNoFriends="200" releaseDate="0" world="1" events="0" xp="0" level="0" expansionID="12" sizeX="20" sizeY="20" />
+	<wod id="1845" n="Basic" g="Expansion" t="Cash13" cash="35000000" gold="0" friends="0" goldNoFriends="0" releaseDate="0" world="1" events="0" xp="0" level="90" expansionID="13" sizeX="21" sizeY="21" />
+	<wod id="1846" n="Basic" g="Expansion" t="Gold13" cash="0" gold="0" friends="52" goldNoFriends="225" releaseDate="0" world="2" events="0" xp="0" level="0" expansionID="13" sizeX="21" sizeY="21" />
+	<wod id="1847" n="Basic" g="Expansion" t="Gold13" cash="0" gold="225" friends="0" goldNoFriends="225" releaseDate="0" world="1" events="0" xp="0" level="0" expansionID="13" sizeX="21" sizeY="21" />
+	<wod id="1848" n="Basic" g="Expansion" t="Cash14" cash="47000000" gold="0" friends="0" goldNoFriends="0" releaseDate="0" world="1" events="0" xp="0" level="93" expansionID="14" sizeX="22" sizeY="22" />
+	<wod id="1849" n="Basic" g="Expansion" t="Gold14" cash="0" gold="0" friends="56" goldNoFriends="250" releaseDate="0" world="2" events="0" xp="0" level="0" expansionID="14" sizeX="22" sizeY="22" />
+	<wod id="1850" n="Basic" g="Expansion" t="Gold14" cash="0" gold="250" friends="0" goldNoFriends="250" releaseDate="0" world="1" events="0" xp="0" level="0" expansionID="14" sizeX="22" sizeY="22" />
+	<wod id="1851" n="Basic" g="Expansion" t="Cash15" cash="61000000" gold="0" friends="0" goldNoFriends="0" releaseDate="0" world="1" events="0" xp="0" level="96" expansionID="15" sizeX="23" sizeY="23" />
+	<wod id="1852" n="Basic" g="Expansion" t="Gold15" cash="0" gold="0" friends="60" goldNoFriends="275" releaseDate="0" world="2" events="0" xp="0" level="0" expansionID="15" sizeX="23" sizeY="23" />
+	<wod id="1853" n="Basic" g="Expansion" t="Gold15" cash="0" gold="275" friends="0" goldNoFriends="275" releaseDate="0" world="1" events="0" xp="0" level="0" expansionID="15" sizeX="23" sizeY="23" />
+	<wod id="1854" n="Basic" g="Expansion" t="Cash16" cash="78000000" gold="0" friends="0" goldNoFriends="0" releaseDate="0" world="1" events="0" xp="0" level="98" expansionID="16" sizeX="24" sizeY="24" />
+	<wod id="1855" n="Basic" g="Expansion" t="Gold16" cash="0" gold="0" friends="64" goldNoFriends="300" releaseDate="0" world="2" events="0" xp="0" level="0" expansionID="16" sizeX="24" sizeY="24" />
+	<wod id="1856" n="Basic" g="Expansion" t="Gold16" cash="0" gold="300" friends="0" goldNoFriends="300" releaseDate="0" world="1" events="0" xp="0" level="0" expansionID="16" sizeX="24" sizeY="24" />
+	<wod id="1857" n="Basic" g="Expansion" t="Cash17" cash="99000000" gold="0" friends="0" goldNoFriends="0" releaseDate="0" world="1" events="0" xp="0" level="100" expansionID="17" sizeX="25" sizeY="25" />
+	<wod id="1858" n="Basic" g="Expansion" t="Gold17" cash="0" gold="0" friends="68" goldNoFriends="350" releaseDate="0" world="2" events="0" xp="0" level="0" expansionID="17" sizeX="25" sizeY="25" />
+	<wod id="1859" n="Basic" g="Expansion" t="Gold17" cash="0" gold="350" friends="0" goldNoFriends="350" releaseDate="0" world="1" events="0" xp="0" level="0" expansionID="17" sizeX="25" sizeY="25" />
 	<wod id="1901" n="Cash" g="Currency" t="-" />
 	<wod id="1902" n="Gold" g="Currency" t="-" />
 	<wod id="1903" n="Basic" g="Icon" t="Rateup" />
@@ -1201,6 +1228,7 @@
 	<wod id="2333" n="Basic" g="Dish" t="Toastwithjelly" events="0" xp="3312" incomePerServing="1" servings="1560" duration="900" level="58" dishcategory="5" requirements="1312+3#1328+3#1408+1" />
 	<wod id="2334" n="Basic" g="Dish" t="Jellyfishjellypudding" events="0" xp="2773" incomePerServing="3" servings="1560" duration="720" level="59" dishcategory="0" requirements="1330+2#1325+2#1308+2#1339+2#1408+1" />
 	<wod id="2335" n="Basic" g="Dish" t="Ggcoffee" events="0" xp="6181" incomePerServing="1" servings="10400" duration="899" level="129" dishcategory="0" requirements="1346+10#1409+1" />
+	<wod id="2336" n="Basic" g="Dish" t="Cornonthecob" events="0" xp="5000" incomePerServing="6" servings="3300" duration="1320" level="65" dishcategory="3" requirements="1326+2#1337+2#1314+1#1406+1" />
 	<wod id="4259" n="Basic" g="Table" t="Springwickerpink" walkable="0" rotatetype="1" cash="5000" gold="0" friends="0" goldNoFriends="0" releaseDate="1796007600" world="0" events="0" xp="0" level="10" isCappEx="1" />
 	<wod id="4260" n="Static" g="Tile" t="Xmasgreen" walkable="1" rotatetype="1" cash="1500" gold="0" friends="0" goldNoFriends="0" releaseDate="1796180400" world="0" events="3" xp="0" level="1" isCappEx="1" />
 	<wod id="4261" n="Basic" g="Table" t="Xmasgreen2" walkable="0" rotatetype="1" cash="8000" gold="0" friends="0" goldNoFriends="0" releaseDate="1796180400" world="0" events="3" xp="0" level="1" isCappEx="1" />
