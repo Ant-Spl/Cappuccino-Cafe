@@ -121,9 +121,9 @@ Sirva-as aos seus clientes para poder preparar algo novo!" />
 		<text id="alert_smoothiemaker_outofreach_copy" name="Não dá para alcançar sua Frosty. Procure mudar algo de lugar!" />
 		<text id="alert_smoothiemaker_storage_copy" name="Já se encontram bebidas em sua Frosty!
 Se você estocá-la, as porções existentes serão perdidas!" />
-		<text id="alert_stafffire_copy" name="Você realmente gostaria de demitir o funcionário?" />
-		<text id="alert_stafffire_title" name="Demitir funcionário?" />
-		<text id="alert_staffhire_copy" name="Dê um nome ao seu funcionário." />
+		<text id="alert_stafffire_copy" name="Você realmente quer demitir o(a) funcionário(a)?" />
+		<text id="alert_stafffire_title" name="Demitir funcionário(a)?" />
+		<text id="alert_staffhire_copy" name="Dê um nome para o(a) funcionário(a)." />
 		<text id="alert_staffhire_title" name="Contratar" />
 		<text id="alert_storefull_copy" name="Sua geladeira está cheia! Venda ingredientes para ter mais espaço de estoque!" />
 		<text id="alert_storefull_title" name="A geladeira está cheia!" />
@@ -553,10 +553,10 @@ Se você estocá-la, as porções existentes serão perdidas!" />
 		<text id="coop_desc_long_14" name="A conferência nacional de construção irá começar e nós precisaremos de pratos vigorosos. Você tem algo pronto para homens de verdade?" />
 		<text id="coop_desc_long_15" name="Visitantes de Londres estão chegando em breve e gostariam de comer alguns pratos típicos de seu país. Você poderia preparar algo?" />
 		<text id="coop_desc_long_2" name="Eu estou planejando uma festa em estilo mexicano e ainda preciso da comida adequada. Você pode me ajudar?" />
-		<text id="coop_desc_long_3" name="Eu vou receber visitas de um clube de esportes de Hamburgo e gostaria que eles se sentissem em casa. Para isso eu preciso de alguém que saiba cozinhar típica comida hamburguesa. Você gostaria de me ajudar?" />
+		<text id="coop_desc_long_3" name="Eu vou receber visitas de um clube de esportes de Hamburgo e gostaria que se sentissem em casa. Para isso, preciso de alguém que saiba preparar comida típica de Hamburgo. Você gostaria de me ajudar?" />
 		<text id="coop_desc_long_4" name="Eu estou organizando uma grande festa no jardim e preciso de muita comida para satisfazer meus convidados. Eu ouvi dizer que você é um mestre nisso. Gostaria de me ajudar?" />
 		<text id="coop_desc_long_5" name="O parque de esqui está organizando uma festa após esqui e precisa de muitas delícias. Você poderia ajudar?" />
-		<text id="coop_desc_long_6" name="Convidei meu chefe para jantar hoje á noite e gostaria de impressioná-lo com um menu de 4 pratos... você poderia me dar uma mão?" />
+		<text id="coop_desc_long_6" name="Convidei meu chefe para jantar hoje à noite e gostaria de impressioná-lo com um menu de 4 pratos... você poderia me dar uma mão?" />
 		<text id="coop_desc_long_7" name="Acabou o gás da cozinha da escola e as crianças não têm o que comer! Você poderia ajudar e cozinhar coisas gostosas?" />
 		<text id="coop_desc_long_8" name="Meu melhor amigo está fazendo uma festa aniversário e não se lembrou de cuidar da comida. Muitas convidados vão chegar e estarão com muita fome... você poderia nos ajudar?" />
 		<text id="coop_desc_long_9" name="Foi planejada uma festa com tema italiano. A única coisa que falta é a comida. Como são suas habilidades culinárias?" />
@@ -771,9 +771,9 @@ Se você estocá-la, as porções existentes serão perdidas!" />
 		<text id="dialogwin_bonus_copy_instant" name="Cozinhe mais rápido. Só um clique e a comida estará pronta para servir." />
 		<text id="dialogwin_bonus_copy_level2" name="Já viu? Você pode expandir seu Café e assim terá mais espaço para seus clientes!" />
 		<text id="dialogwin_bonus_copy_login" name="Isso é o que aconteceu no seu Café enquanto você estava fora:" />
-		<text id="dialogwin_bonus_copy_newwaiter" name="Você tem um novo funcionário em seu Café! Os clientes podem chegar!" />
+		<text id="dialogwin_bonus_copy_newwaiter" name="Seu Café ganhou mais um(a) funcionário(a)! Os clientes podem chegar!" />
 		<text id="dialogwin_bonus_copy_stove" name="Você pode comprar um fogão novo." />
-		<text id="dialogwin_bonus_copy_waiter" name="Você pode contratrar um funcionário novo." />
+		<text id="dialogwin_bonus_copy_waiter" name="Você pode contratar mais um(a) funcionário(a)." />
 		<text id="dialogwin_bonus_title_achievement" name="Nova conquista" />
 		<text id="dialogwin_bonus_title_counter" name="Balcão novo" />
 		<text id="dialogwin_bonus_title_dish" name="Novas receitas" />
@@ -784,7 +784,7 @@ Se você estocá-la, as porções existentes serão perdidas!" />
 		<text id="dialogwin_bonus_title_login" name="Olha quem voltou!" />
 		<text id="dialogwin_bonus_title_newwaiter" name="Parabéns" />
 		<text id="dialogwin_bonus_title_stove" name="Fogão novo" />
-		<text id="dialogwin_bonus_title_waiter" name="Mais funcionários" />
+		<text id="dialogwin_bonus_title_waiter" name="Mais funcionários(as)" />
 		<text id="dialogwin_buytile_copy" name="Você gostaria de comprar {0} pisos por {1}?" />
 		<text id="dialogwin_buytile_title" name="Comprar pisos?" />
 		<text id="dialogwin_changepassword_copy_newpass" name="Nova senha" />
@@ -855,7 +855,7 @@ Duração bronze: {3} horas" />
 		<text id="dialogwin_featureUnlocked_marketplace" name="Encontre novos amigos no mercado!" />
 		<text id="dialogwin_featureUnlocked_muffinman" name="Tente sua sorte com o Homem Muffin!" />
 		<text id="dialogwin_featureUnlocked_ranking" name="Visite outros jogadores através do Ranking!" />
-		<text id="dialogwin_featureUnlocked_staff" name="Contrate um novo funcionário para servir muitos clientes!" />
+		<text id="dialogwin_featureUnlocked_staff" name="Contrate um(a) funcionário(a) e atenda ainda mais clientes!" />
 		<text id="dialogwin_featureUnlocked_wheeloffortune" name="Ma ôe! Tente sua sorte na roleta!" />
 		<text id="dialogwin_FriendShop_copy" name="Você precisa de {0} amigos para te ajudar na ampliação do seu Café!\nMas você também pode contratar um pedreiro por {1}!" />
 		<text id="dialogwin_FriendShop_title" name="Novos amigos" />
@@ -879,7 +879,7 @@ Duração bronze: {3} horas" />
 		<text id="dialogwin_ingamehelp_1_3" name="No livro de receitas você encontra um índice com todas as receitas e os ingredientes necessários." />
 		<text id="dialogwin_ingamehelp_1_4" name="Os ingredientes necessários para uma receita você encontra no mercado de ingredientes." />
 		<text id="dialogwin_ingamehelp_1_5" name="Quando você tiver todos os ingredientes pode clicar em &quot;cozinhar&quot; para preparar um prato." />
-		<text id="dialogwin_ingamehelp_1_6" name="Quando um prato fica pronto você pode colocá-lo em cima de um balção para serví-lo." />
+		<text id="dialogwin_ingamehelp_1_6" name="Quando um prato fica pronto, você pode colocá-lo em cima de um balcão para servi-lo." />
 		<text id="dialogwin_ingamehelp_1_7" name="Um fogão usado é sujo e precisa ser limpo antes do próximo uso." />
 		<text id="dialogwin_ingamehelp_2_1" name="O que eu devo saber sobre ingredientes?" />
 		<text id="dialogwin_ingamehelp_2_2" name="Aqui você armazena seus ingredientes comprados. Todas as geladeiras tem uma capacidade máxima. Mas é sempre bom comprar para o estoque." />
@@ -887,18 +887,18 @@ Duração bronze: {3} horas" />
 		<text id="dialogwin_ingamehelp_2_4" name="Os ingredientes ás vezes não estão disponíveis. Aqui um entregador pode te ajudar. Por um valor pequeno você sempre tem tudo no restaurante." />
 		<text id="dialogwin_ingamehelp_2_5" name="Esses ingredientes estão sempre disponíveis:" />
 		<text id="dialogwin_ingamehelp_3_1" name="Valores e etc." />
-		<text id="dialogwin_ingamehelp_3_2" name="Você recebe pontos de experiência ao servir pratos. Outras possibilidades são: trabalhar de garçon em outros cafés, cooperações bem sucedidas, prêmios ou servindo bebidas." />
+		<text id="dialogwin_ingamehelp_3_2" name="Você recebe pontos de experiência ao servir pratos. Outras possibilidades são: trabalhar como funcionário(a) em outros cafés, concluir Co-Ops com sucesso, receber prêmios ou servir bebidas." />
 		<text id="dialogwin_ingamehelp_3_3" name="Sua popularidade define quantos clientes te visitam. Sua popularidade aumenta quando os clientes deixam o seu café satisfeitos. Ela também pode baixar quando clientes deixam o seu café insatisfeitos. Clientes ficam satisfeitos quando eles recebem algo para comer." />
-		<text id="dialogwin_ingamehelp_3_4" name="Você recebe Cafédólares através da venda de refeições. Outras possibilidades são: trabalhar como garçon, cooperações bem sucedidas e premiações." />
+		<text id="dialogwin_ingamehelp_3_4" name="Você recebe Cafédólares com a venda de refeições. Outras possibilidades são: trabalhar como funcionário(a) em outros cafés, concluir Co-Ops com sucesso ou conquistar prêmios." />
 		<text id="dialogwin_ingamehelp_3_5" name="Todos os objetos no menu de construção tem um valor de luxo. Esse valor influencia sua popularidade. Quanto mais luxuoso mais popular..." />
 		<text id="dialogwin_ingamehelp_3_6" name="No menu de construção você encontra fogões, balcões, mesas e muitos outros artigos de decoração. Seja criativo!" />
 		<text id="dialogwin_ingamehelp_3_7" name="Se seu café ficar pequeno demais você tem a possibilidade de ampliá-lo para conseguir mais espaço para seus clientes." />
 		<text id="dialogwin_ingamehelp_4_1" name="O que mais preciso saber?" />
 		<text id="dialogwin_ingamehelp_4_2" name="No mercado você conhece outros jogadores, pode procurar por trabalho ou bater papo." />
 		<text id="dialogwin_ingamehelp_4_3" name="Você recebe conquistas para todas as ações possíveis e elas são uma fonte extra de XP e Café dólares." />
-		<text id="dialogwin_ingamehelp_4_4" name="No mercado você pode contratar outros jogadores como garçons ou se oferecer para trabalhar como garçon." />
+		<text id="dialogwin_ingamehelp_4_4" name="No mercado, você pode contratar outros jogadores como funcionários(as) para o seu Café ou trabalhar como funcionário(a) para outros jogadores." />
 		<text id="dialogwin_ingamehelp_4_5" name="Uma cooperação é um projeto culinário que você pode jogar com outros jogadores. Em caso de sucesso existe um prêmio." />
-		<text id="dialogwin_ingamehelp_4_6" name="Seus garçons servem os pratos prontos para os clientes que estão esperando e retiram a louça suja das mesas." />
+		<text id="dialogwin_ingamehelp_4_6" name="Os(as) funcionários(as) do seu Café servem os pratos prontos aos clientes e recolhem a louça suja das mesas." />
 		<text id="dialogwin_ingamehelp_4_7" name="Pratos cozidos que não são colocados logo em um balção estragam." />
 		<text id="dialogwin_ingamehelp_ingredients" name="Ingredientes" />
 		<text id="dialogwin_ingredient_all" name="Tudo" />
@@ -921,7 +921,7 @@ Duração bronze: {3} horas" />
 		<text id="dialogwin_levelup_copy_1" name="Sua recompensa:" />
 		<text id="dialogwin_levelup_copy_2" name="Desbloqueado:" />
 		<text id="dialogwin_levelup_title" name="PRÓXIMO NÍVEL" />
-		<text id="dialogwin_lonelyingredient_copy" name="Seu garçon encontrou uma caixa com um ingrediente misterioso!\n\Dê ele aos seus amigos!" />
+		<text id="dialogwin_lonelyingredient_copy" name="Um(a) funcionário(a) encontrou uma caixa com um ingrediente misterioso!\n\nCompartilhe-o com seus amigos!" />
 		<text id="dialogwin_lonelyingredient_title" name="Surpresa!" />
 		<text id="dialogwin_lonelytip_copy" name="Um cliente te deu uma gorjeta enorme!
 
@@ -942,11 +942,11 @@ Dê um pouco dela aos seus amigos!" />
 		<text id="dialogwin_muffinman_wonbet" name="Gente! Você encontrou o recheio! Jogue de novo depois." />
 		<text id="dialogwin_nomoney_avatarchange" name="Você não tem ouro suficiente para trocar de roupa!" />
 		<text id="dialogwin_nomoney_clean_copy" name="Você não tem Cafédólares suficientes para limpar seu fogão" />
-		<text id="dialogwin_nomoney_copy" name="Opa! Você não tem Cafédólares/ouro suficientes para comprar esse ítem." />
+		<text id="dialogwin_nomoney_copy" name="Opa! Você não tem Cafédólares/ouro suficientes para comprar esse item." />
 		<text id="dialogwin_nomoney_courier" name="Você não tem Cafédólares/ouro suficientes para pagar o serviço de entrega!" />
 		<text id="dialogwin_nomoney_instantcook_copy" name="Você não tem ouro suficiente para terminar de cozinhar agora." />
 		<text id="dialogwin_nomoney_moregold" name="Comprar Cafédólares/ouro" />
-		<text id="dialogwin_nomoney_npchire" name="Você não tem ouro suficiente para contratar um novo garçon!" />
+		<text id="dialogwin_nomoney_npchire" name="Você não tem ouro suficiente para contratar um(a) funcionário(a)!" />
 		<text id="dialogwin_nomoney_ok" name="OK" />
 		<text id="dialogwin_nomoney_title" name="Não há Cafédólares/ouro suficientes" />
 		<text id="dialogwin_noreward_copy" name="Um outro jogador já buscou a recompensa!" />
@@ -965,7 +965,7 @@ Dê um pouco dela aos seus amigos!" />
 		<text id="dialogwin_receivemoney_title" name="Parabéns!" />
 		<text id="dialogwin_refreshfood_btn_clean" name="Limpar" />
 		<text id="dialogwin_refreshfood_btn_refresh" name="Reviver comida" />
-		<text id="dialogwin_refreshfood_title" name="Você gostaria de reviver\nsua\ncomida?" />
+		<text id="dialogwin_refreshfood_title" name="Quer salvar\nseu prato?" />
 		<text id="dialogwin_register_agbs" name="Aceitar termos e condições" />
 		<text id="dialogwin_register_mail" name="E-mail" />
 		<text id="dialogwin_register_password" name="Senha" />
@@ -982,10 +982,7 @@ Dê um pouco dela aos seus amigos!" />
 		<text id="dialogwin_shippingconfirmation_copy1" name="Clique no link do e-mail para retirar o ouro." />
 		<text id="dialogwin_shippingconfirmation_copy2" name="O e-mail ainda não chegou? Pode demorar alguns minutos. Se não tiver nada na pasta de Spam o suporte te ajuda." />
 		<text id="dialogwin_shippingconfirmation_title" name="E-Mail Ouro a caminho!" />
-		<text id="dialogwin_smoothiemakerhelp_copy" name="Aqui você poderá fazer bebidas e serví-las aos seus clientes. Escolha uma bebida e clique em &quot;misturar&quot;.
-
-Para servir uma bebida, só basta clicar em um cliente &quot;com sede&quot; antes dele se sentar.
-Os clientes &quot;com sede&quot; são identificados pelo ícone localizado sobre suas cabeças." />
+		<text id="dialogwin_smoothiemakerhelp_copy" name="Aqui você poderá fazer bebidas e servi-las aos seus clientes. Escolha uma bebida e clique em &quot;misturar&quot;. Para servir uma bebida, basta clicar em um cliente &quot;com sede&quot; antes de ele se sentar. Os clientes &quot;com sede&quot; são identificados pelo ícone sobre suas cabeças." />
 		<text id="dialogwin_smoothiemakerhelp_title" name="Como vender bebidas?" />
 		<text id="dialogwin_smoothiemaker_allserved_copy" name="Você serviu todas as porções!
 Espere até a sua Frosty estar vazia para produzir novas bebidas!" />
@@ -996,17 +993,17 @@ Espere até a sua Frosty estar vazia para produzir novas bebidas!" />
 Prepare algo novo!" />
 		<text id="dialogwin_smoothiemaker_onlyonebuy" name="Você só pode colocar uma Frosty em seu Café!" />
 		<text id="dialogwin_smoothiemaker_txt_title" name="FROSTY" />
-		<text id="dialogwin_staffmanagement_btn_fire" name="Demitir funcionário" />
+		<text id="dialogwin_staffmanagement_btn_fire" name="Demitir" />
 		<text id="dialogwin_staffmanagement_favorite" name="Ocupação?" />
 		<text id="dialogwin_staffmanagement_favorite0" name="Recolher" />
 		<text id="dialogwin_staffmanagement_favorite100" name="Servir" />
 		<text id="dialogwin_staffmanagement_fire" name="Demitir?" />
-		<text id="dialogwin_staffmanagement_renamecopy" name="Dê um novo nome legal ao seu funcionário:" />
+		<text id="dialogwin_staffmanagement_renamecopy" name="Escolha um novo nome para o(a) funcionário(a):" />
 		<text id="dialogwin_staffmanagement_renametitle" name="Renomear?" />
 		<text id="dialogwin_staff_hire" name="Contratar" />
 		<text id="dialogwin_staff_management" name="Gerenciar" />
-		<text id="dialogwin_staff_new" name="Mais" />
-		<text id="dialogwin_staff_title" name="Funcionários" />
+		<text id="dialogwin_staff_new" name="Novo(a) funcionário(a)" />
+		<text id="dialogwin_staff_title" name="Funcionários(as)" />
 		<text id="dialogwin_welcomeback_text" name="Você recebe de presente:{0} ouro" />
 		<text id="dialogwin_welcomeback_text2" name="Você recebe como presente: {0} ouro e 3 ingredientes extravagantes." />
 		<text id="dialogwin_welcomeback_text3" name="" />
@@ -1140,8 +1137,8 @@ Você precisa ter ao menos um prato liberado." />
 		<text id="marketplace_error" name="Mercado" />
 		<text id="marketplace_errorcode_20" name="Infelizmente o mercado está cheio agora, tente novamente mais tarde." />
 		<text id="marketplace_errorcode_21" name="Você se encontra no mercado." />
-		<text id="npcfire_errorcode_1" name="Seu garçon não pôde ser demitido." />
-		<text id="npchire_errorcode_1" name="O novo garçon não pôde ser contratado." />
+		<text id="npcfire_errorcode_1" name="Não foi possível demitir o(a) funcionário(a)." />
+		<text id="npchire_errorcode_1" name="Não foi possível contratar o(a) funcionário(a)." />
 		<text id="npcrename_errorcode_12" name="O nome é inválido!" />
 		<text id="npc_error" name="Atenção!" />
 		<text id="register_error" name="Erro no registro" />
@@ -1162,7 +1159,7 @@ Por favor, desconecte-se." />
 		<text id="useraction_errorcode_63" name="Antes de recolher, leve o prato a um cliente ou de volta ao balcão." />
 		<text id="versioncheck_error" name="Versão antiga!" />
 		<text id="versioncheck_errorcode_1" name="Atualize a página e limpe seu cache." />
-		<text id="waiter_name_invalide" name="Esse nome de garçon não é permitido." />
+		<text id="waiter_name_invalide" name="Esse nome não é permitido para o(a) funcionário(a)." />
 	</error_codes>
 	<feature>
 		<text id="featureDialog_0_text_0" name="Novas decorações para deixar seu Café ainda mais bonito!" />
@@ -1182,7 +1179,7 @@ Por favor, desconecte-se." />
 		<text id="featureDialog_1_text_1" name="Novas decorações na loja!" />
 		<text id="featureDialog_1_text_2" name="Descubra quem mais joga Café!" />
 		<text id="featureDialog_20_text_0" name="Torne seus pratos os melhores com as novas Estrelas!" />
-		<text id="featureDialog_20_text_1" name="Última chance para Pratos de Natal e decorações de inverno!\Só resta mais uma semana!" />
+		<text id="featureDialog_20_text_1" name="Última chance para pratos de Natal e decorações de inverno!\nSó resta mais uma semana!" />
 		<text id="featureDialog_21_text_0" name="Surpreenda seus clientes com pratos novos e deliciosos!" />
 		<text id="featureDialog_22_text_0" name="Novas realizações estão a sua espera, para torná-lo ainda mais bem-sucedido!" />
 		<text id="featureDialog_23_text_0" name="Cozinhar acompanhado é mais divertido! Os novos Co-Ops esperam por você!" />
@@ -1207,7 +1204,7 @@ De agora em diante os ingredientes extravagantes não ocuparão mais nenhum espa
 Então providencie logo um Frosty e mate a sede de seus clientes!" />
 		<text id="featureDialog_33_text_0" name="Descubra o omelete!
 O mais novo e super rápido prato no seu livro de receitas!" />
-		<text id="featureDialog_3_text_0" name="Receba Cafédólares e XP extras com trabalhos de garçon." />
+		<text id="featureDialog_3_text_0" name="Ganhe Cafédólares e XP extras trabalhando em outros cafés!" />
 		<text id="featureDialog_3_text_1" name="Novos pratos deliciosos que irão impressionar seus clientes!" />
 		<text id="featureDialog_4_text_0" name="Conheça novos amigos no mercado!" />
 		<text id="featureDialog_4_text_1" name="Novas decorações de Diner para decorar seu Café mais individualmente!" />
@@ -1363,7 +1360,7 @@ O mais novo e super rápido prato no seu livro de receitas!" />
 		<text id="panelwin_social_noplayerincafe" name="No momento só você está aqui." />
 		<text id="panelwin_social_say" name=":" />
 		<text id="panelwin_social_standardanswer" name="Em breve você poderá bater papo com outros jogadores no seu café!" />
-		<text id="panelwin_social_welcome_marketplace" name="Bem vindo(a)! Clique no quadro negro se você está a procura de trabalho!" />
+		<text id="panelwin_social_welcome_marketplace" name="Boas-vindas! Clique no quadro negro se estiver procurando trabalho!" />
 		<text id="panelwin_social_welcome_mycafe" name="Olá, Chef! Esperamos que você tenha um bom dia! Se você precisar de  qualquer ajuda, entre no nosso Discord e fale com a gente!" />
 		<text id="panelwin_social_writeable" name="Só jogadores registrados a partir do nível 1 podem utilizar o bate-papo." />
 		<text id="capp_cooking_confirm_cancel" name="Cancelar" />
@@ -1386,6 +1383,10 @@ O mais novo e super rápido prato no seu livro de receitas!" />
 		<text id="capp_wheelx10_confirm_cancel" name="Cancelar" />
 		<text id="capp_wheelx10_needgold" name="Você precisa de {0} ouro para girar 10x!" />
 		<text id="capp_mastery_cooked" name="Cozinhados até agora: {0}" />
+		<text id="capp_highscore_active" name="Ativos nos últimos 30 dias" />
+		<text id="capp_waiter_style" name="Mudar estilo" />
+		<text id="capp_waiter_style_copy" name="Para mudar o estilo de um(a) funcionário(a), você precisa acessar o site do Cappuccino. Deseja continuar?" />
+		<text id="capp_waiter_style_open" name="Ir para o site" />
 		<text id="panelwin_deco_sort_default" name="Ordenar: Padrão" />
 		<text id="panelwin_deco_sort_newest" name="Itens recentes" />
 		<text id="panelwin_deco_sort_cash_asc" name="Preço (Dinheiro): menor para maior" />
@@ -2303,7 +2304,6 @@ O mais novo e super rápido prato no seu livro de receitas!" />
 		<text id="preparestep_ratatouille_rosemary" name="picar alecrim" />
 		<text id="preparestep_hotcherryricepudding_cinnamon" name="moer canela" />
 		<text id="preparestep_coconutcake_vanilla" name="scrape out vanilla" />
-		<text id="preparestep_fancy_coconutcake_vanilla" name="raspar baunilha" />
 		<text id="preparestep_paodequeijo_rosemary" name="picar alecrim" />
 		<text id="preparestep_baiaodedois_coriander" name="jogar coentro" />
 		<text id="preparestep_bakedalaska_vanilla" name="misturar baunilha" />
@@ -2853,7 +2853,7 @@ O mais novo e super rápido prato no seu livro de receitas!" />
 		<mail>
 			<text id="mail_invite_friend" name="Oi %s!&lt;br /&gt;&lt;br /&gt;Eu acabei de descobrir o jogo online &quot;Cappuccino&quot;.&lt;br /&gt;&lt;br /&gt;Através desse link você chega diretamente ao jogo:&lt;br /&gt;http://www.Cappuccinostudios.com/cafe/&lt;br /&gt;&lt;br /&gt;Inscreva-se através do link para montar gratuitamente seu próprio Café no &quot;Cappuccino&quot;.&lt;br /&gt;&lt;br /&gt;Descubra como é ter seu próprio Café. Cozinhe deliciosos pratos, sirva seus clientes e monte um Café do seu gosto!&lt;br /&gt;&lt;br /&gt;Divirta-se jogando e saudações, %s" />
 			<text id="mail_lost_pw" name="Olá %s!&lt;br /&gt;&lt;br /&gt;Você está recebendo esse e-mail automático se você pediu uma nova senha.&lt;br /&gt;Sua senha é: %s&lt;br /&gt;&lt;br /&gt;Através desse link você chega diretamente ao jogo:&lt;br /&gt;http://www.Cappuccinostudios.com/cafe/&lt;br /&gt;Em caso de perguntas e problemas favor contactar support@Cappuccinostudios.com&lt;br /&gt;&lt;br /&gt;Divirta-se jogando!&lt;br /&gt;&lt;br /&gt;É o que deseja o time da&lt;br /&gt;Cappuccinostudios.com" />
-			<text id="mail_registration" name="Olá,&lt;br /&gt;&lt;br /&gt;muito obrigado pela sua inscrição e seja bem vindo ao &quot;Cappuccino Café&quot;.&lt;br /&gt;&lt;br /&gt;Você pode fazer seu loggin a qualquer momento com os seguintes dados:&lt;br /&gt;E-Mail: %s&lt;br /&gt;senha: %s&lt;br /&gt;&lt;br /&gt;Através desse link você chega diretamente ao jogo:&lt;br /&gt;http://www.Cappuccinostudios.com/cafe/&lt;br /&gt;&lt;br /&gt;Em caso de perguntas e problemas favor contactar support@Cappuccinostudios.com&lt;br /&gt;&lt;br /&gt;Divirta-se jogando!&lt;br /&gt;&lt;br /&gt;É o que deseja o time da&lt;br /&gt;Cappuccinostudios.com" />
+			<text id="mail_registration" name="Olá,&lt;br /&gt;&lt;br /&gt;agradecemos pela sua inscrição e damos as boas-vindas ao &quot;Cappuccino Café&quot;.&lt;br /&gt;&lt;br /&gt;Você pode fazer seu login a qualquer momento com os seguintes dados:&lt;br /&gt;E-Mail: %s&lt;br /&gt;senha: %s&lt;br /&gt;&lt;br /&gt;Através desse link você chega diretamente ao jogo:&lt;br /&gt;http://www.Cappuccinostudios.com/cafe/&lt;br /&gt;&lt;br /&gt;Em caso de perguntas e problemas favor contactar support@Cappuccinostudios.com&lt;br /&gt;&lt;br /&gt;Divirta-se jogando!&lt;br /&gt;&lt;br /&gt;É o que deseja o time da&lt;br /&gt;Cappuccinostudios.com" />
 		</mail>
 		<misc>
 			<text id="marketplace" name="Mercado" />
@@ -2882,12 +2882,12 @@ O mais novo e super rápido prato no seu livro de receitas!" />
 		<text id="tt_Basic_Achievement_Differentdishes" name="Número de diferentes pratos preparados" />
 		<text id="tt_Basic_Achievement_Earnedchips" name="Cafédólares ganhos" />
 		<text id="tt_Basic_Achievement_Fancycount" name="Número de ingredientes especiais utilizados" />
-		<text id="tt_Basic_Achievement_Firenpc" name="Quantidade de garçons demitidos" />
+		<text id="tt_Basic_Achievement_Firenpc" name="Número de funcionários(as) demitidos(as)" />
 		<text id="tt_Basic_Achievement_Instantcount" name="Número de pratos instantâneos preparados" />
-		<text id="tt_Basic_Achievement_Jobclean" name="Pratos limpos em trabalhos de garçom" />
-		<text id="tt_Basic_Achievement_Jobserve" name="Pratos servidos em trabalhos como garçom" />
+		<text id="tt_Basic_Achievement_Jobclean" name="Pratos limpos ao trabalhar em outros cafés" />
+		<text id="tt_Basic_Achievement_Jobserve" name="Pratos servidos ao trabalhar em outros cafés" />
 		<text id="tt_Basic_Achievement_Masteies" name="Número de estrelas alcançadas" />
-		<text id="tt_Basic_Achievement_Masteriesgold" name="Quantidade de estrelas de ouro conseguida" />
+		<text id="tt_Basic_Achievement_Masteriesgold" name="Quantidade de estrelas de ouro conquistadas" />
 		<text id="tt_Basic_Achievement_Muffinmancash" name="Cafédólares ganhos no Homem Muffin" />
 		<text id="tt_Basic_Achievement_Muffinmangold" name="Ouro ganho no Homem Muffin" />
 		<text id="tt_Basic_Achievement_Overcookedfoods" name="Quantidade de pratos estragados" />
@@ -2912,7 +2912,7 @@ O mais novo e super rápido prato no seu livro de receitas!" />
 		<text id="tt_CafeActionPanel_btn_ingredientshop" name="Ingredientes" />
 		<text id="tt_CafeActionPanel_btn_market" name="Mercado" />
 		<text id="tt_CafeActionPanel_btn_owncafe" name="Meu Café" />
-		<text id="tt_CafeActionPanel_btn_staff" name="Funcionários" />
+		<text id="tt_CafeActionPanel_btn_staff" name="Funcionários(as)" />
 		<text id="tt_CafeAvatarCreationDialog_btn_bottoms" name="Calças" />
 		<text id="tt_CafeAvatarCreationDialog_btn_boy" name="Menino" />
 		<text id="tt_CafeAvatarCreationDialog_btn_girl" name="Menina" />
@@ -3006,7 +3006,7 @@ na roda da fortuna!" />
 		<text id="tt_CafeSocialPanel_btn_chat" name="Bate-papo" />
 		<text id="tt_CafeSocialPanel_btn_findbuddies" name="Convidar amigos" />
 		<text id="tt_CafeSocialPanel_btn_muteplayer" name="Mudo" />
-		<text id="tt_CafeStaffDialog_rename" name="Mudar nome do garçon" />
+		<text id="tt_CafeStaffDialog_rename" name="Novo nome para o(a) funcionário(a)" />
 		<text id="tt_CafeUserStatePanel_btn_adddollar" name="Adicionar Cafédólares/ouro" />
 		<text id="tt_CafeUserStatePanel_btn_refill" name="Recarregar permissões de trabalho" />
 		<text id="tt_CafeUserStatePanel_xpMouseOverlay" name="{0} XP até o próximo nível" />
@@ -3028,13 +3028,13 @@ na roda da fortuna!" />
 		<text id="tut_cookmeal_copy" name="Agora vamos ao que interessa! \nMostre à salada o que você sabe!" />
 		<text id="tut_cookopenshop_copy" name="Aqui estão os pratos com informações sobre ingredientes necessários, tempo de preparo e lucro.\nOh não! Você não tem mais cebolas para a salada - mas você pode comprar algumas." />
 		<text id="tut_cookpreparecook_copy" name="O mais importante é a comida. Vamos preparar uma salada. Clique no fogão!" />
-		<text id="tut_instantcook2_copy" name="Utilize &apos;terminar de cozinhar agora&apos;.\nIsso custa dinheiro e extremamente prático." />
+		<text id="tut_instantcook2_copy" name="Utilize &#x27;terminar de cozinhar agora&#x27;.\nIsso custa ouro, mas é extremamente prático." />
 		<text id="tut_instantcook_copy" name="Normalmente a salada demora três minutos até ficar pronta. Porém existe a possibilidade de encurtar esse tempo, coisa que vamos fazer agora." />
 		<text id="tut_preparesteps_copy" name="Clique algumas vezes no fogão para seguir os passos de preparo." />
 		<text id="tut_servedish_copy" name="Muito bem!\nAgora você só precisa servir a comida.\nAs dez porções não vão durar muito tempo, por isso não se esqueça de providenciar mais." />
-		<text id="tut_start_copy" name="Bem vindo ao seu Café, {0}!\nEssa introdução curta vai te ajudar a entender o mundo maravilhoso da gastronomia." />
+		<text id="tut_start_copy" name="Boas-vindas ao seu Café, {0}!\nEssa breve introdução vai ajudar você a conhecer o maravilhoso mundo da gastronomia." />
 		<text id="tut_title" name="Instruções!" />
-		<text id="tut_welcome_title" name="Bem vindo!" />
+		<text id="tut_welcome_title" name="Boas-vindas!" />
 	</tutorial>
 	<generic_flash>
 		<alert>
@@ -3316,8 +3316,7 @@ Caso tenha dúvidas sobre o bloqueio, dirija-se ao suporte." />
 			<text id="generic_register_unlock" name="Desbloquear esta função!" />
 		</register>
 		<report>
-			<text id="generic_report_muted_badword1_copy" name="Você digitou um termo proibido! O contexto dessa conversa foi automaticamente reportado à administração. Em caso de erro, será desconsiderado. Motivo: {0}
-Motivo {0}" />
+			<text id="generic_report_muted_badword1_copy" name="Você digitou um termo proibido! O contexto dessa conversa foi automaticamente reportado à administração. Em caso de erro, será desconsiderado. Motivo: {0}" />
 			<text id="generic_report_muted_badword2_copy" name="Você está impedido de utilizar o bate-papo nas próximas {0} horas por comportamento proibido repetido. Motivo: {1}" />
 			<text id="generic_report_muted_domain1" name="Não há endereços de internet no bate-papo!" />
 			<text id="generic_report_muted_reported_copy" name="Vários jogadores queixaram-se sobre você. Você não poderá utilizar o bate-papo nas próximas {0} horas. Motivo {1}" />
