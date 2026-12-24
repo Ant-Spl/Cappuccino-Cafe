@@ -761,7 +761,7 @@
 		<text id="dialogwin_avatarcreate_woman" />
 		<text id="dialogwin_avatarnameselect_copy" name="Name is already taken. Suggestions:" />
 		<text id="dialogwin_avatarnameselect_title" name="Oops!" />
-		<text id="dialogwin_avatar_btn_random" name="Coincidence" />
+		<text id="dialogwin_avatar_btn_random" name="Random" />
 		<text id="dialogwin_bonus_copy_achievement" name="You reached level {0} of this achievement! Congratulations!" />
 		<text id="dialogwin_bonus_copy_counter" name="You can now buy an additional counter." />
 		<text id="dialogwin_bonus_copy_dish" name="New recipes have been unlocked for you:" />
@@ -1205,12 +1205,12 @@
 		<text id="limitedfeatureDialog_14_copy_1" name="2 DAYS LEFT!" />
 		<text id="limitedfeatureDialog_15_copy_0" name="Buy your Halloween decorations now! Limited time only!" />
 		<text id="limitedfeatureDialog_15_copy_1" name="TODAY ONLY!" />
-		<text id="limitedfeatureDialog_2_copy_0" name="Buy your Halloween decorations now! Limited time only!" />
-		<text id="limitedfeatureDialog_3_copy_0" name="Winter is coming to an end! Soon the winter decorations won't be available any longer!" />
-		<text id="limitedfeatureDialog_5_copy_0" name="Buy your Easter decorations! Available for limited time only!" />
-		<text id="limitedfeatureDialog_time" name="{0} DAYS LEFT!" />
+		<text id="limitedfeatureDialog_2_copy_0" name="Get in the spooky Halloween spirit! \nLimited time only!" />
+		<text id="limitedfeatureDialog_3_copy_0" name="Christmas items available! \nLimited time only!" />
+		<text id="limitedfeatureDialog_5_copy_0" name="It's a beautiful time for Easter items! \nAvailable for limited time only!" />
+		<text id="limitedfeatureDialog_time" name="{0} DAY(S) LEFT!" />
 		<text id="limitedfeatureDialog_time_single" name="TODAY ONLY!" />
-		<text id="limitedfeatureDialog_title" name="WATCH OUT!" />
+		<text id="limitedfeatureDialog_title" name="CHECK IT OUT!" />
 	</feature>
 	<feeds>
 		<text id="descriptionfeedcafe" name="I just installed Cappuccino Café. Would you also like to open your own café and prepare delicious meals? Then come and have a look!" />
@@ -1341,7 +1341,7 @@
 		<text id="panelwin_social_say" name=":" />
 		<text id="panelwin_social_standardanswer" name="Soon you will be able to chat with other players in your café!" />
 		<text id="panelwin_social_welcome_marketplace" name="Welcome! Click onto the black board if you are looking for a job!" />
-		<text id="panelwin_social_welcome_mycafe" name="Hey there, Chef! We hope you have a great time! If you need help, need to report a player or have a question, join our Discord and contact us!" />
+		<text id="panelwin_social_welcome_mycafe" name="Hey there, Chef! We hope you have a great time! If you need any help, join our Discord and contact us!" />
 		<text id="panelwin_social_writeable" name="You need to register and reach level 1 to use the chat." />
 		<text id="capp_cooking_confirm_cancel" name="Cancel" />
 		<text id="capp_dekoshop_buy_multiple_copy" name="Purchase directly into your furniture inventory." />
@@ -3284,7 +3284,7 @@
 			<text id="generic_register_unlock" name="Unlock this function!" />
 		</register>
 		<report>
-			<text id="generic_report_muted_badword1_copy" name="You tried to type in a word that is not allowed. The context of this chat was automatically reported to the admin team. If this was a mistake, nothing will happen. Be nice! Reason: {0}" />
+			<text id="generic_report_muted_badword1_copy" name="You tried to type in a word that is not allowed. The context of this chat was automatically reported to the admin team. If this was a false positive, nothing will happen. Reason: {0}" />
 			<text id="generic_report_muted_badword2_copy" name="You cannot use the chat function for the next {0} due to repeated misconduct. Reason: {1}" />
 			<text id="generic_report_muted_domain1" name="Don't write any URLs in the chat!" />
 			<text id="generic_report_muted_reported_copy" name="Several players have complained about you. You are being blocked from the chat for the next {0}. Reason: {1}" />

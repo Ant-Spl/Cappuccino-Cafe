@@ -762,7 +762,7 @@ Se você estocá-la, as porções existentes serão perdidas!" />
 		<text id="dialogwin_avatarcreate_woman" />
 		<text id="dialogwin_avatarnameselect_copy" name="Esse nome já foi dado. Sugestões:" />
 		<text id="dialogwin_avatarnameselect_title" name="Opa!" />
-		<text id="dialogwin_avatar_btn_random" name="coincidência" />
+		<text id="dialogwin_avatar_btn_random" name="Aleatório" />
 		<text id="dialogwin_bonus_copy_achievement" name="Você alcançou o nível {0} dessa conquista! Parabéns!" />
 		<text id="dialogwin_bonus_copy_counter" name="Você pode comprar um novo balcão." />
 		<text id="dialogwin_bonus_copy_dish" name="Novas receitas foram desbloqueadas:" />
@@ -1228,11 +1228,10 @@ O mais novo e super rápido prato no seu livro de receitas!" />
 		<text id="limitedfeatureDialog_14_copy_1" name="MAIS 2 DIAS!" />
 		<text id="limitedfeatureDialog_15_copy_0" name="Compre agora decorações de Halloween! \nPor tempo limitado!" />
 		<text id="limitedfeatureDialog_15_copy_1" name="APENAS HOJE!" />
-		<text id="limitedfeatureDialog_2_copy_0" name="Comprar decoração de Halloween agora!\nDisponível por tempo limitado!" />
-		<text id="limitedfeatureDialog_3_copy_0" name="O inverno está acabando! As decorações de inverno estarão disponíveis por pouco tempo!" />
-		<text id="limitedfeatureDialog_5_copy_0" name="Compre sua decoração de Páscoa! 
-Apenas disponível por tempo limitado!" />
-		<text id="limitedfeatureDialog_time" name="AINDA {0} DIAS!" />
+		<text id="limitedfeatureDialog_2_copy_0" name="O Halloween chegou, vamos decorar!\nDisponível por tempo limitado!" />
+		<text id="limitedfeatureDialog_3_copy_0" name="É época de Natal! \nOs itens festivos estão disponíveis por tempo limitado!" />
+		<text id="limitedfeatureDialog_5_copy_0" name="A Páscoa chegou no seu Café! \nDisponível por tempo limitado!" />
+		<text id="limitedfeatureDialog_time" name="{0} DIA(S) RESTANTE(S)!" />
 		<text id="limitedfeatureDialog_time_single" name="APENAS HOJE!" />
 		<text id="limitedfeatureDialog_title" name="IMPERDÍVEL!" />
 	</feature>
@@ -1364,8 +1363,8 @@ Apenas disponível por tempo limitado!" />
 		<text id="panelwin_social_noplayerincafe" name="No momento só você está aqui." />
 		<text id="panelwin_social_say" name=":" />
 		<text id="panelwin_social_standardanswer" name="Em breve você poderá bater papo com outros jogadores no seu café!" />
-		<text id="panelwin_social_welcome_marketplace" name="Bem vindo! Clique no quadro negro se você está a procura de trabalho!" />
-		<text id="panelwin_social_welcome_mycafe" name="Olá, Chef! Esperamos que você tenha um bom dia! Se você precisar de ajuda, quiser reportar alguém ou tem uma pergunta, entre no nosso Discord e fale com a gente!" />
+		<text id="panelwin_social_welcome_marketplace" name="Bem vindo(a)! Clique no quadro negro se você está a procura de trabalho!" />
+		<text id="panelwin_social_welcome_mycafe" name="Olá, Chef! Esperamos que você tenha um bom dia! Se você precisar de  qualquer ajuda, entre no nosso Discord e fale com a gente!" />
 		<text id="panelwin_social_writeable" name="Só jogadores registrados a partir do nível 1 podem utilizar o bate-papo." />
 		<text id="capp_cooking_confirm_cancel" name="Cancelar" />
 		<text id="capp_dekoshop_buy_multiple_copy" name="Comprar diretamente para o inventário de móveis." />
@@ -1383,7 +1382,7 @@ Apenas disponível por tempo limitado!" />
 		<text id="capp_wheelx10_confirm_title" name="Girar 10x?" />
 		<text id="capp_wheelx10_confirm_copy" name="Quer mesmo girar 10 vezes?" />
 		<text id="capp_wheelx10_confirm_note" name="(Essa confirmação vai aparecer apenas uma vez por sessão, para evitar cliques acidentais.)" />
-		<text id="capp_wheelx10_confirm_button" name="Girar x10!" />
+		<text id="capp_wheelx10_confirm_button" name="Girar 10x!" />
 		<text id="capp_wheelx10_confirm_cancel" name="Cancelar" />
 		<text id="capp_wheelx10_needgold" name="Você precisa de {0} ouro para girar 10x!" />
 		<text id="capp_mastery_cooked" name="Cozinhados até agora: {0}" />
@@ -2230,8 +2229,8 @@ Apenas disponível por tempo limitado!" />
 		<text id="preparestep_ricepudding_cookfest" name="usar ingredientes rápidos" />
 		<text id="preparestep_maplepancakes_cookfest" name="usar ingredientes rápidos" />
 		<text id="preparestep_maplepancakes_maplesyrup" name="provar xarope" />
-		<text id="preparestep_cookieswithmilk_milk" name="Esquentar leite" />
-		<text id="preparestep_cookieswithmilk_cookies" name="Arrumar biscoitos" />
+		<text id="preparestep_cookieswithmilk_milk" name="esquentar leite" />
+		<text id="preparestep_cookieswithmilk_cookies" name="arrumar biscoitos" />
 		<text id="preparestep_cookieswithmilk_cookfest" name="usar ingredientes mágicos" />
 		<text id="preparestep_bananasmoothie_banana" name="descascar bananas" />
 		<text id="preparestep_bananasmoothie_milk" name="adicionar leite" />
@@ -3317,7 +3316,7 @@ Caso tenha dúvidas sobre o bloqueio, dirija-se ao suporte." />
 			<text id="generic_register_unlock" name="Desbloquear esta função!" />
 		</register>
 		<report>
-			<text id="generic_report_muted_badword1_copy" name="Você tentou falar algo que não pode! O contexto dessa conversa foi automaticamente reportado à administração. Caso for erro, será desconsiderado. Motivo: {0}
+			<text id="generic_report_muted_badword1_copy" name="Você digitou um termo proibido! O contexto dessa conversa foi automaticamente reportado à administração. Em caso de erro, será desconsiderado. Motivo: {0}
 Motivo {0}" />
 			<text id="generic_report_muted_badword2_copy" name="Você está impedido de utilizar o bate-papo nas próximas {0} horas por comportamento proibido repetido. Motivo: {1}" />
 			<text id="generic_report_muted_domain1" name="Não há endereços de internet no bate-papo!" />
