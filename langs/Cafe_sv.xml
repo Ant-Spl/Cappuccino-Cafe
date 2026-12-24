@@ -1368,6 +1368,10 @@
 		<text id="capp_wheelx10_confirm_cancel" name="Cancel" />
 		<text id="capp_wheelx10_needgold" name="You need {0} gold to spin x10" />
 		<text id="capp_mastery_cooked" name="Cooked: {0}" />
+		<text id="capp_highscore_active" name="Active in the last 30 days" />
+		<text id="capp_waiter_style" name="Change style" />
+		<text id="capp_waiter_style_copy" name="To change your worker&apos;s style, you&apos;ll need to visit Cappuccino&apos;s website. Would you like to continue?" />
+		<text id="capp_waiter_style_open" name="Go to the website" />
 		<text id="panelwin_deco_sort_default" name="Sort: Default" />
 		<text id="panelwin_deco_sort_newest" name="Newest released" />
 		<text id="panelwin_deco_sort_cash_asc" name="Price (Cash): low to high" />
