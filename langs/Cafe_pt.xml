@@ -1002,7 +1002,7 @@ Prepare algo novo!" />
 		<text id="dialogwin_staffmanagement_renametitle" name="Renomear?" />
 		<text id="dialogwin_staff_hire" name="Contratar" />
 		<text id="dialogwin_staff_management" name="Gerenciar" />
-		<text id="dialogwin_staff_new" name="Novo(a) funcionário(a)" />
+		<text id="dialogwin_staff_new" name="Novo(a)" />
 		<text id="dialogwin_staff_title" name="Funcionários(as)" />
 		<text id="dialogwin_welcomeback_text" name="Você recebe de presente:{0} ouro" />
 		<text id="dialogwin_welcomeback_text2" name="Você recebe como presente: {0} ouro e 3 ingredientes extravagantes." />
@@ -1228,7 +1228,7 @@ O mais novo e super rápido prato no seu livro de receitas!" />
 		<text id="limitedfeatureDialog_2_copy_0" name="O Halloween chegou, vamos decorar!\nDisponível por tempo limitado!" />
 		<text id="limitedfeatureDialog_3_copy_0" name="É época de Natal! \nOs itens festivos estão disponíveis por tempo limitado!" />
 		<text id="limitedfeatureDialog_5_copy_0" name="A Páscoa chegou no seu Café! \nDisponível por tempo limitado!" />
-		<text id="limitedfeatureDialog_time" name="{0} DIA(S) RESTANTE(S)!" />
+		<text id="limitedfeatureDialog_time" name="FALTAM {0} DIA(S)!" />
 		<text id="limitedfeatureDialog_time_single" name="APENAS HOJE!" />
 		<text id="limitedfeatureDialog_title" name="IMPERDÍVEL!" />
 	</feature>
@@ -1384,6 +1384,21 @@ O mais novo e super rápido prato no seu livro de receitas!" />
 		<text id="capp_wheelx10_needgold" name="Você precisa de {0} ouro para girar 10x!" />
 		<text id="capp_mastery_cooked" name="Cozinhados até agora: {0}" />
 		<text id="capp_highscore_active" name="Ativos nos últimos 30 dias" />
+		<text id="capp_profile_choose_achievement" name="Escolher uma conquista" />
+		<text id="capp_profile_close" name="Fechar" />
+		<text id="capp_profile_edit" name="Editar perfil" />
+		<text id="capp_profile_error_save" name="Não foi possível salvar este perfil." />
+		<text id="capp_profile_error_wait" name="Aguarde um momento e tente novamente." />
+		<text id="capp_profile_favourite_coop" name="Co-Op favorita" />
+		<text id="capp_profile_favourite_dish" name="Prato favorito" />
+		<text id="capp_profile_featured_achievement" name="Conquista em destaque" />
+		<text id="capp_profile_no_achievements" name="Você ainda não obteve nenhuma conquista." />
+		<text id="capp_profile_none_chosen" name="Nada selecionado ainda" />
+		<text id="capp_profile_pick_achievement" name="Escolha uma conquista para destacar" />
+		<text id="capp_profile_pick_coop" name="Escolha sua Co-Op favorita" />
+		<text id="capp_profile_pick_dish" name="Escolha seu prato favorito" />
+		<text id="capp_profile_save" name="Salvar" />
+		<text id="capp_profile_show_mastery" name="Mostrar estrelas de maestria no meu perfil" />
 		<text id="capp_waiter_style" name="Mudar estilo" />
 		<text id="capp_waiter_style_copy" name="Para mudar o estilo de um(a) funcionário(a), você precisa acessar o site do Cappuccino. Deseja continuar?" />
 		<text id="capp_waiter_style_open" name="Ir para o site" />
@@ -3028,7 +3043,7 @@ na roda da fortuna!" />
 		<text id="tut_cookmeal_copy" name="Agora vamos ao que interessa! \nMostre à salada o que você sabe!" />
 		<text id="tut_cookopenshop_copy" name="Aqui estão os pratos com informações sobre ingredientes necessários, tempo de preparo e lucro.\nOh não! Você não tem mais cebolas para a salada - mas você pode comprar algumas." />
 		<text id="tut_cookpreparecook_copy" name="O mais importante é a comida. Vamos preparar uma salada. Clique no fogão!" />
-		<text id="tut_instantcook2_copy" name="Utilize &apos;terminar de cozinhar agora&apos;.\nIsso custa ouro, mas é extremamente prático." />
+		<text id="tut_instantcook2_copy" name="Utilize &#x27;terminar de cozinhar agora&#x27;.\nIsso custa ouro, mas é extremamente prático." />
 		<text id="tut_instantcook_copy" name="Normalmente a salada demora três minutos até ficar pronta. Porém existe a possibilidade de encurtar esse tempo, coisa que vamos fazer agora." />
 		<text id="tut_preparesteps_copy" name="Clique algumas vezes no fogão para seguir os passos de preparo." />
 		<text id="tut_servedish_copy" name="Muito bem!\nAgora você só precisa servir a comida.\nAs dez porções não vão durar muito tempo, por isso não se esqueça de providenciar mais." />
