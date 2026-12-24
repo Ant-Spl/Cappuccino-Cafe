@@ -1366,6 +1366,21 @@
 		<text id="capp_wheelx10_needgold" name="You need {0} gold to spin x10" />
 		<text id="capp_mastery_cooked" name="Cooked: {0}" />
 		<text id="capp_highscore_active" name="Active in the last 30 days" />
+		<text id="capp_profile_choose_achievement" name="Choose an achievement" />
+		<text id="capp_profile_close" name="Close" />
+		<text id="capp_profile_edit" name="Edit profile" />
+		<text id="capp_profile_error_save" name="This profile could not be saved." />
+		<text id="capp_profile_error_wait" name="Please wait a moment and try again." />
+		<text id="capp_profile_favourite_coop" name="Favourite co-op" />
+		<text id="capp_profile_favourite_dish" name="Favourite dish" />
+		<text id="capp_profile_featured_achievement" name="Featured achievement" />
+		<text id="capp_profile_no_achievements" name="You have not earned any achievements yet." />
+		<text id="capp_profile_none_chosen" name="None chosen yet" />
+		<text id="capp_profile_pick_achievement" name="Choose a featured achievement" />
+		<text id="capp_profile_pick_coop" name="Choose your favourite co-op" />
+		<text id="capp_profile_pick_dish" name="Choose your favourite dish" />
+		<text id="capp_profile_save" name="Save" />
+		<text id="capp_profile_show_mastery" name="Show mastery stars on my profile" />
 		<text id="capp_waiter_style" name="Change style" />
 		<text id="capp_waiter_style_copy" name="To change your worker&apos;s style, you&apos;ll need to visit Cappuccino&apos;s website. Would you like to continue?" />
 		<text id="capp_waiter_style_open" name="Go to the website" />
