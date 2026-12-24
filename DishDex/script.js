@@ -805,6 +805,7 @@ const SORT_OPTIONS = [
 
 let allDishRecords = [];
 let allIngredientRecords = [];
+let ingredientRecordById = new Map();
 let cafeTextById = new Map();
 let allCoopRecords = [];
 const DISH_CALCULATOR_MAX_INGREDIENTS = 5;
@@ -832,6 +833,7 @@ async function main() {
     setupNavigation();
     setupDataActions();
     setupClassicDishTooltip();
+    setupIngredientIconTooltips();
     setupDishCalculator();
     applyUiLanguage();
 
@@ -1575,6 +1577,7 @@ async function loadDishRecords(languageCode) {
       events: Number(getAttr(node, 'events') || 0)
     };
   }).filter(item => item.id).sort((a, b) => a.name.localeCompare(b.name));
+  ingredientRecordById = new Map(allIngredientRecords.map(item => [item.id, item]));
 
   const records = dishNodes.map((node, sourceIndex) => {
     const dishId = getAttr(node, 'id');
@@ -1960,6 +1963,100 @@ function portionMetricStackHtml(value, perMin) {
   `;
 }
 
+// The recipe icons use dish requirement IDs, not translated names or filenames.
+// Unknown or missing images fall back to their translated ingredient names.
+function recipeIngredientIconsHtml(record) {
+  const items = record?.requirementItems || [];
+  if (!items.length) return '<span>—</span>';
+
+  const buttons = items.map(item => {
+    const id = String(item.id || '');
+    const ingredient = ingredientRecordById.get(id);
+    const ingredientName = ingredient?.name || `Unknown Item ${id}`;
+    const quantity = Number(item.amount) || 0;
+    const accessibleName = escapeHtml(`${ingredientName} ×${quantity}`);
+    const safeName = escapeHtml(ingredientName);
+    const safeQuantity = escapeHtml(String(quantity));
+    const isFancy = ingredient?.category === 'fancy';
+    const isEvent = Number(ingredient?.events || 0) !== 0;
+    const kind = isFancy ? ' ingredient-icon-fancy' : isEvent ? ' ingredient-icon-event' : '';
+    // Only numeric IDs may become file paths. Keep text fallback for unexpected IDs.
+    const hasValidId = /^\d{1,6}$/.test(id);
+    const artwork = hasValidId
+      ? `<img class="ingredient-icon-image" src="./ingredients/${id}.png" alt="" loading="lazy" decoding="async"><span class="ingredient-icon-fallback" hidden>${safeName}</span>`
+      : `<span class="ingredient-icon-fallback">${safeName}</span>`;
+    return `<button type="button" class="ingredient-icon-chip${kind}" data-ingredient-icon data-ingredient-name="${safeName}" aria-label="${accessibleName}" aria-expanded="false">${artwork}<span class="ingredient-icon-quantity">×${safeQuantity}</span></button>`;
+  });
+  return `<span class="recipe-ingredient-icons" role="group" aria-label="${escapeHtml(t('ingredientDetails'))}">${buttons.join('')}</span>`;
+}
+
+function setupIngredientIconTooltips() {
+  const tooltip = document.createElement('div');
+  tooltip.className = 'ingredient-name-tooltip hidden';
+  tooltip.setAttribute('role', 'tooltip');
+  document.body.appendChild(tooltip);
+  let active = null;
+  let pinned = false;
+
+  const close = () => {
+    if (active) active.setAttribute('aria-expanded', 'false');
+    active = null;
+    pinned = false;
+    tooltip.classList.add('hidden');
+  };
+  const show = (button, pin = false) => {
+    if (active && active !== button) active.setAttribute('aria-expanded', 'false');
+    active = button;
+    pinned = pin;
+    // Attribute is text-only, so accented/localized names cannot inject markup.
+    tooltip.textContent = button.getAttribute('aria-label') || button.getAttribute('data-ingredient-name') || '';
+    tooltip.classList.remove('hidden');
+    button.setAttribute('aria-expanded', 'true');
+    const rect = button.getBoundingClientRect();
+    const tip = tooltip.getBoundingClientRect();
+    const left = Math.max(8, Math.min(window.innerWidth - tip.width - 8, rect.left + (rect.width - tip.width) / 2));
+    const above = rect.top - tip.height - 9;
+    tooltip.style.left = `${left}px`;
+    tooltip.style.top = `${above >= 8 ? above : Math.min(window.innerHeight - tip.height - 8, rect.bottom + 9)}px`;
+  };
+
+  // Image error events don't bubble; use capture to support dynamically rendered rows.
+  document.addEventListener('error', event => {
+    const image = event.target;
+    if (!(image instanceof HTMLImageElement) || !image.classList.contains('ingredient-icon-image')) return;
+    image.hidden = true;
+    const fallback = image.nextElementSibling;
+    if (fallback?.classList.contains('ingredient-icon-fallback')) fallback.hidden = false;
+    image.closest('.ingredient-icon-chip')?.classList.add('ingredient-icon-unavailable');
+  }, true);
+  document.addEventListener('pointerover', event => {
+    const button = event.target.closest?.('[data-ingredient-icon]');
+    if (button && !pinned) show(button);
+  });
+  document.addEventListener('pointerout', event => {
+    const button = event.target.closest?.('[data-ingredient-icon]');
+    if (button && active === button && !pinned && !button.contains(event.relatedTarget)) close();
+  });
+  document.addEventListener('focusin', event => {
+    const button = event.target.closest?.('[data-ingredient-icon]');
+    if (button && !pinned) show(button);
+  });
+  document.addEventListener('focusout', event => {
+    if (event.target === active && !pinned) close();
+  });
+  document.addEventListener('click', event => {
+    const button = event.target.closest?.('[data-ingredient-icon]');
+    if (!button) { if (pinned) close(); return; }
+    if (button === active && pinned) close();
+    else show(button, true);
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && active) close();
+  });
+  window.addEventListener('scroll', () => { if (active) close(); }, true);
+  window.addEventListener('resize', () => { if (active) close(); });
+}
+
 function ingredientDetailsRowHtml(record, colspan, rowClass = '') {
   if (!getSettings().showIngredients || !record) return '';
   return `
@@ -1967,7 +2064,7 @@ function ingredientDetailsRowHtml(record, colspan, rowClass = '') {
       <td colspan="${number(colspan)}">
         <div class="ingredient-detail-content">
           <strong>${escapeHtml(t('ingredientDetails'))}:</strong>
-          <span>${escapeHtml(record.requirements || '—')}</span>
+          ${recipeIngredientIconsHtml(record)}
           <span class="ingredient-cost"><strong>${escapeHtml(t('ingredientCost'))}:</strong> ${valueWithIconHtml('cash', record.ingredientCost)}</span>
         </div>
       </td>
@@ -2138,7 +2235,7 @@ function renderDishCards(containerId, records, fallbackType) {
       typeLabel = isHolidayDishActive(record, new Date()) ? t('holidayActive') : t('holidayInactive');
     }
     const ingredientLine = getSettings().showIngredients
-      ? `<p class="dish-card-ingredients"><strong>${escapeHtml(t('ingredientDetails'))}:</strong> ${escapeHtml(record.requirements || '—')} · <strong>${escapeHtml(t('ingredientCost'))}:</strong> ${valueWithIconHtml('cash', record.ingredientCost)}</p>`
+      ? `<p class="dish-card-ingredients"><strong>${escapeHtml(t('ingredientDetails'))}:</strong> ${recipeIngredientIconsHtml(record)} · <strong>${escapeHtml(t('ingredientCost'))}:</strong> ${valueWithIconHtml('cash', record.ingredientCost)}</p>`
       : '';
     return `
       <article class="dish-card ${categoryClass(record.categoryId)}">
@@ -3363,7 +3460,7 @@ function renderFullDishDex() {
       <td>${valueWithIconHtml('cash', record.ingredientCost)}</td>
       <td>${valueWithIconHtml('cash', record.revenue)}</td>
       <td>${escapeHtml(record.categoryName)}</td>
-      <td class="requirements-cell">${escapeHtml(record.requirements)}</td>
+      <td class="requirements-cell">${recipeIngredientIconsHtml(record)}</td>
     </tr>
   `).join('');
 }
@@ -5549,7 +5646,7 @@ function renderDishCalculatorCurrentList() {
       <td>${escapeHtml(record.durationText)}</td>
       <td><strong>${number(record.servings)} portions</strong><br><small>${number(record.incomePerServing)} each</small></td>
       <td><strong>Cost ${number(record.ingredientCost)}</strong><br><small>Revenue ${number(record.revenue)} · Profit ${number(record.profit)} (${record.ingredientCost > 0 ? formatDishCalculatorInputNumber((record.profit / record.ingredientCost) * 100, 1) : '0'}%)</small></td>
-      <td class="requirements-cell">${escapeHtml(record.requirements || '—')}</td>
+      <td class="requirements-cell">${recipeIngredientIconsHtml(record)}</td>
     </tr>
   `).join('');
 }
