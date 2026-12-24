@@ -355,7 +355,7 @@
   <text id="xpUpper" name="XP"/>
   <text id="masteryOgProgress" name="Πρόοδος μαεστρίας (OG):"/>
   <text id="masteryExclusiveProgress" name="Πρόοδος μαεστρίας (αποκλειστικά Cappuccino):"/>
-  <text id="classicDishTooltip" name="Κλασικό πιάτο από τα παλιά."/>
+  <text id="classicDishTooltip" name="OG"/>
   <text id="cafeLink" name="Café Link"/>
   <text id="syncFromCafe" name="Συγχρονισμός από το Cappuccino Café"/>
   <text id="cafeSyncSuccess" name="Συγχρονίστηκε από το Café"/>

@@ -355,7 +355,7 @@
   <text id="xpUpper" name="XP"/>
   <text id="masteryOgProgress" name="Mastery completion progress (OG):"/>
   <text id="masteryExclusiveProgress" name="Mastery completion progress (Cappuccino Exclusive):"/>
-  <text id="classicDishTooltip" name="Classic dish from the old days."/>
+  <text id="classicDishTooltip" name="OG"/>
   <text id="cafeLink" name="Café Link"/>
   <text id="syncFromCafe" name="Sync from Cappuccino Café"/>
   <text id="cafeSyncSuccess" name="Synced from Café"/>

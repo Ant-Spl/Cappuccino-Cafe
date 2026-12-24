@@ -355,7 +355,7 @@
   <text id="xpUpper" name="XP"/>
   <text id="masteryOgProgress" name="Mesterszint teljesítése (OG):"/>
   <text id="masteryExclusiveProgress" name="Mesterszint teljesítése (Cappuccino-exkluzív):"/>
-  <text id="classicDishTooltip" name="Klasszikus étel a régi időkből."/>
+  <text id="classicDishTooltip" name="OG"/>
   <text id="cafeLink" name="Café Link"/>
   <text id="syncFromCafe" name="Szinkronizálás a Cappuccino Caféval"/>
   <text id="cafeSyncSuccess" name="Szinkronizálva a Caféból"/>

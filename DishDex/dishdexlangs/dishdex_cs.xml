@@ -355,7 +355,7 @@
   <text id="xpUpper" name="XP"/>
   <text id="masteryOgProgress" name="Postup mistrovství (OG):"/>
   <text id="masteryExclusiveProgress" name="Postup mistrovství (exkluzivní Cappuccino):"/>
-  <text id="classicDishTooltip" name="Klasické jídlo ze starých časů."/>
+  <text id="classicDishTooltip" name="OG"/>
   <text id="cafeLink" name="Café Link"/>
   <text id="syncFromCafe" name="Synchronizovat s Cappuccino Café"/>
   <text id="cafeSyncSuccess" name="Synchronizováno z Café"/>

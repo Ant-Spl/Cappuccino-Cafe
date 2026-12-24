@@ -355,7 +355,7 @@
   <text id="xpUpper" name="XP"/>
   <text id="masteryOgProgress" name="Mestaruuden edistyminen (OG):"/>
   <text id="masteryExclusiveProgress" name="Mestaruuden edistyminen (vain Cappuccinossa):"/>
-  <text id="classicDishTooltip" name="Klassikkoannos vanhoilta ajoilta."/>
+  <text id="classicDishTooltip" name="OG"/>
   <text id="cafeLink" name="Café Link"/>
   <text id="syncFromCafe" name="Synkronoi Cappuccino Cafésta"/>
   <text id="cafeSyncSuccess" name="Synkronoitu Cafésta"/>

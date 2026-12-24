@@ -4282,7 +4282,8 @@ body.dark-theme .coop-suggestion-card .coop-rate-tooltip {background:#f5e2bc; co
   border: 1px solid #d4ad72;
   border-radius: 50%;
   background: #3b291e;
-  font-size: 14px;
+  font-size: 13px;
+  font-weight: 900;
   line-height: 1;
   cursor: help;
   color: #fff5df;

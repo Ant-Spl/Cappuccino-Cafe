@@ -355,7 +355,7 @@
   <text id="xpUpper" name="XP"/>
   <text id="masteryOgProgress" name="Framsteg i mästerskap (OG):"/>
   <text id="masteryExclusiveProgress" name="Framsteg i mästerskap (exklusivt för Cappuccino):"/>
-  <text id="classicDishTooltip" name="En klassisk rätt från förr."/>
+  <text id="classicDishTooltip" name="OG"/>
   <text id="cafeLink" name="Café Link"/>
   <text id="syncFromCafe" name="Synkronisera från Cappuccino Café"/>
   <text id="cafeSyncSuccess" name="Synkroniserat från Café"/>

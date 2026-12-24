@@ -355,7 +355,7 @@
   <text id="xpUpper" name="XP"/>
   <text id="masteryOgProgress" name="Ustalık ilerlemesi (OG):"/>
   <text id="masteryExclusiveProgress" name="Ustalık ilerlemesi (Cappuccino özel):"/>
-  <text id="classicDishTooltip" name="Eski günlerden klasik bir yemek."/>
+  <text id="classicDishTooltip" name="OG"/>
   <text id="cafeLink" name="Café Link"/>
   <text id="syncFromCafe" name="Cappuccino Café ile eşitle"/>
   <text id="cafeSyncSuccess" name="Café ile eşitlendi"/>

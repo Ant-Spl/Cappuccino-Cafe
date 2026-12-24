@@ -138,10 +138,10 @@ const NEW_UI_FALLBACK = {
 
 NEW_UI_FALLBACK.en.masteryOgProgress = 'Mastery completion progress (OG):';
 NEW_UI_FALLBACK.en.masteryExclusiveProgress = 'Mastery completion progress (Cappuccino Exclusive):';
-NEW_UI_FALLBACK.en.classicDishTooltip = 'Classic dish from the old days.';
+NEW_UI_FALLBACK.en.classicDishTooltip = 'OG';
 NEW_UI_FALLBACK.pt.masteryOgProgress = 'Progresso de maestrias (OG):';
 NEW_UI_FALLBACK.pt.masteryExclusiveProgress = 'Progresso de maestrias (Exclusivos do Cappuccino):';
-NEW_UI_FALLBACK.pt.classicDishTooltip = 'Prato clássico dos velhos tempos.';
+NEW_UI_FALLBACK.pt.classicDishTooltip = 'OG';
 
 Object.assign(NEW_UI_FALLBACK.en, {
   cafeLink: 'Café Link', syncFromCafe: 'Sync from Cappuccino Café',
@@ -5861,7 +5861,7 @@ function isClassicDish(record) {
 function classicDishBadgeHtml(record) {
   if (!isClassicDish(record)) return '';
   const label = escapeHtml(t('classicDishTooltip'));
-  return `<button type="button" class="classic-dish-badge" data-classic-dish-badge aria-label="${label}" aria-expanded="false">🕰️</button>`;
+  return `<button type="button" class="classic-dish-badge" data-classic-dish-badge aria-label="${label}" aria-expanded="false">?</button>`;
 }
 
 function dishNameWithClassicBadgeHtml(record) {

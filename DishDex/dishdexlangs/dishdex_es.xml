@@ -355,7 +355,7 @@
   <text id="xpUpper" name="XP"/>
   <text id="masteryOgProgress" name="Progreso de maestrías (OG):"/>
   <text id="masteryExclusiveProgress" name="Progreso de maestrías (Exclusivos de Cappuccino):"/>
-  <text id="classicDishTooltip" name="Plato clásico de los viejos tiempos."/>
+  <text id="classicDishTooltip" name="OG"/>
   <text id="cafeLink" name="Café Link"/>
   <text id="syncFromCafe" name="Sincronizar con Cappuccino Café"/>
   <text id="cafeSyncSuccess" name="Sincronizado desde Café"/>

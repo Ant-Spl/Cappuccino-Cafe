@@ -355,7 +355,7 @@
   <text id="xpUpper" name="XP"/>
   <text id="masteryOgProgress" name="精通完成进度（OG）："/>
   <text id="masteryExclusiveProgress" name="精通完成进度（Cappuccino 独家）："/>
-  <text id="classicDishTooltip" name="经典老菜谱，来自昔日时光。"/>
+  <text id="classicDishTooltip" name="OG"/>
   <text id="cafeLink" name="Café Link"/>
   <text id="syncFromCafe" name="从 Cappuccino Café 同步"/>
   <text id="cafeSyncSuccess" name="已从 Café 同步"/>

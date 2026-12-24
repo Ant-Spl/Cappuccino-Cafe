@@ -355,7 +355,7 @@
   <text id="xpUpper" name="XP"/>
   <text id="masteryOgProgress" name="마스터리 달성 진행도(OG):"/>
   <text id="masteryExclusiveProgress" name="마스터리 달성 진행도(카푸치노 한정):"/>
-  <text id="classicDishTooltip" name="옛 시절의 클래식 요리입니다."/>
+  <text id="classicDishTooltip" name="OG"/>
   <text id="cafeLink" name="Café Link"/>
   <text id="syncFromCafe" name="Cappuccino Café에서 동기화"/>
   <text id="cafeSyncSuccess" name="Café에서 동기화됨"/>

@@ -355,7 +355,7 @@
   <text id="xpUpper" name="XP"/>
   <text id="masteryOgProgress" name="マスタリー達成率（OG）："/>
   <text id="masteryExclusiveProgress" name="マスタリー達成率（カプチーノ限定）："/>
-  <text id="classicDishTooltip" name="昔ながらのクラシック料理。"/>
+  <text id="classicDishTooltip" name="OG"/>
   <text id="cafeLink" name="Café Link"/>
   <text id="syncFromCafe" name="Cappuccino Caféから同期"/>
   <text id="cafeSyncSuccess" name="Caféと同期しました"/>
