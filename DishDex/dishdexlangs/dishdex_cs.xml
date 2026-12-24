@@ -1,372 +1,372 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <dishdex lang="cs">
-  <text id="actions" name="Akce"/>
-  <text id="activeNote" name="Nejlepší XP/min: 10 minut nebo méně."/>
-  <text id="activePlan" name="Aktivní"/>
-  <text id="activeWord" name="aktivní"/>
-  <text id="allCategories" name="Všechny kategorie"/>
-  <text id="alreadyMasteredBest" name="✓ Nejlepší jídlo — hvězdičkový level!"/>
-  <text id="applyFancyBoost" name="Použít Fancy?"/>
-  <text id="assignedDishes" name="Přiřazená jídla"/>
-  <text id="assignmentComingSoon" name="Přiřazení: Další fáze."/>
-  <text id="assignmentCopied" name="Přiřazení zkopírováno!"/>
-  <text id="assignmentCopyFailed" name="Nepodařilo se zkopírovat: přiřazení."/>
-  <text id="assignmentPlanTitle" name="Jídlo přiřazení Plán"/>
-  <text id="auto" name="Auto"/>
-  <text id="availableDishDex" name="Dostupné DishDex"/>
-  <text id="availableDishDexNote" name="Kompletní jídlo seznam: XP, zisk, Porce, Čas, Kategorie, Požadavky."/>
-  <text id="availableStoves" name="Dostupné sporáky"/>
-  <text id="avoidDuplicateSuggestions" name="Vyhnout se duplicitním tipům?"/>
-  <text id="backButton" name="← Zpět"/>
-  <text id="baseRewards" name="Základní odměny"/>
-  <text id="batches" name="Dávky"/>
-  <text id="benefit" name="Výhoda"/>
-  <text id="bestActive" name="Nejlepší aktivní"/>
-  <text id="bestDayOff" name="Nejlepší volžádné"/>
-  <text id="bestFast" name="Nejlepší rychlé"/>
-  <text id="bestLong" name="Nejlepší dlouhé"/>
-  <text id="bestMedium" name="Nejlepší střední"/>
-  <text id="bestOver48h" name="Nejlepší nad 48 h"/>
-  <text id="bestPortionsTitle" name="Nejlepší jídla (Porce)"/>
-  <text id="bestProfitTitle" name="Nejlepší Jídla (Zisk)"/>
-  <text id="bestShort" name="Nejlepší krátké"/>
-  <text id="bestSummaryPortionMin" name="Nejlepší porce/min"/>
-  <text id="bestSummaryProfitMin" name="Nejlepší zisk/min"/>
-  <text id="bestSummaryRawPortion" name="Nejlepší hrubý porce"/>
-  <text id="bestSummaryRawProfit" name="Nejlepší hrubý zisk"/>
-  <text id="bestSummaryRawXp" name="Nejlepší hrubý XP"/>
-  <text id="bestSummaryTitle" name="Nejlepší souhrn"/>
-  <text id="bestSummaryXpMin" name="Nejlepší XP/min"/>
-  <text id="bestVeryLong" name="Nejlepší velmi dlouhé"/>
-  <text id="bestXpTitle" name="Nejlepší Jídla (XP)"/>
-  <text id="bronze" name="Bronz"/>
-  <text id="bronzeDeadline" name="Termín na bronz"/>
-  <text id="cannotCookDish" name="Nelze vařit"/>
-  <text id="cashReward" name="Hotovost"/>
-  <text id="category" name="Kategorie"/>
-  <text id="category0" name="Dezert"/>
-  <text id="category1" name="Hlavní chod"/>
-  <text id="category2" name="Polévka"/>
-  <text id="category3" name="Salát"/>
-  <text id="category4" name="Vegetariánské"/>
-  <text id="category5" name="Svačina"/>
-  <text id="chef" name="Šéf"/>
-  <text id="chefCookTime" name="Cook time"/>
-  <text id="chefFallback" name="Šéf"/>
-  <text id="chefName" name="Jméžádné šéfa"/>
-  <text id="chooseMode" name="Vyberte režim"/>
-  <text id="chooseModeNote" name="Vyberte, jak chcete DishDex používat."/>
-  <text id="clearChef" name="Clear chef"/>
-  <text id="clearCookTime" name="Clear cook time"/>
-  <text id="clearMargin" name="Clear margin"/>
-  <text id="compactView" name="Kompaktní zobrazení"/>
-  <text id="completeDishList" name="Kompletní seznam jídel"/>
-  <text id="confirmDelete" name="Delete local data: Profile, Masteries, Co-Op Team."/>
-  <text id="confirmDeleteTeam" name="Delete Team?"/>
-  <text id="contributionWarning" name="Každý šéf musí uvařit alespoň jedno požadované jídlo, aby získal odměny."/>
-  <text id="cookableDishes" name="Jídla, která můžete uvařit"/>
-  <text id="coopCanCookAll" name="Tým zvládne všechna požadovaná jídla"/>
-  <text id="coopCanCookSome" name="Tým zvládne alespoň jedno jídlo"/>
-  <text id="coopCompletionsToLevel" name="Dokončení do další úrovně"/>
-  <text id="coopEligibleOnly" name="Jen kooperace, které tým zvládne uvařit"/>
-  <text id="coopEstimateDisclaimer" name="Odhady vycházejí z přidělené doby vaření a předpokládané medaile; skutečný postup se může lišit."/>
-  <text id="coopGoldOnlyNote" name="ZK ze zlaté odměny ÷ zlatý limit; bez ZK za vaření."/>
-  <text id="coopIncludeChallenges" name="Zahrnout výzvové Co-Opy?"/>
-  <text id="coopListNote" name="Co-Op: Procházet + plán."/>
-  <text id="coopListTitle" name="Co-Op Plánner"/>
-  <text id="coopNumber" name="Co-Op"/>
-  <text id="coopNumberLabel" name="Co-Op č. "/>
-  <text id="coopPlannerDescription" name="Co-Op: Procházet + plán."/>
-  <text id="coopPlannerEyebrow" name="Team cooking"/>
-  <text id="coopPlannerTitle" name="Co-Op Plánner"/>
-  <text id="coopRateEstimateTooltip" name="Odhad XP/min při zlatém dokončení"/>
-  <text id="coopRecommendCash" name="Nejvíce peněz"/>
-  <text id="coopRecommendGold" name="Nejvíce zlata"/>
-  <text id="coopRecommendLongest" name="Nejdelší"/>
-  <text id="coopRecommendQuickest" name="Nejrychlejší"/>
-  <text id="coopRecommendSort" name="Seřadit doporučení"/>
-  <text id="coopRecommendXp" name="Nejvíce XP"/>
-  <text id="coopRequirements" name="Požadovaná jídla"/>
-  <text id="coopScopeLabel" name="Možnosti týmu"/>
-  <text id="coopSearch" name="Hledat Co-Op"/>
-  <text id="coopSearchPlaceholder" name="Hledat Co-Op..."/>
-  <text id="coopShortDescription" name="Popis"/>
-  <text id="coopSortGoldXpMin" name="ZK/min za zlato"/>
-  <text id="coopSortLabel" name="Řadit kooperace"/>
-  <text id="coopSortMaxLevel" name="Nejvyšší požadovaná úroveň jídla"/>
-  <text id="coopSortNumber" name="Číslo kooperace"/>
-  <text id="coopTeamNote" name="Max 5 Šéf; save up to 10 Team."/>
-  <text id="coopTeamTitle" name="Co-Op Team"/>
-  <text id="coopsToLevelUp" name="Kooperací se zlatem do další úrovně"/>
-  <text id="copyAssignment" name="Copy přiřazení"/>
-  <text id="cost" name="Cena"/>
-  <text id="couldNotLoadData" name="Nepodařilo se načíst data Café."/>
-  <text id="counters" name="Pulty"/>
-  <text id="currentMastery" name="Aktuální mistrovství"/>
-  <text id="darkTheme" name="Tmavé téma"/>
-  <text id="dataDeleted" name="Profile, Masteries, Co-Op Team: deleted."/>
-  <text id="dataDownloaded" name="Datový soubor stažen."/>
-  <text id="dataLoadError" name="Data file: error."/>
-  <text id="dataLoaded" name="Café data loaded!"/>
-  <text id="dataLoadedMessage" name="Data byla úspěšně načtena."/>
-  <text id="dayOffNote" name="Nejlepší XP/min: 23 h 1 min nebo více."/>
-  <text id="dayOffPlan" name="Volno"/>
-  <text id="dayOffWord" name="volno"/>
-  <text id="deleteData" name="Smazat data"/>
-  <text id="deleteTeam" name="Smazat tým"/>
-  <text id="dish" name="Jídlo"/>
-  <text id="dishesNeeded" name="Jídla Needed"/>
-  <text id="dishesReady" name="jídla ready"/>
-  <text id="dishesRequired" name="jídla požadovaná"/>
-  <text id="downloadData" name="Stáhžádnéut data"/>
-  <text id="duration" name="Trvání"/>
-  <text id="editGoldMasteries" name="Zlato Masteries: edit"/>
-  <text id="editManualDishes" name="Edit jídla"/>
-  <text id="effects" name="Efekty"/>
-  <text id="estimatedWithTeam" name="Team: estimate"/>
-  <text id="exclude" name="Exclude"/>
-  <text id="fashionDexDescription" name="Open Cappuccižádné Fashion FashionDex."/>
-  <text id="fastNote" name="Nejlepší XP/min: 11 minut – 1 hodina."/>
-  <text id="fastPlan" name="Rychlé"/>
-  <text id="fastWord" name="rychlé"/>
-  <text id="filterCategory" name="Filtrovat podle kategorie"/>
-  <text id="fridges" name="Lednice"/>
-  <text id="fullDishDexDescription" name="Otevřete kompletní DishDex se všemi informacemi."/>
-  <text id="fullDishDexTitle" name="Full DishDex"/>
-  <text id="fullTagChristmas" name="Vážádnéce"/>
-  <text id="fullTagEaster" name="Velikožádnéce"/>
-  <text id="fullTagOver48h" name="Velmi dlouhé (48 h+)"/>
-  <text id="fullTagSpecial" name="Speciální"/>
-  <text id="gameOrder" name="Pořadí v herní kuchařce"/>
-  <text id="gold" name="Zlato"/>
-  <text id="goldDeadline" name="Termín na zlato"/>
-  <text id="goldMasteries" name="Zlatá mistrovství"/>
-  <text id="goldMasteriesNote" name="Zlato hvězdičkový level = shorter cooking time."/>
-  <text id="goldReward" name="Zlato"/>
-  <text id="goldXpMin" name="ZK/min za zlato"/>
-  <text id="gridView" name="Mřížka"/>
-  <text id="hideSection" name="Skrýt"/>
-  <text id="highestRequiredLevel" name="Nejvyšší požadovaná úroveň"/>
-  <text id="holiday" name="Svátek"/>
-  <text id="holidayActive" name="Svátek: Aktivní"/>
-  <text id="holidayDishes" name="Sváteční jídla"/>
-  <text id="holidayDishesNote" name="Zapni automatický režim, aby se tyto pokrmy zobrazovaly během příslušných svátků."/>
-  <text id="holidayInactive" name="Svátek: Neaktivní"/>
-  <text id="holidayMasteryCompletionProgress" name="Postup mistrovství (sváteční jídla):"/>
-  <text id="holidayMode" name="Zahržádnéut sváteční jídla?"/>
-  <text id="hoursShort" name="h"/>
-  <text id="image" name="Obrázek"/>
-  <text id="impossibleMissingUnlock" name="Nemožné: Jídlo unlock missing"/>
-  <text id="include" name="Include"/>
-  <text id="includeSpecialDishes" name="Zahržádnéut speciální jídla?"/>
-  <text id="ingredientCost" name="Cena ingrediencí"/>
-  <text id="ingredientDetails" name="Ingredience"/>
-  <text id="instantCookings" name="Okamžitá vaření"/>
-  <text id="languageLabel" name="🌐 Jazyk"/>
-  <text id="level" name="Level"/>
-  <text id="listView" name="Seznam"/>
-  <text id="loadData" name="Načíst data"/>
-  <text id="loadTeam" name="Načíst tým"/>
-  <text id="loadingXml" name="Loading Café XML..."/>
-  <text id="longNote" name="Nejlepší XP/min: 6 h 1 min – 12 h."/>
-  <text id="longPlan" name="Dlouhé"/>
-  <text id="longWord" name="dlouhé"/>
-  <text id="mainSubtitle" name="Získejte informace o všech jídlech!"/>
-  <text id="manualAssignmentNote" name="Vyberte přesně, která požadovaná jídla má tento šéf vařit. Plánovač potom rozdělí zbytek."/>
-  <text id="manualAssignmentSaved" name="Ručně přiřazení uloženo."/>
-  <text id="manualAssignmentSummaryEmpty" name="Žádné ručně jídla"/>
-  <text id="manualAssignmentTitle" name="Ručně přiřazení"/>
-  <text id="manualAssignmentUnavailable" name="Co-Op first; then edit jídla."/>
-  <text id="manualCountWarning" name="Ručně workload incomplete."/>
-  <text id="manualDishes" name="Ručně jídla"/>
-  <text id="manualDishesShort" name="jídla"/>
-  <text id="marginShort" name="Rezerva"/>
-  <text id="masteriesEyebrow" name="Jídlo perks"/>
-  <text id="mastery" name="hvězdičkový level"/>
-  <text id="masteryBookPage" name="Strana"/>
-  <text id="masteryCompletionProgress" name="hvězdičkový level progress:"/>
-  <text id="masteryCookbook" name="Cook Book (Legacy)"/>
-  <text id="masteryListHorizontal" name="List (horizontal reader)"/>
-  <text id="masteryListVertical" name="List (vertical reader)"/>
-  <text id="masteryTotalForGold" name="Total: {0} jídla → Zlato"/>
-  <text id="masteryView" name="Zobrazení"/>
-  <text id="maxMembers" name="Max. členů"/>
-  <text id="maxRewardsYourLevel" name="Max rewards (level)"/>
-  <text id="mediumNote" name="Nejlepší XP/min: 3 h 1 min – 6 h."/>
-  <text id="mediumPlan" name="Střední"/>
-  <text id="mediumWord" name="střední"/>
-  <text id="metricPortionMin" name="porce/min"/>
-  <text id="metricProfitMin" name="zisk/min"/>
-  <text id="metricXpMin" name="XP/min"/>
-  <text id="minimumDishLevel" name="Minimum jídlo level"/>
-  <text id="minutesShort" name="min"/>
-  <text id="myDexCoopTitle" name="Doporučené Co-Opy"/>
-  <text id="myDexDescription" name="Otevřete svůj osobní DishDex podle levelu, XP a dostupného času."/>
-  <text id="myDexHint" name="Zadejte data pro osobní doporučení."/>
-  <text id="myDexSettings" name="MyDex Settings"/>
-  <text id="myMasteriesActive" name="Using My Masteries pro Šéf 1"/>
-  <text id="myMasteriesDescription" name="Registrovat Jídlo Masteries and apply to MyDex."/>
-  <text id="myMasteriesTitle" name="My Masteries"/>
-  <text id="myProfileDescription" name="Šéf name, Level, Sporáky: save."/>
-  <text id="myProfileTitle" name="My Profile"/>
-  <text id="myTimeAllMatches" name="Všechna odpovídající jídla"/>
-  <text id="myTimeAllMatchesNote" name="Dostupné jídla in this time window; sorted by level."/>
-  <text id="myTimeBestMatches" name="Nejlepší shody"/>
-  <text id="myTimeBestMatchesNote" name="Nejlepší jídla in the chosen time window."/>
-  <text id="myTimeDescription" name="Plánujte jídla podle svého času."/>
-  <text id="myTimeEyebrow" name="Čas planning"/>
-  <text id="myTimeMargin" name="Rezerva"/>
-  <text id="myTimeMarginLabel" name="Rezerva:"/>
-  <text id="myTimeNoWindow" name="Cílový čas: &gt; 0."/>
-  <text id="myTimePlayerLevelLabel" name="Player level:"/>
-  <text id="myTimeQuestion" name="Cooking time?"/>
-  <text id="myTimeSettings" name="My Čas Settings"/>
-  <text id="myTimeTargetLabel" name="Cíl:"/>
-  <text id="myTimeTitle" name="My Čas"/>
-  <text id="myTimeWindowLabel" name="Jídla: {0} – {1}."/>
-  <text id="newTeam" name="Žádnévý tým"/>
-  <text id="nextPage" name="Další →"/>
-  <text id="noAssignedDishes" name="Žádné přiřazená jídla"/>
-  <text id="noAvailableDish" name="Žádné dostupné jídlo"/>
-  <text id="noCoopSelected" name="Co-Op + Plánovat!"/>
-  <text id="noCoopsAvailable" name="Žádné Co-Ops"/>
-  <text id="noDishMatchesPlan" name="Žádné jídlo matches plan."/>
-  <text id="noDishesAvailable" name="Žádné jídla"/>
-  <text id="noEligibleChef" name="Žádné Šéf: požadovaná jídla."/>
-  <text id="noEligibleCoops" name="Pro tento tým nejsou vhodné kooperace."/>
-  <text id="noGoldMasteriesSelected" name="Žádné Zlato Masteries selected."/>
-  <text id="noMasteryRows" name="Žádné jídla in search."/>
-  <text id="noPortionRecommendations" name="Žádné Doporučení: Porce."/>
-  <text id="noProfitRecommendations" name="Žádné Doporučení: zisk."/>
-  <text id="noRecommendedMasteries" name="Žádné Recommended Masteries."/>
-  <text id="noRewardNoContribution" name="No contribution = no reward"/>
-  <text id="noTeamMembers" name="Add ≥ 1 Šéf."/>
-  <text id="noTimeMatches" name="Žádné jídla in time window; increase rezerva."/>
-  <text id="noXpRecommendations" name="Žádné Doporučení: XP."/>
-  <text id="notDoable" name="Nelze splnit"/>
-  <text id="note" name="Poznámka"/>
-  <text id="over48hNote" name="Původní doba vaření přesahuje 48 hodin."/>
-  <text id="over48hPlan" name="Plán 48 h+"/>
-  <text id="over48hWord" name="nad 48 h"/>
-  <text id="personalEstimatedXpMin" name="Odhad ZK/min kuchaře"/>
-  <text id="personalRecommendations" name="Personal recommendations"/>
-  <text id="plan" name="Plán"/>
-  <text id="planCoop" name="Plážádnévat!"/>
-  <text id="playCafe" name="Hrát Cappuccino Café!"/>
-  <text id="playerLevel" name="Level hráče"/>
-  <text id="playerLevelShort" name="Player level"/>
-  <text id="portions" name="Porce"/>
-  <text id="portionsLower" name="porce"/>
-  <text id="portionsMin" name="Porce/min"/>
-  <text id="predictedRewards" name="Odměny týmu at predicted status"/>
-  <text id="predictedStatus" name="Predicted Status"/>
-  <text id="previousPage" name="← Předchozí"/>
-  <text id="profileLevelUnlocksTitle" name="Level {0} unlocks:"/>
-  <text id="profileSaved" name="Profil uložen lokálně."/>
-  <text id="profileSettingsNote" name="Váš level pomůže nástroji nastavit aktuální počet dostupných sporáků. Později to můžete změnit v MyDex."/>
-  <text id="profileSettingsTitle" name="Profil šéfa"/>
-  <text id="profit" name="Zisk"/>
-  <text id="profitLower" name="zisk"/>
-  <text id="profitMin" name="Zisk/min"/>
-  <text id="recommendVeryLong" name="Doporučovat velmi dlouhá jídla (nad 48 h)?"/>
-  <text id="recommendation" name="Doporučení"/>
-  <text id="recommendedMasteriesNote" name="Nejlepší pokrmy pro tvou další úroveň mistrovství!"/>
-  <text id="recommendedMasteriesTitle" name="Doporučené další úrovně mistrovství"/>
-  <text id="recommendedStar" name="Doporučená hvězda"/>
-  <text id="regular" name="Běžné"/>
-  <text id="requirement" name="Požadavek"/>
-  <text id="requirements" name="Požadavky"/>
-  <text id="resetWorkloads" name="Reset workloads"/>
-  <text id="revenue" name="Příjem"/>
-  <text id="rewardDetails" name="Detaily odměny"/>
-  <text id="rewardEstimateAtYourLevel" name="XP estimate (level)"/>
-  <text id="saveTeam" name="Uložit tým"/>
-  <text id="searchDish" name="Hledat jídlo"/>
-  <text id="searchDishPlaceholder" name="Hledat jídlo..."/>
-  <text id="searchDishes" name="Hledat jídla"/>
-  <text id="selectedCoopPlanTitle" name="Selected Co-Op plan"/>
-  <text id="selectedTeam" name="Vybraný tým"/>
-  <text id="setXpAboveZero" name="Potřebné XP &gt; 0."/>
-  <text id="shortNote" name="Nejlepší XP/min: 1 h 1 min – 3 h."/>
-  <text id="shortPlan" name="Krátké"/>
-  <text id="shortWord" name="krátké"/>
-  <text id="showIngredients" name="Zobrazit ingredience?"/>
-  <text id="showSection" name="Zobrazit"/>
-  <text id="silver" name="Stříbro"/>
-  <text id="silverDeadline" name="Termín na stříbro"/>
-  <text id="sortBy" name="Seřadit podle"/>
-  <text id="sortCategory" name="Kategorie"/>
-  <text id="sortDurationAsc" name="Čas: krátký až dlouhý"/>
-  <text id="sortDurationDesc" name="Čas: dlouhý až krátký"/>
-  <text id="sortFullDishDex" name="Sort Full DishDex"/>
-  <text id="sortLevelAsc" name="Level: od nejnižšího"/>
-  <text id="sortLevelDesc" name="Level: od nejvyššího"/>
-  <text id="sortNameAsc" name="Alphabetical A-Z"/>
-  <text id="sortNameDesc" name="Alphabetical Z-A"/>
-  <text id="sortProfitAsc" name="Hrubý zisk: od nejnižšího"/>
-  <text id="sortProfitDesc" name="Hrubý zisk: od nejvyššího"/>
-  <text id="sortProfitPerMinAsc" name="Zisk/min: od nejnižšího"/>
-  <text id="sortProfitPerMinDesc" name="Zisk/min: od nejvyššího"/>
-  <text id="sortServingsAsc" name="Porce: od nejnižšího"/>
-  <text id="sortServingsDesc" name="Porce: od nejvyššího"/>
-  <text id="sortServingsPerMinAsc" name="Porce/min: od nejnižšího"/>
-  <text id="sortServingsPerMinDesc" name="Porce/min: od nejvyššího"/>
-  <text id="sortStandard" name="Pořadí kuchařky"/>
-  <text id="sortXpAsc" name="Raw XP: od nejnižšího"/>
-  <text id="sortXpDesc" name="Raw XP: od nejvyššího"/>
-  <text id="sortXpPerMinAsc" name="XP/min: od nejnižšího"/>
-  <text id="sortXpPerMinDesc" name="XP/min: od nejvyššího"/>
-  <text id="special" name="Speciální"/>
-  <text id="specialDishes" name="Speciální jídla"/>
-  <text id="specialDishesNote" name="Speciální jídla: separate."/>
-  <text id="stoves" name="Sporáky"/>
-  <text id="targetShort" name="Cíl"/>
-  <text id="targetTime" name="Cílový čas"/>
-  <text id="teamDeleted" name="Tým smazán."/>
-  <text id="teamEstimatedXpMin" name="Odhad ZK/min týmu"/>
-  <text id="teamLimitReached" name="Max 10 Team."/>
-  <text id="teamName" name="Název týmu"/>
-  <text id="teamRewardsGold" name="Team: rewards if Zlato"/>
-  <text id="teamSaved" name="Tým uložen lokálně."/>
-  <text id="toFashionDex" name="To FashionDex"/>
-  <text id="totalCookTime" name="Celkový čas vaření"/>
-  <text id="totalStoveHours" name="Celkové sporákohodiny"/>
-  <text id="type" name="Typ"/>
-  <text id="unassignedDishes" name="Unpřiřazená jídla"/>
-  <text id="useMyMasteriesForChef1" name="Šéf 1: use my Zlato Masteries"/>
-  <text id="useProfileForChef1" name="Šéf 1: use My Profile"/>
-  <text id="useRegisteredMasteries" name="Použít má registrovaná mistrovství"/>
-  <text id="veryLongNote" name="Nejlepší XP/min: 12 h 1 min – 23 h."/>
-  <text id="veryLongPlan" name="Velmi dlouhé"/>
-  <text id="veryLongWord" name="velmi dlouhé"/>
-  <text id="viewDisplay" name="Zobrazení"/>
-  <text id="waiters" name="Číšníci"/>
-  <text id="workload" name="Zátěž"/>
-  <text id="workloadEqual" name="Stejná"/>
-  <text id="workloadHigh" name="Vysoká"/>
-  <text id="workloadLow" name="Nízká"/>
-  <text id="workloadManual" name="Ručně"/>
-  <text id="workloadMinimum" name="Minimum"/>
-  <text id="workloadVeryHigh" name="Velmi vysoká"/>
-  <text id="xpEach" name="XP Each"/>
-  <text id="xpNeeded" name="XP Needed"/>
-  <text id="xpPlansNote" name="Nejlepší plány na levelování podle vašich potřeb a dostupnosti."/>
-  <text id="xpPlansTitle" name="XP Needed Pláns"/>
-  <text id="xpUpper" name="XP"/>
-  <text id="masteryOgProgress" name="Postup mistrovství (OG):"/>
-  <text id="masteryExclusiveProgress" name="Postup mistrovství (exkluzivní Cappuccino):"/>
-  <text id="classicDishTooltip" name="OG"/>
-  <text id="cafeLink" name="Café Link"/>
-  <text id="syncFromCafe" name="Synchronizovat s Cappuccino Café"/>
-  <text id="cafeSyncSuccess" name="Synchronizováno z Café"/>
-  <text id="cafeSyncUndo" name="Zpět"/>
-  <text id="cafeSyncUndone" name="Synchronizace Café vrácena zpět."/>
-  <text id="cafeSyncError" name="Synchronizaci nelze ověřit. Zkuste to znovu."/>
-  <text id="cafeSyncStartError" name="Synchronizaci nelze spustit. Zkuste to znovu."/>
-  <text id="cafeNeverSynced" name="Dosud nesynchronizováno"/>
-  <text id="cafeLastSynced" name="Poslední synchronizace: {0}"/>
-  <text id="cafeJustNow" name="Právě teď"/>
-  <text id="cafeMinutesAgo" name="před {0} min"/>
-  <text id="cafeHoursAgo" name="před {0} h"/>
-  <text id="cafeDaysAgo" name="před {0} d"/>
-</dishdex>
+  <text id="actions" name="Akce" />
+  <text id="activeNote" name="Nejlepší XP/min: 10 minut nebo méně." />
+  <text id="activePlan" name="Aktivní" />
+  <text id="activeWord" name="aktivní" />
+  <text id="allCategories" name="Všechny kategorie" />
+  <text id="alreadyMasteredBest" name="✓ Nejlepší jídlo — hvězdičkový level!" />
+  <text id="applyFancyBoost" name="Použít Fancy?" />
+  <text id="assignedDishes" name="Přiřazená jídla" />
+  <text id="assignmentComingSoon" name="Přiřazení: Další fáze." />
+  <text id="assignmentCopied" name="Přiřazení zkopírováno!" />
+  <text id="assignmentCopyFailed" name="Nepodařilo se zkopírovat: přiřazení." />
+  <text id="assignmentPlanTitle" name="Jídlo přiřazení Plán" />
+  <text id="auto" name="Auto" />
+  <text id="availableDishDex" name="Dostupné DishDex" />
+  <text id="availableDishDexNote" name="Kompletní jídlo seznam: XP, zisk, Porce, Čas, Kategorie, Požadavky." />
+  <text id="availableStoves" name="Dostupné sporáky" />
+  <text id="avoidDuplicateSuggestions" name="Vyhnout se duplicitním tipům?" />
+  <text id="backButton" name="← Zpět" />
+  <text id="baseRewards" name="Základní odměny" />
+  <text id="batches" name="Dávky" />
+  <text id="benefit" name="Výhoda" />
+  <text id="bestActive" name="Nejlepší aktivní" />
+  <text id="bestDayOff" name="Nejlepší volžádné" />
+  <text id="bestFast" name="Nejlepší rychlé" />
+  <text id="bestLong" name="Nejlepší dlouhé" />
+  <text id="bestMedium" name="Nejlepší střední" />
+  <text id="bestOver48h" name="Nejlepší nad 48 h" />
+  <text id="bestPortionsTitle" name="Nejlepší jídla (Porce)" />
+  <text id="bestProfitTitle" name="Nejlepší Jídla (Zisk)" />
+  <text id="bestShort" name="Nejlepší krátké" />
+  <text id="bestSummaryPortionMin" name="Nejlepší porce/min" />
+  <text id="bestSummaryProfitMin" name="Nejlepší zisk/min" />
+  <text id="bestSummaryRawPortion" name="Nejlepší hrubý porce" />
+  <text id="bestSummaryRawProfit" name="Nejlepší hrubý zisk" />
+  <text id="bestSummaryRawXp" name="Nejlepší hrubý XP" />
+  <text id="bestSummaryTitle" name="Nejlepší souhrn" />
+  <text id="bestSummaryXpMin" name="Nejlepší XP/min" />
+  <text id="bestVeryLong" name="Nejlepší velmi dlouhé" />
+  <text id="bestXpTitle" name="Nejlepší Jídla (XP)" />
+  <text id="bronze" name="Bronz" />
+  <text id="bronzeDeadline" name="Termín na bronz" />
+  <text id="cafeDaysAgo" name="před {0} d" />
+<text id="cafeHoursAgo" name="před {0} h" />
+  <text id="cafeJustNow" name="Právě teď" />
+  <text id="cafeLastSynced" name="Poslední synchronizace: {0}" />
+  <text id="cafeLink" name="Café Link" />
+  <text id="cafeMinutesAgo" name="před {0} min" />
+  <text id="cafeNeverSynced" name="Dosud nesynchronizováno" />
+  <text id="cafeSyncError" name="Synchronizaci nelze ověřit. Zkuste to znovu." />
+  <text id="cafeSyncStartError" name="Synchronizaci nelze spustit. Zkuste to znovu." />
+  <text id="cafeSyncSuccess" name="Synchronizováno z Café" />
+  <text id="cafeSyncUndo" name="Zpět" />
+  <text id="cafeSyncUndone" name="Synchronizace Café vrácena zpět." />
+  <text id="cannotCookDish" name="Nelze vařit" />
+  <text id="cashReward" name="Hotovost" />
+  <text id="category" name="Kategorie" />
+  <text id="category0" name="Dezert" />
+  <text id="category1" name="Hlavní chod" />
+  <text id="category2" name="Polévka" />
+  <text id="category3" name="Salát" />
+  <text id="category4" name="Vegetariánské" />
+  <text id="category5" name="Svačina" />
+  <text id="chef" name="Šéf" />
+  <text id="chefCookTime" name="Cook time" />
+  <text id="chefFallback" name="Šéf" />
+  <text id="chefName" name="Jméžádné šéfa" />
+  <text id="chooseMode" name="Vyberte režim" />
+  <text id="chooseModeNote" name="Vyberte, jak chcete DishDex používat." />
+  <text id="classicDishTooltip" name="OG" />
+  <text id="clearChef" name="Clear chef" />
+  <text id="clearCookTime" name="Clear cook time" />
+  <text id="clearIngredientFilter" name="Zrušit filtr surovin" /><text id="clearMargin" name="Clear margin" />
+  <text id="clearSearch" name="Vymazat hledání" /><text id="compactView" name="Kompaktní zobrazení" />
+  <text id="completeDishList" name="Kompletní seznam jídel" />
+  <text id="confirmDelete" name="Delete local data: Profile, Masteries, Co-Op Team." />
+  <text id="confirmDeleteTeam" name="Delete Team?" />
+  <text id="contributionWarning" name="Každý šéf musí uvařit alespoň jedno požadované jídlo, aby získal odměny." />
+  <text id="cookableDishes" name="Jídla, která můžete uvařit" />
+  <text id="coopCanCookAll" name="Tým zvládne všechna požadovaná jídla" />
+  <text id="coopCanCookSome" name="Tým zvládne alespoň jedno jídlo" />
+  <text id="coopCompletionsToLevel" name="Dokončení do další úrovně" />
+  <text id="coopEligibleOnly" name="Jen kooperace, které tým zvládne uvařit" />
+  <text id="coopEstimateDisclaimer" name="Odhady vycházejí z přidělené doby vaření a předpokládané medaile; skutečný postup se může lišit." />
+  <text id="coopGoldOnlyNote" name="ZK ze zlaté odměny ÷ zlatý limit; bez ZK za vaření." />
+  <text id="coopIncludeChallenges" name="Zahrnout výzvové Co-Opy?" />
+  <text id="coopListNote" name="Co-Op: Procházet + plán." />
+  <text id="coopListTitle" name="Co-Op Plánner" />
+  <text id="coopNumber" name="Co-Op" />
+  <text id="coopNumberLabel" name="Co-Op č. " />
+  <text id="coopPlannerDescription" name="Co-Op: Procházet + plán." />
+  <text id="coopPlannerEyebrow" name="Team cooking" />
+  <text id="coopPlannerTitle" name="Co-Op Plánner" />
+  <text id="coopRateEstimateTooltip" name="Odhad XP/min při zlatém dokončení" />
+  <text id="coopRecommendCash" name="Nejvíce peněz" />
+  <text id="coopRecommendGold" name="Nejvíce zlata" />
+  <text id="coopRecommendLongest" name="Nejdelší" />
+  <text id="coopRecommendQuickest" name="Nejrychlejší" />
+  <text id="coopRecommendSort" name="Seřadit doporučení" />
+  <text id="coopRecommendXp" name="Nejvíce XP" />
+  <text id="coopRequirements" name="Požadovaná jídla" />
+  <text id="coopScopeLabel" name="Možnosti týmu" />
+  <text id="coopSearch" name="Hledat Co-Op" />
+  <text id="coopSearchPlaceholder" name="Hledat Co-Op..." />
+  <text id="coopShortDescription" name="Popis" />
+  <text id="coopSortGoldXpMin" name="ZK/min za zlato" />
+  <text id="coopSortLabel" name="Řadit kooperace" />
+  <text id="coopSortMaxLevel" name="Nejvyšší požadovaná úroveň jídla" />
+  <text id="coopSortNumber" name="Číslo kooperace" />
+  <text id="coopsToLevelUp" name="Kooperací se zlatem do další úrovně" />
+  <text id="coopTeamNote" name="Max 5 Šéf; save up to 10 Team." />
+  <text id="coopTeamTitle" name="Co-Op Team" />
+  <text id="copyAssignment" name="Copy přiřazení" />
+  <text id="cost" name="Cena" />
+  <text id="couldNotLoadData" name="Nepodařilo se načíst data Café." />
+  <text id="counters" name="Pulty" />
+  <text id="currentMastery" name="Aktuální mistrovství" />
+  <text id="darkTheme" name="Tmavé téma" />
+  <text id="dataDeleted" name="Profile, Masteries, Co-Op Team: deleted." />
+  <text id="dataDownloaded" name="Datový soubor stažen." />
+  <text id="dataLoaded" name="Café data loaded!" />
+  <text id="dataLoadedMessage" name="Data byla úspěšně načtena." />
+  <text id="dataLoadError" name="Data file: error." />
+  <text id="dayOffNote" name="Nejlepší XP/min: 23 h 1 min nebo více." />
+  <text id="dayOffPlan" name="Volno" />
+  <text id="dayOffWord" name="volno" />
+  <text id="deleteData" name="Smazat data" />
+  <text id="deleteTeam" name="Smazat tým" />
+  <text id="dish" name="Jídlo" />
+  <text id="dishesNeeded" name="Jídla Needed" />
+  <text id="dishesReady" name="jídla ready" />
+  <text id="dishesRequired" name="jídla požadovaná" />
+  <text id="downloadData" name="Stáhžádnéut data" />
+  <text id="duration" name="Trvání" />
+  <text id="editGoldMasteries" name="Zlato Masteries: edit" />
+  <text id="editManualDishes" name="Edit jídla" />
+  <text id="effects" name="Efekty" />
+  <text id="estimatedWithTeam" name="Team: estimate" />
+  <text id="exclude" name="Exclude" />
+  <text id="fashionDexDescription" name="Open Cappuccižádné Fashion FashionDex." />
+  <text id="fastNote" name="Nejlepší XP/min: 11 minut – 1 hodina." />
+  <text id="fastPlan" name="Rychlé" />
+  <text id="fastWord" name="rychlé" />
+  <text id="filterByIngredient" name="Filtrovat podle suroviny" /><text id="filterCategory" name="Filtrovat podle kategorie" />
+  <text id="fridges" name="Lednice" />
+  <text id="fullDishDexDescription" name="Otevřete kompletní DishDex se všemi informacemi." />
+  <text id="fullDishDexTitle" name="Full DishDex" />
+  <text id="fullTagChristmas" name="Vážádnéce" />
+  <text id="fullTagEaster" name="Velikožádnéce" />
+  <text id="fullTagOver48h" name="Velmi dlouhé (48 h+)" />
+  <text id="fullTagSpecial" name="Speciální" />
+  <text id="gameOrder" name="Pořadí v herní kuchařce" />
+  <text id="gold" name="Zlato" />
+  <text id="goldDeadline" name="Termín na zlato" />
+  <text id="goldMasteries" name="Zlatá mistrovství" />
+  <text id="goldMasteriesNote" name="Zlato hvězdičkový level = shorter cooking time." />
+  <text id="goldReward" name="Zlato" />
+  <text id="goldXpMin" name="ZK/min za zlato" />
+  <text id="gridView" name="Mřížka" />
+  <text id="hideSection" name="Skrýt" />
+  <text id="highestRequiredLevel" name="Nejvyšší požadovaná úroveň" />
+  <text id="holiday" name="Svátek" />
+  <text id="holidayActive" name="Svátek: Aktivní" />
+  <text id="holidayDishes" name="Sváteční jídla" />
+  <text id="holidayDishesNote" name="Zapni automatický režim, aby se tyto pokrmy zobrazovaly během příslušných svátků." />
+  <text id="holidayInactive" name="Svátek: Neaktivní" />
+  <text id="holidayMasteryCompletionProgress" name="Postup mistrovství (sváteční jídla):" />
+  <text id="holidayMode" name="Zahržádnéut sváteční jídla?" />
+  <text id="hoursShort" name="h" />
+  <text id="image" name="Obrázek" />
+  <text id="impossibleMissingUnlock" name="Nemožné: Jídlo unlock missing" />
+  <text id="include" name="Include" />
+  <text id="includeSpecialDishes" name="Zahržádnéut speciální jídla?" />
+  <text id="ingredientCost" name="Cena ingrediencí" />
+  <text id="ingredientDetails" name="Ingredience" />
+  <text id="instantCookings" name="Okamžitá vaření" />
+  <text id="languageLabel" name="🌐 Jazyk" />
+  <text id="level" name="Level" />
+  <text id="listView" name="Seznam" />
+  <text id="loadData" name="Načíst data" />
+  <text id="loadingXml" name="Loading Café XML..." />
+  <text id="loadTeam" name="Načíst tým" />
+  <text id="longNote" name="Nejlepší XP/min: 6 h 1 min – 12 h." />
+  <text id="longPlan" name="Dlouhé" />
+  <text id="longWord" name="dlouhé" />
+  <text id="mainSubtitle" name="Získejte informace o všech jídlech!" />
+  <text id="manualAssignmentNote" name="Vyberte přesně, která požadovaná jídla má tento šéf vařit. Plánovač potom rozdělí zbytek." />
+  <text id="manualAssignmentSaved" name="Ručně přiřazení uloženo." />
+  <text id="manualAssignmentSummaryEmpty" name="Žádné ručně jídla" />
+  <text id="manualAssignmentTitle" name="Ručně přiřazení" />
+  <text id="manualAssignmentUnavailable" name="Co-Op first; then edit jídla." />
+  <text id="manualCountWarning" name="Ručně workload incomplete." />
+  <text id="manualDishes" name="Ručně jídla" />
+  <text id="manualDishesShort" name="jídla" />
+  <text id="marginShort" name="Rezerva" />
+  <text id="masteriesEyebrow" name="Jídlo perks" />
+  <text id="mastery" name="hvězdičkový level" />
+  <text id="masteryBookPage" name="Strana" />
+  <text id="masteryCompletionProgress" name="hvězdičkový level progress:" />
+  <text id="masteryCookbook" name="Cook Book (Legacy)" />
+  <text id="masteryExclusiveProgress" name="Postup mistrovství (exkluzivní Cappuccino):" />
+  <text id="masteryListHorizontal" name="List (horizontal reader)" />
+  <text id="masteryListVertical" name="List (vertical reader)" />
+  <text id="masteryOgProgress" name="Postup mistrovství (OG):" />
+  <text id="masteryTotalForGold" name="Total: {0} jídla → Zlato" />
+  <text id="masteryView" name="Zobrazení" />
+  <text id="maxMembers" name="Max. členů" />
+  <text id="maxRewardsYourLevel" name="Max rewards (level)" />
+  <text id="mediumNote" name="Nejlepší XP/min: 3 h 1 min – 6 h." />
+  <text id="mediumPlan" name="Střední" />
+  <text id="mediumWord" name="střední" />
+  <text id="metricPortionMin" name="porce/min" />
+  <text id="metricProfitMin" name="zisk/min" />
+  <text id="metricXpMin" name="XP/min" />
+  <text id="minimumDishLevel" name="Minimum jídlo level" />
+  <text id="minutesShort" name="min" />
+  <text id="myDexCoopTitle" name="Doporučené Co-Opy" />
+  <text id="myDexDescription" name="Otevřete svůj osobní DishDex podle levelu, XP a dostupného času." />
+  <text id="myDexHint" name="Zadejte data pro osobní doporučení." />
+  <text id="myDexSettings" name="MyDex Settings" />
+  <text id="myMasteriesActive" name="Using My Masteries pro Šéf 1" />
+  <text id="myMasteriesDescription" name="Registrovat Jídlo Masteries and apply to MyDex." />
+  <text id="myMasteriesTitle" name="My Masteries" />
+  <text id="myProfileDescription" name="Šéf name, Level, Sporáky: save." />
+  <text id="myProfileTitle" name="My Profile" />
+  <text id="myTimeAllMatches" name="Všechna odpovídající jídla" />
+  <text id="myTimeAllMatchesNote" name="Dostupné jídla in this time window; sorted by level." />
+  <text id="myTimeBestMatches" name="Nejlepší shody" />
+  <text id="myTimeBestMatchesNote" name="Nejlepší jídla in the chosen time window." />
+  <text id="myTimeDescription" name="Plánujte jídla podle svého času." />
+  <text id="myTimeEyebrow" name="Čas planning" />
+  <text id="myTimeMargin" name="Rezerva" />
+  <text id="myTimeMarginLabel" name="Rezerva:" />
+  <text id="myTimeNoWindow" name="Cílový čas: &gt; 0." />
+  <text id="myTimePlayerLevelLabel" name="Player level:" />
+  <text id="myTimeQuestion" name="Cooking time?" />
+  <text id="myTimeSettings" name="My Čas Settings" />
+  <text id="myTimeTargetLabel" name="Cíl:" />
+  <text id="myTimeTitle" name="My Čas" />
+  <text id="myTimeWindowLabel" name="Jídla: {0} – {1}." />
+  <text id="newTeam" name="Žádnévý tým" />
+  <text id="nextPage" name="Další →" />
+  <text id="noAssignedDishes" name="Žádné přiřazená jídla" />
+  <text id="noAvailableDish" name="Žádné dostupné jídlo" />
+  <text id="noCoopsAvailable" name="Žádné Co-Ops" />
+  <text id="noCoopSelected" name="Co-Op + Plánovat!" />
+  <text id="noDishesAvailable" name="Žádné jídla" />
+  <text id="noDishMatchesPlan" name="Žádné jídlo matches plan." />
+  <text id="noEligibleChef" name="Žádné Šéf: požadovaná jídla." />
+  <text id="noEligibleCoops" name="Pro tento tým nejsou vhodné kooperace." />
+  <text id="noGoldMasteriesSelected" name="Žádné Zlato Masteries selected." />
+  <text id="noIngredientMatches" name="Žádné suroviny nenalezeny." /><text id="noMasteryRows" name="Žádné jídla in search." />
+  <text id="noMatchingDishes" name="Žádná jídla neodpovídají hledání ani filtrům." /><text id="noPortionRecommendations" name="Žádné Doporučení: Porce." />
+  <text id="noProfitRecommendations" name="Žádné Doporučení: zisk." />
+  <text id="noRecommendedMasteries" name="Žádné Recommended Masteries." />
+  <text id="noRewardNoContribution" name="No contribution = no reward" />
+  <text id="notDoable" name="Nelze splnit" />
+  <text id="note" name="Poznámka" />
+  <text id="noTeamMembers" name="Add ≥ 1 Šéf." />
+  <text id="noTimeMatches" name="Žádné jídla in time window; increase rezerva." />
+  <text id="noXpRecommendations" name="Žádné Doporučení: XP." />
+  <text id="over48hNote" name="Původní doba vaření přesahuje 48 hodin." />
+  <text id="over48hPlan" name="Plán 48 h+" />
+  <text id="over48hWord" name="nad 48 h" />
+  <text id="personalEstimatedXpMin" name="Odhad ZK/min kuchaře" />
+  <text id="personalRecommendations" name="Personal recommendations" />
+  <text id="plan" name="Plán" />
+  <text id="planCoop" name="Plážádnévat!" />
+  <text id="playCafe" name="Hrát Cappuccino Café!" />
+  <text id="playerLevel" name="Level hráče" />
+  <text id="playerLevelShort" name="Player level" />
+  <text id="portions" name="Porce" />
+  <text id="portionsLower" name="porce" />
+  <text id="portionsMin" name="Porce/min" />
+  <text id="predictedRewards" name="Odměny týmu at predicted status" />
+  <text id="predictedStatus" name="Predicted Status" />
+  <text id="previousPage" name="← Předchozí" />
+  <text id="profileLevelUnlocksTitle" name="Level {0} unlocks:" />
+  <text id="profileSaved" name="Profil uložen lokálně." />
+  <text id="profileSettingsNote" name="Váš level pomůže nástroji nastavit aktuální počet dostupných sporáků. Později to můžete změnit v MyDex." />
+  <text id="profileSettingsTitle" name="Profil šéfa" />
+  <text id="profit" name="Zisk" />
+  <text id="profitLower" name="zisk" />
+  <text id="profitMin" name="Zisk/min" />
+  <text id="recommendation" name="Doporučení" />
+  <text id="recommendedMasteriesNote" name="Nejlepší pokrmy pro tvou další úroveň mistrovství!" />
+  <text id="recommendedMasteriesTitle" name="Doporučené další úrovně mistrovství" />
+  <text id="recommendedStar" name="Doporučená hvězda" />
+  <text id="recommendVeryLong" name="Doporučovat velmi dlouhá jídla (nad 48 h)?" />
+  <text id="regular" name="Běžné" />
+  <text id="requirement" name="Požadavek" />
+  <text id="requirements" name="Požadavky" />
+  <text id="resetWorkloads" name="Reset workloads" />
+  <text id="revenue" name="Příjem" />
+  <text id="rewardDetails" name="Detaily odměny" />
+  <text id="rewardEstimateAtYourLevel" name="XP estimate (level)" />
+  <text id="saveTeam" name="Uložit tým" />
+  <text id="searchDish" name="Hledat jídlo" />
+  <text id="searchDishes" name="Hledat jídla" />
+  <text id="searchDishesIngredients" name="Hledat jídla nebo suroviny" /><text id="searchDishesIngredientsPlaceholder" name="Hledat jídlo nebo surovinu..." /><text id="searchDishPlaceholder" name="Hledat jídlo..." />
+  <text id="searchIngredients" name="Hledat suroviny" /><text id="searchIngredientsPlaceholder" name="Hledat suroviny..." /><text id="selectedCoopPlanTitle" name="Selected Co-Op plan" />
+  <text id="selectedTeam" name="Vybraný tým" />
+  <text id="setXpAboveZero" name="Potřebné XP &gt; 0." />
+  <text id="shortNote" name="Nejlepší XP/min: 1 h 1 min – 3 h." />
+  <text id="shortPlan" name="Krátké" />
+  <text id="shortWord" name="krátké" />
+  <text id="showingDishesCount" name="Zobrazeno {0} z {1} jídel" /><text id="showIngredients" name="Zobrazit ingredience?" />
+  <text id="showSection" name="Zobrazit" />
+  <text id="silver" name="Stříbro" />
+  <text id="silverDeadline" name="Termín na stříbro" />
+  <text id="sortBy" name="Seřadit podle" />
+  <text id="sortCategory" name="Kategorie" />
+  <text id="sortDurationAsc" name="Čas: krátký až dlouhý" />
+  <text id="sortDurationDesc" name="Čas: dlouhý až krátký" />
+  <text id="sortFullDishDex" name="Sort Full DishDex" />
+  <text id="sortLevelAsc" name="Level: od nejnižšího" />
+  <text id="sortLevelDesc" name="Level: od nejvyššího" />
+  <text id="sortNameAsc" name="Alphabetical A-Z" />
+  <text id="sortNameDesc" name="Alphabetical Z-A" />
+  <text id="sortProfitAsc" name="Hrubý zisk: od nejnižšího" />
+  <text id="sortProfitDesc" name="Hrubý zisk: od nejvyššího" />
+  <text id="sortProfitPerMinAsc" name="Zisk/min: od nejnižšího" />
+  <text id="sortProfitPerMinDesc" name="Zisk/min: od nejvyššího" />
+  <text id="sortServingsAsc" name="Porce: od nejnižšího" />
+  <text id="sortServingsDesc" name="Porce: od nejvyššího" />
+  <text id="sortServingsPerMinAsc" name="Porce/min: od nejnižšího" />
+  <text id="sortServingsPerMinDesc" name="Porce/min: od nejvyššího" />
+  <text id="sortStandard" name="Pořadí kuchařky" />
+  <text id="sortXpAsc" name="Raw XP: od nejnižšího" />
+  <text id="sortXpDesc" name="Raw XP: od nejvyššího" />
+  <text id="sortXpPerMinAsc" name="XP/min: od nejnižšího" />
+  <text id="sortXpPerMinDesc" name="XP/min: od nejvyššího" />
+  <text id="special" name="Speciální" />
+  <text id="specialDishes" name="Speciální jídla" />
+  <text id="specialDishesNote" name="Speciální jídla: separate." />
+  <text id="stoves" name="Sporáky" />
+  <text id="syncFromCafe" name="Synchronizovat s Cappuccino Café" />
+  <text id="targetShort" name="Cíl" />
+  <text id="targetTime" name="Cílový čas" />
+  <text id="teamDeleted" name="Tým smazán." />
+  <text id="teamEstimatedXpMin" name="Odhad ZK/min týmu" />
+  <text id="teamLimitReached" name="Max 10 Team." />
+  <text id="teamName" name="Název týmu" />
+  <text id="teamRewardsGold" name="Team: rewards if Zlato" />
+  <text id="teamSaved" name="Tým uložen lokálně." />
+  <text id="toFashionDex" name="To FashionDex" />
+  <text id="totalCookTime" name="Celkový čas vaření" />
+  <text id="totalStoveHours" name="Celkové sporákohodiny" />
+  <text id="type" name="Typ" />
+  <text id="unassignedDishes" name="Unpřiřazená jídla" />
+  <text id="useMyMasteriesForChef1" name="Šéf 1: use my Zlato Masteries" />
+  <text id="useProfileForChef1" name="Šéf 1: use My Profile" />
+  <text id="useRegisteredMasteries" name="Použít má registrovaná mistrovství" />
+  <text id="veryLongNote" name="Nejlepší XP/min: 12 h 1 min – 23 h." />
+  <text id="veryLongPlan" name="Velmi dlouhé" />
+  <text id="veryLongWord" name="velmi dlouhé" />
+  <text id="viewDisplay" name="Zobrazení" />
+  <text id="waiters" name="Číšníci" />
+  <text id="workload" name="Zátěž" />
+  <text id="workloadEqual" name="Stejná" />
+  <text id="workloadHigh" name="Vysoká" />
+  <text id="workloadLow" name="Nízká" />
+  <text id="workloadManual" name="Ručně" />
+  <text id="workloadMinimum" name="Minimum" />
+  <text id="workloadVeryHigh" name="Velmi vysoká" />
+  <text id="xpEach" name="XP Each" />
+  <text id="xpNeeded" name="XP Needed" />
+  <text id="xpPlansNote" name="Nejlepší plány na levelování podle vašich potřeb a dostupnosti." />
+  <text id="xpPlansTitle" name="XP Needed Pláns" />
+  <text id="xpUpper" name="XP" />
+  </dishdex>

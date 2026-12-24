@@ -1,372 +1,372 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <dishdex lang="ru">
-  <text id="actions" name="Действия"/>
-  <text id="activeNote" name="Лучшее XP/min: 10 мин или меньше."/>
-  <text id="activePlan" name="Активно"/>
-  <text id="activeWord" name="активно"/>
-  <text id="allCategories" name="Все категории"/>
-  <text id="alreadyMasteredBest" name="✓ Лучшее блюдо — Уровень мастерства!"/>
-  <text id="applyFancyBoost" name="Применить Fancy?"/>
-  <text id="assignedDishes" name="Назначенные блюда"/>
-  <text id="assignmentComingSoon" name="Назначение: Далее этап."/>
-  <text id="assignmentCopied" name="Назначение скопировано!"/>
-  <text id="assignmentCopyFailed" name="Не удалось скопировать: назначение."/>
-  <text id="assignmentPlanTitle" name="Блюдо назначение План"/>
-  <text id="auto" name="Auto"/>
-  <text id="availableDishDex" name="Доступно DishDex"/>
-  <text id="availableDishDexNote" name="Полный блюдо список: XP, прибыль, Порции, Время, Категория, Требования."/>
-  <text id="availableStoves" name="Доступные плиты"/>
-  <text id="avoidDuplicateSuggestions" name="Избегать повторяющихся советов?"/>
-  <text id="backButton" name="← Назад"/>
-  <text id="baseRewards" name="Базовые награды"/>
-  <text id="batches" name="Партии"/>
-  <text id="benefit" name="Польза"/>
-  <text id="bestActive" name="Лучшее активно"/>
-  <text id="bestDayOff" name="Лучшее выходной"/>
-  <text id="bestFast" name="Лучшее быстро"/>
-  <text id="bestLong" name="Лучшее долго"/>
-  <text id="bestMedium" name="Лучшее средне"/>
-  <text id="bestOver48h" name="Лучшие свыше 48 ч"/>
-  <text id="bestPortionsTitle" name="Лучшее блюда (Порции)"/>
-  <text id="bestProfitTitle" name="Лучшее Блюда (Прибыль)"/>
-  <text id="bestShort" name="Лучшее коротко"/>
-  <text id="bestSummaryPortionMin" name="Лучшее порция/min"/>
-  <text id="bestSummaryProfitMin" name="Лучшее прибыль/min"/>
-  <text id="bestSummaryRawPortion" name="Лучшее базовый порция"/>
-  <text id="bestSummaryRawProfit" name="Лучшее базовый прибыль"/>
-  <text id="bestSummaryRawXp" name="Лучшее базовый XP"/>
-  <text id="bestSummaryTitle" name="Лучшее сводка"/>
-  <text id="bestSummaryXpMin" name="Лучшее XP/min"/>
-  <text id="bestVeryLong" name="Лучшее очень долго"/>
-  <text id="bestXpTitle" name="Лучшее Блюда (XP)"/>
-  <text id="bronze" name="Бронза"/>
-  <text id="bronzeDeadline" name="Бронза deadline"/>
-  <text id="cannotCookDish" name="Нельзя приготовить"/>
-  <text id="cashReward" name="Cash"/>
-  <text id="category" name="Категория"/>
-  <text id="category0" name="Десерт"/>
-  <text id="category1" name="Основное блюдо"/>
-  <text id="category2" name="Суп"/>
-  <text id="category3" name="Салат"/>
-  <text id="category4" name="Вегетарианское"/>
-  <text id="category5" name="Закуска"/>
-  <text id="chef" name="Шеф"/>
-  <text id="chefCookTime" name="Cook время"/>
-  <text id="chefFallback" name="Шеф"/>
-  <text id="chefName" name="Шеф name"/>
-  <text id="chooseMode" name="Выберите режим"/>
-  <text id="chooseModeNote" name="Выбрать how you want to use DishDex."/>
-  <text id="clearChef" name="Clear chef"/>
-  <text id="clearCookTime" name="Clear cook время"/>
-  <text id="clearMargin" name="Clear margin"/>
-  <text id="compactView" name="Компактный вид"/>
-  <text id="completeDishList" name="Полный блюдо список"/>
-  <text id="confirmDelete" name="Удалить local data: Профиль, Мастерства, Co-Op Команда."/>
-  <text id="confirmDeleteTeam" name="Удалить Команда?"/>
-  <text id="contributionWarning" name="Шеф: ≥ 1 требуемые блюдо = rewards."/>
-  <text id="cookableDishes" name="Блюда, которые вы можете приготовить"/>
-  <text id="coopCanCookAll" name="Команда может приготовить все блюда"/>
-  <text id="coopCanCookSome" name="Команда может приготовить хотя бы одно блюдо"/>
-  <text id="coopCompletionsToLevel" name="Прохождений до нового уровня"/>
-  <text id="coopEligibleOnly" name="Только кооперативы, доступные моей команде"/>
-  <text id="coopEstimateDisclaimer" name="Расчёт основан на распределённом времени готовки и ожидаемой медали; реальный прогресс может отличаться."/>
-  <text id="coopGoldOnlyNote" name="Опыт за золотую награду ÷ срок золота; опыт за готовку не учитывается."/>
-  <text id="coopIncludeChallenges" name="Включить испытания?"/>
-  <text id="coopListNote" name="Co-Op: Просмотр + план."/>
-  <text id="coopListTitle" name="Co-Op Планner"/>
-  <text id="coopNumber" name="Co-Op"/>
-  <text id="coopNumberLabel" name="Кооператив № "/>
-  <text id="coopPlannerDescription" name="Co-Op: Просмотр + план."/>
-  <text id="coopPlannerEyebrow" name="Команда cooking"/>
-  <text id="coopPlannerTitle" name="Co-Op Планner"/>
-  <text id="coopRateEstimateTooltip" name="Оценка XP/мин при завершении на золото"/>
-  <text id="coopRecommendCash" name="Больше всего денег"/>
-  <text id="coopRecommendGold" name="Больше всего золота"/>
-  <text id="coopRecommendLongest" name="Самые долгие"/>
-  <text id="coopRecommendQuickest" name="Самые быстрые"/>
-  <text id="coopRecommendSort" name="Сортировка рекомендаций"/>
-  <text id="coopRecommendXp" name="Больше всего XP"/>
-  <text id="coopRequirements" name="Требуемые блюда"/>
-  <text id="coopScopeLabel" name="Возможности команды"/>
-  <text id="coopSearch" name="Поиск co-op"/>
-  <text id="coopSearchPlaceholder" name="Поиск co-op..."/>
-  <text id="coopShortDescription" name="Описание"/>
-  <text id="coopSortGoldXpMin" name="Опыт/мин за золото"/>
-  <text id="coopSortLabel" name="Сортировка кооперативов"/>
-  <text id="coopSortMaxLevel" name="Максимальный необходимый уровень блюда"/>
-  <text id="coopSortNumber" name="Номер кооператива"/>
-  <text id="coopTeamNote" name="Max 5 Шеф; save up to 10 Команда."/>
-  <text id="coopTeamTitle" name="Co-Op Команда"/>
-  <text id="coopsToLevelUp" name="Совместных заданий на золото до следующего уровня"/>
-  <text id="copyAssignment" name="Копировать назначение"/>
-  <text id="cost" name="Стоимость"/>
-  <text id="couldNotLoadData" name="Не удалось загрузить данные Café."/>
-  <text id="counters" name="Counters"/>
-  <text id="currentMastery" name="Текущее Уровень мастерства"/>
-  <text id="darkTheme" name="Тёмная тема"/>
-  <text id="dataDeleted" name="Профиль, Мастерства, Co-Op Команда: удалить."/>
-  <text id="dataDownloaded" name="Файл данных скачан."/>
-  <text id="dataLoadError" name="Data file: error."/>
-  <text id="dataLoaded" name="Café data loaded!"/>
-  <text id="dataLoadedMessage" name="Данные успешно загружены."/>
-  <text id="dayOffNote" name="Лучшее XP/min: 23 h 1 min или больше."/>
-  <text id="dayOffPlan" name="Выходной"/>
-  <text id="dayOffWord" name="выходной"/>
-  <text id="deleteData" name="Удалить data"/>
-  <text id="deleteTeam" name="Удалить team"/>
-  <text id="dish" name="Блюдо"/>
-  <text id="dishesNeeded" name="Блюда Needed"/>
-  <text id="dishesReady" name="блюда ready"/>
-  <text id="dishesRequired" name="блюда требуемые"/>
-  <text id="downloadData" name="Скачать data"/>
-  <text id="duration" name="Длительность"/>
-  <text id="editGoldMasteries" name="Золото Мастерства: edit"/>
-  <text id="editManualDishes" name="Edit блюда"/>
-  <text id="effects" name="Effects"/>
-  <text id="estimatedWithTeam" name="Команда: estimate"/>
-  <text id="exclude" name="Исключить"/>
-  <text id="fashionDexDescription" name="Open Cappucciнет Fashion FashionDex."/>
-  <text id="fastNote" name="Лучшее XP/min: 11 мин – 1 ч."/>
-  <text id="fastPlan" name="Быстро"/>
-  <text id="fastWord" name="быстро"/>
-  <text id="filterCategory" name="Фильтр по категории"/>
-  <text id="fridges" name="Fridges"/>
-  <text id="fullDishDexDescription" name="DishDex: Полный information."/>
-  <text id="fullDishDexTitle" name="Full DishDex"/>
-  <text id="fullTagChristmas" name="Рождество"/>
-  <text id="fullTagEaster" name="Пасха"/>
-  <text id="fullTagOver48h" name="Очень долго (48 ч+)"/>
-  <text id="fullTagSpecial" name="Особое"/>
-  <text id="gameOrder" name="Порядок из книги рецептов игры"/>
-  <text id="gold" name="Золото"/>
-  <text id="goldDeadline" name="Золото deadline"/>
-  <text id="goldMasteries" name="Золото masteries"/>
-  <text id="goldMasteriesNote" name="Золото Уровень мастерства = shorter cooking time."/>
-  <text id="goldReward" name="Золото"/>
-  <text id="goldXpMin" name="Опыт/мин за золото"/>
-  <text id="gridView" name="Сетка"/>
-  <text id="hideSection" name="Скрыть"/>
-  <text id="highestRequiredLevel" name="Максимальный требуемый уровень"/>
-  <text id="holiday" name="Праздничное"/>
-  <text id="holidayActive" name="Праздничное: Active"/>
-  <text id="holidayDishes" name="Праздничные блюда"/>
-  <text id="holidayDishesNote" name="Включите автоматический режим, чтобы эти блюда появлялись в соответствующие праздники."/>
-  <text id="holidayInactive" name="Праздничное: Inактивно"/>
-  <text id="holidayMasteryCompletionProgress" name="Прогресс мастерства (праздничные блюда):"/>
-  <text id="holidayMode" name="Включать праздничные блюда?"/>
-  <text id="hoursShort" name="h"/>
-  <text id="image" name="Изображение"/>
-  <text id="impossibleMissingUnlock" name="Невозможно: Блюдо unlock missing"/>
-  <text id="include" name="Включить"/>
-  <text id="includeSpecialDishes" name="Включать особые блюда?"/>
-  <text id="ingredientCost" name="Стоимость ингредиентов"/>
-  <text id="ingredientDetails" name="Ингредиенты"/>
-  <text id="instantCookings" name="Instant cookings"/>
-  <text id="languageLabel" name="🌐 Язык"/>
-  <text id="level" name="Уровень"/>
-  <text id="listView" name="Список"/>
-  <text id="loadData" name="Загрузить data"/>
-  <text id="loadTeam" name="Загрузить team"/>
-  <text id="loadingXml" name="Загрузитьing Café XML..."/>
-  <text id="longNote" name="Лучшее XP/min: 6 h 1 min – 12 h."/>
-  <text id="longPlan" name="Долго"/>
-  <text id="longWord" name="долго"/>
-  <text id="mainSubtitle" name="Access inдляmation about all блюда!"/>
-  <text id="manualAssignmentNote" name="Выбрать требуемые блюда for this Шеф; planner assigns remaining."/>
-  <text id="manualAssignmentSaved" name="Вручную назначение сохранено."/>
-  <text id="manualAssignmentSummaryEmpty" name="Нет вручную блюда"/>
-  <text id="manualAssignmentTitle" name="Вручную назначение"/>
-  <text id="manualAssignmentUnavailable" name="Co-Op first; then edit блюда."/>
-  <text id="manualCountWarning" name="Вручную workload incomplete."/>
-  <text id="manualDishes" name="Вручную блюда"/>
-  <text id="manualDishesShort" name="блюда"/>
-  <text id="marginShort" name="Запас"/>
-  <text id="masteriesEyebrow" name="Блюдо perks"/>
-  <text id="mastery" name="Уровень мастерства"/>
-  <text id="masteryBookPage" name="Page"/>
-  <text id="masteryCompletionProgress" name="Уровень мастерства progress:"/>
-  <text id="masteryCookbook" name="Cook Book (Legacy)"/>
-  <text id="masteryListHorizontal" name="List (horizontal reader)"/>
-  <text id="masteryListVertical" name="List (vertical reader)"/>
-  <text id="masteryTotalForGold" name="Total: {0} блюда → Золото"/>
-  <text id="masteryView" name="View"/>
-  <text id="maxMembers" name="Max members"/>
-  <text id="maxRewardsYourLevel" name="Max rewards (уровень)"/>
-  <text id="mediumNote" name="Лучшее XP/min: 3 h 1 min – 6 h."/>
-  <text id="mediumPlan" name="Средне"/>
-  <text id="mediumWord" name="средне"/>
-  <text id="metricPortionMin" name="порция/min"/>
-  <text id="metricProfitMin" name="прибыль/min"/>
-  <text id="metricXpMin" name="XP/min"/>
-  <text id="minimumDishLevel" name="Минимум блюдо level"/>
-  <text id="minutesShort" name="min"/>
-  <text id="myDexCoopTitle" name="Рекомендуемые кооперативы"/>
-  <text id="myDexDescription" name="MyDex: Уровень, XP, доступно время."/>
-  <text id="myDexHint" name="Data → Рекомендация."/>
-  <text id="myDexSettings" name="MyDex Settings"/>
-  <text id="myMasteriesActive" name="Using Мои мастерства для Шеф 1"/>
-  <text id="myMasteriesDescription" name="Зарегистрировать Блюдо Мастерства and apply to MyDex."/>
-  <text id="myMasteriesTitle" name="Мои мастерства"/>
-  <text id="myProfileDescription" name="Шеф name, Уровень, Плиты: сохранить."/>
-  <text id="myProfileTitle" name="Мой профиль"/>
-  <text id="myTimeAllMatches" name="Все matching блюда"/>
-  <text id="myTimeAllMatchesNote" name="Доступно блюда in this time window; sorted by уровень."/>
-  <text id="myTimeBestMatches" name="Лучшее matches"/>
-  <text id="myTimeBestMatchesNote" name="Лучшее блюда in the chosen time window."/>
-  <text id="myTimeDescription" name="План блюда according to your время."/>
-  <text id="myTimeEyebrow" name="Время planning"/>
-  <text id="myTimeMargin" name="Запас"/>
-  <text id="myTimeMarginLabel" name="Запас:"/>
-  <text id="myTimeNoWindow" name="Target time: &gt; 0."/>
-  <text id="myTimePlayerLevelLabel" name="Player level:"/>
-  <text id="myTimeQuestion" name="Cooking time?"/>
-  <text id="myTimeSettings" name="Моё время Settings"/>
-  <text id="myTimeTargetLabel" name="Цель:"/>
-  <text id="myTimeTitle" name="Моё время"/>
-  <text id="myTimeWindowLabel" name="Блюда: {0} – {1}."/>
-  <text id="newTeam" name="New team"/>
-  <text id="nextPage" name="Далее →"/>
-  <text id="noAssignedDishes" name="Нет назначенные блюда"/>
-  <text id="noAvailableDish" name="Нет доступно блюдо"/>
-  <text id="noCoopSelected" name="Co-Op + Планировать!"/>
-  <text id="noCoopsAvailable" name="Нет Co-Ops"/>
-  <text id="noDishMatchesPlan" name="Нет блюдо matches plan."/>
-  <text id="noDishesAvailable" name="Нет блюда"/>
-  <text id="noEligibleChef" name="Нет Шеф: требуемые блюда."/>
-  <text id="noEligibleCoops" name="Нет подходящих кооперативов для этой команды."/>
-  <text id="noGoldMasteriesSelected" name="Нет Золото Мастерства selected."/>
-  <text id="noMasteryRows" name="Нет блюда in search."/>
-  <text id="noPortionRecommendations" name="Нет Рекомендация: Порции."/>
-  <text id="noProfitRecommendations" name="Нет Рекомендация: прибыль."/>
-  <text id="noRecommendedMasteries" name="Нет Рекомендуемое Мастерства."/>
-  <text id="noRewardNoContribution" name="No contribution = no reward"/>
-  <text id="noTeamMembers" name="Add ≥ 1 Шеф."/>
-  <text id="noTimeMatches" name="Нет блюда in time window; increase запас."/>
-  <text id="noXpRecommendations" name="Нет Рекомендация: XP."/>
-  <text id="notDoable" name="Невыполнимо"/>
-  <text id="note" name="Нетte"/>
-  <text id="over48hNote" name="Исходное время приготовления больше 48 часов."/>
-  <text id="over48hPlan" name="План на 48 ч+"/>
-  <text id="over48hWord" name="свыше 48 ч"/>
-  <text id="personalEstimatedXpMin" name="Расчётный опыт повара/мин"/>
-  <text id="personalRecommendations" name="Personal recommendations"/>
-  <text id="plan" name="План"/>
-  <text id="planCoop" name="Планировать!"/>
-  <text id="playCafe" name="Играть в Cappuccino Café!"/>
-  <text id="playerLevel" name="Player Уровень"/>
-  <text id="playerLevelShort" name="Player level"/>
-  <text id="portions" name="Порции"/>
-  <text id="portionsLower" name="порция(s)"/>
-  <text id="portionsMin" name="Порции/min"/>
-  <text id="predictedRewards" name="Команда награды at predicted status"/>
-  <text id="predictedStatus" name="Predicted Status"/>
-  <text id="previousPage" name="← Назад"/>
-  <text id="profileLevelUnlocksTitle" name="Уровень {0} unlocks:"/>
-  <text id="profileSaved" name="Профиль сохранено locally."/>
-  <text id="profileSettingsNote" name="Уровень → Доступные плиты. MyDex: edit later."/>
-  <text id="profileSettingsTitle" name="Профиль шефа"/>
-  <text id="profit" name="Прибыль"/>
-  <text id="profitLower" name="прибыль"/>
-  <text id="profitMin" name="Прибыль/min"/>
-  <text id="recommendVeryLong" name="Рекомендовать очень долгие блюда (более 48 ч)?"/>
-  <text id="recommendation" name="Рекомендация"/>
-  <text id="recommendedMasteriesNote" name="Лучшие блюда для следующего уровня мастерства!"/>
-  <text id="recommendedMasteriesTitle" name="Следующие рекомендуемые уровни мастерства"/>
-  <text id="recommendedStar" name="Рекомендуемое Звезда"/>
-  <text id="regular" name="Обычное"/>
-  <text id="requirement" name="Требование"/>
-  <text id="requirements" name="Требования"/>
-  <text id="resetWorkloads" name="Reset workloads"/>
-  <text id="revenue" name="Доход"/>
-  <text id="rewardDetails" name="Награда Details"/>
-  <text id="rewardEstimateAtYourLevel" name="XP estimate (уровень)"/>
-  <text id="saveTeam" name="Сохранить team"/>
-  <text id="searchDish" name="Поиск блюдо"/>
-  <text id="searchDishPlaceholder" name="Поиск блюдо..."/>
-  <text id="searchDishes" name="Поиск блюда"/>
-  <text id="selectedCoopPlanTitle" name="Selected Co-Op plan"/>
-  <text id="selectedTeam" name="Выбратьed team"/>
-  <text id="setXpAboveZero" name="XP &gt; 0."/>
-  <text id="shortNote" name="Лучшее XP/min: 1 h 1 min – 3 h."/>
-  <text id="shortPlan" name="Коротко"/>
-  <text id="shortWord" name="коротко"/>
-  <text id="showIngredients" name="Показывать ингредиенты?"/>
-  <text id="showSection" name="Показать"/>
-  <text id="silver" name="Серебро"/>
-  <text id="silverDeadline" name="Серебро deadline"/>
-  <text id="sortBy" name="Сортировать по"/>
-  <text id="sortCategory" name="Категория"/>
-  <text id="sortDurationAsc" name="Время: от короткого к длинному"/>
-  <text id="sortDurationDesc" name="Время: от длинного к короткому"/>
-  <text id="sortFullDishDex" name="Сортировать Full DishDex"/>
-  <text id="sortLevelAsc" name="Уровень: по возрастанию"/>
-  <text id="sortLevelDesc" name="Уровень: по убыванию"/>
-  <text id="sortNameAsc" name="Alphabetical A-Z"/>
-  <text id="sortNameDesc" name="Alphabetical Z-A"/>
-  <text id="sortProfitAsc" name="Raw Прибыль: по возрастанию"/>
-  <text id="sortProfitDesc" name="Raw Прибыль: по убыванию"/>
-  <text id="sortProfitPerMinAsc" name="Прибыль/min: по возрастанию"/>
-  <text id="sortProfitPerMinDesc" name="Прибыль/min: по убыванию"/>
-  <text id="sortServingsAsc" name="Порции: по возрастанию"/>
-  <text id="sortServingsDesc" name="Порции: по убыванию"/>
-  <text id="sortServingsPerMinAsc" name="Порции/min: по возрастанию"/>
-  <text id="sortServingsPerMinDesc" name="Порции/min: по убыванию"/>
-  <text id="sortStandard" name="Порядок книги рецептов"/>
-  <text id="sortXpAsc" name="Raw XP: по возрастанию"/>
-  <text id="sortXpDesc" name="Raw XP: по убыванию"/>
-  <text id="sortXpPerMinAsc" name="XP/min: по возрастанию"/>
-  <text id="sortXpPerMinDesc" name="XP/min: по убыванию"/>
-  <text id="special" name="Особое"/>
-  <text id="specialDishes" name="Особые блюда"/>
-  <text id="specialDishesNote" name="Особые блюда: separate."/>
-  <text id="stoves" name="Плиты"/>
-  <text id="targetShort" name="Цель"/>
-  <text id="targetTime" name="Цель время"/>
-  <text id="teamDeleted" name="Команда deleted."/>
-  <text id="teamEstimatedXpMin" name="Расчётный опыт команды/мин"/>
-  <text id="teamLimitReached" name="Max 10 Команда."/>
-  <text id="teamName" name="Команда name"/>
-  <text id="teamRewardsGold" name="Команда: rewards if Золото"/>
-  <text id="teamSaved" name="Команда сохранено locally."/>
-  <text id="toFashionDex" name="To FashionDex"/>
-  <text id="totalCookTime" name="Total Cook Время"/>
-  <text id="totalStoveHours" name="Total stove-ч"/>
-  <text id="type" name="Type"/>
-  <text id="unassignedDishes" name="Unназначенные блюда"/>
-  <text id="useMyMasteriesForChef1" name="Шеф 1: use my Золото Мастерства"/>
-  <text id="useProfileForChef1" name="Шеф 1: use My Profile"/>
-  <text id="useRegisteredMasteries" name="Use my registered masteries"/>
-  <text id="veryLongNote" name="Лучшее XP/min: 12 h 1 min – 23 h."/>
-  <text id="veryLongPlan" name="Очень долго"/>
-  <text id="veryLongWord" name="очень долго"/>
-  <text id="viewDisplay" name="Вид"/>
-  <text id="waiters" name="Waiters"/>
-  <text id="workload" name="Нагрузка"/>
-  <text id="workloadEqual" name="Равная"/>
-  <text id="workloadHigh" name="Высокая"/>
-  <text id="workloadLow" name="Низкая"/>
-  <text id="workloadManual" name="Вручную"/>
-  <text id="workloadMinimum" name="Минимум"/>
-  <text id="workloadVeryHigh" name="Очень высокая"/>
-  <text id="xpEach" name="XP Each"/>
-  <text id="xpNeeded" name="XP Needed"/>
-  <text id="xpPlansNote" name="Level-up plans: needs + availability."/>
-  <text id="xpPlansTitle" name="XP Needed Планs"/>
-  <text id="xpUpper" name="XP"/>
-  <text id="masteryOgProgress" name="Прогресс мастерства (OG):"/>
-  <text id="masteryExclusiveProgress" name="Прогресс мастерства (эксклюзивы Cappuccino):"/>
-  <text id="classicDishTooltip" name="OG"/>
-  <text id="cafeLink" name="Café Link"/>
-  <text id="syncFromCafe" name="Синхронизировать с Cappuccino Café"/>
-  <text id="cafeSyncSuccess" name="Синхронизировано с Café"/>
-  <text id="cafeSyncUndo" name="Отменить"/>
-  <text id="cafeSyncUndone" name="Синхронизация Café отменена."/>
-  <text id="cafeSyncError" name="Не удалось проверить синхронизацию. Попробуйте снова."/>
-  <text id="cafeSyncStartError" name="Не удалось начать синхронизацию. Попробуйте снова."/>
-  <text id="cafeNeverSynced" name="Никогда не синхронизировано"/>
-  <text id="cafeLastSynced" name="Последняя синхронизация: {0}"/>
-  <text id="cafeJustNow" name="Только что"/>
-  <text id="cafeMinutesAgo" name="{0} мин назад"/>
-  <text id="cafeHoursAgo" name="{0} ч назад"/>
-  <text id="cafeDaysAgo" name="{0} дн назад"/>
-</dishdex>
+  <text id="actions" name="Действия" />
+  <text id="activeNote" name="Лучшее XP/min: 10 мин или меньше." />
+  <text id="activePlan" name="Активно" />
+  <text id="activeWord" name="активно" />
+  <text id="allCategories" name="Все категории" />
+  <text id="alreadyMasteredBest" name="✓ Лучшее блюдо — Уровень мастерства!" />
+  <text id="applyFancyBoost" name="Применить Fancy?" />
+  <text id="assignedDishes" name="Назначенные блюда" />
+  <text id="assignmentComingSoon" name="Назначение: Далее этап." />
+  <text id="assignmentCopied" name="Назначение скопировано!" />
+  <text id="assignmentCopyFailed" name="Не удалось скопировать: назначение." />
+  <text id="assignmentPlanTitle" name="Блюдо назначение План" />
+  <text id="auto" name="Auto" />
+  <text id="availableDishDex" name="Доступно DishDex" />
+  <text id="availableDishDexNote" name="Полный блюдо список: XP, прибыль, Порции, Время, Категория, Требования." />
+  <text id="availableStoves" name="Доступные плиты" />
+  <text id="avoidDuplicateSuggestions" name="Избегать повторяющихся советов?" />
+  <text id="backButton" name="← Назад" />
+  <text id="baseRewards" name="Базовые награды" />
+  <text id="batches" name="Партии" />
+  <text id="benefit" name="Польза" />
+  <text id="bestActive" name="Лучшее активно" />
+  <text id="bestDayOff" name="Лучшее выходной" />
+  <text id="bestFast" name="Лучшее быстро" />
+  <text id="bestLong" name="Лучшее долго" />
+  <text id="bestMedium" name="Лучшее средне" />
+  <text id="bestOver48h" name="Лучшие свыше 48 ч" />
+  <text id="bestPortionsTitle" name="Лучшее блюда (Порции)" />
+  <text id="bestProfitTitle" name="Лучшее Блюда (Прибыль)" />
+  <text id="bestShort" name="Лучшее коротко" />
+  <text id="bestSummaryPortionMin" name="Лучшее порция/min" />
+  <text id="bestSummaryProfitMin" name="Лучшее прибыль/min" />
+  <text id="bestSummaryRawPortion" name="Лучшее базовый порция" />
+  <text id="bestSummaryRawProfit" name="Лучшее базовый прибыль" />
+  <text id="bestSummaryRawXp" name="Лучшее базовый XP" />
+  <text id="bestSummaryTitle" name="Лучшее сводка" />
+  <text id="bestSummaryXpMin" name="Лучшее XP/min" />
+  <text id="bestVeryLong" name="Лучшее очень долго" />
+  <text id="bestXpTitle" name="Лучшее Блюда (XP)" />
+  <text id="bronze" name="Бронза" />
+  <text id="bronzeDeadline" name="Бронза deadline" />
+  <text id="cafeDaysAgo" name="{0} дн назад" />
+<text id="cafeHoursAgo" name="{0} ч назад" />
+  <text id="cafeJustNow" name="Только что" />
+  <text id="cafeLastSynced" name="Последняя синхронизация: {0}" />
+  <text id="cafeLink" name="Café Link" />
+  <text id="cafeMinutesAgo" name="{0} мин назад" />
+  <text id="cafeNeverSynced" name="Никогда не синхронизировано" />
+  <text id="cafeSyncError" name="Не удалось проверить синхронизацию. Попробуйте снова." />
+  <text id="cafeSyncStartError" name="Не удалось начать синхронизацию. Попробуйте снова." />
+  <text id="cafeSyncSuccess" name="Синхронизировано с Café" />
+  <text id="cafeSyncUndo" name="Отменить" />
+  <text id="cafeSyncUndone" name="Синхронизация Café отменена." />
+  <text id="cannotCookDish" name="Нельзя приготовить" />
+  <text id="cashReward" name="Cash" />
+  <text id="category" name="Категория" />
+  <text id="category0" name="Десерт" />
+  <text id="category1" name="Основное блюдо" />
+  <text id="category2" name="Суп" />
+  <text id="category3" name="Салат" />
+  <text id="category4" name="Вегетарианское" />
+  <text id="category5" name="Закуска" />
+  <text id="chef" name="Шеф" />
+  <text id="chefCookTime" name="Cook время" />
+  <text id="chefFallback" name="Шеф" />
+  <text id="chefName" name="Шеф name" />
+  <text id="chooseMode" name="Выберите режим" />
+  <text id="chooseModeNote" name="Выбрать how you want to use DishDex." />
+  <text id="classicDishTooltip" name="OG" />
+  <text id="clearChef" name="Clear chef" />
+  <text id="clearCookTime" name="Clear cook время" />
+  <text id="clearIngredientFilter" name="Сбросить фильтр ингредиентов" /><text id="clearMargin" name="Clear margin" />
+  <text id="clearSearch" name="Очистить поиск" /><text id="compactView" name="Компактный вид" />
+  <text id="completeDishList" name="Полный блюдо список" />
+  <text id="confirmDelete" name="Удалить local data: Профиль, Мастерства, Co-Op Команда." />
+  <text id="confirmDeleteTeam" name="Удалить Команда?" />
+  <text id="contributionWarning" name="Шеф: ≥ 1 требуемые блюдо = rewards." />
+  <text id="cookableDishes" name="Блюда, которые вы можете приготовить" />
+  <text id="coopCanCookAll" name="Команда может приготовить все блюда" />
+  <text id="coopCanCookSome" name="Команда может приготовить хотя бы одно блюдо" />
+  <text id="coopCompletionsToLevel" name="Прохождений до нового уровня" />
+  <text id="coopEligibleOnly" name="Только кооперативы, доступные моей команде" />
+  <text id="coopEstimateDisclaimer" name="Расчёт основан на распределённом времени готовки и ожидаемой медали; реальный прогресс может отличаться." />
+  <text id="coopGoldOnlyNote" name="Опыт за золотую награду ÷ срок золота; опыт за готовку не учитывается." />
+  <text id="coopIncludeChallenges" name="Включить испытания?" />
+  <text id="coopListNote" name="Co-Op: Просмотр + план." />
+  <text id="coopListTitle" name="Co-Op Планner" />
+  <text id="coopNumber" name="Co-Op" />
+  <text id="coopNumberLabel" name="Кооператив № " />
+  <text id="coopPlannerDescription" name="Co-Op: Просмотр + план." />
+  <text id="coopPlannerEyebrow" name="Команда cooking" />
+  <text id="coopPlannerTitle" name="Co-Op Планner" />
+  <text id="coopRateEstimateTooltip" name="Оценка XP/мин при завершении на золото" />
+  <text id="coopRecommendCash" name="Больше всего денег" />
+  <text id="coopRecommendGold" name="Больше всего золота" />
+  <text id="coopRecommendLongest" name="Самые долгие" />
+  <text id="coopRecommendQuickest" name="Самые быстрые" />
+  <text id="coopRecommendSort" name="Сортировка рекомендаций" />
+  <text id="coopRecommendXp" name="Больше всего XP" />
+  <text id="coopRequirements" name="Требуемые блюда" />
+  <text id="coopScopeLabel" name="Возможности команды" />
+  <text id="coopSearch" name="Поиск co-op" />
+  <text id="coopSearchPlaceholder" name="Поиск co-op..." />
+  <text id="coopShortDescription" name="Описание" />
+  <text id="coopSortGoldXpMin" name="Опыт/мин за золото" />
+  <text id="coopSortLabel" name="Сортировка кооперативов" />
+  <text id="coopSortMaxLevel" name="Максимальный необходимый уровень блюда" />
+  <text id="coopSortNumber" name="Номер кооператива" />
+  <text id="coopsToLevelUp" name="Совместных заданий на золото до следующего уровня" />
+  <text id="coopTeamNote" name="Max 5 Шеф; save up to 10 Команда." />
+  <text id="coopTeamTitle" name="Co-Op Команда" />
+  <text id="copyAssignment" name="Копировать назначение" />
+  <text id="cost" name="Стоимость" />
+  <text id="couldNotLoadData" name="Не удалось загрузить данные Café." />
+  <text id="counters" name="Counters" />
+  <text id="currentMastery" name="Текущее Уровень мастерства" />
+  <text id="darkTheme" name="Тёмная тема" />
+  <text id="dataDeleted" name="Профиль, Мастерства, Co-Op Команда: удалить." />
+  <text id="dataDownloaded" name="Файл данных скачан." />
+  <text id="dataLoaded" name="Café data loaded!" />
+  <text id="dataLoadedMessage" name="Данные успешно загружены." />
+  <text id="dataLoadError" name="Data file: error." />
+  <text id="dayOffNote" name="Лучшее XP/min: 23 h 1 min или больше." />
+  <text id="dayOffPlan" name="Выходной" />
+  <text id="dayOffWord" name="выходной" />
+  <text id="deleteData" name="Удалить data" />
+  <text id="deleteTeam" name="Удалить team" />
+  <text id="dish" name="Блюдо" />
+  <text id="dishesNeeded" name="Блюда Needed" />
+  <text id="dishesReady" name="блюда ready" />
+  <text id="dishesRequired" name="блюда требуемые" />
+  <text id="downloadData" name="Скачать data" />
+  <text id="duration" name="Длительность" />
+  <text id="editGoldMasteries" name="Золото Мастерства: edit" />
+  <text id="editManualDishes" name="Edit блюда" />
+  <text id="effects" name="Effects" />
+  <text id="estimatedWithTeam" name="Команда: estimate" />
+  <text id="exclude" name="Исключить" />
+  <text id="fashionDexDescription" name="Open Cappucciнет Fashion FashionDex." />
+  <text id="fastNote" name="Лучшее XP/min: 11 мин – 1 ч." />
+  <text id="fastPlan" name="Быстро" />
+  <text id="fastWord" name="быстро" />
+  <text id="filterByIngredient" name="Фильтр по ингредиенту" /><text id="filterCategory" name="Фильтр по категории" />
+  <text id="fridges" name="Fridges" />
+  <text id="fullDishDexDescription" name="DishDex: Полный information." />
+  <text id="fullDishDexTitle" name="Full DishDex" />
+  <text id="fullTagChristmas" name="Рождество" />
+  <text id="fullTagEaster" name="Пасха" />
+  <text id="fullTagOver48h" name="Очень долго (48 ч+)" />
+  <text id="fullTagSpecial" name="Особое" />
+  <text id="gameOrder" name="Порядок из книги рецептов игры" />
+  <text id="gold" name="Золото" />
+  <text id="goldDeadline" name="Золото deadline" />
+  <text id="goldMasteries" name="Золото masteries" />
+  <text id="goldMasteriesNote" name="Золото Уровень мастерства = shorter cooking time." />
+  <text id="goldReward" name="Золото" />
+  <text id="goldXpMin" name="Опыт/мин за золото" />
+  <text id="gridView" name="Сетка" />
+  <text id="hideSection" name="Скрыть" />
+  <text id="highestRequiredLevel" name="Максимальный требуемый уровень" />
+  <text id="holiday" name="Праздничное" />
+  <text id="holidayActive" name="Праздничное: Active" />
+  <text id="holidayDishes" name="Праздничные блюда" />
+  <text id="holidayDishesNote" name="Включите автоматический режим, чтобы эти блюда появлялись в соответствующие праздники." />
+  <text id="holidayInactive" name="Праздничное: Inактивно" />
+  <text id="holidayMasteryCompletionProgress" name="Прогресс мастерства (праздничные блюда):" />
+  <text id="holidayMode" name="Включать праздничные блюда?" />
+  <text id="hoursShort" name="h" />
+  <text id="image" name="Изображение" />
+  <text id="impossibleMissingUnlock" name="Невозможно: Блюдо unlock missing" />
+  <text id="include" name="Включить" />
+  <text id="includeSpecialDishes" name="Включать особые блюда?" />
+  <text id="ingredientCost" name="Стоимость ингредиентов" />
+  <text id="ingredientDetails" name="Ингредиенты" />
+  <text id="instantCookings" name="Instant cookings" />
+  <text id="languageLabel" name="🌐 Язык" />
+  <text id="level" name="Уровень" />
+  <text id="listView" name="Список" />
+  <text id="loadData" name="Загрузить data" />
+  <text id="loadingXml" name="Загрузитьing Café XML..." />
+  <text id="loadTeam" name="Загрузить team" />
+  <text id="longNote" name="Лучшее XP/min: 6 h 1 min – 12 h." />
+  <text id="longPlan" name="Долго" />
+  <text id="longWord" name="долго" />
+  <text id="mainSubtitle" name="Access inдляmation about all блюда!" />
+  <text id="manualAssignmentNote" name="Выбрать требуемые блюда for this Шеф; planner assigns remaining." />
+  <text id="manualAssignmentSaved" name="Вручную назначение сохранено." />
+  <text id="manualAssignmentSummaryEmpty" name="Нет вручную блюда" />
+  <text id="manualAssignmentTitle" name="Вручную назначение" />
+  <text id="manualAssignmentUnavailable" name="Co-Op first; then edit блюда." />
+  <text id="manualCountWarning" name="Вручную workload incomplete." />
+  <text id="manualDishes" name="Вручную блюда" />
+  <text id="manualDishesShort" name="блюда" />
+  <text id="marginShort" name="Запас" />
+  <text id="masteriesEyebrow" name="Блюдо perks" />
+  <text id="mastery" name="Уровень мастерства" />
+  <text id="masteryBookPage" name="Page" />
+  <text id="masteryCompletionProgress" name="Уровень мастерства progress:" />
+  <text id="masteryCookbook" name="Cook Book (Legacy)" />
+  <text id="masteryExclusiveProgress" name="Прогресс мастерства (эксклюзивы Cappuccino):" />
+  <text id="masteryListHorizontal" name="List (horizontal reader)" />
+  <text id="masteryListVertical" name="List (vertical reader)" />
+  <text id="masteryOgProgress" name="Прогресс мастерства (OG):" />
+  <text id="masteryTotalForGold" name="Total: {0} блюда → Золото" />
+  <text id="masteryView" name="View" />
+  <text id="maxMembers" name="Max members" />
+  <text id="maxRewardsYourLevel" name="Max rewards (уровень)" />
+  <text id="mediumNote" name="Лучшее XP/min: 3 h 1 min – 6 h." />
+  <text id="mediumPlan" name="Средне" />
+  <text id="mediumWord" name="средне" />
+  <text id="metricPortionMin" name="порция/min" />
+  <text id="metricProfitMin" name="прибыль/min" />
+  <text id="metricXpMin" name="XP/min" />
+  <text id="minimumDishLevel" name="Минимум блюдо level" />
+  <text id="minutesShort" name="min" />
+  <text id="myDexCoopTitle" name="Рекомендуемые кооперативы" />
+  <text id="myDexDescription" name="MyDex: Уровень, XP, доступно время." />
+  <text id="myDexHint" name="Data → Рекомендация." />
+  <text id="myDexSettings" name="MyDex Settings" />
+  <text id="myMasteriesActive" name="Using Мои мастерства для Шеф 1" />
+  <text id="myMasteriesDescription" name="Зарегистрировать Блюдо Мастерства and apply to MyDex." />
+  <text id="myMasteriesTitle" name="Мои мастерства" />
+  <text id="myProfileDescription" name="Шеф name, Уровень, Плиты: сохранить." />
+  <text id="myProfileTitle" name="Мой профиль" />
+  <text id="myTimeAllMatches" name="Все matching блюда" />
+  <text id="myTimeAllMatchesNote" name="Доступно блюда in this time window; sorted by уровень." />
+  <text id="myTimeBestMatches" name="Лучшее matches" />
+  <text id="myTimeBestMatchesNote" name="Лучшее блюда in the chosen time window." />
+  <text id="myTimeDescription" name="План блюда according to your время." />
+  <text id="myTimeEyebrow" name="Время planning" />
+  <text id="myTimeMargin" name="Запас" />
+  <text id="myTimeMarginLabel" name="Запас:" />
+  <text id="myTimeNoWindow" name="Target time: &gt; 0." />
+  <text id="myTimePlayerLevelLabel" name="Player level:" />
+  <text id="myTimeQuestion" name="Cooking time?" />
+  <text id="myTimeSettings" name="Моё время Settings" />
+  <text id="myTimeTargetLabel" name="Цель:" />
+  <text id="myTimeTitle" name="Моё время" />
+  <text id="myTimeWindowLabel" name="Блюда: {0} – {1}." />
+  <text id="newTeam" name="New team" />
+  <text id="nextPage" name="Далее →" />
+  <text id="noAssignedDishes" name="Нет назначенные блюда" />
+  <text id="noAvailableDish" name="Нет доступно блюдо" />
+  <text id="noCoopsAvailable" name="Нет Co-Ops" />
+  <text id="noCoopSelected" name="Co-Op + Планировать!" />
+  <text id="noDishesAvailable" name="Нет блюда" />
+  <text id="noDishMatchesPlan" name="Нет блюдо matches plan." />
+  <text id="noEligibleChef" name="Нет Шеф: требуемые блюда." />
+  <text id="noEligibleCoops" name="Нет подходящих кооперативов для этой команды." />
+  <text id="noGoldMasteriesSelected" name="Нет Золото Мастерства selected." />
+  <text id="noIngredientMatches" name="Ингредиенты не найдены." /><text id="noMasteryRows" name="Нет блюда in search." />
+  <text id="noMatchingDishes" name="Нет блюд по заданному поиску или фильтрам." /><text id="noPortionRecommendations" name="Нет Рекомендация: Порции." />
+  <text id="noProfitRecommendations" name="Нет Рекомендация: прибыль." />
+  <text id="noRecommendedMasteries" name="Нет Рекомендуемое Мастерства." />
+  <text id="noRewardNoContribution" name="No contribution = no reward" />
+  <text id="notDoable" name="Невыполнимо" />
+  <text id="note" name="Нетte" />
+  <text id="noTeamMembers" name="Add ≥ 1 Шеф." />
+  <text id="noTimeMatches" name="Нет блюда in time window; increase запас." />
+  <text id="noXpRecommendations" name="Нет Рекомендация: XP." />
+  <text id="over48hNote" name="Исходное время приготовления больше 48 часов." />
+  <text id="over48hPlan" name="План на 48 ч+" />
+  <text id="over48hWord" name="свыше 48 ч" />
+  <text id="personalEstimatedXpMin" name="Расчётный опыт повара/мин" />
+  <text id="personalRecommendations" name="Personal recommendations" />
+  <text id="plan" name="План" />
+  <text id="planCoop" name="Планировать!" />
+  <text id="playCafe" name="Играть в Cappuccino Café!" />
+  <text id="playerLevel" name="Player Уровень" />
+  <text id="playerLevelShort" name="Player level" />
+  <text id="portions" name="Порции" />
+  <text id="portionsLower" name="порция(s)" />
+  <text id="portionsMin" name="Порции/min" />
+  <text id="predictedRewards" name="Команда награды at predicted status" />
+  <text id="predictedStatus" name="Predicted Status" />
+  <text id="previousPage" name="← Назад" />
+  <text id="profileLevelUnlocksTitle" name="Уровень {0} unlocks:" />
+  <text id="profileSaved" name="Профиль сохранено locally." />
+  <text id="profileSettingsNote" name="Уровень → Доступные плиты. MyDex: edit later." />
+  <text id="profileSettingsTitle" name="Профиль шефа" />
+  <text id="profit" name="Прибыль" />
+  <text id="profitLower" name="прибыль" />
+  <text id="profitMin" name="Прибыль/min" />
+  <text id="recommendation" name="Рекомендация" />
+  <text id="recommendedMasteriesNote" name="Лучшие блюда для следующего уровня мастерства!" />
+  <text id="recommendedMasteriesTitle" name="Следующие рекомендуемые уровни мастерства" />
+  <text id="recommendedStar" name="Рекомендуемое Звезда" />
+  <text id="recommendVeryLong" name="Рекомендовать очень долгие блюда (более 48 ч)?" />
+  <text id="regular" name="Обычное" />
+  <text id="requirement" name="Требование" />
+  <text id="requirements" name="Требования" />
+  <text id="resetWorkloads" name="Reset workloads" />
+  <text id="revenue" name="Доход" />
+  <text id="rewardDetails" name="Награда Details" />
+  <text id="rewardEstimateAtYourLevel" name="XP estimate (уровень)" />
+  <text id="saveTeam" name="Сохранить team" />
+  <text id="searchDish" name="Поиск блюдо" />
+  <text id="searchDishes" name="Поиск блюда" />
+  <text id="searchDishesIngredients" name="Поиск блюд или ингредиентов" /><text id="searchDishesIngredientsPlaceholder" name="Поиск блюда или ингредиента..." /><text id="searchDishPlaceholder" name="Поиск блюдо..." />
+  <text id="searchIngredients" name="Поиск ингредиентов" /><text id="searchIngredientsPlaceholder" name="Поиск ингредиентов..." /><text id="selectedCoopPlanTitle" name="Selected Co-Op plan" />
+  <text id="selectedTeam" name="Выбратьed team" />
+  <text id="setXpAboveZero" name="XP &gt; 0." />
+  <text id="shortNote" name="Лучшее XP/min: 1 h 1 min – 3 h." />
+  <text id="shortPlan" name="Коротко" />
+  <text id="shortWord" name="коротко" />
+  <text id="showingDishesCount" name="Показано {0} из {1} блюд" /><text id="showIngredients" name="Показывать ингредиенты?" />
+  <text id="showSection" name="Показать" />
+  <text id="silver" name="Серебро" />
+  <text id="silverDeadline" name="Серебро deadline" />
+  <text id="sortBy" name="Сортировать по" />
+  <text id="sortCategory" name="Категория" />
+  <text id="sortDurationAsc" name="Время: от короткого к длинному" />
+  <text id="sortDurationDesc" name="Время: от длинного к короткому" />
+  <text id="sortFullDishDex" name="Сортировать Full DishDex" />
+  <text id="sortLevelAsc" name="Уровень: по возрастанию" />
+  <text id="sortLevelDesc" name="Уровень: по убыванию" />
+  <text id="sortNameAsc" name="Alphabetical A-Z" />
+  <text id="sortNameDesc" name="Alphabetical Z-A" />
+  <text id="sortProfitAsc" name="Raw Прибыль: по возрастанию" />
+  <text id="sortProfitDesc" name="Raw Прибыль: по убыванию" />
+  <text id="sortProfitPerMinAsc" name="Прибыль/min: по возрастанию" />
+  <text id="sortProfitPerMinDesc" name="Прибыль/min: по убыванию" />
+  <text id="sortServingsAsc" name="Порции: по возрастанию" />
+  <text id="sortServingsDesc" name="Порции: по убыванию" />
+  <text id="sortServingsPerMinAsc" name="Порции/min: по возрастанию" />
+  <text id="sortServingsPerMinDesc" name="Порции/min: по убыванию" />
+  <text id="sortStandard" name="Порядок книги рецептов" />
+  <text id="sortXpAsc" name="Raw XP: по возрастанию" />
+  <text id="sortXpDesc" name="Raw XP: по убыванию" />
+  <text id="sortXpPerMinAsc" name="XP/min: по возрастанию" />
+  <text id="sortXpPerMinDesc" name="XP/min: по убыванию" />
+  <text id="special" name="Особое" />
+  <text id="specialDishes" name="Особые блюда" />
+  <text id="specialDishesNote" name="Особые блюда: separate." />
+  <text id="stoves" name="Плиты" />
+  <text id="syncFromCafe" name="Синхронизировать с Cappuccino Café" />
+  <text id="targetShort" name="Цель" />
+  <text id="targetTime" name="Цель время" />
+  <text id="teamDeleted" name="Команда deleted." />
+  <text id="teamEstimatedXpMin" name="Расчётный опыт команды/мин" />
+  <text id="teamLimitReached" name="Max 10 Команда." />
+  <text id="teamName" name="Команда name" />
+  <text id="teamRewardsGold" name="Команда: rewards if Золото" />
+  <text id="teamSaved" name="Команда сохранено locally." />
+  <text id="toFashionDex" name="To FashionDex" />
+  <text id="totalCookTime" name="Total Cook Время" />
+  <text id="totalStoveHours" name="Total stove-ч" />
+  <text id="type" name="Type" />
+  <text id="unassignedDishes" name="Unназначенные блюда" />
+  <text id="useMyMasteriesForChef1" name="Шеф 1: use my Золото Мастерства" />
+  <text id="useProfileForChef1" name="Шеф 1: use My Profile" />
+  <text id="useRegisteredMasteries" name="Use my registered masteries" />
+  <text id="veryLongNote" name="Лучшее XP/min: 12 h 1 min – 23 h." />
+  <text id="veryLongPlan" name="Очень долго" />
+  <text id="veryLongWord" name="очень долго" />
+  <text id="viewDisplay" name="Вид" />
+  <text id="waiters" name="Waiters" />
+  <text id="workload" name="Нагрузка" />
+  <text id="workloadEqual" name="Равная" />
+  <text id="workloadHigh" name="Высокая" />
+  <text id="workloadLow" name="Низкая" />
+  <text id="workloadManual" name="Вручную" />
+  <text id="workloadMinimum" name="Минимум" />
+  <text id="workloadVeryHigh" name="Очень высокая" />
+  <text id="xpEach" name="XP Each" />
+  <text id="xpNeeded" name="XP Needed" />
+  <text id="xpPlansNote" name="Level-up plans: needs + availability." />
+  <text id="xpPlansTitle" name="XP Needed Планs" />
+  <text id="xpUpper" name="XP" />
+  </dishdex>

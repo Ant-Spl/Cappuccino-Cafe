@@ -1,372 +1,372 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <dishdex lang="sv">
-  <text id="actions" name="Åtgärder"/>
-  <text id="activeNote" name="Bästa XP/min: 10 minuter eller mindre."/>
-  <text id="activePlan" name="Aktiv"/>
-  <text id="activeWord" name="aktiv"/>
-  <text id="allCategories" name="Alla kategorier"/>
-  <text id="alreadyMasteredBest" name="✓ Bästa rätt — Bemästringsnivå!"/>
-  <text id="applyFancyBoost" name="Använd Fancy?"/>
-  <text id="assignedDishes" name="Tilldelade rätter"/>
-  <text id="assignmentComingSoon" name="Tilldelning: Nästa fas."/>
-  <text id="assignmentCopied" name="Tilldelning kopierad!"/>
-  <text id="assignmentCopyFailed" name="Kunde inte kopiera: tilldelning."/>
-  <text id="assignmentPlanTitle" name="Rätt tilldelning Plan"/>
-  <text id="auto" name="Auto"/>
-  <text id="availableDishDex" name="Tillgänglig DishDex"/>
-  <text id="availableDishDexNote" name="Komplett rätt lista: XP, vinst, Portioner, Tid, Kategori, Krav."/>
-  <text id="availableStoves" name="Tillgängliga spisar"/>
-  <text id="avoidDuplicateSuggestions" name="Undvik upprepade förslag?"/>
-  <text id="backButton" name="← Tillbaka"/>
-  <text id="baseRewards" name="Basbelöningar"/>
-  <text id="batches" name="Omgångar"/>
-  <text id="benefit" name="Fördel"/>
-  <text id="bestActive" name="Bästa aktiv"/>
-  <text id="bestDayOff" name="Bästa ledig dag"/>
-  <text id="bestFast" name="Bästa snabb"/>
-  <text id="bestLong" name="Bästa lång"/>
-  <text id="bestMedium" name="Bästa medel"/>
-  <text id="bestOver48h" name="Bäst över 48 timmar"/>
-  <text id="bestPortionsTitle" name="Bästa rätter (Portioner)"/>
-  <text id="bestProfitTitle" name="Bästa Rätter (Vinst)"/>
-  <text id="bestShort" name="Bästa kort"/>
-  <text id="bestSummaryPortionMin" name="Bästa portion/min"/>
-  <text id="bestSummaryProfitMin" name="Bästa vinst/min"/>
-  <text id="bestSummaryRawPortion" name="Bästa rå portion"/>
-  <text id="bestSummaryRawProfit" name="Bästa rå vinst"/>
-  <text id="bestSummaryRawXp" name="Bästa rå XP"/>
-  <text id="bestSummaryTitle" name="Bästa sammanfattning"/>
-  <text id="bestSummaryXpMin" name="Bästa XP/min"/>
-  <text id="bestVeryLong" name="Bästa mycket lång"/>
-  <text id="bestXpTitle" name="Bästa Rätter (XP)"/>
-  <text id="bronze" name="Brons"/>
-  <text id="bronzeDeadline" name="Brons deadline"/>
-  <text id="cannotCookDish" name="Kan inte laga"/>
-  <text id="cashReward" name="Cash"/>
-  <text id="category" name="Kategori"/>
-  <text id="category0" name="Dessert"/>
-  <text id="category1" name="Huvudrätt"/>
-  <text id="category2" name="Soppa"/>
-  <text id="category3" name="Sallad"/>
-  <text id="category4" name="Vegetariskt"/>
-  <text id="category5" name="Mellanmål"/>
-  <text id="chef" name="Kock"/>
-  <text id="chefCookTime" name="Cook tid"/>
-  <text id="chefFallback" name="Kock"/>
-  <text id="chefName" name="Kock name"/>
-  <text id="chooseMode" name="Välj ett läge"/>
-  <text id="chooseModeNote" name="Välj how you want to use DishDex."/>
-  <text id="clearChef" name="Clear chef"/>
-  <text id="clearCookTime" name="Clear cook tid"/>
-  <text id="clearMargin" name="Clear margin"/>
-  <text id="compactView" name="Kompakt vy"/>
-  <text id="completeDishList" name="Komplett rätt lista"/>
-  <text id="confirmDelete" name="Radera local data: Profil, Bemästringar, Co-Op Lag."/>
-  <text id="confirmDeleteTeam" name="Radera Lag?"/>
-  <text id="contributionWarning" name="Kock: ≥ 1 krävda rätt = rewards."/>
-  <text id="cookableDishes" name="Rätter du kan laga"/>
-  <text id="coopCanCookAll" name="Laget kan laga alla rätter"/>
-  <text id="coopCanCookSome" name="Laget kan laga minst en rätt"/>
-  <text id="coopCompletionsToLevel" name="Avslut till nästa nivå"/>
-  <text id="coopEligibleOnly" name="Bara co-ops som mitt lag kan laga"/>
-  <text id="coopEstimateDisclaimer" name="Uppskattningar baseras på tilldelad tillagningstid och förväntad medalj; verkliga framsteg kan skilja sig."/>
-  <text id="coopGoldOnlyNote" name="XP från guldbelöningen ÷ guldgränsen; matlagnings-XP ingår inte."/>
-  <text id="coopIncludeChallenges" name="Inkludera utmanings-Co-Ops?"/>
-  <text id="coopListNote" name="Co-Op: Bläddra + plan."/>
-  <text id="coopListTitle" name="Co-Op Planner"/>
-  <text id="coopNumber" name="Co-Op"/>
-  <text id="coopNumberLabel" name="Co-Op nr "/>
-  <text id="coopPlannerDescription" name="Co-Op: Bläddra + plan."/>
-  <text id="coopPlannerEyebrow" name="Lag cooking"/>
-  <text id="coopPlannerTitle" name="Co-Op Planner"/>
-  <text id="coopRateEstimateTooltip" name="Uppskattad XP/min vid guldavslut"/>
-  <text id="coopRecommendCash" name="Mest pengar"/>
-  <text id="coopRecommendGold" name="Mest guld"/>
-  <text id="coopRecommendLongest" name="Längsta"/>
-  <text id="coopRecommendQuickest" name="Snabbaste"/>
-  <text id="coopRecommendSort" name="Sortera rekommendationer"/>
-  <text id="coopRecommendXp" name="Bästa XP"/>
-  <text id="coopRequirements" name="Krävda rätter"/>
-  <text id="coopScopeLabel" name="Lagets möjligheter"/>
-  <text id="coopSearch" name="Sök co-op"/>
-  <text id="coopSearchPlaceholder" name="Sök co-op..."/>
-  <text id="coopShortDescription" name="Beskrivning"/>
-  <text id="coopSortGoldXpMin" name="Guld-XP/min"/>
-  <text id="coopSortLabel" name="Sortera co-ops"/>
-  <text id="coopSortMaxLevel" name="Högsta nivå som krävs för en rätt"/>
-  <text id="coopSortNumber" name="Co-op-nummer"/>
-  <text id="coopTeamNote" name="Max 5 Kock; save up to 10 Lag."/>
-  <text id="coopTeamTitle" name="Co-Op Lag"/>
-  <text id="coopsToLevelUp" name="Co-ops med guld till nästa nivå"/>
-  <text id="copyAssignment" name="Kopiera tilldelning"/>
-  <text id="cost" name="Kostnad"/>
-  <text id="couldNotLoadData" name="Kunde inte ladda Café-data."/>
-  <text id="counters" name="Counters"/>
-  <text id="currentMastery" name="Nuvarande Bemästringsnivå"/>
-  <text id="darkTheme" name="Mörkt tema"/>
-  <text id="dataDeleted" name="Profil, Bemästringar, Co-Op Lag: radera."/>
-  <text id="dataDownloaded" name="Datafil nedladdad."/>
-  <text id="dataLoadError" name="Data file: error."/>
-  <text id="dataLoaded" name="Café data loaded!"/>
-  <text id="dataLoadedMessage" name="Data laddad."/>
-  <text id="dayOffNote" name="Bästa XP/min: 23 h 1 min eller mer."/>
-  <text id="dayOffPlan" name="Ledig dag"/>
-  <text id="dayOffWord" name="ledig dag"/>
-  <text id="deleteData" name="Radera data"/>
-  <text id="deleteTeam" name="Radera team"/>
-  <text id="dish" name="Rätt"/>
-  <text id="dishesNeeded" name="Rätter Needed"/>
-  <text id="dishesReady" name="rätter ready"/>
-  <text id="dishesRequired" name="rätter krävda"/>
-  <text id="downloadData" name="Ladda ner data"/>
-  <text id="duration" name="Tid"/>
-  <text id="editGoldMasteries" name="Guld Bemästringar: edit"/>
-  <text id="editManualDishes" name="Edit rätter"/>
-  <text id="effects" name="Effects"/>
-  <text id="estimatedWithTeam" name="Lag: estimate"/>
-  <text id="exclude" name="Exkludera"/>
-  <text id="fashionDexDescription" name="Open Cappucciinga Fashion FashionDex."/>
-  <text id="fastNote" name="Bästa XP/min: 11 minuter – 1 timme."/>
-  <text id="fastPlan" name="Snabb"/>
-  <text id="fastWord" name="snabb"/>
-  <text id="filterCategory" name="Filtrera efter kategori"/>
-  <text id="fridges" name="Fridges"/>
-  <text id="fullDishDexDescription" name="DishDex: Komplett information."/>
-  <text id="fullDishDexTitle" name="Full DishDex"/>
-  <text id="fullTagChristmas" name="Jul"/>
-  <text id="fullTagEaster" name="Påsk"/>
-  <text id="fullTagOver48h" name="Mycket lång (48 timmar+)"/>
-  <text id="fullTagSpecial" name="Special"/>
-  <text id="gameOrder" name="Ordning i spelets kokbok"/>
-  <text id="gold" name="Guld"/>
-  <text id="goldDeadline" name="Guld deadline"/>
-  <text id="goldMasteries" name="Guld masteries"/>
-  <text id="goldMasteriesNote" name="Guld Bemästringsnivå = shorter cooking time."/>
-  <text id="goldReward" name="Guld"/>
-  <text id="goldXpMin" name="Guld-XP/min"/>
-  <text id="gridView" name="Rutnät"/>
-  <text id="hideSection" name="Dölj"/>
-  <text id="highestRequiredLevel" name="Högsta nivå som krävs"/>
-  <text id="holiday" name="Högtid"/>
-  <text id="holidayActive" name="Högtid: Active"/>
-  <text id="holidayDishes" name="Högtidsrätter"/>
-  <text id="holidayDishesNote" name="Aktivera Auto för att ta med dessa rätter automatiskt under rätt högtider."/>
-  <text id="holidayInactive" name="Högtid: Inaktiv"/>
-  <text id="holidayMasteryCompletionProgress" name="Framsteg i mästerskap (högtidsrätter):"/>
-  <text id="holidayMode" name="Inkludera högtidsmat?"/>
-  <text id="hoursShort" name="h"/>
-  <text id="image" name="Bild"/>
-  <text id="impossibleMissingUnlock" name="Omöjligt: Rätt unlock missing"/>
-  <text id="include" name="Inkludera"/>
-  <text id="includeSpecialDishes" name="Inkludera specialrätter?"/>
-  <text id="ingredientCost" name="Ingredienskostnad"/>
-  <text id="ingredientDetails" name="Ingredienser"/>
-  <text id="instantCookings" name="Instant cookings"/>
-  <text id="languageLabel" name="🌐 Språk"/>
-  <text id="level" name="Nivå"/>
-  <text id="listView" name="Lista"/>
-  <text id="loadData" name="Ladda data"/>
-  <text id="loadTeam" name="Ladda team"/>
-  <text id="loadingXml" name="Laddaing Café XML..."/>
-  <text id="longNote" name="Bästa XP/min: 6 h 1 min – 12 h."/>
-  <text id="longPlan" name="Lång"/>
-  <text id="longWord" name="lång"/>
-  <text id="mainSubtitle" name="Access införmation about all rätter!"/>
-  <text id="manualAssignmentNote" name="Välj krävda rätter for this Kock; planner assigns remaining."/>
-  <text id="manualAssignmentSaved" name="Manuell tilldelning sparad."/>
-  <text id="manualAssignmentSummaryEmpty" name="Inga manuell rätter"/>
-  <text id="manualAssignmentTitle" name="Manuell tilldelning"/>
-  <text id="manualAssignmentUnavailable" name="Co-Op first; then edit rätter."/>
-  <text id="manualCountWarning" name="Manuell workload incomplete."/>
-  <text id="manualDishes" name="Manuell rätter"/>
-  <text id="manualDishesShort" name="rätter"/>
-  <text id="marginShort" name="Marginal"/>
-  <text id="masteriesEyebrow" name="Rätt perks"/>
-  <text id="mastery" name="Bemästringsnivå"/>
-  <text id="masteryBookPage" name="Page"/>
-  <text id="masteryCompletionProgress" name="Bemästringsnivå progress:"/>
-  <text id="masteryCookbook" name="Cook Book (Legacy)"/>
-  <text id="masteryListHorizontal" name="List (horizontal reader)"/>
-  <text id="masteryListVertical" name="List (vertical reader)"/>
-  <text id="masteryTotalForGold" name="Total: {0} rätter → Guld"/>
-  <text id="masteryView" name="View"/>
-  <text id="maxMembers" name="Max members"/>
-  <text id="maxRewardsYourLevel" name="Max rewards (nivå)"/>
-  <text id="mediumNote" name="Bästa XP/min: 3 h 1 min – 6 h."/>
-  <text id="mediumPlan" name="Medel"/>
-  <text id="mediumWord" name="medel"/>
-  <text id="metricPortionMin" name="portion/min"/>
-  <text id="metricProfitMin" name="vinst/min"/>
-  <text id="metricXpMin" name="XP/min"/>
-  <text id="minimumDishLevel" name="Minimum rätt level"/>
-  <text id="minutesShort" name="min"/>
-  <text id="myDexCoopTitle" name="Rekommenderade Co-Ops"/>
-  <text id="myDexDescription" name="MyDex: Nivå, XP, tillgänglig tid."/>
-  <text id="myDexHint" name="Data → Rekommendation."/>
-  <text id="myDexSettings" name="MyDex Settings"/>
-  <text id="myMasteriesActive" name="Using Mina bemästringar för Kock 1"/>
-  <text id="myMasteriesDescription" name="Registrera Rätt Bemästringar and apply to MyDex."/>
-  <text id="myMasteriesTitle" name="Mina bemästringar"/>
-  <text id="myProfileDescription" name="Kock name, Nivå, Spisar: spara."/>
-  <text id="myProfileTitle" name="Min profil"/>
-  <text id="myTimeAllMatches" name="Alla matching rätter"/>
-  <text id="myTimeAllMatchesNote" name="Tillgänglig rätter in this time window; sorted by nivå."/>
-  <text id="myTimeBestMatches" name="Bästa matches"/>
-  <text id="myTimeBestMatchesNote" name="Bästa rätter in the chosen time window."/>
-  <text id="myTimeDescription" name="Plan rätter according to your tid."/>
-  <text id="myTimeEyebrow" name="Tid planning"/>
-  <text id="myTimeMargin" name="Marginal"/>
-  <text id="myTimeMarginLabel" name="Marginal:"/>
-  <text id="myTimeNoWindow" name="Target time: &gt; 0."/>
-  <text id="myTimePlayerLevelLabel" name="Player level:"/>
-  <text id="myTimeQuestion" name="Cooking time?"/>
-  <text id="myTimeSettings" name="Min tid Settings"/>
-  <text id="myTimeTargetLabel" name="Mål:"/>
-  <text id="myTimeTitle" name="Min tid"/>
-  <text id="myTimeWindowLabel" name="Rätter: {0} – {1}."/>
-  <text id="newTeam" name="New team"/>
-  <text id="nextPage" name="Nästa →"/>
-  <text id="noAssignedDishes" name="Inga tilldelade rätter"/>
-  <text id="noAvailableDish" name="Inga tillgänglig rätt"/>
-  <text id="noCoopSelected" name="Co-Op + Planera!"/>
-  <text id="noCoopsAvailable" name="Inga Co-Ops"/>
-  <text id="noDishMatchesPlan" name="Inga rätt matches plan."/>
-  <text id="noDishesAvailable" name="Inga rätter"/>
-  <text id="noEligibleChef" name="Inga Kock: krävda rätter."/>
-  <text id="noEligibleCoops" name="Inga passande co-ops för detta lag."/>
-  <text id="noGoldMasteriesSelected" name="Inga Guld Bemästringar selected."/>
-  <text id="noMasteryRows" name="Inga rätter in search."/>
-  <text id="noPortionRecommendations" name="Inga Rekommendation: Portioner."/>
-  <text id="noProfitRecommendations" name="Inga Rekommendation: vinst."/>
-  <text id="noRecommendedMasteries" name="Inga Rekommenderad Bemästringar."/>
-  <text id="noRewardNoContribution" name="No contribution = no reward"/>
-  <text id="noTeamMembers" name="Add ≥ 1 Kock."/>
-  <text id="noTimeMatches" name="Inga rätter in time window; increase marginal."/>
-  <text id="noXpRecommendations" name="Inga Rekommendation: XP."/>
-  <text id="notDoable" name="Inte möjligt"/>
-  <text id="note" name="Ingate"/>
-  <text id="over48hNote" name="Ursprunglig tillagningstid över 48 timmar."/>
-  <text id="over48hPlan" name="48-timmarsplan"/>
-  <text id="over48hWord" name="över 48 timmar"/>
-  <text id="personalEstimatedXpMin" name="Uppskattad kock-XP/min"/>
-  <text id="personalRecommendations" name="Personal recommendations"/>
-  <text id="plan" name="Plan"/>
-  <text id="planCoop" name="Planera!"/>
-  <text id="playCafe" name="Spela Cappuccino Café!"/>
-  <text id="playerLevel" name="Player Nivå"/>
-  <text id="playerLevelShort" name="Player level"/>
-  <text id="portions" name="Portioner"/>
-  <text id="portionsLower" name="portion(s)"/>
-  <text id="portionsMin" name="Portioner/min"/>
-  <text id="predictedRewards" name="Lag belöningar at predicted status"/>
-  <text id="predictedStatus" name="Predicted Status"/>
-  <text id="previousPage" name="← Föregående"/>
-  <text id="profileLevelUnlocksTitle" name="Nivå {0} unlocks:"/>
-  <text id="profileSaved" name="Profil sparad locally."/>
-  <text id="profileSettingsNote" name="Nivå → Tillgängliga spisar. MyDex: edit later."/>
-  <text id="profileSettingsTitle" name="Kockprofil"/>
-  <text id="profit" name="Vinst"/>
-  <text id="profitLower" name="vinst"/>
-  <text id="profitMin" name="Vinst/min"/>
-  <text id="recommendVeryLong" name="Rekommendera mycket långa rätter (över 48 timmar)?"/>
-  <text id="recommendation" name="Rekommendation"/>
-  <text id="recommendedMasteriesNote" name="De bästa rätterna för din nästa mästerskapsnivå!"/>
-  <text id="recommendedMasteriesTitle" name="Rekommenderade nästa mästerskapsnivåer"/>
-  <text id="recommendedStar" name="Rekommenderad Stjärna"/>
-  <text id="regular" name="Vanlig"/>
-  <text id="requirement" name="Krav"/>
-  <text id="requirements" name="Krav"/>
-  <text id="resetWorkloads" name="Reset workloads"/>
-  <text id="revenue" name="Intäkt"/>
-  <text id="rewardDetails" name="Belöning Details"/>
-  <text id="rewardEstimateAtYourLevel" name="XP estimate (nivå)"/>
-  <text id="saveTeam" name="Spara team"/>
-  <text id="searchDish" name="Sök rätt"/>
-  <text id="searchDishPlaceholder" name="Sök rätt..."/>
-  <text id="searchDishes" name="Sök rätter"/>
-  <text id="selectedCoopPlanTitle" name="Selected Co-Op plan"/>
-  <text id="selectedTeam" name="Väljed team"/>
-  <text id="setXpAboveZero" name="XP &gt; 0."/>
-  <text id="shortNote" name="Bästa XP/min: 1 h 1 min – 3 h."/>
-  <text id="shortPlan" name="Kort"/>
-  <text id="shortWord" name="kort"/>
-  <text id="showIngredients" name="Visa ingredienser?"/>
-  <text id="showSection" name="Visa"/>
-  <text id="silver" name="Silver"/>
-  <text id="silverDeadline" name="Silver deadline"/>
-  <text id="sortBy" name="Sorteraera efter"/>
-  <text id="sortCategory" name="Kategori"/>
-  <text id="sortDurationAsc" name="Tid: kort till lång"/>
-  <text id="sortDurationDesc" name="Tid: lång till kort"/>
-  <text id="sortFullDishDex" name="Sortera Full DishDex"/>
-  <text id="sortLevelAsc" name="Nivå: låg till hög"/>
-  <text id="sortLevelDesc" name="Nivå: hög till låg"/>
-  <text id="sortNameAsc" name="Alphabetical A-Z"/>
-  <text id="sortNameDesc" name="Alphabetical Z-A"/>
-  <text id="sortProfitAsc" name="Raw Vinst: låg till hög"/>
-  <text id="sortProfitDesc" name="Raw Vinst: hög till låg"/>
-  <text id="sortProfitPerMinAsc" name="Vinst/min: låg till hög"/>
-  <text id="sortProfitPerMinDesc" name="Vinst/min: hög till låg"/>
-  <text id="sortServingsAsc" name="Portioner: låg till hög"/>
-  <text id="sortServingsDesc" name="Portioner: hög till låg"/>
-  <text id="sortServingsPerMinAsc" name="Portioner/min: låg till hög"/>
-  <text id="sortServingsPerMinDesc" name="Portioner/min: hög till låg"/>
-  <text id="sortStandard" name="Kokboksordning"/>
-  <text id="sortXpAsc" name="Raw XP: låg till hög"/>
-  <text id="sortXpDesc" name="Raw XP: hög till låg"/>
-  <text id="sortXpPerMinAsc" name="XP/min: låg till hög"/>
-  <text id="sortXpPerMinDesc" name="XP/min: hög till låg"/>
-  <text id="special" name="Special"/>
-  <text id="specialDishes" name="Specialrätter"/>
-  <text id="specialDishesNote" name="Specialrätter: separate."/>
-  <text id="stoves" name="Spisar"/>
-  <text id="targetShort" name="Mål"/>
-  <text id="targetTime" name="Mål tid"/>
-  <text id="teamDeleted" name="Lag deleted."/>
-  <text id="teamEstimatedXpMin" name="Uppskattad lag-XP/min"/>
-  <text id="teamLimitReached" name="Max 10 Lag."/>
-  <text id="teamName" name="Lag name"/>
-  <text id="teamRewardsGold" name="Lag: rewards if Guld"/>
-  <text id="teamSaved" name="Lag sparad locally."/>
-  <text id="toFashionDex" name="To FashionDex"/>
-  <text id="totalCookTime" name="Total Cook Tid"/>
-  <text id="totalStoveHours" name="Total stove-timmar"/>
-  <text id="type" name="Type"/>
-  <text id="unassignedDishes" name="Untilldelade rätter"/>
-  <text id="useMyMasteriesForChef1" name="Kock 1: use my Guld Bemästringar"/>
-  <text id="useProfileForChef1" name="Kock 1: use My Profile"/>
-  <text id="useRegisteredMasteries" name="Use my registered masteries"/>
-  <text id="veryLongNote" name="Bästa XP/min: 12 h 1 min – 23 h."/>
-  <text id="veryLongPlan" name="Mycket lång"/>
-  <text id="veryLongWord" name="mycket lång"/>
-  <text id="viewDisplay" name="Visning"/>
-  <text id="waiters" name="Waiters"/>
-  <text id="workload" name="Arbetsbörda"/>
-  <text id="workloadEqual" name="Jämn"/>
-  <text id="workloadHigh" name="Hög"/>
-  <text id="workloadLow" name="Låg"/>
-  <text id="workloadManual" name="Manuell"/>
-  <text id="workloadMinimum" name="Minimum"/>
-  <text id="workloadVeryHigh" name="Mycket hög"/>
-  <text id="xpEach" name="XP Each"/>
-  <text id="xpNeeded" name="XP Needed"/>
-  <text id="xpPlansNote" name="Level-up plans: needs + availability."/>
-  <text id="xpPlansTitle" name="XP Needed Plans"/>
-  <text id="xpUpper" name="XP"/>
-  <text id="masteryOgProgress" name="Framsteg i mästerskap (OG):"/>
-  <text id="masteryExclusiveProgress" name="Framsteg i mästerskap (exklusivt för Cappuccino):"/>
-  <text id="classicDishTooltip" name="OG"/>
-  <text id="cafeLink" name="Café Link"/>
-  <text id="syncFromCafe" name="Synkronisera från Cappuccino Café"/>
-  <text id="cafeSyncSuccess" name="Synkroniserat från Café"/>
-  <text id="cafeSyncUndo" name="Ångra"/>
-  <text id="cafeSyncUndone" name="Café-synkronisering ångrades."/>
-  <text id="cafeSyncError" name="Café-synkroniseringen kunde inte verifieras. Försök igen."/>
-  <text id="cafeSyncStartError" name="Kunde inte starta Café-synkronisering. Försök igen."/>
-  <text id="cafeNeverSynced" name="Aldrig synkroniserad"/>
-  <text id="cafeLastSynced" name="Senast synkroniserad: {0}"/>
-  <text id="cafeJustNow" name="Nyss"/>
-  <text id="cafeMinutesAgo" name="för {0} min sedan"/>
-  <text id="cafeHoursAgo" name="för {0} tim sedan"/>
-  <text id="cafeDaysAgo" name="för {0} d sedan"/>
-</dishdex>
+  <text id="actions" name="Åtgärder" />
+  <text id="activeNote" name="Bästa XP/min: 10 minuter eller mindre." />
+  <text id="activePlan" name="Aktiv" />
+  <text id="activeWord" name="aktiv" />
+  <text id="allCategories" name="Alla kategorier" />
+  <text id="alreadyMasteredBest" name="✓ Bästa rätt — Bemästringsnivå!" />
+  <text id="applyFancyBoost" name="Använd Fancy?" />
+  <text id="assignedDishes" name="Tilldelade rätter" />
+  <text id="assignmentComingSoon" name="Tilldelning: Nästa fas." />
+  <text id="assignmentCopied" name="Tilldelning kopierad!" />
+  <text id="assignmentCopyFailed" name="Kunde inte kopiera: tilldelning." />
+  <text id="assignmentPlanTitle" name="Rätt tilldelning Plan" />
+  <text id="auto" name="Auto" />
+  <text id="availableDishDex" name="Tillgänglig DishDex" />
+  <text id="availableDishDexNote" name="Komplett rätt lista: XP, vinst, Portioner, Tid, Kategori, Krav." />
+  <text id="availableStoves" name="Tillgängliga spisar" />
+  <text id="avoidDuplicateSuggestions" name="Undvik upprepade förslag?" />
+  <text id="backButton" name="← Tillbaka" />
+  <text id="baseRewards" name="Basbelöningar" />
+  <text id="batches" name="Omgångar" />
+  <text id="benefit" name="Fördel" />
+  <text id="bestActive" name="Bästa aktiv" />
+  <text id="bestDayOff" name="Bästa ledig dag" />
+  <text id="bestFast" name="Bästa snabb" />
+  <text id="bestLong" name="Bästa lång" />
+  <text id="bestMedium" name="Bästa medel" />
+  <text id="bestOver48h" name="Bäst över 48 timmar" />
+  <text id="bestPortionsTitle" name="Bästa rätter (Portioner)" />
+  <text id="bestProfitTitle" name="Bästa Rätter (Vinst)" />
+  <text id="bestShort" name="Bästa kort" />
+  <text id="bestSummaryPortionMin" name="Bästa portion/min" />
+  <text id="bestSummaryProfitMin" name="Bästa vinst/min" />
+  <text id="bestSummaryRawPortion" name="Bästa rå portion" />
+  <text id="bestSummaryRawProfit" name="Bästa rå vinst" />
+  <text id="bestSummaryRawXp" name="Bästa rå XP" />
+  <text id="bestSummaryTitle" name="Bästa sammanfattning" />
+  <text id="bestSummaryXpMin" name="Bästa XP/min" />
+  <text id="bestVeryLong" name="Bästa mycket lång" />
+  <text id="bestXpTitle" name="Bästa Rätter (XP)" />
+  <text id="bronze" name="Brons" />
+  <text id="bronzeDeadline" name="Brons deadline" />
+  <text id="cafeDaysAgo" name="för {0} d sedan" />
+<text id="cafeHoursAgo" name="för {0} tim sedan" />
+  <text id="cafeJustNow" name="Nyss" />
+  <text id="cafeLastSynced" name="Senast synkroniserad: {0}" />
+  <text id="cafeLink" name="Café Link" />
+  <text id="cafeMinutesAgo" name="för {0} min sedan" />
+  <text id="cafeNeverSynced" name="Aldrig synkroniserad" />
+  <text id="cafeSyncError" name="Café-synkroniseringen kunde inte verifieras. Försök igen." />
+  <text id="cafeSyncStartError" name="Kunde inte starta Café-synkronisering. Försök igen." />
+  <text id="cafeSyncSuccess" name="Synkroniserat från Café" />
+  <text id="cafeSyncUndo" name="Ångra" />
+  <text id="cafeSyncUndone" name="Café-synkronisering ångrades." />
+  <text id="cannotCookDish" name="Kan inte laga" />
+  <text id="cashReward" name="Cash" />
+  <text id="category" name="Kategori" />
+  <text id="category0" name="Dessert" />
+  <text id="category1" name="Huvudrätt" />
+  <text id="category2" name="Soppa" />
+  <text id="category3" name="Sallad" />
+  <text id="category4" name="Vegetariskt" />
+  <text id="category5" name="Mellanmål" />
+  <text id="chef" name="Kock" />
+  <text id="chefCookTime" name="Cook tid" />
+  <text id="chefFallback" name="Kock" />
+  <text id="chefName" name="Kock name" />
+  <text id="chooseMode" name="Välj ett läge" />
+  <text id="chooseModeNote" name="Välj how you want to use DishDex." />
+  <text id="classicDishTooltip" name="OG" />
+  <text id="clearChef" name="Clear chef" />
+  <text id="clearCookTime" name="Clear cook tid" />
+  <text id="clearIngredientFilter" name="Rensa ingrediensfilter" /><text id="clearMargin" name="Clear margin" />
+  <text id="clearSearch" name="Rensa sökning" /><text id="compactView" name="Kompakt vy" />
+  <text id="completeDishList" name="Komplett rätt lista" />
+  <text id="confirmDelete" name="Radera local data: Profil, Bemästringar, Co-Op Lag." />
+  <text id="confirmDeleteTeam" name="Radera Lag?" />
+  <text id="contributionWarning" name="Kock: ≥ 1 krävda rätt = rewards." />
+  <text id="cookableDishes" name="Rätter du kan laga" />
+  <text id="coopCanCookAll" name="Laget kan laga alla rätter" />
+  <text id="coopCanCookSome" name="Laget kan laga minst en rätt" />
+  <text id="coopCompletionsToLevel" name="Avslut till nästa nivå" />
+  <text id="coopEligibleOnly" name="Bara co-ops som mitt lag kan laga" />
+  <text id="coopEstimateDisclaimer" name="Uppskattningar baseras på tilldelad tillagningstid och förväntad medalj; verkliga framsteg kan skilja sig." />
+  <text id="coopGoldOnlyNote" name="XP från guldbelöningen ÷ guldgränsen; matlagnings-XP ingår inte." />
+  <text id="coopIncludeChallenges" name="Inkludera utmanings-Co-Ops?" />
+  <text id="coopListNote" name="Co-Op: Bläddra + plan." />
+  <text id="coopListTitle" name="Co-Op Planner" />
+  <text id="coopNumber" name="Co-Op" />
+  <text id="coopNumberLabel" name="Co-Op nr " />
+  <text id="coopPlannerDescription" name="Co-Op: Bläddra + plan." />
+  <text id="coopPlannerEyebrow" name="Lag cooking" />
+  <text id="coopPlannerTitle" name="Co-Op Planner" />
+  <text id="coopRateEstimateTooltip" name="Uppskattad XP/min vid guldavslut" />
+  <text id="coopRecommendCash" name="Mest pengar" />
+  <text id="coopRecommendGold" name="Mest guld" />
+  <text id="coopRecommendLongest" name="Längsta" />
+  <text id="coopRecommendQuickest" name="Snabbaste" />
+  <text id="coopRecommendSort" name="Sortera rekommendationer" />
+  <text id="coopRecommendXp" name="Bästa XP" />
+  <text id="coopRequirements" name="Krävda rätter" />
+  <text id="coopScopeLabel" name="Lagets möjligheter" />
+  <text id="coopSearch" name="Sök co-op" />
+  <text id="coopSearchPlaceholder" name="Sök co-op..." />
+  <text id="coopShortDescription" name="Beskrivning" />
+  <text id="coopSortGoldXpMin" name="Guld-XP/min" />
+  <text id="coopSortLabel" name="Sortera co-ops" />
+  <text id="coopSortMaxLevel" name="Högsta nivå som krävs för en rätt" />
+  <text id="coopSortNumber" name="Co-op-nummer" />
+  <text id="coopsToLevelUp" name="Co-ops med guld till nästa nivå" />
+  <text id="coopTeamNote" name="Max 5 Kock; save up to 10 Lag." />
+  <text id="coopTeamTitle" name="Co-Op Lag" />
+  <text id="copyAssignment" name="Kopiera tilldelning" />
+  <text id="cost" name="Kostnad" />
+  <text id="couldNotLoadData" name="Kunde inte ladda Café-data." />
+  <text id="counters" name="Counters" />
+  <text id="currentMastery" name="Nuvarande Bemästringsnivå" />
+  <text id="darkTheme" name="Mörkt tema" />
+  <text id="dataDeleted" name="Profil, Bemästringar, Co-Op Lag: radera." />
+  <text id="dataDownloaded" name="Datafil nedladdad." />
+  <text id="dataLoaded" name="Café data loaded!" />
+  <text id="dataLoadedMessage" name="Data laddad." />
+  <text id="dataLoadError" name="Data file: error." />
+  <text id="dayOffNote" name="Bästa XP/min: 23 h 1 min eller mer." />
+  <text id="dayOffPlan" name="Ledig dag" />
+  <text id="dayOffWord" name="ledig dag" />
+  <text id="deleteData" name="Radera data" />
+  <text id="deleteTeam" name="Radera team" />
+  <text id="dish" name="Rätt" />
+  <text id="dishesNeeded" name="Rätter Needed" />
+  <text id="dishesReady" name="rätter ready" />
+  <text id="dishesRequired" name="rätter krävda" />
+  <text id="downloadData" name="Ladda ner data" />
+  <text id="duration" name="Tid" />
+  <text id="editGoldMasteries" name="Guld Bemästringar: edit" />
+  <text id="editManualDishes" name="Edit rätter" />
+  <text id="effects" name="Effects" />
+  <text id="estimatedWithTeam" name="Lag: estimate" />
+  <text id="exclude" name="Exkludera" />
+  <text id="fashionDexDescription" name="Open Cappucciinga Fashion FashionDex." />
+  <text id="fastNote" name="Bästa XP/min: 11 minuter – 1 timme." />
+  <text id="fastPlan" name="Snabb" />
+  <text id="fastWord" name="snabb" />
+  <text id="filterByIngredient" name="Filtrera efter ingrediens" /><text id="filterCategory" name="Filtrera efter kategori" />
+  <text id="fridges" name="Fridges" />
+  <text id="fullDishDexDescription" name="DishDex: Komplett information." />
+  <text id="fullDishDexTitle" name="Full DishDex" />
+  <text id="fullTagChristmas" name="Jul" />
+  <text id="fullTagEaster" name="Påsk" />
+  <text id="fullTagOver48h" name="Mycket lång (48 timmar+)" />
+  <text id="fullTagSpecial" name="Special" />
+  <text id="gameOrder" name="Ordning i spelets kokbok" />
+  <text id="gold" name="Guld" />
+  <text id="goldDeadline" name="Guld deadline" />
+  <text id="goldMasteries" name="Guld masteries" />
+  <text id="goldMasteriesNote" name="Guld Bemästringsnivå = shorter cooking time." />
+  <text id="goldReward" name="Guld" />
+  <text id="goldXpMin" name="Guld-XP/min" />
+  <text id="gridView" name="Rutnät" />
+  <text id="hideSection" name="Dölj" />
+  <text id="highestRequiredLevel" name="Högsta nivå som krävs" />
+  <text id="holiday" name="Högtid" />
+  <text id="holidayActive" name="Högtid: Active" />
+  <text id="holidayDishes" name="Högtidsrätter" />
+  <text id="holidayDishesNote" name="Aktivera Auto för att ta med dessa rätter automatiskt under rätt högtider." />
+  <text id="holidayInactive" name="Högtid: Inaktiv" />
+  <text id="holidayMasteryCompletionProgress" name="Framsteg i mästerskap (högtidsrätter):" />
+  <text id="holidayMode" name="Inkludera högtidsmat?" />
+  <text id="hoursShort" name="h" />
+  <text id="image" name="Bild" />
+  <text id="impossibleMissingUnlock" name="Omöjligt: Rätt unlock missing" />
+  <text id="include" name="Inkludera" />
+  <text id="includeSpecialDishes" name="Inkludera specialrätter?" />
+  <text id="ingredientCost" name="Ingredienskostnad" />
+  <text id="ingredientDetails" name="Ingredienser" />
+  <text id="instantCookings" name="Instant cookings" />
+  <text id="languageLabel" name="🌐 Språk" />
+  <text id="level" name="Nivå" />
+  <text id="listView" name="Lista" />
+  <text id="loadData" name="Ladda data" />
+  <text id="loadingXml" name="Laddaing Café XML..." />
+  <text id="loadTeam" name="Ladda team" />
+  <text id="longNote" name="Bästa XP/min: 6 h 1 min – 12 h." />
+  <text id="longPlan" name="Lång" />
+  <text id="longWord" name="lång" />
+  <text id="mainSubtitle" name="Access införmation about all rätter!" />
+  <text id="manualAssignmentNote" name="Välj krävda rätter for this Kock; planner assigns remaining." />
+  <text id="manualAssignmentSaved" name="Manuell tilldelning sparad." />
+  <text id="manualAssignmentSummaryEmpty" name="Inga manuell rätter" />
+  <text id="manualAssignmentTitle" name="Manuell tilldelning" />
+  <text id="manualAssignmentUnavailable" name="Co-Op first; then edit rätter." />
+  <text id="manualCountWarning" name="Manuell workload incomplete." />
+  <text id="manualDishes" name="Manuell rätter" />
+  <text id="manualDishesShort" name="rätter" />
+  <text id="marginShort" name="Marginal" />
+  <text id="masteriesEyebrow" name="Rätt perks" />
+  <text id="mastery" name="Bemästringsnivå" />
+  <text id="masteryBookPage" name="Page" />
+  <text id="masteryCompletionProgress" name="Bemästringsnivå progress:" />
+  <text id="masteryCookbook" name="Cook Book (Legacy)" />
+  <text id="masteryExclusiveProgress" name="Framsteg i mästerskap (exklusivt för Cappuccino):" />
+  <text id="masteryListHorizontal" name="List (horizontal reader)" />
+  <text id="masteryListVertical" name="List (vertical reader)" />
+  <text id="masteryOgProgress" name="Framsteg i mästerskap (OG):" />
+  <text id="masteryTotalForGold" name="Total: {0} rätter → Guld" />
+  <text id="masteryView" name="View" />
+  <text id="maxMembers" name="Max members" />
+  <text id="maxRewardsYourLevel" name="Max rewards (nivå)" />
+  <text id="mediumNote" name="Bästa XP/min: 3 h 1 min – 6 h." />
+  <text id="mediumPlan" name="Medel" />
+  <text id="mediumWord" name="medel" />
+  <text id="metricPortionMin" name="portion/min" />
+  <text id="metricProfitMin" name="vinst/min" />
+  <text id="metricXpMin" name="XP/min" />
+  <text id="minimumDishLevel" name="Minimum rätt level" />
+  <text id="minutesShort" name="min" />
+  <text id="myDexCoopTitle" name="Rekommenderade Co-Ops" />
+  <text id="myDexDescription" name="MyDex: Nivå, XP, tillgänglig tid." />
+  <text id="myDexHint" name="Data → Rekommendation." />
+  <text id="myDexSettings" name="MyDex Settings" />
+  <text id="myMasteriesActive" name="Using Mina bemästringar för Kock 1" />
+  <text id="myMasteriesDescription" name="Registrera Rätt Bemästringar and apply to MyDex." />
+  <text id="myMasteriesTitle" name="Mina bemästringar" />
+  <text id="myProfileDescription" name="Kock name, Nivå, Spisar: spara." />
+  <text id="myProfileTitle" name="Min profil" />
+  <text id="myTimeAllMatches" name="Alla matching rätter" />
+  <text id="myTimeAllMatchesNote" name="Tillgänglig rätter in this time window; sorted by nivå." />
+  <text id="myTimeBestMatches" name="Bästa matches" />
+  <text id="myTimeBestMatchesNote" name="Bästa rätter in the chosen time window." />
+  <text id="myTimeDescription" name="Plan rätter according to your tid." />
+  <text id="myTimeEyebrow" name="Tid planning" />
+  <text id="myTimeMargin" name="Marginal" />
+  <text id="myTimeMarginLabel" name="Marginal:" />
+  <text id="myTimeNoWindow" name="Target time: &gt; 0." />
+  <text id="myTimePlayerLevelLabel" name="Player level:" />
+  <text id="myTimeQuestion" name="Cooking time?" />
+  <text id="myTimeSettings" name="Min tid Settings" />
+  <text id="myTimeTargetLabel" name="Mål:" />
+  <text id="myTimeTitle" name="Min tid" />
+  <text id="myTimeWindowLabel" name="Rätter: {0} – {1}." />
+  <text id="newTeam" name="New team" />
+  <text id="nextPage" name="Nästa →" />
+  <text id="noAssignedDishes" name="Inga tilldelade rätter" />
+  <text id="noAvailableDish" name="Inga tillgänglig rätt" />
+  <text id="noCoopsAvailable" name="Inga Co-Ops" />
+  <text id="noCoopSelected" name="Co-Op + Planera!" />
+  <text id="noDishesAvailable" name="Inga rätter" />
+  <text id="noDishMatchesPlan" name="Inga rätt matches plan." />
+  <text id="noEligibleChef" name="Inga Kock: krävda rätter." />
+  <text id="noEligibleCoops" name="Inga passande co-ops för detta lag." />
+  <text id="noGoldMasteriesSelected" name="Inga Guld Bemästringar selected." />
+  <text id="noIngredientMatches" name="Inga ingredienser hittades." /><text id="noMasteryRows" name="Inga rätter in search." />
+  <text id="noMatchingDishes" name="Inga rätter matchar sökningen eller filtren." /><text id="noPortionRecommendations" name="Inga Rekommendation: Portioner." />
+  <text id="noProfitRecommendations" name="Inga Rekommendation: vinst." />
+  <text id="noRecommendedMasteries" name="Inga Rekommenderad Bemästringar." />
+  <text id="noRewardNoContribution" name="No contribution = no reward" />
+  <text id="notDoable" name="Inte möjligt" />
+  <text id="note" name="Ingate" />
+  <text id="noTeamMembers" name="Add ≥ 1 Kock." />
+  <text id="noTimeMatches" name="Inga rätter in time window; increase marginal." />
+  <text id="noXpRecommendations" name="Inga Rekommendation: XP." />
+  <text id="over48hNote" name="Ursprunglig tillagningstid över 48 timmar." />
+  <text id="over48hPlan" name="48-timmarsplan" />
+  <text id="over48hWord" name="över 48 timmar" />
+  <text id="personalEstimatedXpMin" name="Uppskattad kock-XP/min" />
+  <text id="personalRecommendations" name="Personal recommendations" />
+  <text id="plan" name="Plan" />
+  <text id="planCoop" name="Planera!" />
+  <text id="playCafe" name="Spela Cappuccino Café!" />
+  <text id="playerLevel" name="Player Nivå" />
+  <text id="playerLevelShort" name="Player level" />
+  <text id="portions" name="Portioner" />
+  <text id="portionsLower" name="portion(s)" />
+  <text id="portionsMin" name="Portioner/min" />
+  <text id="predictedRewards" name="Lag belöningar at predicted status" />
+  <text id="predictedStatus" name="Predicted Status" />
+  <text id="previousPage" name="← Föregående" />
+  <text id="profileLevelUnlocksTitle" name="Nivå {0} unlocks:" />
+  <text id="profileSaved" name="Profil sparad locally." />
+  <text id="profileSettingsNote" name="Nivå → Tillgängliga spisar. MyDex: edit later." />
+  <text id="profileSettingsTitle" name="Kockprofil" />
+  <text id="profit" name="Vinst" />
+  <text id="profitLower" name="vinst" />
+  <text id="profitMin" name="Vinst/min" />
+  <text id="recommendation" name="Rekommendation" />
+  <text id="recommendedMasteriesNote" name="De bästa rätterna för din nästa mästerskapsnivå!" />
+  <text id="recommendedMasteriesTitle" name="Rekommenderade nästa mästerskapsnivåer" />
+  <text id="recommendedStar" name="Rekommenderad Stjärna" />
+  <text id="recommendVeryLong" name="Rekommendera mycket långa rätter (över 48 timmar)?" />
+  <text id="regular" name="Vanlig" />
+  <text id="requirement" name="Krav" />
+  <text id="requirements" name="Krav" />
+  <text id="resetWorkloads" name="Reset workloads" />
+  <text id="revenue" name="Intäkt" />
+  <text id="rewardDetails" name="Belöning Details" />
+  <text id="rewardEstimateAtYourLevel" name="XP estimate (nivå)" />
+  <text id="saveTeam" name="Spara team" />
+  <text id="searchDish" name="Sök rätt" />
+  <text id="searchDishes" name="Sök rätter" />
+  <text id="searchDishesIngredients" name="Sök rätter eller ingredienser" /><text id="searchDishesIngredientsPlaceholder" name="Sök rätt eller ingrediens..." /><text id="searchDishPlaceholder" name="Sök rätt..." />
+  <text id="searchIngredients" name="Sök ingredienser" /><text id="searchIngredientsPlaceholder" name="Sök ingredienser..." /><text id="selectedCoopPlanTitle" name="Selected Co-Op plan" />
+  <text id="selectedTeam" name="Väljed team" />
+  <text id="setXpAboveZero" name="XP &gt; 0." />
+  <text id="shortNote" name="Bästa XP/min: 1 h 1 min – 3 h." />
+  <text id="shortPlan" name="Kort" />
+  <text id="shortWord" name="kort" />
+  <text id="showingDishesCount" name="Visar {0} av {1} rätter" /><text id="showIngredients" name="Visa ingredienser?" />
+  <text id="showSection" name="Visa" />
+  <text id="silver" name="Silver" />
+  <text id="silverDeadline" name="Silver deadline" />
+  <text id="sortBy" name="Sorteraera efter" />
+  <text id="sortCategory" name="Kategori" />
+  <text id="sortDurationAsc" name="Tid: kort till lång" />
+  <text id="sortDurationDesc" name="Tid: lång till kort" />
+  <text id="sortFullDishDex" name="Sortera Full DishDex" />
+  <text id="sortLevelAsc" name="Nivå: låg till hög" />
+  <text id="sortLevelDesc" name="Nivå: hög till låg" />
+  <text id="sortNameAsc" name="Alphabetical A-Z" />
+  <text id="sortNameDesc" name="Alphabetical Z-A" />
+  <text id="sortProfitAsc" name="Raw Vinst: låg till hög" />
+  <text id="sortProfitDesc" name="Raw Vinst: hög till låg" />
+  <text id="sortProfitPerMinAsc" name="Vinst/min: låg till hög" />
+  <text id="sortProfitPerMinDesc" name="Vinst/min: hög till låg" />
+  <text id="sortServingsAsc" name="Portioner: låg till hög" />
+  <text id="sortServingsDesc" name="Portioner: hög till låg" />
+  <text id="sortServingsPerMinAsc" name="Portioner/min: låg till hög" />
+  <text id="sortServingsPerMinDesc" name="Portioner/min: hög till låg" />
+  <text id="sortStandard" name="Kokboksordning" />
+  <text id="sortXpAsc" name="Raw XP: låg till hög" />
+  <text id="sortXpDesc" name="Raw XP: hög till låg" />
+  <text id="sortXpPerMinAsc" name="XP/min: låg till hög" />
+  <text id="sortXpPerMinDesc" name="XP/min: hög till låg" />
+  <text id="special" name="Special" />
+  <text id="specialDishes" name="Specialrätter" />
+  <text id="specialDishesNote" name="Specialrätter: separate." />
+  <text id="stoves" name="Spisar" />
+  <text id="syncFromCafe" name="Synkronisera från Cappuccino Café" />
+  <text id="targetShort" name="Mål" />
+  <text id="targetTime" name="Mål tid" />
+  <text id="teamDeleted" name="Lag deleted." />
+  <text id="teamEstimatedXpMin" name="Uppskattad lag-XP/min" />
+  <text id="teamLimitReached" name="Max 10 Lag." />
+  <text id="teamName" name="Lag name" />
+  <text id="teamRewardsGold" name="Lag: rewards if Guld" />
+  <text id="teamSaved" name="Lag sparad locally." />
+  <text id="toFashionDex" name="To FashionDex" />
+  <text id="totalCookTime" name="Total Cook Tid" />
+  <text id="totalStoveHours" name="Total stove-timmar" />
+  <text id="type" name="Type" />
+  <text id="unassignedDishes" name="Untilldelade rätter" />
+  <text id="useMyMasteriesForChef1" name="Kock 1: use my Guld Bemästringar" />
+  <text id="useProfileForChef1" name="Kock 1: use My Profile" />
+  <text id="useRegisteredMasteries" name="Use my registered masteries" />
+  <text id="veryLongNote" name="Bästa XP/min: 12 h 1 min – 23 h." />
+  <text id="veryLongPlan" name="Mycket lång" />
+  <text id="veryLongWord" name="mycket lång" />
+  <text id="viewDisplay" name="Visning" />
+  <text id="waiters" name="Waiters" />
+  <text id="workload" name="Arbetsbörda" />
+  <text id="workloadEqual" name="Jämn" />
+  <text id="workloadHigh" name="Hög" />
+  <text id="workloadLow" name="Låg" />
+  <text id="workloadManual" name="Manuell" />
+  <text id="workloadMinimum" name="Minimum" />
+  <text id="workloadVeryHigh" name="Mycket hög" />
+  <text id="xpEach" name="XP Each" />
+  <text id="xpNeeded" name="XP Needed" />
+  <text id="xpPlansNote" name="Level-up plans: needs + availability." />
+  <text id="xpPlansTitle" name="XP Needed Plans" />
+  <text id="xpUpper" name="XP" />
+  </dishdex>

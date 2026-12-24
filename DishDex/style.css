@@ -4361,7 +4361,13 @@ body.dark-theme .cafe-link-shortcut { background: #fffce5; border-color: #b9945c
   box-shadow: 0 0 0 2px #e6b96388;
 }
 .ingredient-icon-chip:focus-visible { outline: 2px solid #ba7f29; outline-offset: 1px; }
-.ingredient-icon-fancy { border-color: #b79a19; background: #fff8d3; }
+/* Fancy recipe ingredients use a warm gold, distinct from regular ingredients. */
+.ingredient-icon-fancy { border-color: #ca982f; background: #ffe4a0; }
+body.dark-theme .ingredient-icon-chip.ingredient-icon-fancy {
+  border-color: #f0cb77;
+  background: #e8ba60;
+  color: #34230e;
+}
 .ingredient-icon-event { border-color: #a07bba; background: #f7efff; }
 .ingredient-icon-image { display: block; width: 30px; height: 30px; flex: none; object-fit: contain; }
 .ingredient-icon-quantity { font-weight: 900; font-variant-numeric: tabular-nums; }
@@ -4392,4 +4398,126 @@ body.dark-theme .ingredient-icon-chip { color: #3b2618; }
   .ingredient-icon-chip { min-height: 32px; padding: 2px 3px 2px 2px; }
   .ingredient-icon-image { width: 26px; height: 26px; }
   .ingredient-icon-quantity { font-size: .7rem; }
+}
+
+
+/* v8.5: Full DishDex ingredient picker and dish/ingredient search. */
+#fullDishDexScreen .full-ingredient-filter-button,
+#fullDishDexScreen .full-ingredient-clear-button,
+#fullDishDexScreen .full-dishdex-clear-search {
+  background: var(--plain-cell);
+  border: 2px solid var(--border);
+  border-radius: 13px;
+  color: var(--text);
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+  padding: 10px 13px;
+  min-height: 44px;
+}
+#fullDishDexScreen .full-ingredient-filter-button:hover,
+#fullDishDexScreen .full-ingredient-filter-button.has-ingredient-filter,
+#fullDishDexScreen .full-ingredient-clear-button:hover {
+  border-color: #bc8d39;
+}
+#fullDishDexScreen .full-ingredient-clear-button {
+  border-color: #b88d50;
+  background: #fff0c1;
+  color: #533416;
+  padding: 8px 11px;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+body.dark-theme #fullDishDexScreen .full-ingredient-clear-button {
+  background: #624a29;
+  color: #ffe4b2;
+}
+#fullDishDexScreen .full-ingredient-picker {
+  margin-top: 16px;
+  border-top: 1px solid var(--border);
+  padding-top: 15px;
+}
+#fullDishDexScreen .full-ingredient-picker-search,
+#fullDishDexScreen .full-dishdex-search-label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-weight: 800;
+  color: var(--text);
+}
+#fullDishDexScreen .full-ingredient-picker-search input,
+#fullDishDexScreen .full-dishdex-search-label input {
+  width: 100%;
+  box-sizing: border-box;
+  font: inherit;
+  color: var(--text);
+  background: var(--plain-cell);
+  border: 2px solid var(--border);
+  border-radius: 12px;
+  min-height: 44px;
+  padding: 9px 12px;
+}
+#fullDishDexScreen .full-ingredient-picker-search { max-width: 420px; }
+#fullDishDexScreen .full-ingredient-picker-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 125px), 1fr));
+  gap: 9px;
+  max-height: 295px;
+  overflow-y: auto;
+  padding: 11px 3px 3px;
+}
+#fullDishDexScreen .full-ingredient-option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  border: 2px solid var(--border);
+  border-radius: 12px;
+  background: var(--plain-cell);
+  color: var(--text);
+  cursor: pointer;
+  font: inherit;
+  font-size: .84rem;
+  line-height: 1.25;
+  padding: 8px 5px;
+  min-width: 0;
+  min-height: 85px;
+}
+#fullDishDexScreen .full-ingredient-option:hover,
+#fullDishDexScreen .full-ingredient-option:focus-visible,
+#fullDishDexScreen .full-ingredient-option.selected {
+  border-color: #cc9a35;
+  outline-offset: 2px;
+}
+#fullDishDexScreen .full-ingredient-option.selected { box-shadow: inset 0 0 0 1px #cc9a35; }
+#fullDishDexScreen .full-ingredient-option.fancy { background: #fff0b0; color: #634012; }
+body.dark-theme #fullDishDexScreen .full-ingredient-option.fancy { background: #5c451e; color: #ffe5a4; }
+#fullDishDexScreen .full-ingredient-option-image {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#fullDishDexScreen .full-ingredient-option-image img { width: 40px; height: 40px; object-fit: contain; }
+#fullDishDexScreen .full-ingredient-option-name { overflow-wrap: anywhere; text-align: center; font-weight: 800; }
+#fullDishDexScreen .full-ingredient-option-image .ingredient-icon-fallback { font-size: 11px; line-height: 1.1; }
+#fullDishDexScreen .full-dishdex-search-panel { padding-top: 15px; padding-bottom: 13px; }
+#fullDishDexScreen .full-dishdex-search-foot {
+  margin-top: 7px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: space-between;
+  font-size: .84rem;
+  color: var(--text);
+}
+#fullDishDexScreen .full-dishdex-clear-search { min-height: 33px; padding: 4px 10px; font-size: .83rem; }
+#fullDishDexScreen .full-ingredient-no-match { grid-column: 1 / -1; padding: 5px 9px; }
+@media (max-width: 600px) {
+  #fullDishDexScreen .full-ingredient-filter-button { flex: 1 1 150px; }
+  #fullDishDexScreen .full-ingredient-clear-button { flex: 1 1 100%; }
+  #fullDishDexScreen .full-ingredient-picker-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }

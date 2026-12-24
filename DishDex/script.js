@@ -52,6 +52,7 @@ const MYDEX_USE_MASTERIES_STORAGE_KEY = 'dishDexMyDexUseMasteries';
 const FANCY_STORAGE_KEY = 'dishDexFancyBoost';
 const FULL_SORT_STORAGE_KEY = 'dishDexFullSort';
 const FULL_CATEGORY_STORAGE_KEY = 'dishDexFullCategory';
+const FULL_INGREDIENT_STORAGE_KEY = 'dishDexFullIngredient';
 const VERY_LONG_STORAGE_KEY = 'dishDexRecommendVeryLong';
 const GRID_STORAGE_PREFIX = 'dishDexGridView-';
 const FULL_COMPACT_STORAGE_KEY = 'dishDexFullCompactView';
@@ -163,6 +164,27 @@ Object.assign(NEW_UI_FALLBACK.pt, {
   cafeJustNow: 'Agora mesmo', cafeMinutesAgo: 'há {0} min',
   cafeHoursAgo: 'há {0} h', cafeDaysAgo: 'há {0} d'
 });
+
+NEW_UI_FALLBACK.en.filterByIngredient = 'Filter by ingredient';
+NEW_UI_FALLBACK.en.searchDishesIngredients = 'Search dishes or ingredients';
+NEW_UI_FALLBACK.en.searchDishesIngredientsPlaceholder = 'Search by dish or ingredient name...';
+NEW_UI_FALLBACK.en.searchIngredients = 'Search ingredients';
+NEW_UI_FALLBACK.en.searchIngredientsPlaceholder = 'Search ingredient names...';
+NEW_UI_FALLBACK.en.clearIngredientFilter = 'Clear ingredient filter';
+NEW_UI_FALLBACK.en.clearSearch = 'Clear search';
+NEW_UI_FALLBACK.en.showingDishesCount = 'Showing {0} of {1} dishes';
+NEW_UI_FALLBACK.en.noIngredientMatches = 'No ingredients found.';
+NEW_UI_FALLBACK.en.noMatchingDishes = 'No dishes match your search or filters.';
+NEW_UI_FALLBACK.pt.filterByIngredient = 'Filtrar por ingrediente';
+NEW_UI_FALLBACK.pt.searchDishesIngredients = 'Buscar pratos ou ingredientes';
+NEW_UI_FALLBACK.pt.searchDishesIngredientsPlaceholder = 'Buscar pelo nome do prato ou ingrediente...';
+NEW_UI_FALLBACK.pt.searchIngredients = 'Buscar ingredientes';
+NEW_UI_FALLBACK.pt.searchIngredientsPlaceholder = 'Buscar ingredientes...';
+NEW_UI_FALLBACK.pt.clearIngredientFilter = 'Limpar filtro de ingrediente';
+NEW_UI_FALLBACK.pt.clearSearch = 'Limpar busca';
+NEW_UI_FALLBACK.pt.showingDishesCount = 'Exibindo {0} de {1} pratos';
+NEW_UI_FALLBACK.pt.noIngredientMatches = 'Nenhum ingrediente encontrado.';
+NEW_UI_FALLBACK.pt.noMatchingDishes = 'Nenhum prato corresponde à busca ou aos filtros.';
 
 const CAFE_LANGUAGE_CODES = new Set(SUPPORTED_LANGUAGE_CODES);
 
@@ -855,6 +877,7 @@ async function main() {
 
     bindInputs();
     renderMyDex();
+    renderFullIngredientPicker();
     renderFullDishDex();
     renderMyTime();
     renderCoopPlanner();
@@ -1120,6 +1143,7 @@ function setupLanguage() {
       syncMyTimeInputs(false);
       renderCoopTeamEditor();
       renderMyDex();
+      renderFullIngredientPicker();
       renderFullDishDex();
       renderMyTime();
       renderCoopPlanner();
@@ -1225,6 +1249,8 @@ function setupNavigation() {
     });
   }
 
+  setupFullDishDexDiscovery();
+
   const fullUseMasteriesToggle = document.getElementById('fullUseMasteriesToggle');
   if (fullUseMasteriesToggle) {
     fullUseMasteriesToggle.checked = getFullUseMasteriesSetting();
@@ -1233,6 +1259,102 @@ function setupNavigation() {
       renderFullDishDex();
     });
   }
+}
+
+// Full DishDex discovery: the search matches localized dish AND ingredient names.
+// The ingredient picker filters by stable XML IDs (not translated names).
+function setupFullDishDexDiscovery() {
+  const search = document.getElementById('fullDishSearch');
+  const clearSearch = document.getElementById('fullDishClearSearch');
+  const picker = document.getElementById('fullIngredientPicker');
+  const toggle = document.getElementById('fullIngredientFilterButton');
+  const clearIngredient = document.getElementById('fullIngredientClearButton');
+  const pickerSearch = document.getElementById('fullIngredientPickerSearch');
+  const grid = document.getElementById('fullIngredientPickerGrid');
+  if (!search || !picker || !toggle || !pickerSearch || !grid) return;
+
+  search.addEventListener('input', () => renderFullDishDex());
+  clearSearch.addEventListener('click', () => {
+    search.value = '';
+    renderFullDishDex();
+    search.focus();
+  });
+  toggle.addEventListener('click', () => {
+    const willOpen = picker.classList.contains('hidden');
+    picker.classList.toggle('hidden', !willOpen);
+    toggle.setAttribute('aria-expanded', String(willOpen));
+    if (willOpen) { renderFullIngredientPicker(); pickerSearch.focus(); }
+  });
+  pickerSearch.addEventListener('input', renderFullIngredientPicker);
+  pickerSearch.addEventListener('keydown', event => {
+    if (event.key !== 'Escape') return;
+    picker.classList.add('hidden');
+    toggle.setAttribute('aria-expanded', 'false');
+    toggle.focus();
+  });
+  grid.addEventListener('click', event => {
+    const button = event.target.closest('button[data-filter-ingredient]');
+    if (!button) return;
+    const selected = String(button.dataset.filterIngredient || '');
+    const next = getFullIngredientFilterId() === selected ? '' : selected;
+    if (next) localStorage.setItem(FULL_INGREDIENT_STORAGE_KEY, next);
+    else localStorage.removeItem(FULL_INGREDIENT_STORAGE_KEY);
+    picker.classList.add('hidden');
+    toggle.setAttribute('aria-expanded', 'false');
+    pickerSearch.value = ''; // Reopening the picker shows every ingredient again.
+    renderFullIngredientPicker();
+    renderFullDishDex();
+    toggle.focus();
+  });
+  clearIngredient.addEventListener('click', () => {
+    localStorage.removeItem(FULL_INGREDIENT_STORAGE_KEY);
+    renderFullIngredientPicker();
+    renderFullDishDex();
+    toggle.focus();
+  });
+}
+
+function getFullIngredientFilterId() {
+  const id = localStorage.getItem(FULL_INGREDIENT_STORAGE_KEY) || '';
+  if (id && allIngredientRecords.length && !ingredientRecordById.has(id)) {
+    localStorage.removeItem(FULL_INGREDIENT_STORAGE_KEY);
+    return '';
+  }
+  return id;
+}
+
+function updateFullIngredientFilterStatus() {
+  const id = getFullIngredientFilterId();
+  const ingredient = ingredientRecordById.get(id);
+  const clear = document.getElementById('fullIngredientClearButton');
+  const toggle = document.getElementById('fullIngredientFilterButton');
+  if (!clear || !toggle) return;
+  clear.classList.toggle('hidden', !ingredient);
+  clear.textContent = ingredient ? `${ingredient.name} ×` : '';
+  clear.setAttribute('aria-label', t('clearIngredientFilter'));
+  toggle.classList.toggle('has-ingredient-filter', !!ingredient);
+}
+
+function renderFullIngredientPicker() {
+  const grid = document.getElementById('fullIngredientPickerGrid');
+  if (!grid) return;
+  const query = normalizeSearch(document.getElementById('fullIngredientPickerSearch')?.value || '');
+  const selected = getFullIngredientFilterId();
+  // Only offer ingredients used by at least one recipe.
+  const used = new Set(allDishRecords.flatMap(record => (record.requirementItems || []).map(item => String(item.id))));
+  const ingredients = allIngredientRecords.filter(ingredient => used.has(ingredient.id) &&
+    (!query || normalizeSearch(`${ingredient.name} ${ingredient.key} ${ingredient.id}`).includes(query)));
+  grid.innerHTML = ingredients.length ? ingredients.map(ingredient => {
+    const id = String(ingredient.id);
+    const name = escapeHtml(ingredient.name);
+    const type = ingredient.category === 'fancy' ? ' fancy' : Number(ingredient.events) ? ' event' : '';
+    const selectedClass = selected === id ? ' selected' : '';
+    const icon = /^\d{1,6}$/.test(id)
+      ? `<img class="ingredient-icon-image" src="./ingredients/${id}.png" alt="" loading="lazy" decoding="async"><span class="ingredient-icon-fallback" hidden>${name}</span>`
+      : `<span class="ingredient-icon-fallback">${name}</span>`;
+    return `<button type="button" class="full-ingredient-option${type}${selectedClass}" data-filter-ingredient="${escapeHtml(id)}" aria-pressed="${selected === id}" aria-label="${name}"><span class="full-ingredient-option-image">${icon}</span><span class="full-ingredient-option-name">${name}</span></button>`;
+  }).join('') : `<p class="full-ingredient-no-match">${escapeHtml(t('noIngredientMatches'))}</p>`;
+  updateFullIngredientFilterStatus();
 }
 
 function getFullUseMasteriesSetting() {
@@ -1436,6 +1558,7 @@ function applyUiLanguage() {
   syncSearchPlaceholder();
   syncMyDexExtraSections();
   updateCafeSyncStatus();
+  renderFullIngredientPicker();
 }
 
 function syncSearchPlaceholder() {
@@ -1443,6 +1566,10 @@ function syncSearchPlaceholder() {
   if (search) search.placeholder = t('searchDishPlaceholder');
   const coopSearch = document.getElementById('coopSearch');
   if (coopSearch) coopSearch.placeholder = t('coopSearchPlaceholder');
+  const fullSearch = document.getElementById('fullDishSearch');
+  if (fullSearch) fullSearch.placeholder = t('searchDishesIngredientsPlaceholder');
+  const ingredientSearch = document.getElementById('fullIngredientPickerSearch');
+  if (ingredientSearch) ingredientSearch.placeholder = t('searchIngredientsPlaceholder');
 }
 
 function populateSortSelect() {
@@ -3441,10 +3568,27 @@ function renderFullDishDex() {
   const body = document.getElementById('fullDishDexBody');
   const sortMode = document.getElementById('fullSortSelect').value;
   const category = document.getElementById('fullCategoryFilter')?.value || 'all';
-  const rows = getSortedFullDishDex(sortMode, getFullUseMasteriesSetting()).filter(record => category === 'all' || String(record.categoryId) === category);
+  const search = normalizeSearch(document.getElementById('fullDishSearch')?.value || '');
+  const words = search.split(/\s+/).filter(Boolean);
+  const ingredientId = getFullIngredientFilterId();
+  const rows = getSortedFullDishDex(sortMode, getFullUseMasteriesSetting()).filter(record => {
+    if (category !== 'all' && String(record.categoryId) !== category) return false;
+    if (ingredientId && !(record.requirementItems || []).some(item => String(item.id) === ingredientId)) return false;
+    if (!words.length) return true;
+    const ingredientNames = (record.requirementItems || []).map(item => {
+      const ingredient = ingredientRecordById.get(String(item.id));
+      return ingredient ? `${ingredient.name} ${ingredient.key}` : '';
+    }).join(' ');
+    const haystack = normalizeSearch(`${record.dishName} ${record.dishKey} ${record.dishId} ${ingredientNames}`);
+    return words.every(word => haystack.includes(word));
+  });
+  const count = document.getElementById('fullDishDexMatchCount');
+  if (count) count.textContent = t('showingDishesCount').replace('{0}', String(rows.length)).replace('{1}', String(allDishRecords.length));
+  document.getElementById('fullDishClearSearch')?.classList.toggle('hidden', !search);
+  updateFullIngredientFilterStatus();
 
   if (rows.length === 0) {
-    body.innerHTML = emptyRow(11, t('noDishesAvailable'));
+    body.innerHTML = emptyRow(11, t('noMatchingDishes'));
     return;
   }
 

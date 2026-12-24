@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261224-dishdex-fancy-yellow-v8-4">
+  <link rel="stylesheet" href="style.css?v=20261224-dishdex-search-v8-5">
 </head>
 <body class="dark-theme">
   <main class="page">
@@ -513,6 +513,8 @@
               <input id="fullFancyToggle" class="fancy-boost-toggle" type="checkbox">
               <span class="fancy-sparkle" aria-hidden="true">✨</span> <span data-i18n="applyFancyBoost">Apply Fancy?</span>
             </label>
+            <button id="fullIngredientFilterButton" class="full-ingredient-filter-button" type="button" aria-controls="fullIngredientPicker" aria-expanded="false" data-i18n="filterByIngredient">Filter by ingredient</button>
+            <button id="fullIngredientClearButton" class="full-ingredient-clear-button hidden" type="button" aria-label="Clear ingredient filter"></button>
             <label id="fullCompactViewSetting" class="full-mastery-toggle compact-view-setting hidden">
               <input id="fullCompactViewToggle" type="checkbox">
               <span data-i18n="compactView">Compact view</span>
@@ -522,6 +524,23 @@
             <span data-i18n="filterCategory">Category filter</span>
             <select id="fullCategoryFilter"></select>
           </label>
+        </div>
+        <div id="fullIngredientPicker" class="full-ingredient-picker hidden" aria-label="Filter by ingredient">
+          <label class="full-ingredient-picker-search">
+            <span data-i18n="searchIngredients">Search ingredients</span>
+            <input id="fullIngredientPickerSearch" type="search" autocomplete="off" spellcheck="false">
+          </label>
+          <div id="fullIngredientPickerGrid" class="full-ingredient-picker-grid" role="group"></div>
+        </div>
+      </section>
+      <section class="panel full-dishdex-search-panel">
+        <label class="full-dishdex-search-label" for="fullDishSearch">
+          <span data-i18n="searchDishesIngredients">Search dishes or ingredients</span>
+          <input id="fullDishSearch" type="search" autocomplete="off" spellcheck="false">
+        </label>
+        <div class="full-dishdex-search-foot">
+          <span id="fullDishDexMatchCount" role="status" aria-live="polite"></span>
+          <button id="fullDishClearSearch" type="button" class="full-dishdex-clear-search hidden" data-i18n="clearSearch">Clear search</button>
         </div>
       </section>
       <section class="panel">
@@ -992,6 +1011,6 @@
 
   </main>
 
-  <script src="script.js?v=20261224-dishdex-ingredient-icons-v8-3" defer></script>
+  <script src="script.js?v=20261224-dishdex-search-v8-5" defer></script>
 </body>
 </html>
