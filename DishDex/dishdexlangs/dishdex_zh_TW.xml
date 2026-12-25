@@ -369,4 +369,35 @@
   <text id="xpPlansNote" name="Level-up plans: needs + availability." />
   <text id="xpPlansTitle" name="XP Needed 計畫s" />
   <text id="xpUpper" name="XP" />
-  </dishdex>
+    <text id="cafeQuizTitle" name="咖啡館問答" />
+  <text id="quizScore" name="分數" />
+  <text id="quizBest" name="最高分" />
+  <text id="quizStreak" name="連勝" />
+  <text id="quizLives" name="生命" />
+  <text id="quizWelcome" name="How well do you know the recipes?" />
+  <text id="quizIntroText" name="Two question types, five hearts, and a chance to heal every three correct answers." />
+  <text id="quizRuleDish" name="What’s the dish? · 20s" />
+  <text id="quizRuleRecipe" name="What’s the recipe? · 30s" />
+  <text id="quizRuleLives" name="Almost right: −½ heart · Wrong or timeout: −1 heart" />
+  <text id="quizStart" name="開始答題" />
+  <text id="quizQuestion" name="Question {0}" />
+  <text id="quizWhatsDish" name="這是什麼菜？" />
+  <text id="quizWhatsRecipe" name="這道菜的食譜是什麼？" />
+  <text id="quizDishPrompt" name="Choose the dish made with these ingredients." />
+  <text id="quizRecipePrompt" name="Select every ingredient used in this dish." />
+  <text id="quizRegularIngredients" name="Ingredients · choose all that apply" />
+  <text id="quizFancyIngredients" name="Fancy ingredients · choose all that apply" />
+  <text id="quizCheck" name="Check recipe" />
+  <text id="quizCorrect" name="Correct! +1 point." />
+  <text id="quizAlmost" name="Almost! −½ heart." />
+  <text id="quizWrong" name="Incorrect! −1 heart." />
+  <text id="quizTimeUp" name="Time’s up! −1 heart." />
+  <text id="quizCorrectAnswer" name="Answer: {0}." />
+  <text id="quizCorrectIngredients" name="Correct ingredients: {0}." />
+  <text id="quizNext" name="下一題" />
+  <text id="quizShowResults" name="See results" />
+  <text id="quizGameOver" name="Game over!" />
+  <text id="quizFinalScore" name="Final score: {0}" />
+  <text id="quizFinalBest" name="Personal best: {0}" />
+  <text id="quizPlayAgain" name="再玩一次" />
+</dishdex>

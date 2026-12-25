@@ -369,4 +369,35 @@
   <text id="xpPlansNote" name="Il piano migliore per incrementare di livello, in base ai tuoi bisogni e alle tue disponibilità." />
   <text id="xpPlansTitle" name="Pianificazione basata sugli XP richiesti" />
   <text id="xpUpper" name="XP" />
-  </dishdex>
+    <text id="cafeQuizTitle" name="Quiz del Café" />
+  <text id="quizScore" name="Punti" />
+  <text id="quizBest" name="Record" />
+  <text id="quizStreak" name="Serie" />
+  <text id="quizLives" name="Vite" />
+  <text id="quizWelcome" name="Quanto conosci le ricette?" />
+  <text id="quizIntroText" name="Due tipi di domande, cinque cuori e un cuore recuperato dopo tre risposte corrette di fila." />
+  <text id="quizRuleDish" name="Qual è il piatto? · 20 s" />
+  <text id="quizRuleRecipe" name="Qual è la ricetta? · 30 s" />
+  <text id="quizRuleLives" name="Quasi giusto: −½ cuore · Errore o tempo scaduto: −1 cuore" />
+  <text id="quizStart" name="Inizia il quiz" />
+  <text id="quizQuestion" name="Domanda {0}" />
+  <text id="quizWhatsDish" name="Qual è il piatto?" />
+  <text id="quizWhatsRecipe" name="Qual è la ricetta?" />
+  <text id="quizDishPrompt" name="Scegli il piatto preparato con questi ingredienti." />
+  <text id="quizRecipePrompt" name="Seleziona tutti gli ingredienti di questo piatto." />
+  <text id="quizRegularIngredients" name="Ingredienti · seleziona tutti quelli giusti" />
+  <text id="quizFancyIngredients" name="Ingredienti Fancy · seleziona tutti quelli giusti" />
+  <text id="quizCheck" name="Controlla la ricetta" />
+  <text id="quizCorrect" name="Corretto! +1 punto." />
+  <text id="quizAlmost" name="Quasi! −½ cuore." />
+  <text id="quizWrong" name="Sbagliato! −1 cuore." />
+  <text id="quizTimeUp" name="Tempo scaduto! −1 cuore." />
+  <text id="quizCorrectAnswer" name="Risposta: {0}." />
+  <text id="quizCorrectIngredients" name="Ingredienti corretti: {0}." />
+  <text id="quizNext" name="Prossima domanda" />
+  <text id="quizShowResults" name="Vedi risultati" />
+  <text id="quizGameOver" name="Partita finita!" />
+  <text id="quizFinalScore" name="Punteggio finale: {0}" />
+  <text id="quizFinalBest" name="Record personale: {0}" />
+  <text id="quizPlayAgain" name="Gioca ancora" />
+</dishdex>

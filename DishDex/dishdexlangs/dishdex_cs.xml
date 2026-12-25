@@ -369,4 +369,35 @@
   <text id="xpPlansNote" name="Nejlepší plány na levelování podle vašich potřeb a dostupnosti." />
   <text id="xpPlansTitle" name="XP Needed Pláns" />
   <text id="xpUpper" name="XP" />
-  </dishdex>
+    <text id="cafeQuizTitle" name="Kavárenský kvíz" />
+  <text id="quizScore" name="Skóre" />
+  <text id="quizBest" name="Rekord" />
+  <text id="quizStreak" name="Série" />
+  <text id="quizLives" name="Životy" />
+  <text id="quizWelcome" name="How well do you know the recipes?" />
+  <text id="quizIntroText" name="Two question types, five hearts, and a chance to heal every three correct answers." />
+  <text id="quizRuleDish" name="What’s the dish? · 20s" />
+  <text id="quizRuleRecipe" name="What’s the recipe? · 30s" />
+  <text id="quizRuleLives" name="Almost right: −½ heart · Wrong or timeout: −1 heart" />
+  <text id="quizStart" name="Začít kvíz" />
+  <text id="quizQuestion" name="Question {0}" />
+  <text id="quizWhatsDish" name="Které je to jídlo?" />
+  <text id="quizWhatsRecipe" name="Jaký je recept?" />
+  <text id="quizDishPrompt" name="Choose the dish made with these ingredients." />
+  <text id="quizRecipePrompt" name="Select every ingredient used in this dish." />
+  <text id="quizRegularIngredients" name="Ingredients · choose all that apply" />
+  <text id="quizFancyIngredients" name="Fancy ingredients · choose all that apply" />
+  <text id="quizCheck" name="Check recipe" />
+  <text id="quizCorrect" name="Correct! +1 point." />
+  <text id="quizAlmost" name="Almost! −½ heart." />
+  <text id="quizWrong" name="Incorrect! −1 heart." />
+  <text id="quizTimeUp" name="Time’s up! −1 heart." />
+  <text id="quizCorrectAnswer" name="Answer: {0}." />
+  <text id="quizCorrectIngredients" name="Correct ingredients: {0}." />
+  <text id="quizNext" name="Další otázka" />
+  <text id="quizShowResults" name="See results" />
+  <text id="quizGameOver" name="Game over!" />
+  <text id="quizFinalScore" name="Final score: {0}" />
+  <text id="quizFinalBest" name="Personal best: {0}" />
+  <text id="quizPlayAgain" name="Hrát znovu" />
+</dishdex>
