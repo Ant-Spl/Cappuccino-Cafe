@@ -401,4 +401,29 @@
   <text id="quizFinalScore" name="Final score: {0}" />
   <text id="quizFinalBest" name="Personal best: {0}" />
   <text id="quizPlayAgain" name="다시 플레이" />
+  <text id="quizModeTimedDesc" name="5분 동안 몇 점을 얻을 수 있을까요?" />
+  <text id="quizModeHundredDesc" name="100점까지 얼마나 빨리 도달할까요? 요리 이름과 레시피 문제가 번갈아 나옵니다." />
+  <text id="quizModeEndlessDesc" name="포기하기 전까지 몇 점을 얻을 수 있을까요?" />
+  <text id="quizRulesEasy" name="정답마다 하트 1개를 회복합니다. 실수 한 번에 하트 반 개를 잃습니다." />
+  <text id="quizRulesNormal" name="3연속 정답 시 하트 1개를 회복합니다. 아깝게 틀리면 반 개, 오답 또는 시간 초과 시 1개를 잃습니다." />
+  <text id="quizRulesHard" name="회복 불가. 오답이나 시간 초과마다 하트 1개를 잃습니다." />
+  <text id="quizRulesChallenge" name="목숨은 1개. 한 번의 실수나 시간 초과로 게임이 끝납니다." />
+  <text id="quizRulesImpossible" name="목숨은 1개. 한 번의 실수나 시간 초과로 게임 종료. 재료 개수 힌트가 없고 문제 제한 시간이 절반입니다." />
+  <text id="quizTargetReached" name="100점 달성!" />
+  <text id="quizTimedComplete" name="시간 초과!" />
+  <text id="quizRunEnded" name="게임 종료" />
+  <text id="quizNoRecordYet" name="아직 완료 기록이 없습니다" />
+  <text id="quizChooseMode" name="게임 모드 선택" />
+  <text id="quizModeTimed" name="시간 제한" />
+  <text id="quizModeHundred" name="100점" />
+  <text id="quizModeEndless" name="무한" />
+  <text id="quizDifficultyEasy" name="쉬움" />
+  <text id="quizDifficultyNormal" name="보통" />
+  <text id="quizDifficultyHard" name="어려움" />
+  <text id="quizDifficultyChallenge" name="도전" />
+  <text id="quizDifficultyImpossible" name="불가능" />
+  <text id="quizRulesHelp" name="규칙" />
+  <text id="quizEndRun" name="종료" />
+  <text id="quizChangeMode" name="모드 선택" />
+  <text id="quizTime" name="시간" />
 </dishdex>

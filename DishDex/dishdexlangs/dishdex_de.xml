@@ -401,4 +401,29 @@
   <text id="quizFinalScore" name="Endpunktzahl: {0}" />
   <text id="quizFinalBest" name="Persönlicher Rekord: {0}" />
   <text id="quizPlayAgain" name="Erneut spielen" />
+  <text id="quizChooseMode" name="Spielmodus wählen" />
+  <text id="quizModeTimed" name="Auf Zeit" />
+  <text id="quizModeTimedDesc" name="Wie viele Punkte schaffst du in 5 Minuten?" />
+  <text id="quizModeHundred" name="100 Punkte" />
+  <text id="quizModeHundredDesc" name="Wie schnell erreichst du 100 Punkte? Gerichte- und Rezeptfragen wechseln sich ab." />
+  <text id="quizModeEndless" name="Endlos" />
+  <text id="quizModeEndlessDesc" name="Wie viele Punkte schaffst du, bevor du aufgibst?" />
+  <text id="quizDifficultyEasy" name="Leicht" />
+  <text id="quizDifficultyNormal" name="Normal" />
+  <text id="quizDifficultyHard" name="Schwer" />
+  <text id="quizDifficultyChallenge" name="Herausforderung" />
+  <text id="quizDifficultyImpossible" name="Unmöglich" />
+  <text id="quizRulesHelp" name="Regeln" />
+  <text id="quizRulesEasy" name="Für jede richtige Antwort erhältst du 1 Herz zurück. Jeder Fehler kostet ein halbes Herz." />
+  <text id="quizRulesNormal" name="Nach 3 richtigen Antworten in Folge erhältst du 1 Herz zurück. Fast richtig: halbes Herz; falsch oder Zeit abgelaufen: 1 Herz." />
+  <text id="quizRulesHard" name="Keine Heilung. Jede falsche Antwort oder Zeitüberschreitung kostet 1 Herz." />
+  <text id="quizRulesChallenge" name="Nur ein Leben. Ein Fehler oder Zeitüberschreitung beendet die Runde." />
+  <text id="quizRulesImpossible" name="Nur ein Leben. Ein Fehler oder Zeitüberschreitung beendet die Runde. Keine Hinweise zur Zutatenanzahl. Halbierte Fragezeit." />
+  <text id="quizEndRun" name="Runde beenden" />
+  <text id="quizChangeMode" name="Modus wählen" />
+  <text id="quizTargetReached" name="100 Punkte erreicht!" />
+  <text id="quizTimedComplete" name="Zeit abgelaufen!" />
+  <text id="quizRunEnded" name="Runde beendet" />
+  <text id="quizTime" name="Zeit" />
+  <text id="quizNoRecordYet" name="Noch kein abgeschlossener Rekord" />
 </dishdex>

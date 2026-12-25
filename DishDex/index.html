@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261224-dishdex-cafe-quiz-v8-11">
+  <link rel="stylesheet" href="style.css?v=20261225-dishdex-cafe-quiz-v8-12">
 </head>
 <body class="dark-theme">
   <main class="page">
@@ -136,25 +136,21 @@
         </div>
       </header>
       <section class="panel cafe-quiz-panel">
-        <div class="quiz-scoreboard">
+        <div class="quiz-scoreboard hidden" id="quizScoreboard">
+          <span class="quiz-run-label" id="quizRunLabel"></span>
           <div><span data-i18n="quizScore">Score</span>: <strong id="quizScore">0</strong></div>
-          <div><span data-i18n="quizBest">Best</span>: <strong id="quizBest">0</strong></div>
-          <div><span data-i18n="quizStreak">Streak</span>: <strong id="quizStreak">0/3</strong></div>
+          <div><span data-i18n="quizBest">Best</span>: <strong id="quizBest">—</strong></div>
+          <div id="quizStreakWrap"><span data-i18n="quizStreak">Streak</span>: <strong id="quizStreak">0/3</strong></div>
           <div class="quiz-hearts" id="quizHearts" aria-live="polite" aria-label="5 lives"></div>
         </div>
-        <div id="quizIntro" class="quiz-intro">
-          <h2 data-i18n="quizWelcome">How well do you know the recipes?</h2>
-          <p data-i18n="quizIntroText">Two question types, five hearts, and a chance to heal every three correct answers.</p>
-          <div class="quiz-rules">
-            <span data-i18n="quizRuleDish">What's the dish? · 20s</span>
-            <span data-i18n="quizRuleRecipe">What's the recipe? · 60s</span>
-            <span data-i18n="quizRuleLives">Almost right: −½ heart · Wrong or timeout: −1 heart</span>
-          </div>
-          <button id="quizStartButton" type="button" class="quiz-primary" data-i18n="quizStart">Start quiz</button>
+        <div id="quizIntro" class="quiz-mode-intro">
+          <h2 data-i18n="quizChooseMode">Choose a game mode</h2>
+          <div class="quiz-mode-list" id="quizModeList"></div>
         </div>
         <div id="quizPlaying" class="hidden">
           <div class="quiz-question-header">
             <span id="quizQuestionNumber"></span>
+            <span id="quizRunClock" class="quiz-run-clock" role="timer"></span>
             <span class="quiz-timer-text" id="quizTimerText" role="timer">20s</span>
           </div>
           <div class="quiz-timer-track" role="progressbar" aria-label="Time remaining" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><div class="quiz-timer-fill" id="quizTimerFill"></div></div>
@@ -162,13 +158,20 @@
           <p id="quizPrompt" class="section-note quiz-prompt"></p>
           <div id="quizQuestionContent"></div>
           <div id="quizFeedback" class="quiz-feedback hidden" role="status" aria-live="polite"></div>
-          <button id="quizNextButton" type="button" class="quiz-primary hidden" data-i18n="quizNext">Next question</button>
+          <div class="quiz-question-controls">
+            <button id="quizNextButton" type="button" class="quiz-primary hidden" data-i18n="quizNext">Next question</button>
+            <button id="quizEndButton" type="button" class="quiz-end-button" data-i18n="quizEndRun">End run</button>
+          </div>
         </div>
         <div id="quizGameOver" class="quiz-game-over hidden">
-          <h2 data-i18n="quizGameOver">Game over!</h2>
+          <h2 id="quizResultHeading" data-i18n="quizGameOver">Game over!</h2>
           <p id="quizFinalScore" class="quiz-final-score"></p>
+          <p id="quizFinalTime" class="quiz-final-time"></p>
           <p id="quizFinalBest" class="section-note"></p>
-          <button id="quizRestartButton" type="button" class="quiz-primary" data-i18n="quizPlayAgain">Play again</button>
+          <div class="quiz-results-actions">
+            <button id="quizRestartButton" type="button" class="quiz-primary" data-i18n="quizPlayAgain">Play again</button>
+            <button id="quizModesButton" type="button" class="quiz-secondary" data-i18n="quizChangeMode">Change mode</button>
+          </div>
         </div>
       </section>
     </section>
@@ -1061,6 +1064,6 @@
 
   </main>
 
-  <script src="script.js?v=20261224-dishdex-cafe-quiz-v8-11" defer></script>
+  <script src="script.js?v=20261225-dishdex-cafe-quiz-v8-12" defer></script>
 </body>
 </html>

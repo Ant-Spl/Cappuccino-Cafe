@@ -401,4 +401,29 @@
   <text id="quizFinalScore" name="Punteggio finale: {0}" />
   <text id="quizFinalBest" name="Record personale: {0}" />
   <text id="quizPlayAgain" name="Gioca ancora" />
+  <text id="quizChooseMode" name="Scegli una modalità" />
+  <text id="quizModeTimed" name="A tempo" />
+  <text id="quizModeTimedDesc" name="Quanti punti riesci a ottenere in 5 minuti?" />
+  <text id="quizModeHundred" name="100 punti" />
+  <text id="quizModeHundredDesc" name="Quanto velocemente raggiungi 100 punti? Domande su piatti e ricette si alternano." />
+  <text id="quizModeEndless" name="Infinita" />
+  <text id="quizModeEndlessDesc" name="Quanti punti fai prima di arrenderti?" />
+  <text id="quizDifficultyEasy" name="Facile" />
+  <text id="quizDifficultyNormal" name="Normale" />
+  <text id="quizDifficultyHard" name="Difficile" />
+  <text id="quizDifficultyChallenge" name="Sfida" />
+  <text id="quizDifficultyImpossible" name="Impossibile" />
+  <text id="quizRulesHelp" name="Regole" />
+  <text id="quizRulesEasy" name="Recuperi 1 cuore per ogni risposta corretta. Ogni errore costa mezzo cuore." />
+  <text id="quizRulesNormal" name="Recuperi 1 cuore dopo 3 risposte corrette di fila. Quasi: mezzo cuore; errore o tempo scaduto: 1 cuore." />
+  <text id="quizRulesHard" name="Nessun recupero. Ogni risposta sbagliata o tempo scaduto costa 1 cuore." />
+  <text id="quizRulesChallenge" name="Una sola vita. Un errore o tempo scaduto termina la partita." />
+  <text id="quizRulesImpossible" name="Una sola vita. Un errore o tempo scaduto termina la partita. Nessun indizio sul numero di ingredienti. Tempo dimezzato." />
+  <text id="quizEndRun" name="Termina partita" />
+  <text id="quizChangeMode" name="Scegli modalità" />
+  <text id="quizTargetReached" name="100 punti raggiunti!" />
+  <text id="quizTimedComplete" name="Tempo scaduto!" />
+  <text id="quizRunEnded" name="Partita terminata" />
+  <text id="quizTime" name="Tempo" />
+  <text id="quizNoRecordYet" name="Nessun record completato" />
 </dishdex>

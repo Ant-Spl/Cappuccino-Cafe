@@ -401,4 +401,29 @@
   <text id="quizFinalScore" name="Final score: {0}" />
   <text id="quizFinalBest" name="Personal best: {0}" />
   <text id="quizPlayAgain" name="Παίξε ξανά" />
+  <text id="quizModeTimedDesc" name="Πόσους πόντους μπορείς να πάρεις σε 5 λεπτά;" />
+  <text id="quizModeHundredDesc" name="Πόσο γρήγορα φτάνεις τους 100 πόντους; Εναλλάσσονται ερωτήσεις πιάτων και συνταγών." />
+  <text id="quizModeEndlessDesc" name="Πόσους πόντους θα κερδίσεις πριν τα παρατήσεις;" />
+  <text id="quizRulesEasy" name="Κερδίζεις 1 καρδιά για κάθε σωστή απάντηση. Κάθε λάθος κοστίζει μισή καρδιά." />
+  <text id="quizRulesNormal" name="Κερδίζεις 1 καρδιά μετά από 3 συνεχόμενες σωστές απαντήσεις. Σχεδόν σωστό: μισή καρδιά· λάθος ή λήξη χρόνου: 1 καρδιά." />
+  <text id="quizRulesHard" name="Χωρίς αναπλήρωση ζωής. Κάθε λάθος απάντηση ή λήξη χρόνου κοστίζει 1 καρδιά." />
+  <text id="quizRulesChallenge" name="Μία ζωή. Ένα λάθος ή λήξη χρόνου τερματίζει το παιχνίδι." />
+  <text id="quizRulesImpossible" name="Μία ζωή. Ένα λάθος ή λήξη χρόνου τερματίζει το παιχνίδι. Χωρίς ένδειξη πλήθους υλικών. Ο χρόνος ερωτήσεων μειώνεται στο μισό." />
+  <text id="quizTargetReached" name="Έφτασες τους 100 πόντους!" />
+  <text id="quizTimedComplete" name="Τέλος χρόνου!" />
+  <text id="quizRunEnded" name="Το παιχνίδι τελείωσε" />
+  <text id="quizNoRecordYet" name="Δεν υπάρχει ακόμα ολοκληρωμένο ρεκόρ" />
+  <text id="quizChooseMode" name="Επιλέξτε λειτουργία" />
+  <text id="quizModeTimed" name="Με χρόνο" />
+  <text id="quizModeHundred" name="100 πόντοι" />
+  <text id="quizModeEndless" name="Ατελείωτο" />
+  <text id="quizDifficultyEasy" name="Εύκολο" />
+  <text id="quizDifficultyNormal" name="Κανονικό" />
+  <text id="quizDifficultyHard" name="Δύσκολο" />
+  <text id="quizDifficultyChallenge" name="Πρόκληση" />
+  <text id="quizDifficultyImpossible" name="Αδύνατο" />
+  <text id="quizRulesHelp" name="Κανόνες" />
+  <text id="quizEndRun" name="Τέλος παιχνιδιού" />
+  <text id="quizChangeMode" name="Επιλογή λειτουργίας" />
+  <text id="quizTime" name="Χρόνος" />
 </dishdex>

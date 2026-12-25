@@ -401,4 +401,29 @@
   <text id="quizFinalScore" name="Final score: {0}" />
   <text id="quizFinalBest" name="Personal best: {0}" />
   <text id="quizPlayAgain" name="Zagraj ponownie" />
+  <text id="quizModeTimedDesc" name="Ile punktów zdobędziesz w 5 minut?" />
+  <text id="quizModeHundredDesc" name="Jak szybko zdobędziesz 100 punktów? Pytania o dania i przepisy pojawiają się na zmianę." />
+  <text id="quizModeEndlessDesc" name="Ile punktów zdobędziesz, zanim się poddasz?" />
+  <text id="quizRulesEasy" name="Za każdą poprawną odpowiedź odzyskujesz 1 serce. Każdy błąd kosztuje pół serca." />
+  <text id="quizRulesNormal" name="Po 3 poprawnych odpowiedziach z rzędu odzyskujesz 1 serce. Prawie dobrze: pół serca; błąd lub koniec czasu: 1 serce." />
+  <text id="quizRulesHard" name="Bez leczenia. Każda błędna odpowiedź lub upływ czasu kosztuje 1 serce." />
+  <text id="quizRulesChallenge" name="Jedno życie. Jeden błąd lub upływ czasu kończy grę." />
+  <text id="quizRulesImpossible" name="Jedno życie. Jeden błąd lub upływ czasu kończy grę. Bez wskazówki co do liczby składników. Czas na pytanie jest o połowę krótszy." />
+  <text id="quizTargetReached" name="Zdobyto 100 punktów!" />
+  <text id="quizTimedComplete" name="Czas minął!" />
+  <text id="quizRunEnded" name="Koniec gry" />
+  <text id="quizNoRecordYet" name="Brak ukończonego rekordu" />
+  <text id="quizChooseMode" name="Wybierz tryb gry" />
+  <text id="quizModeTimed" name="Na czas" />
+  <text id="quizModeHundred" name="100 punktów" />
+  <text id="quizModeEndless" name="Bez końca" />
+  <text id="quizDifficultyEasy" name="Łatwy" />
+  <text id="quizDifficultyNormal" name="Normalny" />
+  <text id="quizDifficultyHard" name="Trudny" />
+  <text id="quizDifficultyChallenge" name="Wyzwanie" />
+  <text id="quizDifficultyImpossible" name="Niemożliwy" />
+  <text id="quizRulesHelp" name="Zasady" />
+  <text id="quizEndRun" name="Zakończ grę" />
+  <text id="quizChangeMode" name="Wybierz tryb" />
+  <text id="quizTime" name="Czas" />
 </dishdex>

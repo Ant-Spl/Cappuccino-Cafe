@@ -401,4 +401,29 @@
   <text id="quizFinalScore" name="Final score: {0}" />
   <text id="quizFinalBest" name="Personal best: {0}" />
   <text id="quizPlayAgain" name="Pelaa uudelleen" />
+  <text id="quizModeTimedDesc" name="Kuinka monta pistettä saat 5 minuutissa?" />
+  <text id="quizModeHundredDesc" name="Kuinka nopeasti saavutat 100 pistettä? Ruoka- ja reseptikysymykset vuorottelevat." />
+  <text id="quizModeEndlessDesc" name="Kuinka monta pistettä saat ennen kuin luovutat?" />
+  <text id="quizRulesEasy" name="Saat yhden sydämen takaisin jokaisesta oikeasta vastauksesta. Virhe maksaa puoli sydäntä." />
+  <text id="quizRulesNormal" name="Saat yhden sydämen takaisin 3 peräkkäisestä oikeasta vastauksesta. Melkein oikein: puoli sydäntä; väärin tai aika loppuu: yksi sydän." />
+  <text id="quizRulesHard" name="Ei parantumista. Jokainen väärä vastaus tai ajan loppuminen maksaa yhden sydämen." />
+  <text id="quizRulesChallenge" name="Yksi elämä. Yksi virhe tai ajan loppuminen päättää pelin." />
+  <text id="quizRulesImpossible" name="Yksi elämä. Yksi virhe tai ajan loppuminen päättää pelin. Ei vihjettä ainesosien määrästä. Vastausaika puolittuu." />
+  <text id="quizTargetReached" name="100 pistettä saavutettu!" />
+  <text id="quizTimedComplete" name="Aika loppui!" />
+  <text id="quizRunEnded" name="Peli päättyi" />
+  <text id="quizNoRecordYet" name="Ei vielä suoritettua ennätystä" />
+  <text id="quizChooseMode" name="Valitse pelitila" />
+  <text id="quizModeTimed" name="Aikaraja" />
+  <text id="quizModeHundred" name="100 pistettä" />
+  <text id="quizModeEndless" name="Loputon" />
+  <text id="quizDifficultyEasy" name="Helppo" />
+  <text id="quizDifficultyNormal" name="Normaali" />
+  <text id="quizDifficultyHard" name="Vaikea" />
+  <text id="quizDifficultyChallenge" name="Haaste" />
+  <text id="quizDifficultyImpossible" name="Mahdoton" />
+  <text id="quizRulesHelp" name="Säännöt" />
+  <text id="quizEndRun" name="Lopeta peli" />
+  <text id="quizChangeMode" name="Valitse tila" />
+  <text id="quizTime" name="Aika" />
 </dishdex>

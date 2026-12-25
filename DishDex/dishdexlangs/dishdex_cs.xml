@@ -401,4 +401,29 @@
   <text id="quizFinalScore" name="Final score: {0}" />
   <text id="quizFinalBest" name="Personal best: {0}" />
   <text id="quizPlayAgain" name="Hrát znovu" />
+  <text id="quizModeTimedDesc" name="Kolik bodů získáte za 5 minut?" />
+  <text id="quizModeHundredDesc" name="Jak rychle získáte 100 bodů? Otázky o jídlech a receptech se střídají." />
+  <text id="quizModeEndlessDesc" name="Kolik bodů získáte, než to vzdáte?" />
+  <text id="quizRulesEasy" name="Za každou správnou odpověď se obnoví 1 srdce. Každá chyba stojí půl srdce." />
+  <text id="quizRulesNormal" name="Po 3 správných odpovědích za sebou se obnoví 1 srdce. Téměř správně: půl srdce; chyba nebo vypršení času: 1 srdce." />
+  <text id="quizRulesHard" name="Bez léčení. Každá špatná odpověď nebo vypršení času stojí 1 srdce." />
+  <text id="quizRulesChallenge" name="Jeden život. Jediná chyba nebo vypršení času ukončí hru." />
+  <text id="quizRulesImpossible" name="Jeden život. Jediná chyba nebo vypršení času ukončí hru. Bez nápovědy k počtu ingrediencí. Čas na otázku je poloviční." />
+  <text id="quizTargetReached" name="100 bodů dosaženo!" />
+  <text id="quizTimedComplete" name="Čas vypršel!" />
+  <text id="quizRunEnded" name="Hra skončila" />
+  <text id="quizNoRecordYet" name="Zatím žádný dokončený rekord" />
+  <text id="quizChooseMode" name="Vyberte herní režim" />
+  <text id="quizModeTimed" name="Na čas" />
+  <text id="quizModeHundred" name="100 bodů" />
+  <text id="quizModeEndless" name="Nekonečno" />
+  <text id="quizDifficultyEasy" name="Lehká" />
+  <text id="quizDifficultyNormal" name="Normální" />
+  <text id="quizDifficultyHard" name="Těžká" />
+  <text id="quizDifficultyChallenge" name="Výzva" />
+  <text id="quizDifficultyImpossible" name="Nemožná" />
+  <text id="quizRulesHelp" name="Pravidla" />
+  <text id="quizEndRun" name="Ukončit hru" />
+  <text id="quizChangeMode" name="Zvolit režim" />
+  <text id="quizTime" name="Čas" />
 </dishdex>

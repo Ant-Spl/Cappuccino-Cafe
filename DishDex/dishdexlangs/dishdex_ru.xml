@@ -401,4 +401,29 @@
   <text id="quizFinalScore" name="Final score: {0}" />
   <text id="quizFinalBest" name="Personal best: {0}" />
   <text id="quizPlayAgain" name="Играть снова" />
+  <text id="quizModeTimedDesc" name="Сколько очков наберёшь за 5 минут?" />
+  <text id="quizModeHundredDesc" name="Как быстро наберёшь 100 очков? Вопросы о блюдах и рецептах чередуются." />
+  <text id="quizModeEndlessDesc" name="Сколько очков наберёшь, прежде чем сдашься?" />
+  <text id="quizRulesEasy" name="За каждый правильный ответ восстанавливается 1 сердце. Каждая ошибка стоит половины сердца." />
+  <text id="quizRulesNormal" name="После 3 правильных ответов подряд восстанавливается 1 сердце. Почти верно: половина сердца; ошибка или время вышло: 1 сердце." />
+  <text id="quizRulesHard" name="Без восстановления. Каждый неправильный ответ или окончание времени стоит 1 сердца." />
+  <text id="quizRulesChallenge" name="Одна жизнь. Любая ошибка или окончание времени завершает игру." />
+  <text id="quizRulesImpossible" name="Одна жизнь. Любая ошибка или окончание времени завершает игру. Без подсказки о числе ингредиентов. Время на вопрос сокращено вдвое." />
+  <text id="quizTargetReached" name="100 очков набрано!" />
+  <text id="quizTimedComplete" name="Время вышло!" />
+  <text id="quizRunEnded" name="Игра завершена" />
+  <text id="quizNoRecordYet" name="Пока нет завершённых рекордов" />
+  <text id="quizChooseMode" name="Выберите режим" />
+  <text id="quizModeTimed" name="На время" />
+  <text id="quizModeHundred" name="100 очков" />
+  <text id="quizModeEndless" name="Бесконечный" />
+  <text id="quizDifficultyEasy" name="Легко" />
+  <text id="quizDifficultyNormal" name="Нормально" />
+  <text id="quizDifficultyHard" name="Сложно" />
+  <text id="quizDifficultyChallenge" name="Испытание" />
+  <text id="quizDifficultyImpossible" name="Невозможно" />
+  <text id="quizRulesHelp" name="Правила" />
+  <text id="quizEndRun" name="Завершить игру" />
+  <text id="quizChangeMode" name="Выбрать режим" />
+  <text id="quizTime" name="Время" />
 </dishdex>

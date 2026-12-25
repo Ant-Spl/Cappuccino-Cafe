@@ -401,4 +401,29 @@
   <text id="quizFinalScore" name="Final score: {0}" />
   <text id="quizFinalBest" name="Personal best: {0}" />
   <text id="quizPlayAgain" name="Play again" />
+  <text id="quizChooseMode" name="Choose a game mode" />
+  <text id="quizModeTimed" name="Timed" />
+  <text id="quizModeTimedDesc" name="How many points can you get in 5 minutes?" />
+  <text id="quizModeHundred" name="100 Points" />
+  <text id="quizModeHundredDesc" name="How fast can you reach 100 points? Dish and recipe questions alternate." />
+  <text id="quizModeEndless" name="Endless" />
+  <text id="quizModeEndlessDesc" name="How many points can you get before you give up?" />
+  <text id="quizDifficultyEasy" name="Easy" />
+  <text id="quizDifficultyNormal" name="Normal" />
+  <text id="quizDifficultyHard" name="Hard" />
+  <text id="quizDifficultyChallenge" name="Challenge" />
+  <text id="quizDifficultyImpossible" name="Impossible" />
+  <text id="quizRulesHelp" name="Rules" />
+  <text id="quizRulesEasy" name="Recover 1 heart for each correct answer. Each mistake costs half a heart." />
+  <text id="quizRulesNormal" name="Recover 1 heart after 3 correct answers in a row. Almost: half a heart; wrong or timeout: 1 heart." />
+  <text id="quizRulesHard" name="No healing. Each wrong answer or timeout costs 1 heart." />
+  <text id="quizRulesChallenge" name="One life. One mistake or timeout ends the run." />
+  <text id="quizRulesImpossible" name="One life. One mistake or timeout ends the run. No ingredient-count hints. Question timers are halved." />
+  <text id="quizEndRun" name="End run" />
+  <text id="quizChangeMode" name="Choose mode" />
+  <text id="quizTargetReached" name="100 points reached!" />
+  <text id="quizTimedComplete" name="Time is up!" />
+  <text id="quizRunEnded" name="Run ended" />
+  <text id="quizTime" name="Time" />
+  <text id="quizNoRecordYet" name="No completed record yet" />
 </dishdex>

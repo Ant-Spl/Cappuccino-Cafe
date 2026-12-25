@@ -401,4 +401,29 @@
   <text id="quizFinalScore" name="Final score: {0}" />
   <text id="quizFinalBest" name="Personal best: {0}" />
   <text id="quizPlayAgain" name="Spil igen" />
+  <text id="quizModeTimedDesc" name="Hvor mange point kan du få på 5 minutter?" />
+  <text id="quizModeHundredDesc" name="Hvor hurtigt kan du nå 100 point? Ret- og opskriftspørgsmål skifter." />
+  <text id="quizModeEndlessDesc" name="Hvor mange point får du, før du giver op?" />
+  <text id="quizRulesEasy" name="Få 1 hjerte tilbage for hvert korrekt svar. Hver fejl koster et halvt hjerte." />
+  <text id="quizRulesNormal" name="Få 1 hjerte tilbage efter 3 korrekte svar i træk. Næsten rigtigt: et halvt hjerte; forkert eller tid udløbet: 1 hjerte." />
+  <text id="quizRulesHard" name="Ingen heling. Hvert forkert svar eller udløbet tid koster 1 hjerte." />
+  <text id="quizRulesChallenge" name="Ét liv. Én fejl eller udløbet tid afslutter spillet." />
+  <text id="quizRulesImpossible" name="Ét liv. Én fejl eller udløbet tid afslutter spillet. Ingen hint om antal ingredienser. Halveret svartid." />
+  <text id="quizTargetReached" name="100 point nået!" />
+  <text id="quizTimedComplete" name="Tiden er gået!" />
+  <text id="quizRunEnded" name="Spillet er slut" />
+  <text id="quizNoRecordYet" name="Ingen gennemført rekord endnu" />
+  <text id="quizChooseMode" name="Vælg spiltilstand" />
+  <text id="quizModeTimed" name="På tid" />
+  <text id="quizModeHundred" name="100 point" />
+  <text id="quizModeEndless" name="Uendelig" />
+  <text id="quizDifficultyEasy" name="Let" />
+  <text id="quizDifficultyNormal" name="Normal" />
+  <text id="quizDifficultyHard" name="Svær" />
+  <text id="quizDifficultyChallenge" name="Udfordring" />
+  <text id="quizDifficultyImpossible" name="Umulig" />
+  <text id="quizRulesHelp" name="Regler" />
+  <text id="quizEndRun" name="Afslut spil" />
+  <text id="quizChangeMode" name="Vælg tilstand" />
+  <text id="quizTime" name="Tid" />
 </dishdex>

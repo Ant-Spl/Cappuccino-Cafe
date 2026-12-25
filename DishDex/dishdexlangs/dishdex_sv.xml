@@ -401,4 +401,29 @@
   <text id="quizFinalScore" name="Final score: {0}" />
   <text id="quizFinalBest" name="Personal best: {0}" />
   <text id="quizPlayAgain" name="Spela igen" />
+  <text id="quizModeTimedDesc" name="Hur många poäng får du på 5 minuter?" />
+  <text id="quizModeHundredDesc" name="Hur snabbt når du 100 poäng? Frågor om maträtter och recept varvas." />
+  <text id="quizModeEndlessDesc" name="Hur många poäng hinner du få innan du ger upp?" />
+  <text id="quizRulesEasy" name="Få tillbaka 1 hjärta för varje rätt svar. Varje misstag kostar ett halvt hjärta." />
+  <text id="quizRulesNormal" name="Få tillbaka 1 hjärta efter 3 rätta svar i rad. Nästan rätt: ett halvt hjärta; fel eller tiden ute: 1 hjärta." />
+  <text id="quizRulesHard" name="Ingen läkning. Varje fel svar eller utgången tid kostar 1 hjärta." />
+  <text id="quizRulesChallenge" name="Ett liv. Ett misstag eller utgången tid avslutar omgången." />
+  <text id="quizRulesImpossible" name="Ett liv. Ett misstag eller utgången tid avslutar omgången. Ingen ledtråd om antalet ingredienser. Halverad frågetid." />
+  <text id="quizTargetReached" name="100 poäng uppnådda!" />
+  <text id="quizTimedComplete" name="Tiden är ute!" />
+  <text id="quizRunEnded" name="Omgången avslutad" />
+  <text id="quizNoRecordYet" name="Inget avslutat rekord ännu" />
+  <text id="quizChooseMode" name="Välj spelläge" />
+  <text id="quizModeTimed" name="På tid" />
+  <text id="quizModeHundred" name="100 poäng" />
+  <text id="quizModeEndless" name="Oändligt" />
+  <text id="quizDifficultyEasy" name="Lätt" />
+  <text id="quizDifficultyNormal" name="Normal" />
+  <text id="quizDifficultyHard" name="Svår" />
+  <text id="quizDifficultyChallenge" name="Utmaning" />
+  <text id="quizDifficultyImpossible" name="Omöjlig" />
+  <text id="quizRulesHelp" name="Regler" />
+  <text id="quizEndRun" name="Avsluta omgång" />
+  <text id="quizChangeMode" name="Välj läge" />
+  <text id="quizTime" name="Tid" />
 </dishdex>

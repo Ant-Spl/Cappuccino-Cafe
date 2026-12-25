@@ -4665,3 +4665,39 @@ body.dark-theme .quiz-feedback-points { color: #8de2ab; }
   #cafeQuizScreen .quiz-feedback { margin: 5px auto; padding: 5px; }
   #cafeQuizScreen #quizNextButton { margin-top: 4px; }
 }
+
+
+/* v8.12 — game modes, ingredient difficulty icons, compact rules popovers. */
+#cafeQuizScreen .quiz-mode-intro { padding: 5px 0 4px; }
+#cafeQuizScreen .quiz-mode-intro h2 { text-align: center; font-size: 1.24rem; margin: 0 0 10px; }
+#cafeQuizScreen .quiz-mode-list { display: grid; gap: 10px; }
+#cafeQuizScreen .quiz-mode-card { border: 1px solid var(--border); background: var(--plain-cell); border-radius: 14px; padding: 12px 14px; }
+#cafeQuizScreen .quiz-mode-heading { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 4px 12px; margin-bottom: 9px; }
+#cafeQuizScreen .quiz-mode-heading h3 { margin: 0; font-size: 1.08rem; }
+#cafeQuizScreen .quiz-mode-heading p { margin: 0; font-size: .82rem; color: var(--muted); }
+#cafeQuizScreen .quiz-difficulty-list { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 8px; }
+#cafeQuizScreen .quiz-difficulty-row { position: relative; display: flex; min-width: 0; }
+#cafeQuizScreen .quiz-difficulty-start { flex: 1; display: flex; align-items: center; flex-direction: column; justify-content: center; gap: 3px; min-width: 0; padding: 7px 20px 8px 5px; color: var(--text); background: var(--card); border: 1px solid var(--border); border-radius: 11px; font: inherit; font-weight: 800; cursor: pointer; transition: border-color .1s ease, transform .1s ease; }
+#cafeQuizScreen .quiz-difficulty-start:hover { border-color: #cf9d43; transform: translateY(-1px); }
+#cafeQuizScreen .quiz-difficulty-start img { width: 36px; height: 36px; object-fit: contain; }
+#cafeQuizScreen .quiz-difficulty-start span { font-size: .89rem; }
+#cafeQuizScreen .quiz-difficulty-start small { font-size: .69rem; opacity: .72; font-weight: 600; font-variant-numeric: tabular-nums; }
+#cafeQuizScreen .quiz-difficulty-help { position: absolute; top: 5px; right: 5px; display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; border: 1px solid #c6a261; background: #fbedcc; color: #513e27; font: inherit; font-size: .78rem; font-weight: 900; cursor: pointer; z-index: 2; }
+#cafeQuizScreen .quiz-difficulty-help-text { position: absolute; right: 0; top: 32px; width: min(240px,75vw); z-index: 8; padding: 10px 12px; border: 1px solid #b99452; border-radius: 10px; background: var(--card); color: var(--text); box-shadow: 0 8px 22px #0003; font-size: .78rem; line-height: 1.35; font-weight: 500; text-align: left; }
+#cafeQuizScreen .quiz-difficulty-start:focus-visible, #cafeQuizScreen .quiz-difficulty-help:focus-visible,
+#cafeQuizScreen .quiz-secondary:focus-visible, #cafeQuizScreen .quiz-end-button:focus-visible { outline: 3px solid #d49d3b; outline-offset: 2px; }
+#cafeQuizScreen .quiz-run-label { font-size: .82rem; white-space: nowrap; color: var(--muted); }
+#cafeQuizScreen .quiz-run-clock { font-variant-numeric: tabular-nums; }
+#cafeQuizScreen .quiz-clock-low { color: #c64b4b; }
+#cafeQuizScreen .quiz-question-controls { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 10px; }
+#cafeQuizScreen .quiz-end-button, #cafeQuizScreen .quiz-secondary { border: 1px solid var(--border); color: var(--text); background: var(--plain-cell); padding: 7px 13px; border-radius: 10px; font: inherit; font-weight: 700; cursor: pointer; }
+#cafeQuizScreen .quiz-end-button { font-size: .78rem; margin-top: 5px; }
+#cafeQuizScreen .quiz-results-actions { display: flex; justify-content: center; gap: 9px; flex-wrap: wrap; margin-top: 15px; }
+#cafeQuizScreen .quiz-final-time { font-weight: 800; }
+@media (max-width: 650px) {
+  #cafeQuizScreen .quiz-difficulty-list { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  #cafeQuizScreen .quiz-mode-card { padding: 10px; }
+  #cafeQuizScreen .quiz-difficulty-start img { width: 32px; height: 32px; }
+  #cafeQuizScreen .quiz-run-label { width: 100%; text-align: center; }
+}
+#cafeQuizScreen .quiz-difficulty-help-text { pointer-events: none; }

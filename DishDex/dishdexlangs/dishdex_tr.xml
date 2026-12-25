@@ -401,4 +401,29 @@
   <text id="quizFinalScore" name="Final score: {0}" />
   <text id="quizFinalBest" name="Personal best: {0}" />
   <text id="quizPlayAgain" name="Tekrar oyna" />
+  <text id="quizModeTimedDesc" name="5 dakikada kaç puan kazanabilirsin?" />
+  <text id="quizModeHundredDesc" name="100 puana ne kadar hızlı ulaşabilirsin? Yemek ve tarif soruları sırayla gelir." />
+  <text id="quizModeEndlessDesc" name="Pes edene kadar kaç puan kazanabilirsin?" />
+  <text id="quizRulesEasy" name="Her doğru cevapla 1 kalp yenilenir. Her hata yarım kalp götürür." />
+  <text id="quizRulesNormal" name="Art arda 3 doğru cevapla 1 kalp yenilenir. Neredeyse doğru: yarım kalp; yanlış veya süre dolması: 1 kalp." />
+  <text id="quizRulesHard" name="Can yenilenmez. Her yanlış cevap veya süre dolması 1 kalp götürür." />
+  <text id="quizRulesChallenge" name="Tek can. Bir hata veya süre dolması oyunu bitirir." />
+  <text id="quizRulesImpossible" name="Tek can. Bir hata veya süre dolması oyunu bitirir. Malzeme sayısı ipucu yoktur. Soru süresi yarıya iner." />
+  <text id="quizTargetReached" name="100 puana ulaştın!" />
+  <text id="quizTimedComplete" name="Süre doldu!" />
+  <text id="quizRunEnded" name="Oyun bitti" />
+  <text id="quizNoRecordYet" name="Henüz tamamlanmış rekor yok" />
+  <text id="quizChooseMode" name="Oyun modu seç" />
+  <text id="quizModeTimed" name="Süreli" />
+  <text id="quizModeHundred" name="100 puan" />
+  <text id="quizModeEndless" name="Sonsuz" />
+  <text id="quizDifficultyEasy" name="Kolay" />
+  <text id="quizDifficultyNormal" name="Normal" />
+  <text id="quizDifficultyHard" name="Zor" />
+  <text id="quizDifficultyChallenge" name="Meydan okuma" />
+  <text id="quizDifficultyImpossible" name="İmkânsız" />
+  <text id="quizRulesHelp" name="Kurallar" />
+  <text id="quizEndRun" name="Oyunu bitir" />
+  <text id="quizChangeMode" name="Mod seç" />
+  <text id="quizTime" name="Süre" />
 </dishdex>

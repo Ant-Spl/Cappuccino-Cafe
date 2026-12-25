@@ -401,4 +401,29 @@
   <text id="quizFinalScore" name="Final score: {0}" />
   <text id="quizFinalBest" name="Personal best: {0}" />
   <text id="quizPlayAgain" name="Opnieuw spelen" />
+  <text id="quizModeTimedDesc" name="Hoeveel punten haal je in 5 minuten?" />
+  <text id="quizModeHundredDesc" name="Hoe snel haal je 100 punten? Vragen over gerechten en recepten wisselen elkaar af." />
+  <text id="quizModeEndlessDesc" name="Hoeveel punten haal je voordat je opgeeft?" />
+  <text id="quizRulesEasy" name="Herstel 1 hart per goed antwoord. Elke fout kost een half hart." />
+  <text id="quizRulesNormal" name="Herstel 1 hart na 3 goede antwoorden op rij. Bijna goed: een half hart; fout of tijd voorbij: 1 hart." />
+  <text id="quizRulesHard" name="Geen herstel. Elk fout antwoord of tijdsoverschrijding kost 1 hart." />
+  <text id="quizRulesChallenge" name="Eén leven. Eén fout of tijdsoverschrijding beëindigt de ronde." />
+  <text id="quizRulesImpossible" name="Eén leven. Eén fout of tijdsoverschrijding beëindigt de ronde. Geen hint over het aantal ingrediënten. De tijd per vraag is gehalveerd." />
+  <text id="quizTargetReached" name="100 punten bereikt!" />
+  <text id="quizTimedComplete" name="Tijd om!" />
+  <text id="quizRunEnded" name="Ronde afgelopen" />
+  <text id="quizNoRecordYet" name="Nog geen voltooide recordtijd" />
+  <text id="quizChooseMode" name="Kies een spelmodus" />
+  <text id="quizModeTimed" name="Tijdrit" />
+  <text id="quizModeHundred" name="100 punten" />
+  <text id="quizModeEndless" name="Eindeloos" />
+  <text id="quizDifficultyEasy" name="Makkelijk" />
+  <text id="quizDifficultyNormal" name="Normaal" />
+  <text id="quizDifficultyHard" name="Moeilijk" />
+  <text id="quizDifficultyChallenge" name="Uitdaging" />
+  <text id="quizDifficultyImpossible" name="Onmogelijk" />
+  <text id="quizRulesHelp" name="Regels" />
+  <text id="quizEndRun" name="Ronde beëindigen" />
+  <text id="quizChangeMode" name="Modus kiezen" />
+  <text id="quizTime" name="Tijd" />
 </dishdex>

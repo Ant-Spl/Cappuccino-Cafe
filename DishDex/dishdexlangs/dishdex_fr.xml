@@ -401,4 +401,29 @@
   <text id="quizFinalScore" name="Score final : {0}" />
   <text id="quizFinalBest" name="Meilleur score : {0}" />
   <text id="quizPlayAgain" name="Rejouer" />
+  <text id="quizChooseMode" name="Choisissez un mode de jeu" />
+  <text id="quizModeTimed" name="Chronométré" />
+  <text id="quizModeTimedDesc" name="Combien de points en 5 minutes ?" />
+  <text id="quizModeHundred" name="100 points" />
+  <text id="quizModeHundredDesc" name="Combien de temps pour atteindre 100 points ? Les questions plat et recette alternent." />
+  <text id="quizModeEndless" name="Sans fin" />
+  <text id="quizModeEndlessDesc" name="Combien de points avant d’abandonner ?" />
+  <text id="quizDifficultyEasy" name="Facile" />
+  <text id="quizDifficultyNormal" name="Normal" />
+  <text id="quizDifficultyHard" name="Difficile" />
+  <text id="quizDifficultyChallenge" name="Défi" />
+  <text id="quizDifficultyImpossible" name="Impossible" />
+  <text id="quizRulesHelp" name="Règles" />
+  <text id="quizRulesEasy" name="Récupérez 1 cœur par bonne réponse. Chaque erreur coûte un demi-cœur." />
+  <text id="quizRulesNormal" name="Récupérez 1 cœur après 3 bonnes réponses consécutives. Presque : un demi-cœur ; erreur ou délai écoulé : 1 cœur." />
+  <text id="quizRulesHard" name="Pas de soin. Chaque mauvaise réponse ou délai écoulé coûte 1 cœur." />
+  <text id="quizRulesChallenge" name="Une seule vie. Une erreur ou un délai écoulé termine la partie." />
+  <text id="quizRulesImpossible" name="Une seule vie. Une erreur ou un délai écoulé termine la partie. Aucun indice sur le nombre d’ingrédients. Temps par question réduit de moitié." />
+  <text id="quizEndRun" name="Terminer la partie" />
+  <text id="quizChangeMode" name="Choisir le mode" />
+  <text id="quizTargetReached" name="100 points atteints !" />
+  <text id="quizTimedComplete" name="Temps écoulé !" />
+  <text id="quizRunEnded" name="Partie terminée" />
+  <text id="quizTime" name="Temps" />
+  <text id="quizNoRecordYet" name="Aucun record terminé" />
 </dishdex>

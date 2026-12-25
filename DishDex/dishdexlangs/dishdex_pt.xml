@@ -401,4 +401,29 @@
   <text id="quizFinalScore" name="Pontuação final: {0}" />
   <text id="quizFinalBest" name="Recorde pessoal: {0}" />
   <text id="quizPlayAgain" name="Jogar novamente" />
+  <text id="quizChooseMode" name="Escolha um modo de jogo" />
+  <text id="quizModeTimed" name="Cronometrado" />
+  <text id="quizModeTimedDesc" name="Quantos pontos você consegue em 5 minutos?" />
+  <text id="quizModeHundred" name="100 pontos" />
+  <text id="quizModeHundredDesc" name="Em quanto tempo você chega a 100 pontos? As perguntas de prato e receita se alternam." />
+  <text id="quizModeEndless" name="Infinito" />
+  <text id="quizModeEndlessDesc" name="Quantos pontos você consegue antes de desistir?" />
+  <text id="quizDifficultyEasy" name="Fácil" />
+  <text id="quizDifficultyNormal" name="Normal" />
+  <text id="quizDifficultyHard" name="Difícil" />
+  <text id="quizDifficultyChallenge" name="Desafio" />
+  <text id="quizDifficultyImpossible" name="Impossível" />
+  <text id="quizRulesHelp" name="Regras" />
+  <text id="quizRulesEasy" name="Recupere 1 coração por resposta certa. Cada erro custa meio coração." />
+  <text id="quizRulesNormal" name="Recupere 1 coração a cada 3 respostas certas seguidas. Quase certo: meio coração; erro ou tempo esgotado: 1 coração." />
+  <text id="quizRulesHard" name="Sem recuperação. Cada resposta errada ou tempo esgotado custa 1 coração." />
+  <text id="quizRulesChallenge" name="Uma vida. Um erro ou tempo esgotado encerra a partida." />
+  <text id="quizRulesImpossible" name="Uma vida. Um erro ou tempo esgotado encerra a partida. Sem dica da quantidade de ingredientes. O tempo por pergunta é reduzido pela metade." />
+  <text id="quizEndRun" name="Encerrar partida" />
+  <text id="quizChangeMode" name="Escolher modo" />
+  <text id="quizTargetReached" name="100 pontos alcançados!" />
+  <text id="quizTimedComplete" name="Tempo esgotado!" />
+  <text id="quizRunEnded" name="Partida encerrada" />
+  <text id="quizTime" name="Tempo" />
+  <text id="quizNoRecordYet" name="Nenhum recorde concluído ainda" />
 </dishdex>

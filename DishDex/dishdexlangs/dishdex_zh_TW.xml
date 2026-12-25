@@ -401,4 +401,29 @@
   <text id="quizFinalScore" name="Final score: {0}" />
   <text id="quizFinalBest" name="Personal best: {0}" />
   <text id="quizPlayAgain" name="再玩一次" />
+  <text id="quizModeTimedDesc" name="5分鐘內你能拿到多少分？" />
+  <text id="quizModeHundredDesc" name="你能多快達到100分？猜菜名與猜食譜題目交替出現。" />
+  <text id="quizModeEndlessDesc" name="放棄之前你能拿到多少分？" />
+  <text id="quizRulesEasy" name="每答對一題恢復1顆心。每次失誤扣半顆心。" />
+  <text id="quizRulesNormal" name="連續答對3題恢復1顆心。差一點答對扣半顆心；答錯或超時扣1顆心。" />
+  <text id="quizRulesHard" name="無法恢復生命。每次答錯或超時扣1顆心。" />
+  <text id="quizRulesChallenge" name="只有1條命。失誤一次或超時就結束遊戲。" />
+  <text id="quizRulesImpossible" name="只有1條命。失誤一次或超時就結束遊戲。不顯示食材數量提示，每題時間減半。" />
+  <text id="quizTargetReached" name="達到100分！" />
+  <text id="quizTimedComplete" name="時間到！" />
+  <text id="quizRunEnded" name="遊戲結束" />
+  <text id="quizNoRecordYet" name="暫無完成紀錄" />
+  <text id="quizChooseMode" name="選擇遊戲模式" />
+  <text id="quizModeTimed" name="限時" />
+  <text id="quizModeHundred" name="100分" />
+  <text id="quizModeEndless" name="無盡" />
+  <text id="quizDifficultyEasy" name="簡單" />
+  <text id="quizDifficultyNormal" name="普通" />
+  <text id="quizDifficultyHard" name="困難" />
+  <text id="quizDifficultyChallenge" name="挑戰" />
+  <text id="quizDifficultyImpossible" name="不可能" />
+  <text id="quizRulesHelp" name="規則" />
+  <text id="quizEndRun" name="結束遊戲" />
+  <text id="quizChangeMode" name="選擇模式" />
+  <text id="quizTime" name="時間" />
 </dishdex>

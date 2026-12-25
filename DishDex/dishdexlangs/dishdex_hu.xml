@@ -401,4 +401,29 @@
   <text id="quizFinalScore" name="Final score: {0}" />
   <text id="quizFinalBest" name="Personal best: {0}" />
   <text id="quizPlayAgain" name="Újra játszom" />
+  <text id="quizModeTimedDesc" name="Hány pontot tudsz szerezni 5 perc alatt?" />
+  <text id="quizModeHundredDesc" name="Milyen gyorsan éred el a 100 pontot? Az étel- és receptkérdések váltakoznak." />
+  <text id="quizModeEndlessDesc" name="Hány pontot szerzel, mielőtt feladod?" />
+  <text id="quizRulesEasy" name="Minden helyes válasz után visszakapsz 1 szívet. Minden hiba fél szívbe kerül." />
+  <text id="quizRulesNormal" name="3 egymást követő helyes válasz után visszakapsz 1 szívet. Majdnem jó: fél szív; hiba vagy időtúllépés: 1 szív." />
+  <text id="quizRulesHard" name="Nincs gyógyulás. Minden rossz válasz vagy időtúllépés 1 szívbe kerül." />
+  <text id="quizRulesChallenge" name="Egy élet. Egy hiba vagy időtúllépés véget vet a játéknak." />
+  <text id="quizRulesImpossible" name="Egy élet. Egy hiba vagy időtúllépés véget vet a játéknak. Nincs tipp az összetevők számáról. A kérdések ideje feleződik." />
+  <text id="quizTargetReached" name="Elérted a 100 pontot!" />
+  <text id="quizTimedComplete" name="Lejárt az idő!" />
+  <text id="quizRunEnded" name="Véget ért a játék" />
+  <text id="quizNoRecordYet" name="Még nincs teljesített rekord" />
+  <text id="quizChooseMode" name="Válassz játékmódot" />
+  <text id="quizModeTimed" name="Időre" />
+  <text id="quizModeHundred" name="100 pont" />
+  <text id="quizModeEndless" name="Végtelen" />
+  <text id="quizDifficultyEasy" name="Könnyű" />
+  <text id="quizDifficultyNormal" name="Normál" />
+  <text id="quizDifficultyHard" name="Nehéz" />
+  <text id="quizDifficultyChallenge" name="Kihívás" />
+  <text id="quizDifficultyImpossible" name="Lehetetlen" />
+  <text id="quizRulesHelp" name="Szabályok" />
+  <text id="quizEndRun" name="Játék vége" />
+  <text id="quizChangeMode" name="Módválasztás" />
+  <text id="quizTime" name="Idő" />
 </dishdex>

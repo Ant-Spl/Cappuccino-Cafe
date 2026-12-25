@@ -401,4 +401,29 @@
   <text id="quizFinalScore" name="Puntuación final: {0}" />
   <text id="quizFinalBest" name="Récord personal: {0}" />
   <text id="quizPlayAgain" name="Jugar de nuevo" />
+  <text id="quizChooseMode" name="Elige un modo de juego" />
+  <text id="quizModeTimed" name="Contrarreloj" />
+  <text id="quizModeTimedDesc" name="¿Cuántos puntos puedes conseguir en 5 minutos?" />
+  <text id="quizModeHundred" name="100 puntos" />
+  <text id="quizModeHundredDesc" name="¿Cuánto tardas en llegar a 100 puntos? Se alternan preguntas de plato y receta." />
+  <text id="quizModeEndless" name="Sin fin" />
+  <text id="quizModeEndlessDesc" name="¿Cuántos puntos puedes lograr antes de rendirte?" />
+  <text id="quizDifficultyEasy" name="Fácil" />
+  <text id="quizDifficultyNormal" name="Normal" />
+  <text id="quizDifficultyHard" name="Difícil" />
+  <text id="quizDifficultyChallenge" name="Desafío" />
+  <text id="quizDifficultyImpossible" name="Imposible" />
+  <text id="quizRulesHelp" name="Reglas" />
+  <text id="quizRulesEasy" name="Recuperas 1 corazón por respuesta correcta. Cada error cuesta medio corazón." />
+  <text id="quizRulesNormal" name="Recuperas 1 corazón tras 3 respuestas correctas seguidas. Casi: medio corazón; error o tiempo agotado: 1 corazón." />
+  <text id="quizRulesHard" name="Sin recuperación. Cada respuesta incorrecta o tiempo agotado cuesta 1 corazón." />
+  <text id="quizRulesChallenge" name="Una vida. Un error o tiempo agotado termina la partida." />
+  <text id="quizRulesImpossible" name="Una vida. Un error o tiempo agotado termina la partida. Sin pistas de cantidad de ingredientes. El tiempo por pregunta se reduce a la mitad." />
+  <text id="quizEndRun" name="Terminar partida" />
+  <text id="quizChangeMode" name="Elegir modo" />
+  <text id="quizTargetReached" name="¡100 puntos alcanzados!" />
+  <text id="quizTimedComplete" name="¡Tiempo agotado!" />
+  <text id="quizRunEnded" name="Partida terminada" />
+  <text id="quizTime" name="Tiempo" />
+  <text id="quizNoRecordYet" name="Aún no hay récord completado" />
 </dishdex>

@@ -401,4 +401,29 @@
   <text id="quizFinalScore" name="Final score: {0}" />
   <text id="quizFinalBest" name="Personal best: {0}" />
   <text id="quizPlayAgain" name="もう一度遊ぶ" />
+  <text id="quizModeTimedDesc" name="5分間で何点獲得できる？" />
+  <text id="quizModeHundredDesc" name="100点まで何秒かかる？料理名とレシピの問題が交互に出ます。" />
+  <text id="quizModeEndlessDesc" name="ギブアップするまで何点取れる？" />
+  <text id="quizRulesEasy" name="正解するたびにハートを1つ回復します。ミス1回でハート半分を失います。" />
+  <text id="quizRulesNormal" name="3問連続正解でハートを1つ回復します。惜しい回答は半分、不正解・時間切れはハート1つを失います。" />
+  <text id="quizRulesHard" name="回復なし。不正解や時間切れのたびにハートを1つ失います。" />
+  <text id="quizRulesChallenge" name="ライフは1つ。ミスまたは時間切れで即終了です。" />
+  <text id="quizRulesImpossible" name="ライフは1つ。ミスまたは時間切れで即終了。材料の数は表示されず、制限時間は半分です。" />
+  <text id="quizTargetReached" name="100点達成！" />
+  <text id="quizTimedComplete" name="時間切れ！" />
+  <text id="quizRunEnded" name="ゲーム終了" />
+  <text id="quizNoRecordYet" name="まだ完走記録がありません" />
+  <text id="quizChooseMode" name="ゲームモードを選択" />
+  <text id="quizModeTimed" name="タイムアタック" />
+  <text id="quizModeHundred" name="100ポイント" />
+  <text id="quizModeEndless" name="エンドレス" />
+  <text id="quizDifficultyEasy" name="かんたん" />
+  <text id="quizDifficultyNormal" name="ふつう" />
+  <text id="quizDifficultyHard" name="むずかしい" />
+  <text id="quizDifficultyChallenge" name="チャレンジ" />
+  <text id="quizDifficultyImpossible" name="不可能" />
+  <text id="quizRulesHelp" name="ルール" />
+  <text id="quizEndRun" name="終了する" />
+  <text id="quizChangeMode" name="モード選択" />
+  <text id="quizTime" name="時間" />
 </dishdex>
