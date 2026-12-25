@@ -6453,39 +6453,46 @@ function setupCafeQuiz() {
       if (window.innerWidth <= 620) document.getElementById('quizPlaying')?.scrollIntoView({ block: 'start', behavior: 'auto' });
     }
   });
-  document.getElementById('quizSubmitButton')?.addEventListener('click', () => submitCafeQuizAnswer());
   document.getElementById('quizQuestionContent')?.addEventListener('click', event => {
     if (!cafeQuiz || cafeQuiz.answered) return;
     const choice = event.target.closest('button[data-quiz-choice]');
-    if (!choice) return;
-    // A deadline must be checked immediately, not only by the interval (which
-    // browsers may throttle in background tabs).
+    if (!choice || choice.disabled) return;
+    // Always check the real deadline: background tabs can throttle intervals.
     if (updateCafeQuizTimer()) return;
     const id = choice.getAttribute('data-quiz-choice');
     if (cafeQuiz.question.mode === 'dish') submitCafeQuizAnswer(id);
-    else {
-      const selected = cafeQuiz.question.selected;
-      const isFancy = ingredientRecordById.get(id)?.category === 'fancy';
-      // Exactly one Fancy ingredient is possible in a recipe; treat those two
-      // choices as a single-select pair while retaining the regular checkboxes.
-      if (isFancy && !selected.has(id)) {
-        document.querySelectorAll('#quizQuestionContent .quiz-ingredient-choice').forEach(other => {
-          if (ingredientRecordById.get(other.dataset.quizChoice)?.category !== 'fancy') return;
-          selected.delete(other.dataset.quizChoice);
-          other.classList.remove('selected');
-          other.setAttribute('aria-pressed', 'false');
-        });
-      }
-      if (selected.has(id)) selected.delete(id);
-      else selected.add(id);
-      choice.classList.toggle('selected', selected.has(id));
-      choice.setAttribute('aria-pressed', String(selected.has(id)));
-    }
+    else selectCafeQuizIngredient(id, choice);
   });
   document.addEventListener('visibilitychange', () => {
     if (!document.hidden) updateCafeQuizTimer();
   });
   window.addEventListener('focus', updateCafeQuizTimer);
+}
+
+
+// Recipe choices are committed on tap: reveal each correct/wrong ring immediately.
+// Automatically finish after the required regular picks and one Fancy pick.
+// Each card can be picked only once, so players cannot farm points by toggling.
+function selectCafeQuizIngredient(id, choice) {
+  const question = cafeQuiz?.question;
+  if (!question || question.mode !== 'recipe' || cafeQuiz.answered || question.selected.has(id)) return;
+  const fancy = ingredientRecordById.get(id)?.category === 'fancy';
+  const selectedIds = [...question.selected];
+  const regularTarget = question.ingredientIds.filter(itemId => ingredientRecordById.get(itemId)?.category !== 'fancy').length;
+  const alreadyRegular = selectedIds.filter(itemId => ingredientRecordById.get(itemId)?.category !== 'fancy').length;
+  const alreadyFancy = selectedIds.length - alreadyRegular;
+  if ((fancy && alreadyFancy >= 1) || (!fancy && alreadyRegular >= regularTarget)) return;
+
+  question.selected.add(id);
+  const correct = question.ingredientIds.includes(id);
+  choice.classList.add(correct ? 'quiz-answer-correct' : 'quiz-answer-wrong');
+  choice.setAttribute('aria-pressed', 'true');
+  const ingredientName = ingredientRecordById.get(id)?.name || id;
+  choice.setAttribute('aria-label', `${ingredientName} — ${t(correct ? 'quizRecipeCorrect' : 'quizWrong')}`);
+  choice.disabled = true;
+  const newRegular = alreadyRegular + (fancy ? 0 : 1);
+  const newFancy = alreadyFancy + (fancy ? 1 : 0);
+  if (newRegular === regularTarget && newFancy === 1) submitCafeQuizAnswer();
 }
 
 function quizBestScore() {
@@ -6527,7 +6534,6 @@ function nextCafeQuizQuestion() {
   document.getElementById('quizPrompt').textContent = t(question.mode === 'dish' ? 'quizDishPrompt' : 'quizRecipePrompt');
   document.getElementById('quizFeedback').classList.add('hidden');
   document.getElementById('quizNextButton').classList.add('hidden');
-  document.getElementById('quizSubmitButton').classList.toggle('hidden', question.mode !== 'recipe');
   renderCafeQuizQuestion();
   updateCafeQuizScoreboard();
   updateCafeQuizTimer();
@@ -6556,6 +6562,17 @@ function renderCafeQuizQuestion() {
       <div class="quiz-ingredient-grid">${question.regularOptions.map(id => quizIngredientCardHtml(id, true)).join('')}</div>
       <p class="quiz-option-label">${escapeHtml(t('quizFancyIngredients'))}</p>
       <div class="quiz-ingredient-grid">${question.fancyOptions.map(id => quizIngredientCardHtml(id, true, true)).join('')}</div>`;
+    // Preserve committed choices if the interface language changes mid-question.
+    const correct = new Set(question.ingredientIds);
+    container.querySelectorAll('.quiz-ingredient-choice').forEach(button => {
+      const id = button.dataset.quizChoice;
+      if (!question.selected.has(id)) return;
+      const isCorrect = correct.has(id);
+      button.classList.add(isCorrect ? 'quiz-answer-correct' : 'quiz-answer-wrong');
+      button.setAttribute('aria-pressed', 'true');
+      button.setAttribute('aria-label', `${ingredientRecordById.get(id)?.name || id} — ${t(isCorrect ? 'quizRecipeCorrect' : 'quizWrong')}`);
+      button.disabled = true;
+    });
   }
 }
 
@@ -6619,8 +6636,11 @@ function submitCafeQuizAnswer(chosenId = null, expired = false) {
       // One point for each correctly selected ingredient, including Fancy.
       // Award only on submission so toggling a choice cannot farm points.
       earnedPoints = [...selected].filter(id => correct.has(id)).length;
-      const mistakes = [...correct].filter(id => !selected.has(id)).length +
-        [...selected].filter(id => !correct.has(id)).length;
+      const missedCount = [...correct].filter(id => !selected.has(id)).length;
+      const wrongCount = [...selected].filter(id => !correct.has(id)).length;
+      // With automatic fixed-count picks, one wrong choice also creates one
+      // missing correct choice. Count that as ONE mistake, not two.
+      const mistakes = Math.max(missedCount, wrongCount);
       result = mistakes === 0 ? 'correct' : mistakes === 1 ? 'almost' : 'incorrect';
     }
   }
@@ -6645,7 +6665,6 @@ function submitCafeQuizAnswer(chosenId = null, expired = false) {
   }
   // Lock both modes during feedback.
   document.querySelectorAll('#quizQuestionContent button').forEach(button => button.disabled = true);
-  document.getElementById('quizSubmitButton').classList.add('hidden');
   if (question.mode === 'dish') {
     document.querySelectorAll('.quiz-dish-option').forEach(button => {
       if (button.dataset.quizChoice === String(question.dish.dishId)) button.classList.add('quiz-answer-correct');

@@ -4646,3 +4646,22 @@ body.dark-theme .quiz-feedback-points { color: #8de2ab; }
 #cafeQuizScreen .quiz-feedback-result { margin-right: 7px; }
 #cafeQuizScreen .quiz-feedback-points { margin-right: 0; }
 #cafeQuizScreen #quizNextButton { margin-top: 5px; }
+
+
+/* v8.11: instant ingredient feedback and compact quiz on short screens. */
+.page:has(> #cafeQuizScreen:not(.hidden)) { padding-top: 12px; padding-bottom: 12px; }
+#cafeQuizScreen .quiz-question-actions { display: none; }
+#cafeQuizScreen .quiz-ingredient-choice:disabled { cursor: default; }
+@media (min-width: 621px) and (max-height: 740px) {
+  #cafeQuizScreen .sub-hero { margin-bottom: 6px; }
+  #cafeQuizScreen .sub-hero .small-logo { width: 41px; height: 41px; }
+  #cafeQuizScreen .sub-hero h1 { font-size: 1.75rem; }
+  #cafeQuizScreen .cafe-quiz-panel { padding: 8px 12px; margin-bottom: 0; }
+  #cafeQuizScreen .quiz-question-header { margin-top: 3px; }
+  #cafeQuizScreen .quiz-timer-track { margin: 3px 0 6px; }
+  #cafeQuizScreen .quiz-dish-image { margin: 3px auto 5px; }
+  #cafeQuizScreen .quiz-dish-image img { height: 68px; }
+  #cafeQuizScreen .quiz-option-label { margin: 6px 0 4px; }
+  #cafeQuizScreen .quiz-feedback { margin: 5px auto; padding: 5px; }
+  #cafeQuizScreen #quizNextButton { margin-top: 4px; }
+}
