@@ -390,9 +390,9 @@
   <text id="quizCheck" name="Check recipe" />
   <text id="quizCorrect" name="Correct! +1 point." />
   <text id="quizRecipeCorrect" name="Correct!" />
-  <text id="quizAlmost" name="Almost! −½ heart." />
-  <text id="quizWrong" name="Incorrect! −1 heart." />
-  <text id="quizTimeUp" name="Time’s up! −1 heart." />
+  <text id="quizAlmost" name="Almost!" />
+  <text id="quizWrong" name="Incorrect!" />
+  <text id="quizTimeUp" name="Time’s up!" />
   <text id="quizCorrectAnswer" name="Answer: {0}." />
   <text id="quizCorrectIngredients" name="Correct ingredients: {0}." />
   <text id="quizNext" name="Seuraava kysymys" />

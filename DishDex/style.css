@@ -4639,3 +4639,9 @@ body.dark-theme .quiz-feedback-points { color: #8de2ab; }
   #cafeQuizScreen .quiz-feedback .quiz-ingredient { width: 34px; height: 34px; }
   #cafeQuizScreen .quiz-feedback .quiz-ingredient img { width: 27px; height: 27px; }
 }
+
+/* v8.9: keep Café Quiz answer feedback short; the green/red choice rings show the recipe. */
+#cafeQuizScreen .quiz-feedback { max-width: 440px; margin: 6px auto; padding: 5px 10px; line-height: 1.35; }
+#cafeQuizScreen .quiz-feedback-result { margin-right: 7px; }
+#cafeQuizScreen .quiz-feedback-points { margin-right: 0; }
+#cafeQuizScreen #quizNextButton { margin-top: 5px; }

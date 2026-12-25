@@ -44,3 +44,10 @@ Added a small **🎮 Café Quiz** button at the bottom-right of the homepage, al
 - Tested 100 generated questions against the available 169 dishes; dish distractors share ingredients and recipe selections have 8 regular + 2 Fancy choices including every correct ingredient.
 - Tested 20s / 30s timers, timeout penalty, correct-answer streak healing, half-heart penalty, full-heart penalty, game over, restart, high-score persistence, and viewport widths 320–1365px in a mocked-browser environment (real external page navigation is blocked by this environment).
 - The newer live 181-dish XML was not included in this bundle. Question generation automatically uses whichever dish data the deployment loads.
+
+## v8.9 — Compact Café Quiz answer feedback
+- Removed the second list of correct ingredient icons from recipe answer feedback.
+- Keep the green/red answer rings on ingredient options and the accessible answer label.
+- Show only the result and earned points in a smaller feedback panel for both quiz modes.
+- Remove heart-loss wording from all 20 language files, and leave the correct answer accessible to screen readers.
+- Updated script and stylesheet cache versions; no scoring changes.

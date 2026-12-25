@@ -390,9 +390,9 @@
   <text id="quizCheck" name="Rezept prüfen" />
   <text id="quizCorrect" name="Richtig! +1 Punkt." />
   <text id="quizRecipeCorrect" name="Richtig!" />
-  <text id="quizAlmost" name="Fast! −½ Herz." />
-  <text id="quizWrong" name="Falsch! −1 Herz." />
-  <text id="quizTimeUp" name="Zeit abgelaufen! −1 Herz." />
+  <text id="quizAlmost" name="Fast!" />
+  <text id="quizWrong" name="Falsch!" />
+  <text id="quizTimeUp" name="Zeit abgelaufen!" />
   <text id="quizCorrectAnswer" name="Antwort: {0}." />
   <text id="quizCorrectIngredients" name="Richtige Zutaten: {0}." />
   <text id="quizNext" name="Nächste Frage" />

@@ -6660,24 +6660,20 @@ function submitCafeQuizAnswer(chosenId = null, expired = false) {
     });
   }
   const feedback = document.getElementById('quizFeedback');
+  // The green/red rings on the original answer choices explain the result.
+  // Avoid a second answer strip and heart-loss text beneath the question.
   const label = expired ? t('quizTimeUp') : t(result === 'correct'
-    ? (question.mode === 'recipe' ? 'quizRecipeCorrect' : 'quizCorrect')
-    : result === 'almost' ? 'quizAlmost' : 'quizWrong');
-  if (question.mode === 'dish') {
-    feedback.textContent = `${label} ${t('quizCorrectAnswer').replace('{0}', question.dish.dishName)}`;
-    feedback.removeAttribute('aria-label');
-  } else {
-    const ingredientNames = question.ingredientIds.map(id => ingredientRecordById.get(id)?.name || id).join(', ');
-    // Keep the translated full ingredient list for screen readers, but show
-    // compact icons rather than a long, wrapping line of names on screen.
-    const pointsLabel = earnedPoints ? `${t('quizScore')}: +${earnedPoints}` : '';
-    feedback.setAttribute('aria-label', `${label} ${pointsLabel} ${t('quizCorrectIngredients').replace('{0}', ingredientNames)}`);
-    const prefix = t('quizCorrectIngredients').split('{0}')[0].trim();
-    feedback.innerHTML = `<span class="quiz-feedback-result">${escapeHtml(label)}</span>
-      ${earnedPoints ? `<strong class="quiz-feedback-points">${escapeHtml(pointsLabel)}</strong>` : ''}
-      <span class="quiz-feedback-label">${escapeHtml(prefix)}</span>
-      <span class="quiz-feedback-icons">${question.ingredientIds.map(id => quizIngredientCardHtml(id)).join('')}</span>`;
-  }
+    ? 'quizRecipeCorrect' : result === 'almost' ? 'quizAlmost' : 'quizWrong');
+  const pointsLabel = `${t('quizScore')}: +${earnedPoints}`;
+  // Screen readers still have access to the full answer even though it is
+  // not repeated visually: the colored rings alone are not accessible.
+  const answerDetails = question.mode === 'dish'
+    ? t('quizCorrectAnswer').replace('{0}', question.dish.dishName)
+    : t('quizCorrectIngredients').replace('{0}', question.ingredientIds
+        .map(id => ingredientRecordById.get(id)?.name || id).join(', '));
+  feedback.setAttribute('aria-label', `${label} ${pointsLabel} ${answerDetails}`);
+  feedback.innerHTML = `<span class="quiz-feedback-result">${escapeHtml(label)}</span>
+    <strong class="quiz-feedback-points">${escapeHtml(pointsLabel)}</strong>`;
   feedback.dataset.result = expired ? 'incorrect' : result;
   feedback.classList.remove('hidden');
   const next = document.getElementById('quizNextButton');
