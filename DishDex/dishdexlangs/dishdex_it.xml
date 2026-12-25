@@ -385,7 +385,7 @@
   <text id="quizWhatsRecipe" name="Qual è la ricetta?" />
   <text id="quizDishPrompt" name="Scegli il piatto preparato con questi ingredienti." />
   <text id="quizRecipePrompt" name="Seleziona tutti gli ingredienti di questo piatto." />
-  <text id="quizRegularIngredients" name="Ingredienti · seleziona tutti quelli giusti" />
+  <text id="quizRegularIngredients" name="Ingredienti: {0} · seleziona tutti quelli giusti" />
   <text id="quizFancyIngredients" name="Ingrediente Fancy" />
   <text id="quizCheck" name="Controlla la ricetta" />
   <text id="quizCorrect" name="Corretto! +1 punto." />

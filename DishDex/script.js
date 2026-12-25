@@ -6552,7 +6552,7 @@ function renderCafeQuizQuestion() {
       <div class="quiz-dish-options">${question.options.map(record => `<button type="button" class="quiz-dish-option" data-quiz-choice="${escapeHtml(String(record.dishId))}" title="${escapeHtml(record.dishName)}"><img class="quiz-dish-option-art" src="${escapeHtml(record.imageUrl)}" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'"><span class="quiz-dish-option-name">${escapeHtml(record.dishName)}</span></button>`).join('')}</div>`;
   } else {
     container.innerHTML = `<div class="quiz-dish-image"><img src="${escapeHtml(question.dish.imageUrl)}" alt="${escapeHtml(question.dish.dishName)}" onerror="this.style.display='none'"><strong>${escapeHtml(question.dish.dishName)}</strong></div>
-      <p class="quiz-option-label">${escapeHtml(t('quizRegularIngredients'))}</p>
+      <p class="quiz-option-label">${escapeHtml(t('quizRegularIngredients').replace('{0}', String(question.ingredientIds.filter(id => ingredientRecordById.get(id)?.category !== 'fancy').length)))}</p>
       <div class="quiz-ingredient-grid">${question.regularOptions.map(id => quizIngredientCardHtml(id, true)).join('')}</div>
       <p class="quiz-option-label">${escapeHtml(t('quizFancyIngredients'))}</p>
       <div class="quiz-ingredient-grid">${question.fancyOptions.map(id => quizIngredientCardHtml(id, true, true)).join('')}</div>`;
@@ -6655,12 +6655,15 @@ function submitCafeQuizAnswer(chosenId = null, expired = false) {
     const correct = new Set(question.ingredientIds);
     document.querySelectorAll('.quiz-ingredient-choice').forEach(button => {
       const id = button.dataset.quizChoice;
-      button.classList.toggle('quiz-answer-correct', correct.has(id));
-      if (question.selected.has(id) && !correct.has(id)) button.classList.add('quiz-answer-wrong');
+      const isCorrect = correct.has(id);
+      const wasSelected = question.selected.has(id);
+      button.classList.toggle('quiz-answer-correct', isCorrect && wasSelected);
+      button.classList.toggle('quiz-answer-missed', isCorrect && !wasSelected);
+      button.classList.toggle('quiz-answer-wrong', !isCorrect && wasSelected);
     });
   }
   const feedback = document.getElementById('quizFeedback');
-  // The green/red rings on the original answer choices explain the result.
+  // The green/yellow/red rings on the original answer choices explain the result.
   // Avoid a second answer strip and heart-loss text beneath the question.
   const label = expired ? t('quizTimeUp') : t(result === 'correct'
     ? 'quizRecipeCorrect' : result === 'almost' ? 'quizAlmost' : 'quizWrong');

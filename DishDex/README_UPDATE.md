@@ -51,3 +51,10 @@ Added a small **🎮 Café Quiz** button at the bottom-right of the homepage, al
 - Show only the result and earned points in a smaller feedback panel for both quiz modes.
 - Remove heart-loss wording from all 20 language files, and leave the correct answer accessible to screen readers.
 - Updated script and stylesheet cache versions; no scoring changes.
+
+
+### v8.10 — Café Quiz ingredient feedback
+- Recipe question ingredient count now appears beside the label (e.g., "Ingredients: 3 · choose all that apply"). This counts regular ingredients only; Fancy remains a separate single choice.
+- Correctly selected ingredients have green rings, missed required ingredients yellow rings, and incorrectly selected ingredients red rings.
+- No changes to hearts, scoring, timers, or other DishDex features.
+- Updated the existing label in all 20 language XML files and refreshed asset cache versions.
