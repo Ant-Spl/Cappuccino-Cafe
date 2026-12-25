@@ -377,7 +377,7 @@
   <text id="quizWelcome" name="¿Qué tanto conoces las recetas?" />
   <text id="quizIntroText" name="Dos tipos de preguntas, cinco corazones y una vida recuperada por cada tres aciertos seguidos." />
   <text id="quizRuleDish" name="¿Qué plato es? · 20s" />
-  <text id="quizRuleRecipe" name="¿Cuál es la receta? · 30s" />
+  <text id="quizRuleRecipe" name="¿Cuál es la receta? · 60s" />
   <text id="quizRuleLives" name="Casi correcto: −½ corazón · Error o tiempo agotado: −1 corazón" />
   <text id="quizStart" name="Empezar quiz" />
   <text id="quizQuestion" name="Pregunta {0}" />
@@ -386,9 +386,10 @@
   <text id="quizDishPrompt" name="Elige el plato hecho con estos ingredientes." />
   <text id="quizRecipePrompt" name="Selecciona todos los ingredientes de este plato." />
   <text id="quizRegularIngredients" name="Ingredientes · selecciona todos los necesarios" />
-  <text id="quizFancyIngredients" name="Ingredientes Fancy · selecciona todos los necesarios" />
+  <text id="quizFancyIngredients" name="Ingrediente Fancy" />
   <text id="quizCheck" name="Comprobar receta" />
   <text id="quizCorrect" name="¡Correcto! +1 punto." />
+  <text id="quizRecipeCorrect" name="¡Correcto!" />
   <text id="quizAlmost" name="¡Casi! −½ corazón." />
   <text id="quizWrong" name="¡Incorrecto! −1 corazón." />
   <text id="quizTimeUp" name="¡Se acabó el tiempo! −1 corazón." />

@@ -6358,7 +6358,7 @@ function normalizeSearch(value) {
 let cafeQuiz = null;
 let cafeQuizTimer = null;
 const CAFE_QUIZ_MAX_HALF_HEARTS = 10;
-const CAFE_QUIZ_SECONDS = { dish: 20, recipe: 30 };
+const CAFE_QUIZ_SECONDS = { dish: 20, recipe: 60 };
 
 function quizRandomSample(items, count) {
   const copy = items.slice();
@@ -6394,7 +6394,7 @@ function quizEligibleDishes(mode) {
     const ids = quizDishIngredientIds(dish);
     const regularCount = ids.filter(id => regularPool.includes(id)).length;
     const fancyCount = ids.filter(id => fancyPool.includes(id)).length;
-    return regularCount <= 8 && fancyCount <= 2 && regularPool.length >= 8 && fancyPool.length >= 2;
+    return regularCount <= 8 && fancyCount === 1 && regularPool.length >= 8 && fancyPool.length >= 2;
   });
 }
 
@@ -6424,7 +6424,10 @@ function quizMakeQuestion() {
       const otherIds = quizDishIngredientIds(other);
       return otherIds.some(id => ids.includes(id)) && otherIds.slice().sort().join(',') !== correctSignature;
     }), 4);
-    return { mode, dish, ingredientIds: quizRandomSample(ids, ids.length),
+    // Respect the requirements order from CafeItems.xml; only move Fancy to the end.
+    const orderedIds = ids.filter(id => ingredientRecordById.get(id)?.category !== 'fancy')
+      .concat(ids.filter(id => ingredientRecordById.get(id)?.category === 'fancy'));
+    return { mode, dish, ingredientIds: orderedIds,
       options: quizRandomSample([dish, ...distractors], 5), selected: null };
   }
   const fancyIds = new Set(allIngredientRecords.filter(item => item.category === 'fancy').map(item => item.id));
@@ -6443,7 +6446,12 @@ function setupCafeQuiz() {
   document.getElementById('quizNextButton')?.addEventListener('click', () => {
     if (!cafeQuiz || !cafeQuiz.answered) return;
     if (cafeQuiz.halfHearts <= 0) finishCafeQuiz();
-    else nextCafeQuizQuestion();
+    else {
+      nextCafeQuizQuestion();
+      // Small phone screens can scroll while showing feedback; return to the
+      // new question immediately so players do not lose time looking for it.
+      if (window.innerWidth <= 620) document.getElementById('quizPlaying')?.scrollIntoView({ block: 'start', behavior: 'auto' });
+    }
   });
   document.getElementById('quizSubmitButton')?.addEventListener('click', () => submitCafeQuizAnswer());
   document.getElementById('quizQuestionContent')?.addEventListener('click', event => {
@@ -6456,10 +6464,22 @@ function setupCafeQuiz() {
     const id = choice.getAttribute('data-quiz-choice');
     if (cafeQuiz.question.mode === 'dish') submitCafeQuizAnswer(id);
     else {
-      if (cafeQuiz.question.selected.has(id)) cafeQuiz.question.selected.delete(id);
-      else cafeQuiz.question.selected.add(id);
-      choice.classList.toggle('selected', cafeQuiz.question.selected.has(id));
-      choice.setAttribute('aria-pressed', String(cafeQuiz.question.selected.has(id)));
+      const selected = cafeQuiz.question.selected;
+      const isFancy = ingredientRecordById.get(id)?.category === 'fancy';
+      // Exactly one Fancy ingredient is possible in a recipe; treat those two
+      // choices as a single-select pair while retaining the regular checkboxes.
+      if (isFancy && !selected.has(id)) {
+        document.querySelectorAll('#quizQuestionContent .quiz-ingredient-choice').forEach(other => {
+          if (ingredientRecordById.get(other.dataset.quizChoice)?.category !== 'fancy') return;
+          selected.delete(other.dataset.quizChoice);
+          other.classList.remove('selected');
+          other.setAttribute('aria-pressed', 'false');
+        });
+      }
+      if (selected.has(id)) selected.delete(id);
+      else selected.add(id);
+      choice.classList.toggle('selected', selected.has(id));
+      choice.setAttribute('aria-pressed', String(selected.has(id)));
     }
   });
   document.addEventListener('visibilitychange', () => {
@@ -6529,7 +6549,7 @@ function renderCafeQuizQuestion() {
   const container = document.getElementById('quizQuestionContent');
   if (question.mode === 'dish') {
     container.innerHTML = `<div class="quiz-ingredient-grid quiz-clue-grid">${question.ingredientIds.map(id => quizIngredientCardHtml(id)).join('')}</div>
-      <div class="quiz-dish-options">${question.options.map(record => `<button type="button" class="quiz-dish-option" data-quiz-choice="${escapeHtml(String(record.dishId))}">${escapeHtml(record.dishName)}</button>`).join('')}</div>`;
+      <div class="quiz-dish-options">${question.options.map(record => `<button type="button" class="quiz-dish-option" data-quiz-choice="${escapeHtml(String(record.dishId))}" title="${escapeHtml(record.dishName)}"><img class="quiz-dish-option-art" src="${escapeHtml(record.imageUrl)}" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'"><span class="quiz-dish-option-name">${escapeHtml(record.dishName)}</span></button>`).join('')}</div>`;
   } else {
     container.innerHTML = `<div class="quiz-dish-image"><img src="${escapeHtml(question.dish.imageUrl)}" alt="${escapeHtml(question.dish.dishName)}" onerror="this.style.display='none'"><strong>${escapeHtml(question.dish.dishName)}</strong></div>
       <p class="quiz-option-label">${escapeHtml(t('quizRegularIngredients'))}</p>
@@ -6548,10 +6568,16 @@ function updateCafeQuizScoreboard() {
   const hearts = document.getElementById('quizHearts');
   if (hearts) {
     hearts.setAttribute('aria-label', `${t('quizLives')}: ${halfHearts / 2}/5`);
+    const healedIndices = cafeQuiz?.healedHeartIndices || new Set();
     hearts.innerHTML = Array.from({length: 5}, (_, i) => {
-      const fill = Math.min(2, Math.max(0, halfHearts - i * 2)) * 50;
-      return `<span class="quiz-heart" aria-hidden="true"><span class="quiz-heart-empty">♥</span><span class="quiz-heart-fill" style="width:${fill}%">♥</span></span>`;
+      const halves = Math.min(2, Math.max(0, halfHearts - i * 2));
+      const symbol = halves === 2 ? '❤️' : halves === 1 ? '💔' : '🖤';
+      const healEffect = halves === 2 && healedIndices.has(i)
+        ? '<span class="quiz-heart-heal" aria-hidden="true">💚</span>' : '';
+      return `<span class="quiz-heart" aria-hidden="true">${symbol}${healEffect}</span>`;
     }).join('');
+    // The CSS fade handles the animation; no timer is needed to change it back.
+    if (cafeQuiz) cafeQuiz.healedHeartIndices = null;
   }
 }
 
@@ -6580,12 +6606,19 @@ function submitCafeQuizAnswer(chosenId = null, expired = false) {
   if (!expired && Date.now() >= cafeQuiz.deadline) expired = true;
   const question = cafeQuiz.question;
   let result = 'incorrect';
+  let earnedPoints = 0;
   if (!expired) {
     if (question.mode === 'dish') {
-      if (chosenId === String(question.dish.dishId)) result = 'correct';
+      if (chosenId === String(question.dish.dishId)) {
+        result = 'correct';
+        earnedPoints = 1;
+      }
     } else {
       const correct = new Set(question.ingredientIds);
       const selected = question.selected;
+      // One point for each correctly selected ingredient, including Fancy.
+      // Award only on submission so toggling a choice cannot farm points.
+      earnedPoints = [...selected].filter(id => correct.has(id)).length;
       const mistakes = [...correct].filter(id => !selected.has(id)).length +
         [...selected].filter(id => !correct.has(id)).length;
       result = mistakes === 0 ? 'correct' : mistakes === 1 ? 'almost' : 'incorrect';
@@ -6593,14 +6626,19 @@ function submitCafeQuizAnswer(chosenId = null, expired = false) {
   }
   cafeQuiz.answered = true;
   clearInterval(cafeQuizTimer);
+  cafeQuiz.score += earnedPoints;
+  if (cafeQuiz.score > quizBestScore()) {
+    localStorage.setItem(CAFE_QUIZ_HIGH_SCORE_KEY, String(cafeQuiz.score));
+  }
   if (result === 'correct') {
-    cafeQuiz.score += 1;
     cafeQuiz.correctStreak += 1;
     if (cafeQuiz.correctStreak >= 3) {
-      cafeQuiz.halfHearts = Math.min(CAFE_QUIZ_MAX_HALF_HEARTS, cafeQuiz.halfHearts + 2);
+      const oldHalfHearts = cafeQuiz.halfHearts;
+      cafeQuiz.halfHearts = Math.min(CAFE_QUIZ_MAX_HALF_HEARTS, oldHalfHearts + 2);
+      cafeQuiz.healedHeartIndices = new Set(Array.from({length: 5}, (_, i) => i)
+        .filter(i => oldHalfHearts < (i + 1) * 2 && cafeQuiz.halfHearts >= (i + 1) * 2));
       cafeQuiz.correctStreak = 0;
     }
-    if (cafeQuiz.score > quizBestScore()) localStorage.setItem(CAFE_QUIZ_HIGH_SCORE_KEY, String(cafeQuiz.score));
   } else {
     cafeQuiz.correctStreak = 0;
     cafeQuiz.halfHearts = Math.max(0, cafeQuiz.halfHearts - (result === 'almost' ? 1 : 2));
@@ -6622,12 +6660,24 @@ function submitCafeQuizAnswer(chosenId = null, expired = false) {
     });
   }
   const feedback = document.getElementById('quizFeedback');
-  const label = expired ? t('quizTimeUp') : t(result === 'correct' ? 'quizCorrect' : result === 'almost' ? 'quizAlmost' : 'quizWrong');
-  const answerText = question.mode === 'dish'
-    ? t('quizCorrectAnswer').replace('{0}', question.dish.dishName)
-    : t('quizCorrectIngredients').replace('{0}', question.ingredientIds
-        .map(id => ingredientRecordById.get(id)?.name || id).join(', '));
-  feedback.textContent = `${label} ${answerText}`;
+  const label = expired ? t('quizTimeUp') : t(result === 'correct'
+    ? (question.mode === 'recipe' ? 'quizRecipeCorrect' : 'quizCorrect')
+    : result === 'almost' ? 'quizAlmost' : 'quizWrong');
+  if (question.mode === 'dish') {
+    feedback.textContent = `${label} ${t('quizCorrectAnswer').replace('{0}', question.dish.dishName)}`;
+    feedback.removeAttribute('aria-label');
+  } else {
+    const ingredientNames = question.ingredientIds.map(id => ingredientRecordById.get(id)?.name || id).join(', ');
+    // Keep the translated full ingredient list for screen readers, but show
+    // compact icons rather than a long, wrapping line of names on screen.
+    const pointsLabel = earnedPoints ? `${t('quizScore')}: +${earnedPoints}` : '';
+    feedback.setAttribute('aria-label', `${label} ${pointsLabel} ${t('quizCorrectIngredients').replace('{0}', ingredientNames)}`);
+    const prefix = t('quizCorrectIngredients').split('{0}')[0].trim();
+    feedback.innerHTML = `<span class="quiz-feedback-result">${escapeHtml(label)}</span>
+      ${earnedPoints ? `<strong class="quiz-feedback-points">${escapeHtml(pointsLabel)}</strong>` : ''}
+      <span class="quiz-feedback-label">${escapeHtml(prefix)}</span>
+      <span class="quiz-feedback-icons">${question.ingredientIds.map(id => quizIngredientCardHtml(id)).join('')}</span>`;
+  }
   feedback.dataset.result = expired ? 'incorrect' : result;
   feedback.classList.remove('hidden');
   const next = document.getElementById('quizNextButton');

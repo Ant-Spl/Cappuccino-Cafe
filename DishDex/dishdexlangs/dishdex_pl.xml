@@ -377,7 +377,7 @@
   <text id="quizWelcome" name="How well do you know the recipes?" />
   <text id="quizIntroText" name="Two question types, five hearts, and a chance to heal every three correct answers." />
   <text id="quizRuleDish" name="What’s the dish? · 20s" />
-  <text id="quizRuleRecipe" name="What’s the recipe? · 30s" />
+  <text id="quizRuleRecipe" name="What’s the recipe? · 60s" />
   <text id="quizRuleLives" name="Almost right: −½ heart · Wrong or timeout: −1 heart" />
   <text id="quizStart" name="Rozpocznij quiz" />
   <text id="quizQuestion" name="Question {0}" />
@@ -386,9 +386,10 @@
   <text id="quizDishPrompt" name="Choose the dish made with these ingredients." />
   <text id="quizRecipePrompt" name="Select every ingredient used in this dish." />
   <text id="quizRegularIngredients" name="Ingredients · choose all that apply" />
-  <text id="quizFancyIngredients" name="Fancy ingredients · choose all that apply" />
+  <text id="quizFancyIngredients" name="Składnik Fancy" />
   <text id="quizCheck" name="Check recipe" />
   <text id="quizCorrect" name="Correct! +1 point." />
+  <text id="quizRecipeCorrect" name="Correct!" />
   <text id="quizAlmost" name="Almost! −½ heart." />
   <text id="quizWrong" name="Incorrect! −1 heart." />
   <text id="quizTimeUp" name="Time’s up! −1 heart." />

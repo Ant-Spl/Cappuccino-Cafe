@@ -377,7 +377,7 @@
   <text id="quizWelcome" name="Wie gut kennst du die Rezepte?" />
   <text id="quizIntroText" name="Zwei Fragetypen, fünf Herzen und ein Herz zurück nach drei richtigen Antworten in Folge." />
   <text id="quizRuleDish" name="Welches Gericht? · 20 s" />
-  <text id="quizRuleRecipe" name="Welches Rezept? · 30 s" />
+  <text id="quizRuleRecipe" name="Welches Rezept? · 60 s" />
   <text id="quizRuleLives" name="Fast richtig: −½ Herz · Falsch oder Zeit abgelaufen: −1 Herz" />
   <text id="quizStart" name="Quiz starten" />
   <text id="quizQuestion" name="Frage {0}" />
@@ -386,9 +386,10 @@
   <text id="quizDishPrompt" name="Wähle das Gericht mit diesen Zutaten." />
   <text id="quizRecipePrompt" name="Wähle alle Zutaten für dieses Gericht." />
   <text id="quizRegularIngredients" name="Zutaten · alle richtigen auswählen" />
-  <text id="quizFancyIngredients" name="Fancy-Zutaten · alle richtigen auswählen" />
+  <text id="quizFancyIngredients" name="Fancy-Zutat" />
   <text id="quizCheck" name="Rezept prüfen" />
   <text id="quizCorrect" name="Richtig! +1 Punkt." />
+  <text id="quizRecipeCorrect" name="Richtig!" />
   <text id="quizAlmost" name="Fast! −½ Herz." />
   <text id="quizWrong" name="Falsch! −1 Herz." />
   <text id="quizTimeUp" name="Zeit abgelaufen! −1 Herz." />
