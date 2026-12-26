@@ -4296,6 +4296,22 @@ body.dark-theme .coop-suggestion-card .coop-rate-tooltip {background:#f5e2bc; co
   cursor: default;
   pointer-events: auto;
 }
+/* Table rows have a real top-right corner at the edge of the image cell.
+   Anchor to the cell rather than to the 58px artwork frame (which floats
+   inside the cell padding and looked like a label hovering over the food). */
+td:has(> .dish-image-frame) {
+  position: relative;
+}
+td > .dish-image-frame {
+  position: static;
+}
+td > .dish-image-frame > .classic-dish-ribbon {
+  top: -1px;
+  right: -1px;
+  border-radius: 0;
+  border-bottom-left-radius: 7px;
+}
+
 /* Card components offer an actual corner. Lift the marker out of the image
    frame without changing the layout of any existing image. */
 :is(.dish-card, .cookbook-dish-card, .dish-grid-card) { position: relative; }
