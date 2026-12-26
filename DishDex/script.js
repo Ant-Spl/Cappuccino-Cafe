@@ -855,7 +855,6 @@ async function main() {
     await loadDishDexUiLanguage(currentLanguage);
     setupNavigation();
     setupDataActions();
-    setupClassicDishTooltip();
     setupIngredientIconTooltips();
     setupDishCalculator();
     setupCafeQuiz();
@@ -6112,71 +6111,14 @@ function isClassicDish(record) {
 
 function classicDishBadgeHtml(record) {
   if (!isClassicDish(record)) return '';
-  const label = escapeHtml(t('classicDishTooltip'));
-  return `<button type="button" class="classic-dish-badge" data-classic-dish-badge aria-label="${label}" aria-expanded="false">?</button>`;
+  // A single, decorative OG ribbon replaces the floating question-mark button.
+  // The title is a native hover hint; there is no extra popup or click target.
+  return '<abbr class="classic-dish-ribbon" title="Original Goodgame Café dish">OG</abbr>';
 }
 
 function dishNameWithClassicBadgeHtml(record) {
   // Keep titles free of decorations: the classic badge lives inside the image frame.
   return escapeHtml(record.dishName);
-}
-
-function setupClassicDishTooltip() {
-  const tooltip = document.createElement('div');
-  tooltip.id = 'classicDishTooltip';
-  tooltip.className = 'classic-dish-tooltip hidden';
-  tooltip.setAttribute('role', 'tooltip');
-  document.body.appendChild(tooltip);
-  let activeBadge = null;
-  let pinned = false;
-
-  const close = () => {
-    if (activeBadge) activeBadge.setAttribute('aria-expanded', 'false');
-    activeBadge = null;
-    pinned = false;
-    tooltip.classList.add('hidden');
-  };
-  const show = (badge, lock = false) => {
-    if (activeBadge && activeBadge !== badge) activeBadge.setAttribute('aria-expanded', 'false');
-    activeBadge = badge;
-    pinned = lock;
-    tooltip.textContent = t('classicDishTooltip');
-    tooltip.classList.remove('hidden');
-    badge.setAttribute('aria-expanded', 'true');
-    const rect = badge.getBoundingClientRect();
-    const bubble = tooltip.getBoundingClientRect();
-    const left = Math.max(8, Math.min(window.innerWidth - bubble.width - 8, rect.left + rect.width / 2 - bubble.width / 2));
-    const above = rect.top - bubble.height - 10;
-    tooltip.style.left = `${left}px`;
-    tooltip.style.top = `${above >= 8 ? above : Math.min(window.innerHeight - bubble.height - 8, rect.bottom + 10)}px`;
-  };
-
-  document.addEventListener('pointerover', event => {
-    const badge = event.target.closest?.('[data-classic-dish-badge]');
-    if (badge && !pinned) show(badge);
-  });
-  document.addEventListener('pointerout', event => {
-    const badge = event.target.closest?.('[data-classic-dish-badge]');
-    if (badge && activeBadge === badge && !pinned && !badge.contains(event.relatedTarget)) close();
-  });
-  document.addEventListener('focusin', event => {
-    const badge = event.target.closest?.('[data-classic-dish-badge]');
-    if (badge && !pinned) show(badge);
-  });
-  document.addEventListener('focusout', event => {
-    if (activeBadge && event.target === activeBadge && !pinned) close();
-  });
-  document.addEventListener('click', event => {
-    const badge = event.target.closest?.('[data-classic-dish-badge]');
-    if (!badge) { if (pinned) close(); return; }
-    if (activeBadge === badge && pinned) close();
-    else show(badge, true);
-  });
-  document.addEventListener('keydown', event => {
-    if (event.key === 'Escape' && activeBadge) close();
-  });
-  window.addEventListener('scroll', () => { if (activeBadge) close(); }, true);
-  window.addEventListener('resize', () => { if (activeBadge) close(); });
 }
 
 function fullDishNameHtml(record) {

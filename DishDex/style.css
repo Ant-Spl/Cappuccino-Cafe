@@ -4257,7 +4257,8 @@ body.dark-theme .coop-suggestion-card .coop-rate-tooltip {background:#f5e2bc; co
 .mastery-progress-group .mastery-completion-header { margin-bottom: 7px; }
 .exclusive-mastery-progress-fill { background: linear-gradient(90deg, #901728 0%, #cc3341 52%, #f17b74 100%); }
 .holiday-mastery-progress { margin-top: 15px; padding-top: 13px; }
-/* Classic dish marker is anchored to its picture, never to wrapping title text. */
+/* An OG ribbon sits in the outer card corner, never over the dish illustration.
+   In table views (no card), it stays at the image frame's upper-right corner. */
 .dish-image-frame {
   position: relative;
   display: inline-flex;
@@ -4268,7 +4269,7 @@ body.dark-theme .coop-suggestion-card .coop-rate-tooltip {background:#f5e2bc; co
   flex: 0 0 58px;
   vertical-align: middle;
 }
-.classic-dish-badge {
+.classic-dish-ribbon {
   position: absolute;
   top: 0;
   right: 0;
@@ -4276,32 +4277,39 @@ body.dark-theme .coop-suggestion-card .coop-rate-tooltip {background:#f5e2bc; co
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 21px;
-  height: 21px;
-  padding: 0;
-  border: 1px solid #d4ad72;
-  border-radius: 50%;
-  background: #3b291e;
-  font-size: 13px;
-  font-weight: 900;
-  line-height: 1;
-  cursor: help;
-  color: #fff5df;
-  box-shadow: 0 1px 4px #0006;
+  min-width: 27px;
+  height: 19px;
+  padding: 2px 6px;
+  box-sizing: border-box;
+  border: 1px solid #b58a4b;
+  border-top: 0;
+  border-right: 0;
+  border-radius: 0 10px 0 7px;
+  background: #e6be78;
+  color: #392719 !important;
+  font: 900 10px/1 Nunito, sans-serif;
+  letter-spacing: .03em;
+  text-decoration: none;
+  text-transform: uppercase;
   white-space: nowrap;
+  box-shadow: 0 1px 3px rgba(35, 20, 9, .22);
+  cursor: default;
+  pointer-events: auto;
 }
-.classic-dish-badge:is(:hover, :focus-visible, [aria-expanded="true"]) { background: #715037; outline-offset: 2px; }
-.classic-dish-badge:focus-visible { outline: 2px solid #dfaf58; }
+/* Card components offer an actual corner. Lift the marker out of the image
+   frame without changing the layout of any existing image. */
+:is(.dish-card, .cookbook-dish-card, .dish-grid-card) { position: relative; }
+:is(.dish-card, .cookbook-dish-card, .dish-grid-card) .dish-image-frame { position: static; }
+:is(.dish-card, .cookbook-dish-card, .dish-grid-card) .classic-dish-ribbon {
+  top: -1px;
+  right: -1px;
+  border-radius: 0 13px 0 7px;
+}
+:is(.dish-card, .cookbook-dish-card, .dish-grid-card):has(.classic-dish-ribbon) {
+  /* Give long dish names enough clearance from the corner label. */
+  padding-right: 35px;
+}
 .manual-assignment-dish-info .dish-image-frame { width: 46px; height: 46px; flex-basis: 46px; }
-.classic-dish-tooltip {
-  position: fixed; z-index: 10000; max-width: min(270px, calc(100vw - 16px));
-  padding: 8px 11px; border: 1px solid #ddbe8a; border-radius: 10px;
-  background: #292019; color: #fff6e9; font-size: .83rem; line-height: 1.25;
-  font-weight: 700; text-align: center; box-shadow: 0 5px 18px #0004;
-  pointer-events: none;
-}
-.classic-dish-tooltip.hidden { display: none; }
-
 
 /* Café Link: keep the homepage shortcuts side-by-side without overflowing mobile. */
 .cafe-shortcut-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
