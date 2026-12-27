@@ -1054,7 +1054,7 @@ Você já pode encontrar seu prêmio no seu modo decoração!" />
 		<text id="capp_undoexp_blocked_busy" name="Um fogão, balcão com comida ou a Frosty com bebidas está na parte que seria removida. Mova ou esvazie o item primeiro!" />
 		<text id="capp_undoexp_blocked_required" name="Seu último fogão, seu último balcão ou uma geladeira necessária está na parte que seria removida. Mova primeiro!" />
 		<text id="capp_undoexp_blocked_error" name="Algo deu errado. Tente novamente ou entre em contato conosco." />
-		<text id="capp_item_artist_tooltip" name="Sprite por {0}, da nossa comunidade" />
+		<text id="capp_item_artist_tooltip" name="Sprite por {0}, da nossa comunidade!" />
 	</dialogs>
 	<error_codes>
 		<text id="achievement_error" name="Premiação" />

@@ -1063,7 +1063,7 @@
 		<text id="capp_undoexp_blocked_busy" name="A stove, counter or the Frosty with food is in the part that would be removed! Move or empty it first." />
 		<text id="capp_undoexp_blocked_required" name="Your last stove, your last counter or a fridge you need is in the part that would be removed! Move it first." />
 		<text id="capp_undoexp_blocked_error" name="Something went wrong. Please try again or contact us." />
-		<text id="capp_item_artist_tooltip" name="Sprite by {0}, from our community" />
+		<text id="capp_item_artist_tooltip" name="Sprite by {0}, from our community!" />
 	</dialogs>
 	<error_codes>
 		<text id="achievement_error" name="成就" />
