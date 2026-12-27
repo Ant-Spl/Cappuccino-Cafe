@@ -1043,6 +1043,17 @@ Você já pode encontrar seu prêmio no seu modo decoração!" />
 		<text id="dialogwin_coop_daily_remaining" name="{0}/{1} hoje" />
 		<text id="dialogwin_coop_daily_loading" name="Carregando..." />
 		<text id="dialogwin_coop_daily_tooltip" name="Começar ou entrar em uma Co-Op usa 1 ponto. Eles recarregam todo dia às 21:00 BRT!" />
+		<text id="capp_undoexp_card" name="Voltar para" />
+		<text id="capp_undoexp_free" name="Grátis" />
+		<text id="capp_undoexp_title" name="Voltar para {0}?" />
+		<text id="capp_undoexp_copy_1" name="Você vai reverter a sua expansão {0}, sem reembolso! Para ter ela de volta, custa {1} de ouro, ou {2} em cafedólares a partir do nível {3}." />
+		<text id="capp_undoexp_copy_2" name="Móveis, pisos e paredes que não couberem mais vão para o seu inventário." />
+		<text id="capp_undoexp_copy_3" name="Presets {0} não vão mais carregar até você comprar esta expansão de novo." />
+		<text id="capp_undoexp_blocked_title" name="Opa!" />
+		<text id="capp_undoexp_blocked_door" name="Sua porta está na parte que seria removida! Mova ela primeiro." />
+		<text id="capp_undoexp_blocked_busy" name="Um fogão, balcão com comida ou a Frosty com bebidas está na parte que seria removida. Mova ou esvazie o item primeiro!" />
+		<text id="capp_undoexp_blocked_required" name="Seu último fogão, seu último balcão ou uma geladeira necessária está na parte que seria removida. Mova primeiro!" />
+		<text id="capp_undoexp_blocked_error" name="Algo deu errado. Tente novamente ou entre em contato conosco." />
 	</dialogs>
 	<error_codes>
 		<text id="achievement_error" name="Premiação" />
