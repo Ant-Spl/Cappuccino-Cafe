@@ -541,6 +541,8 @@
 		<text id="cookstep_jellyfishjellypudding2" name="Roztírání želé" />
 		<text id="cookstep_ggcoffee1" name="Rozpouštění přísad" />
 		<text id="cookstep_ggcoffee2" name="Vaření kávy" />
+		<text id="cookstep_strawberrycompote1" name="Heating strawberries" />
+		<text id="cookstep_strawberrycompote2" name="Letting it cool" />
 	</cookstep>
 	<coopmission>
 		<text id="coop_desc_long_1" name="Pořádáme kurz vaření, kde se naučíš připravit ještě lepší jídlo. Chceš se zapojit?" />
@@ -2298,6 +2300,8 @@
 		<text id="preparestep_jellyfishjellypudding_cookfest" name="použiješ rychlé přísady" />
 		<text id="preparestep_ggcoffee_cookfest" name="se zamyslíš nad svou tvrdou prací" />
 		<text id="preparestep_ggcoffee_cinnamon" name="nastrouháš skořici" />
+		<text id="preparestep_strawberrycompote_strawberry" name="wash strawberries" />
+		<text id="preparestep_strawberrycompote_sugar" name="caramelize sugar" />
 		<text id="preparestep_elegantcake_cookfest" name="použiješ rychlé přísady" />
 	</preparestep>
 	<preparestep_fancy>
@@ -2645,6 +2649,7 @@
 		<text id="preparestep_toastwithjelly_eventspice" name="posypeš sezónním kořením" />
 		<text id="preparestep_jellyfishjellypudding_vanilla" name="vyškrábeš vanilku" />
 		<text id="preparestep_jellyfishjellypudding_eventspice" name="posypeš sezónním kořením" />
+		<text id="preparestep_strawberrycompote_vanilla" name="scrape out vanilla" />
 		<text id="preparestep_whitechocmousse_vanilla" name="vyškrábeš vanilku" />
 	</preparestep_fancy>
 	<recipe>
@@ -2838,6 +2843,7 @@
 		<text id="recipe_toastwithjelly" name="Toast s medúzím želé" />
 		<text id="recipe_jellyfishjellypudding" name="Pudink z medúzího želé" />
 		<text id="recipe_ggcoffee" name="GG káva" />
+		<text id="recipe_strawberrycompote" name="Strawberry Compote" />
 	</recipe>
 	<recipes_fastfood>
 		<text id="recipe_smoothiemaker_greensmoothie" name="Zelené smoothie" />
