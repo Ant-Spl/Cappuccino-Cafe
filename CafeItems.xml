@@ -741,7 +741,7 @@
 	<wod id="2295" n="Basic" g="Dish" t="Gourmetcheesedish" events="0" xp="2319" incomePerServing="1" servings="2496" duration="720" level="45" dishcategory="4" requirements="1305+6#1403+1" isCappEx="1" artist="Ant" />
 	<wod id="2296" n="Basic" g="Dish" t="Bluecheesefondue" events="0" xp="2888" incomePerServing="2" servings="1528" duration="999" level="42" dishcategory="5" requirements="1305+5#1313+1#1406+1" isCappEx="1" artist="Ant" />
 	<wod id="2217" n="Basic" g="Dish" t="Cookieplate" events="0" xp="508" incomePerServing="5" servings="485" duration="240" level="13" dishcategory="0" requirements="1337+1#1307+1#1312+1#1325+1#1409+1" isCappEx="1" artist="Ant" />
-	<wod id="1220" n="Basic" g="Dish" t="Stewedrhubarb" events="0" xp="1651" incomePerServing="4" servings="2340" duration="1080" level="13" dishcategory="0" requirements="1323+2#1325+2#1408+2" />
+	<wod id="1220" n="Basic" g="Dish" t="Stewedrhubarb" events="0" xp="1651" incomePerServing="4" servings="2340" duration="1080" level="13" dishcategory="0" requirements="1323+2#1325+2#1408+1" />
 	<wod id="2258" n="Basic" g="Dish" t="Combomeal" events="0" xp="15" incomePerServing="95" servings="25" duration="5" level="13" dishcategory="5" requirements="1312+1#1316+1#1305+1#1322+1#1317+2#1402+1" isCappEx="1" artist="Ant" />
 	<wod id="2218" n="Basic" g="Dish" t="Onionsoup" events="0" xp="137" incomePerServing="10" servings="145" duration="60" level="14" dishcategory="2" requirements="1305+1#1313+1#1318+1#1402+1" isCappEx="1" artist="Ant" />
 	<wod id="1213" n="Basic" g="Dish" t="Cheesefondue" events="0" xp="1315" incomePerServing="1" servings="1560" duration="720" level="14" dishcategory="4" requirements="1305+1#1313+1#1312+1#1402+1" />
@@ -785,7 +785,7 @@
 	<wod id="2285" n="Basic" g="Dish" t="Strawberrysalad" events="0" xp="29" incomePerServing="13" servings="73" duration="10" level="26" dishcategory="3" requirements="1328+2#1314+1#1317+1#1401+1" isCappEx="1" artist="Ant" />
 	<wod id="1225" n="Basic" g="Dish" t="Sushi" events="0" xp="2153" incomePerServing="1" servings="2000" duration="960" level="27" dishcategory="5" requirements="1405+1#1324+1#1329+1#1309+1" />
 	<wod id="2245" n="Basic" g="Dish" t="Dorayaki" events="0" xp="44" incomePerServing="39" servings="50" duration="15" level="27" dishcategory="0" requirements="1312+1#1311+1#1303+1#1325+1#1408+1" isCappEx="1" artist="Ant" />
-	<wod id="1240" n="Basic" g="Dish" t="Redberrycompote" events="0" xp="1649" incomePerServing="6" servings="1400" duration="660" level="28" dishcategory="0" requirements="1325+2#1339+2#1328+2#1323+2#1408+2" />
+	<wod id="1240" n="Basic" g="Dish" t="Redberrycompote" events="0" xp="1649" incomePerServing="6" servings="1400" duration="660" level="28" dishcategory="0" requirements="1325+2#1339+2#1328+2#1323+2#1408+1" />
 	<wod id="2250" n="Basic" g="Dish" t="Butterchicken" events="0" xp="345" incomePerServing="12" servings="278" duration="120" level="28" dishcategory="1" requirements="1327+1#1306+1#1308+1#1337+1#1349+1#1403+1" isCappEx="1" artist="Ant" />
 	<wod id="1226" n="Basic" g="Dish" t="Chocolatecake" events="0" xp="2030" incomePerServing="1" servings="1500" duration="840" level="29" dishcategory="0" requirements="1312+1#1307+1#1308+1#1311+1#1408+1" />
 	<wod id="2249" n="Basic" g="Dish" t="Bakedalaska" events="0" xp="2598" incomePerServing="1" servings="2295" duration="1200" level="29" dishcategory="0" requirements="1308+1#1311+1#1325+1#1408+1" isCappEx="1" artist="Ant" />
@@ -831,7 +831,7 @@
 	<wod id="2269" n="Basic" g="Dish" t="Potatosoup" events="0" xp="2907" incomePerServing="2" servings="1892" duration="900" level="48" dishcategory="2" requirements="1322+3#1318+1#1304+1#1308+1#1338+1#1402+1" isCappEx="1" artist="Ant" />
 	<wod id="1244" n="Basic" g="Dish" t="Chickenburger" events="0" xp="570" incomePerServing="6" servings="325" duration="150" level="49" dishcategory="5" requirements="1306+1#1309+1#1312+1#1327+1#1402+1" />
 	<wod id="2286" n="Basic" g="Dish" t="Fishnoodlesalad" events="0" xp="908" incomePerServing="5" servings="598" duration="240" level="50" dishcategory="3" requirements="1329+1#1317+1#1319+1#1313+1#1403+1" isCappEx="1" artist="Ant" />
-	<wod id="1239" n="Basic" g="Dish" t="Cherrycompote" events="0" xp="1347" incomePerServing="4" servings="800" duration="360" level="51" dishcategory="0" requirements="1325+2#1339+2#1408+2" />
+	<wod id="1239" n="Basic" g="Dish" t="Cherrycompote" events="0" xp="1347" incomePerServing="4" servings="800" duration="360" level="51" dishcategory="0" requirements="1325+2#1339+2#1408+1" />
 	<wod id="1246" n="Basic" g="Dish" t="Chiliconcarne" events="0" xp="2578" incomePerServing="1" servings="1600" duration="720" level="53" dishcategory="1" requirements="1301+1#1303+1#1316+1#1318+1#1327+1#1402+1" />
 	<wod id="1253" n="Basic" g="Dish" t="Marblecake" events="0" xp="1076" incomePerServing="4" servings="600" duration="270" level="55" dishcategory="0" requirements="1307+1#1312+1#1325+1#1337+1#1408+1" />
 	<wod id="1248" n="Basic" g="Dish" t="Pizzahawaii" events="0" xp="259" incomePerServing="12" servings="130" duration="60" level="59" dishcategory="5" requirements="1301+1#1305+1#1312+1#1321+1#1327+1#1402+1" />
@@ -1228,7 +1228,12 @@
 	<wod id="2333" n="Basic" g="Dish" t="Toastwithjelly" events="0" xp="3312" incomePerServing="1" servings="1560" duration="900" level="58" dishcategory="5" requirements="1312+3#1328+3#1408+1" isCappEx="1" artist="Ant" />
 	<wod id="2334" n="Basic" g="Dish" t="Jellyfishjellypudding" events="0" xp="2773" incomePerServing="3" servings="1560" duration="720" level="59" dishcategory="0" requirements="1330+2#1325+2#1308+2#1339+2#1408+1" isCappEx="1" artist="Ant" />
 	<wod id="2335" n="Basic" g="Dish" t="Ggcoffee" events="0" xp="6181" incomePerServing="1" servings="10400" duration="899" level="129" dishcategory="0" requirements="1346+10#1409+1" isCappEx="1" artist="Ant" />
-	<wod id="2336" n="Basic" g="Dish" t="Cornonthecob" events="0" xp="5000" incomePerServing="6" servings="3300" duration="1320" level="65" dishcategory="3" requirements="1326+2#1337+2#1314+1#1406+1" isCappEx="1" artist="Ant" />
+	<wod id="2336" n="Basic" g="Dish" t="Cornonthecob" events="0" xp="5000" incomePerServing="1" servings="3780" duration="1320" level="65" dishcategory="3" requirements="1326+5#1337+5#1314+1#1406+1" isCappEx="1" artist="Ant" />
+	<wod id="2337" n="Basic" g="Dish" t="Strawberrycompote" events="0" xp="3100" incomePerServing="1" servings="3120" duration="1500" level="25" dishcategory="0" requirements="1328+2#1325+2#1408+1" isCappEx="1" />
+	<wod id="2338" n="Basic" g="Dish" t="Veganstirfry" events="0" xp="195" incomePerServing="13" servings="159" duration="35" level="66" dishcategory="4" requirements="1338+2#1320+1#1324+1#1327+1#1402+1" isCappEx="1" artist="Ant" />
+	<wod id="2339" n="Basic" g="Dish" t="Veggielasagne" events="0" xp="850" incomePerServing="4" servings="494" duration="180" level="67" dishcategory="4" requirements="1305+2#1310+2#1319+2#1327+2#1401+1" isCappEx="1" artist="Ant" />
+	<wod id="2340" n="Basic" g="Dish" t="Trifle" events="0" xp="1350" incomePerServing="3" servings="737" duration="300" level="68" dishcategory="0" requirements="1331+1#1308+1#1328+1#1325+1#1408+1" isCappEx="1" artist="Ant" />
+	<wod id="2341" n="Basic" g="Dish" t="Chickensalad" events="0" xp="2350" incomePerServing="2" servings="1404" duration="540" level="69" dishcategory="3" requirements="1306+2#1314+2#1318+2#1327+2#1402+1" isCappEx="1" artist="Ant" />
 	<wod id="4259" n="Basic" g="Table" t="Springwickerpink" walkable="0" rotatetype="1" cash="5000" gold="0" friends="0" goldNoFriends="0" releaseDate="1796007600" world="0" events="0" xp="0" level="10" isCappEx="1" />
 	<wod id="4260" n="Static" g="Tile" t="Xmasgreen" walkable="1" rotatetype="1" cash="1500" gold="0" friends="0" goldNoFriends="0" releaseDate="1796180400" world="0" events="3" xp="0" level="1" isCappEx="1" />
 	<wod id="4261" n="Basic" g="Table" t="Xmasgreen2" walkable="0" rotatetype="1" cash="8000" gold="0" friends="0" goldNoFriends="0" releaseDate="1796180400" world="0" events="3" xp="0" level="1" isCappEx="1" />

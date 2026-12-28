@@ -278,7 +278,7 @@ Se você estocá-la, as porções existentes serão perdidas!" />
 		<text id="cookstep_cakewithtoy1" name="Misturando ingredientes" />
 		<text id="cookstep_cakewithtoy2" name="Pedindo brinquedos" />
 		<text id="cookstep_goldencake1" name="Misturando massa dourada" />
-		<text id="cookstep_goldencake2" name="Se arrependendo dos gastos" />
+		<text id="cookstep_goldencake2" name="Se arrependendo" />
 		<text id="cookstep_tofusandwich1" name="Espalhando molho" />
 		<text id="cookstep_tofusandwich2" name="Montando sanduíche" />
 		<text id="cookstep_tofupizza1" name="Aquecendo molho" />
@@ -543,6 +543,8 @@ Se você estocá-la, as porções existentes serão perdidas!" />
 		<text id="cookstep_jellyfishjellypudding2" name="Espalhando geleia" />
 		<text id="cookstep_ggcoffee1" name="Derretendo ingredientes" />
 		<text id="cookstep_ggcoffee2" name="Preparando café" />
+		<text id="cookstep_strawberrycompote1" name="Aquecendo morangos" />
+		<text id="cookstep_strawberrycompote2" name="Deixando esfriar" />
 	</cookstep>
 	<coopmission>
 		<text id="coop_desc_long_1" name="Nós oferemos um curso de culinária para aperfeiçoar alguns pratos. Você gostaria de participar?" />
@@ -2315,6 +2317,8 @@ O mais novo e super rápido prato no seu livro de receitas!" />
 		<text id="preparestep_jellyfishjellypudding_cookfest" name="usar ingredientes rápidos" />
 		<text id="preparestep_ggcoffee_cookfest" name="pensar na sua jornada" />
 		<text id="preparestep_ggcoffee_cinnamon" name="ralar canela" />
+		<text id="preparestep_strawberrycompote_strawberry" name="lavar morangos" />
+		<text id="preparestep_strawberrycompote_sugar" name="caramelizar açúcar" />
 	</preparestep>
 	<preparestep_fancy>
 		<text id="preparestep_duckalcitrus_cinnamon" name="moer canela" />
@@ -2367,14 +2371,14 @@ O mais novo e super rápido prato no seu livro de receitas!" />
 		<text id="preparestep_cottagepotatoes_parsley" name="picar salsinha" />
 		<text id="preparestep_bananasplit_vanilla" name="raspar baunilha" />
 		<text id="preparestep_blackforestcherrycake_vanilla" name="raspar baunilha" />
-		<text id="preparestep_pizzasalad_chili" name="picar Chili" />
-		<text id="preparestep_cheeseburger_chili" name="cortar Chili" />
+		<text id="preparestep_pizzasalad_chili" name="picar chili" />
+		<text id="preparestep_cheeseburger_chili" name="cortar chili" />
 		<text id="preparestep_cheesedish_parsley" name="picar salsinha" />
-		<text id="preparestep_cheesefondue_chili" name="cortar Chili" />
+		<text id="preparestep_cheesefondue_chili" name="cortar chili" />
 		<text id="preparestep_cherriecake_vanilla" name="raspar baunilha" />
 		<text id="preparestep_cherrycompote_vanilla" name="raspar baunilha" />
 		<text id="preparestep_chickenburger_chili" name="picar chili" />
-		<text id="preparestep_chickensalad_chili" name="cortar Chili" />
+		<text id="preparestep_chickensalad_chili" name="cortar chili" />
 		<text id="preparestep_chickensoup_parsley" name="picar salsa" />
 		<text id="preparestep_chiliconcarne_chili" name="picar chili" />
 		<text id="preparestep_chocmousse_vanilla" name="raspar baunilha" />
@@ -2387,14 +2391,14 @@ O mais novo e super rápido prato no seu livro de receitas!" />
 		<text id="preparestep_curry_coriander" name="picar coentro" />
 		<text id="preparestep_duckalorange_cinnamon" name="moer canela" />
 		<text id="preparestep_easterdish_vanilla" name="raspar baunilha" />
-		<text id="preparestep_englishbreakfast_chili" name="cortar Chili" />
+		<text id="preparestep_englishbreakfast_chili" name="cortar chili" />
 		<text id="preparestep_fishandchips_parsley" name="picar salsinha" />
 		<text id="preparestep_friedpotatoes_rosemary" name="picar alecrim" />
 		<text id="preparestep_fruitpudding_cinnamon" name="moer canela" />
 		<text id="preparestep_fruitsalad_vanilla" name="raspar baunilha" />
 		<text id="preparestep_gardensalad_parsley" name="picar salsinha" />
 		<text id="preparestep_greensalad_parsley" name="picar salsinha" />
-		<text id="preparestep_gumbo_chili" name="cortar Chili" />
+		<text id="preparestep_gumbo_chili" name="cortar chili" />
 		<text id="preparestep_hamburger_chili" name="cortar chili" />
 		<text id="preparestep_hotcherrywaffles_vanilla" name="raspar baunilha" />
 		<text id="preparestep_jamspongepudding_vanilla" name="raspar baunilha" />
@@ -2402,19 +2406,19 @@ O mais novo e super rápido prato no seu livro de receitas!" />
 		<text id="preparestep_macncheese_nutmeg" name="ralar noz moscada" />
 		<text id="preparestep_maplepancakes_vanilla" name="raspar baunilha" />
 		<text id="preparestep_marblecake_vanilla" name="raspar baunilha" />
-		<text id="preparestep_mexicansalad_chili" name="cortar Chili" />
+		<text id="preparestep_mexicansalad_chili" name="cortar chili" />
 		<text id="preparestep_minestrone_basil" name="pegar folhas de manjericão" />
 		<text id="preparestep_mixedsalad_parsley" name="picar salsinha" />
-		<text id="preparestep_nasigoreng_chili" name="cortar Chili" />
+		<text id="preparestep_nasigoreng_chili" name="cortar chili" />
 		<text id="preparestep_newyorkcheesecake_vanilla" name="raspar baunilha" />
 		<text id="preparestep_noodlesalad_parsley" name="picar salsinha" />
 		<text id="preparestep_goldenomelette_nutmeg" name="ralar noz moscada" />
 		<text id="preparestep_omelette_chili" name="picar chili" />
-		<text id="preparestep_onionsoup_chili" name="cortar Chili" />
+		<text id="preparestep_onionsoup_chili" name="cortar chili" />
 		<text id="preparestep_peasoup_parsley" name="picar salsinha" />
 		<text id="preparestep_pizzahawaii_chili" name="picar chili" />
 		<text id="preparestep_pizzatonno_horseradish" name="ralar raiz-forte" />
-		<text id="preparestep_pizza_chili" name="cortar Chili" />
+		<text id="preparestep_pizza_chili" name="cortar chili" />
 		<text id="preparestep_porkroastwithcrackling_rosemary" name="picar alecrim" />
 		<text id="preparestep_potatosalad_parsley" name="picar salsinha" />
 		<text id="preparestep_redberrycompote_vanilla" name="raspar baunilha" />
@@ -2423,22 +2427,22 @@ O mais novo e super rápido prato no seu livro de receitas!" />
 		<text id="preparestep_sandwich_parsley" name="picar salsa" />
 		<text id="preparestep_scouse_parsley" name="picar salsinha" />
 		<text id="preparestep_spagetti_basil" name="pegar folhas de manjericão" />
-		<text id="preparestep_spareribs_chili" name="cortar Chili" />
+		<text id="preparestep_spareribs_chili" name="cortar chili" />
 		<text id="preparestep_steakkidneypie_parsley" name="picar salsinha" />
 		<text id="preparestep_steak_parsley" name="picar salsinha" />
 		<text id="preparestep_stewedrhubarb_vanilla" name="raspar baunilha" />
-		<text id="preparestep_stew_chili" name="cortar Chili" />
+		<text id="preparestep_stew_chili" name="cortar chili" />
 		<text id="preparestep_strawberrycake_vanilla" name="raspar baunilha" />
 		<text id="preparestep_strawberrymousse_vanilla" name="raspar baunilha" />
 		<text id="preparestep_stuffedpeppers_parsley" name="picar salsinha" />
 		<text id="preparestep_sundayfeast_rosemary" name="picar alecrim" />
 		<text id="preparestep_sushi_horseradish" name="ralar raiz forte" />
 		<text id="preparestep_toadinhole_rosemary" name="picar alecrim" />
-		<text id="preparestep_toast_chili" name="cortar Chili" />
+		<text id="preparestep_toast_chili" name="cortar chili" />
 		<text id="preparestep_tofuburger_chili" name="picar chili" />
 		<text id="preparestep_tomatosoup_basil" name="pegar folhas de manjericão" />
 		<text id="preparestep_trifle_vanilla" name="raspar baunilha" />
-		<text id="preparestep_veganstirfry_chili" name="cortar Chili" />
+		<text id="preparestep_veganstirfry_chili" name="cortar chili" />
 		<text id="preparestep_vegetablesoup_basil" name="pegar folhas de manjericão" />
 		<text id="preparestep_veggiecurry_coriander" name="picar coentro" />
 		<text id="preparestep_veggielasagne_basil" name="pegar folhas de manjericão" />
@@ -2646,7 +2650,7 @@ O mais novo e super rápido prato no seu livro de receitas!" />
 		<text id="preparestep_leolavacake_eventspice" name="espalhar tempero de evento" />
 		<text id="preparestep_chocolatemilkshake_vanilla" name="adicionar extrato de baunilha" />
 		<text id="preparestep_chocolatemilkshake_eventspice" name="espalhar tempero de evento" />
-		<text id="preparestep_beefstew_chili" name="cortar Chili" />
+		<text id="preparestep_beefstew_chili" name="cortar chili" />
 		<text id="preparestep_beefstew_eventspice" name="espalhar tempero de evento" />
 		<text id="preparestep_gumbo_eventspice" name="espalhar tempero de evento" />
 		<text id="preparestep_coconutmilkshake_vanilla" name="adicionar extrato de baunilha" />
@@ -2661,6 +2665,7 @@ O mais novo e super rápido prato no seu livro de receitas!" />
 		<text id="preparestep_toastwithjelly_eventspice" name="espalhar tempero de evento" />
 		<text id="preparestep_jellyfishjellypudding_vanilla" name="raspar baunilha" />
 		<text id="preparestep_jellyfishjellypudding_eventspice" name="espalhar tempero de evento" />
+		<text id="preparestep_strawberrycompote_vanilla" name="raspar baunilha" />
 	</preparestep_fancy>
 	<recipe>
 		<text id="recipe_bananasplit" name="Banana Split" />
@@ -2748,7 +2753,7 @@ O mais novo e super rápido prato no seu livro de receitas!" />
 		<text id="recipe_chocolatefondue" name="Fondue de Chocolate" />
 		<text id="recipe_christmasturkey" name="Peru de Natal" />
 		<text id="recipe_cookieplate" name="Prato de Biscoitos" />
-		<text id="recipe_cornonthecob" name="Espiga de Milho" />
+		<text id="recipe_cornonthecob" name="Milho Cozido" />
 		<text id="recipe_curry" name="Curry" />
 		<text id="recipe_duckalorange" name="Pato com Laranja" />
 		<text id="recipe_easterdish" name="Doces de Páscoa" />
@@ -2853,6 +2858,7 @@ O mais novo e super rápido prato no seu livro de receitas!" />
 		<text id="recipe_toastwithjelly" name="Torrada c/ G. de Água Viva" />
 		<text id="recipe_jellyfishjellypudding" name="Pudim c/ G. de Água Viva" />
 		<text id="recipe_ggcoffee" name="GG Café" />
+		<text id="recipe_strawberrycompote" name="Compota de Morango" />
 	</recipe>
 	<recipes_fastfood>
 		<text id="recipe_smoothiemaker_greensmoothie" name="Batida Verde" />
