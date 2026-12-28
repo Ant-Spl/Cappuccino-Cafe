@@ -541,6 +541,8 @@
 		<text id="cookstep_jellyfishjellypudding2" name="spreading jelly" />
 		<text id="cookstep_ggcoffee1" name="Melting ingredients" />
 		<text id="cookstep_ggcoffee2" name="Brewing coffee" />
+		<text id="cookstep_strawberrycompote1" name="Heating strawberries" />
+		<text id="cookstep_strawberrycompote2" name="Letting it cool" />
 		<text id="cookstep_feijoada1" name="Préparer les morceaux de porc" />
 		<text id="cookstep_feijoada2" name="Préparer les tranches d’orange" />
 		<text id="cookstep_spanishomelette1" name="Battre les œufs" />
@@ -2302,6 +2304,8 @@
 		<text id="preparestep_jellyfishjellypudding_cookfest" name="use fast ingredients" />
 		<text id="preparestep_ggcoffee_cookfest" name="think about your hard work" />
 		<text id="preparestep_ggcoffee_cinnamon" name="grate cinnamon" />
+		<text id="preparestep_strawberrycompote_strawberry" name="wash strawberries" />
+		<text id="preparestep_strawberrycompote_sugar" name="caramelize sugar" />
 		<text id="preparestep_elegantcake_cookfest" name="use fast ingredients" />
 		<text id="preparestep_feijoada_coriander" name="Ajouter de la coriandre" />
 	</preparestep>
@@ -2650,6 +2654,7 @@
 		<text id="preparestep_toastwithjelly_eventspice" name="spread event spice" />
 		<text id="preparestep_jellyfishjellypudding_vanilla" name="scrape out vanilla" />
 		<text id="preparestep_jellyfishjellypudding_eventspice" name="spread event spice" />
+		<text id="preparestep_strawberrycompote_vanilla" name="scrape out vanilla" />
 		<text id="preparestep_pizzasalad_chili" name="Couper le chili" />
 	</preparestep_fancy>
 	<recipe>
@@ -2843,6 +2848,7 @@
 		<text id="recipe_toastwithjelly" name="Toast with J. Jelly" />
 		<text id="recipe_jellyfishjellypudding" name="Jellyfish J. Pudding" />
 		<text id="recipe_ggcoffee" name="GG Coffee" />
+		<text id="recipe_strawberrycompote" name="Strawberry Compote" />
 	</recipe>
 	<recipes_fastfood>
 		<text id="recipe_smoothiemaker_greensmoothie" name="Smoothie vert" />

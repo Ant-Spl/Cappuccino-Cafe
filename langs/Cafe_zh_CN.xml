@@ -544,6 +544,8 @@
 		<text id="cookstep_jellyfishjellypudding2" name="spreading jelly" />
 		<text id="cookstep_ggcoffee1" name="Melting ingredients" />
 		<text id="cookstep_ggcoffee2" name="Brewing coffee" />
+		<text id="cookstep_strawberrycompote1" name="Heating strawberries" />
+		<text id="cookstep_strawberrycompote2" name="Letting it cool" />
 	</cookstep>
 	<coopmission>
 		<text id="coop_desc_long_1" name="我们正筹备开设一个厨师课程来让我们的菜式更加完美。您想来加入么？" />
@@ -2327,6 +2329,8 @@
 		<text id="preparestep_jellyfishjellypudding_cookfest" name="use fast ingredients" />
 		<text id="preparestep_ggcoffee_cookfest" name="think about your hard work" />
 		<text id="preparestep_ggcoffee_cinnamon" name="grate cinnamon" />
+		<text id="preparestep_strawberrycompote_strawberry" name="wash strawberries" />
+		<text id="preparestep_strawberrycompote_sugar" name="caramelize sugar" />
 		<text id="preparestep_elegantcake_cookfest" name="use fast ingredients" />
 	</preparestep>
 	<preparestep_fancy>
@@ -2674,6 +2678,7 @@
 		<text id="preparestep_toastwithjelly_eventspice" name="spread event spice" />
 		<text id="preparestep_jellyfishjellypudding_vanilla" name="scrape out vanilla" />
 		<text id="preparestep_jellyfishjellypudding_eventspice" name="spread event spice" />
+		<text id="preparestep_strawberrycompote_vanilla" name="scrape out vanilla" />
 		<text id="preparestep_whitechocmousse_vanilla" name="刮香草夹" />
 	</preparestep_fancy>
 	<recipe>
@@ -2867,6 +2872,7 @@
 		<text id="recipe_toastwithjelly" name="Toast with J. Jelly" />
 		<text id="recipe_jellyfishjellypudding" name="Jellyfish J. Pudding" />
 		<text id="recipe_ggcoffee" name="GG Coffee" />
+		<text id="recipe_strawberrycompote" name="Strawberry Compote" />
 	</recipe>
 	<recipes_fastfood>
 		<text id="recipe_smoothiemaker_greensmoothie" name="绿色 Smoothie" />
