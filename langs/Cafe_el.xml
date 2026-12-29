@@ -1077,6 +1077,19 @@
 		<text id="capp_undoexp_blocked_required" name="Your last stove, your last counter or a fridge you need is in the part that would be removed! Move it first." />
 		<text id="capp_undoexp_blocked_error" name="Something went wrong. Please try again or contact us." />
 		<text id="capp_item_artist_tooltip" name="Sprite by {0}, from our community!" />
+		<text id="capp_findcafe_ad" name="Help wanted!" />
+		<text id="capp_findcafe_strip" name="Job" />
+		<text id="capp_findcafe_find" name="Find a café" />
+		<text id="capp_findcafe_searching" name="Looking for a café…" />
+		<text id="capp_findcafe_stop" name="Stop" />
+		<text id="capp_findcafe_found" name="Café found!" />
+		<text id="capp_findcafe_found_copy" name="needs a hand in the café!" />
+		<text id="capp_findcafe_go" name="Let&apos;s go! ({0})" />
+		<text id="capp_findcafe_no" name="Not now" />
+		<text id="capp_findcafe_own" name="Let notice board players work here without asking me" />
+		<text id="capp_findcafe_help" name="Nobody else is in the marketplace and you&apos;d like to work? We&apos;re hiring for cafés whose Chefs made them available, even while they&apos;re offline. Why not try it out? You can still request jobs in the marketplace as usual if you prefer!" />
+		<text id="capp_findcafe_none" name="No café found" />
+		<text id="capp_findcafe_none_copy" name="Nobody needs a hand right now. Try again in a bit!" />
 	</dialogs>
 	<error_codes>
 		<text id="achievement_error" name="Επίτευγμα" />
