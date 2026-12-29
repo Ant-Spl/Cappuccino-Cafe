@@ -427,6 +427,7 @@
 	<wod id="9541" n="Basic" g="Deco" t="Christmastreespecial" walkable="0" rotatetype="0" />
 	<wod id="9542" n="Basic" g="Wallobject" t="Modernart" cash="9999999" gold="0" friends="0" goldNoFriends="0" releaseDate="1797994800" world="0" events="0" xp="0" level="9" isCappEx="1" />
 	<wod id="9543" n="Basic" g="Wallobject" t="Chefontheshelf" cash="0" gold="5" friends="0" goldNoFriends="0" releaseDate="1797994800" world="0" events="3" xp="0" level="1" isCappEx="1" />
+	<wod id="9544" n="Basic" g="Wallobject" t="Cappartgolden" cash="98999" gold="0" friends="0" goldNoFriends="0" releaseDate="1798329600" world="0" events="0" xp="0" level="10" isCappEx="1" />
 	<wod id="1" n="Static" g="Tile" t="Stonemediumgrey" walkable="1" rotatetype="0" cash="20" gold="0" friends="0" goldNoFriends="0" releaseDate="0" world="0" events="0" xp="0" level="0" />
 	<wod id="2" n="Static" g="Tile" t="Wooddarkbrown" walkable="1" rotatetype="0" cash="20" gold="0" friends="0" goldNoFriends="0" releaseDate="0" world="0" events="0" xp="0" level="1" />
 	<wod id="3" n="Static" g="Tile" t="Blank" walkable="1" rotatetype="0" />
@@ -1230,10 +1231,10 @@
 	<wod id="2335" n="Basic" g="Dish" t="Ggcoffee" events="0" xp="6181" incomePerServing="1" servings="10400" duration="899" level="129" dishcategory="0" requirements="1346+10#1409+1" isCappEx="1" artist="Ant" />
 	<wod id="2336" n="Basic" g="Dish" t="Cornonthecob" events="0" xp="5000" incomePerServing="1" servings="3780" duration="1320" level="65" dishcategory="3" requirements="1326+5#1337+5#1314+1#1406+1" isCappEx="1" artist="Ant" />
 	<wod id="2337" n="Basic" g="Dish" t="Strawberrycompote" events="0" xp="3100" incomePerServing="1" servings="3120" duration="1500" level="25" dishcategory="0" requirements="1328+2#1325+2#1408+1" isCappEx="1" />
-	<wod id="2338" n="Basic" g="Dish" t="Veganstirfry" events="0" xp="195" incomePerServing="13" servings="159" duration="35" level="66" dishcategory="4" requirements="1338+2#1320+1#1324+1#1327+1#1402+1" isCappEx="1" artist="Ant" />
-	<wod id="2339" n="Basic" g="Dish" t="Veggielasagne" events="0" xp="850" incomePerServing="4" servings="494" duration="180" level="67" dishcategory="4" requirements="1305+2#1310+2#1319+2#1327+2#1401+1" isCappEx="1" artist="Ant" />
-	<wod id="2340" n="Basic" g="Dish" t="Trifle" events="0" xp="1350" incomePerServing="3" servings="737" duration="300" level="68" dishcategory="0" requirements="1331+1#1308+1#1328+1#1325+1#1408+1" isCappEx="1" artist="Ant" />
-	<wod id="2341" n="Basic" g="Dish" t="Chickensalad" events="0" xp="2350" incomePerServing="2" servings="1404" duration="540" level="69" dishcategory="3" requirements="1306+2#1314+2#1318+2#1327+2#1402+1" isCappEx="1" artist="Ant" />
+	<wod id="2338" n="Basic" g="Dish" t="Veganstirfry" events="0" xp="155" incomePerServing="13" servings="159" duration="35" level="66" dishcategory="4" requirements="1338+2#1320+1#1324+1#1327+1#1402+1" isCappEx="1" artist="Ant" />
+	<wod id="2339" n="Basic" g="Dish" t="Veggielasagne" events="0" xp="750" incomePerServing="4" servings="494" duration="180" level="67" dishcategory="4" requirements="1305+2#1310+2#1319+2#1327+2#1401+1" isCappEx="1" artist="Ant" />
+	<wod id="2340" n="Basic" g="Dish" t="Trifle" events="0" xp="1200" incomePerServing="3" servings="737" duration="300" level="68" dishcategory="0" requirements="1331+1#1308+1#1328+1#1325+1#1408+1" isCappEx="1" artist="Ant" />
+	<wod id="2341" n="Basic" g="Dish" t="Chickensalad" events="0" xp="2100" incomePerServing="2" servings="1404" duration="540" level="69" dishcategory="3" requirements="1306+2#1314+2#1318+2#1327+2#1402+1" isCappEx="1" artist="Ant" />
 	<wod id="4259" n="Basic" g="Table" t="Springwickerpink" walkable="0" rotatetype="1" cash="5000" gold="0" friends="0" goldNoFriends="0" releaseDate="1796007600" world="0" events="0" xp="0" level="10" isCappEx="1" />
 	<wod id="4260" n="Static" g="Tile" t="Xmasgreen" walkable="1" rotatetype="1" cash="1500" gold="0" friends="0" goldNoFriends="0" releaseDate="1796180400" world="0" events="3" xp="0" level="1" isCappEx="1" />
 	<wod id="4261" n="Basic" g="Table" t="Xmasgreen2" walkable="0" rotatetype="1" cash="8000" gold="0" friends="0" goldNoFriends="0" releaseDate="1796180400" world="0" events="3" xp="0" level="1" isCappEx="1" />
