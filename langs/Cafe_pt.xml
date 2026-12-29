@@ -1057,6 +1057,19 @@ Você já pode encontrar seu prêmio no seu modo decoração!" />
 		<text id="capp_undoexp_blocked_required" name="Seu último fogão, seu último balcão ou uma geladeira necessária está na parte que seria removida. Mova primeiro!" />
 		<text id="capp_undoexp_blocked_error" name="Algo deu errado. Tente novamente ou entre em contato conosco." />
 		<text id="capp_item_artist_tooltip" name="Sprite por {0}, da nossa comunidade!" />
+		<text id="capp_findcafe_ad" name="Precisa-se de funcionários(as)!" />
+		<text id="capp_findcafe_strip" name="Trab" />
+		<text id="capp_findcafe_find" name="Achar trabalho" />
+		<text id="capp_findcafe_searching" name="Procurando por trabalho…" />
+		<text id="capp_findcafe_stop" name="Parar" />
+		<text id="capp_findcafe_found" name="Trabalho encontrado!" />
+		<text id="capp_findcafe_found_copy" name="precisa de uma ajuda no Café!" />
+		<text id="capp_findcafe_go" name="Vamos! ({0})" />
+		<text id="capp_findcafe_no" name="Cancelar" />
+		<text id="capp_findcafe_own" name="Aceitar trabalho de jogadores aleatórios automaticamente" />
+		<text id="capp_findcafe_help" name="Não tem ninguém no Mercado e você gostaria de trabalhar? Estamos contratando em nome dos Chefs que se cadastraram aqui, mesmo se eles estiverem offline. Por que não tentar? Você ainda pode buscar trabalho do modo tradicional se quiser!" />
+		<text id="capp_findcafe_none" name="Nenhum trabalho encontrado" />
+		<text id="capp_findcafe_none_copy" name="Ninguém precisa de ajuda agora. Tente novamente mais tarde!" />
 	</dialogs>
 	<error_codes>
 		<text id="achievement_error" name="Premiação" />
