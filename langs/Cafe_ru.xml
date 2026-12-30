@@ -423,8 +423,8 @@
 		<text id="cookstep_sundayfeast2" name="Поджаривается мясо" />
 		<text id="cookstep_sushi1" name="Продукты распределяются" />
 		<text id="cookstep_sushi2" name="Заворачивается" />
-		<text id="cookstep_toadinhole1" name="Тесто замешивается" />
-		<text id="cookstep_toadinhole2" name="Печётся" />
+		<text id="cookstep_toadinahole1" name="Тесто замешивается" />
+		<text id="cookstep_toadinahole2" name="Печётся" />
 		<text id="cookstep_toast1" name="Намазывается тост" />
 		<text id="cookstep_toast2" name="Поджаривается тост" />
 		<text id="cookstep_tofuburger1" name="Тофубургер жарится" />
@@ -543,6 +543,12 @@
 		<text id="cookstep_ggcoffee2" name="Brewing coffee" />
 		<text id="cookstep_strawberrycompote1" name="Heating strawberries" />
 		<text id="cookstep_strawberrycompote2" name="Letting it cool" />
+		<text id="cookstep_taurustacos1" name="Frying meat" />
+		<text id="cookstep_taurustacos2" name="Seasoning meat" />
+		<text id="cookstep_deviledeggs1" name="Heating water" />
+		<text id="cookstep_deviledeggs2" name="Boiling eggs" />
+		<text id="cookstep_extravagantdeviledeggs1" name="Heating water" />
+		<text id="cookstep_extravagantdeviledeggs2" name="Boiling eggs" />
 	</cookstep>
 	<coopmission>
 		<text id="coop_desc_long_1" name="Мы начинаем кулинарный урок, чтобы отточить мастерство приготовления основных блюд. Хотите присоединиться?" />
@@ -1899,7 +1905,7 @@
 		<text id="preparestep_spareribs_onion" name="Порезать лук" />
 		<text id="preparestep_spareribs_tomato" name="Размолоть помидоры" />
 		<text id="preparestep_steakkidneypie_flour" name="Просеять муку" />
-		<text id="preparestep_steakkidneypie_kidney" name="Разделать почки" />
+		<text id="preparestep_steakkidneypie_mincemeat" name="cut minced meat" />
 		<text id="preparestep_steakkidneypie_meat" name="Порезать мясо" />
 		<text id="preparestep_steakkidneypie_onion" name="Порезать лук" />
 		<text id="preparestep_steak_butter" name="Добавить масла" />
@@ -1929,9 +1935,9 @@
 		<text id="preparestep_sushi_cucumber" name="Нарезать огурец" />
 		<text id="preparestep_sushi_fish" name="Порезать рыбу" />
 		<text id="preparestep_sushi_rice" name="Приготовить рис" />
-		<text id="preparestep_toadinhole_flour" name="Просеять муку" />
-		<text id="preparestep_toadinhole_onion" name="Порезать лук" />
-		<text id="preparestep_toadinhole_sausages" name="Отрезать сосисок" />
+		<text id="preparestep_toadinahole_flour" name="Просеять муку" />
+		<text id="preparestep_toadinahole_onion" name="Порезать лук" />
+		<text id="preparestep_toadinahole_sausages" name="Отрезать сосисок" />
 		<text id="preparestep_toast_cheese" name="Натереть сыр" />
 		<text id="preparestep_toast_flour" name="Просеять муку" />
 		<text id="preparestep_toast_pinapple" name="Нарезать ананас" />
@@ -2316,6 +2322,20 @@
 		<text id="preparestep_strawberrycompote_strawberry" name="wash strawberries" />
 		<text id="preparestep_strawberrycompote_sugar" name="caramelize sugar" />
 		<text id="preparestep_elegantcake_cookfest" name="use fast ingredients" />
+		<text id="preparestep_taurustacos_flour" name="make shells" />
+		<text id="preparestep_taurustacos_mincemeat" name="fry minced meat" />
+		<text id="preparestep_taurustacos_ballpepper" name="chop bell peppers" />
+		<text id="preparestep_taurustacos_tomato" name="make sauce" />
+		<text id="preparestep_taurustacos_cheese" name="grate cheese" />
+		<text id="preparestep_deviledeggs_eggs" name="boil eggs" />
+		<text id="preparestep_deviledeggs_ballpepper" name="chop bell pepper" />
+		<text id="preparestep_deviledeggs_quark" name="make filling" />
+		<text id="preparestep_deviledeggs_oil" name="heat oil" />
+		<text id="preparestep_extravagantdeviledeggs_goldeneggs" name="boil golden eggs" />
+		<text id="preparestep_extravagantdeviledeggs_ballpepper" name="chop bell pepper finely" />
+		<text id="preparestep_extravagantdeviledeggs_quark" name="make fine filling" />
+		<text id="preparestep_extravagantdeviledeggs_orange" name="slice oranges" />
+		<text id="preparestep_extravagantdeviledeggs_oil" name="heat oil" />
 	</preparestep>
 	<preparestep_fancy>
 		<text id="preparestep_duckalcitrus_cinnamon" name="Посыпать корицей" />
@@ -2435,7 +2455,7 @@
 		<text id="preparestep_stuffedpeppers_parsley" name="Порезать петрушку" />
 		<text id="preparestep_sundayfeast_rosemary" name="Порезать розмарин" />
 		<text id="preparestep_sushi_horseradish" name="Натереть корень хрена" />
-		<text id="preparestep_toadinhole_rosemary" name="Порезать розмарин" />
+		<text id="preparestep_toadinahole_rosemary" name="Порезать розмарин" />
 		<text id="preparestep_toast_chili" name="Нарезать перчик" />
 		<text id="preparestep_tofuburger_chili" name="Настрогать перчик" />
 		<text id="preparestep_tomatosoup_basil" name="Нарвать базилик" />
@@ -2664,6 +2684,9 @@
 		<text id="preparestep_jellyfishjellypudding_eventspice" name="spread event spice" />
 		<text id="preparestep_strawberrycompote_vanilla" name="scrape out vanilla" />
 		<text id="preparestep_whitechocmousse_vanilla" name="Выскоблить ваниль" />
+		<text id="preparestep_taurustacos_chili" name="chop chili" />
+		<text id="preparestep_deviledeggs_parsley" name="add parsley" />
+		<text id="preparestep_extravagantdeviledeggs_parsley" name="add parsley" />
 	</preparestep_fancy>
 	<recipe>
 		<text id="recipe_bananasplit" name="Банановый сплит" />
@@ -2857,6 +2880,9 @@
 		<text id="recipe_jellyfishjellypudding" name="Jellyfish J. Pudding" />
 		<text id="recipe_ggcoffee" name="GG Coffee" />
 		<text id="recipe_strawberrycompote" name="Strawberry Compote" />
+		<text id="recipe_taurustacos" name="Tauros Tacos" />
+		<text id="recipe_deviledeggs" name="Deviled Eggs" />
+		<text id="recipe_extravagantdeviledeggs" name="Extravagant Eggs" />
 	</recipe>
 	<recipes_fastfood>
 		<text id="recipe_smoothiemaker_greensmoothie" name="Зелёный бальзам" />

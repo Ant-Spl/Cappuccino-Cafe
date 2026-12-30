@@ -423,8 +423,8 @@
 		<text id="cookstep_sundayfeast2" name="Opékání masa do zlatova" />
 		<text id="cookstep_sushi1" name="Rozprostírání přísad" />
 		<text id="cookstep_sushi2" name="Rolování" />
-		<text id="cookstep_toadinhole1" name="Míchání těsta" />
-		<text id="cookstep_toadinhole2" name="Pečení" />
+		<text id="cookstep_toadinahole1" name="Míchání těsta" />
+		<text id="cookstep_toadinahole2" name="Pečení" />
 		<text id="cookstep_toast1" name="Obkládání toastu" />
 		<text id="cookstep_toast2" name="Opékání toastu" />
 		<text id="cookstep_tofuburger1" name="Opékání tofu" />
@@ -543,6 +543,12 @@
 		<text id="cookstep_ggcoffee2" name="Vaření kávy" />
 		<text id="cookstep_strawberrycompote1" name="Heating strawberries" />
 		<text id="cookstep_strawberrycompote2" name="Letting it cool" />
+		<text id="cookstep_taurustacos1" name="Frying meat" />
+		<text id="cookstep_taurustacos2" name="Seasoning meat" />
+		<text id="cookstep_deviledeggs1" name="Heating water" />
+		<text id="cookstep_deviledeggs2" name="Boiling eggs" />
+		<text id="cookstep_extravagantdeviledeggs1" name="Heating water" />
+		<text id="cookstep_extravagantdeviledeggs2" name="Boiling eggs" />
 	</cookstep>
 	<coopmission>
 		<text id="coop_desc_long_1" name="Pořádáme kurz vaření, kde se naučíš připravit ještě lepší jídlo. Chceš se zapojit?" />
@@ -1899,7 +1905,7 @@
 		<text id="preparestep_spareribs_onion" name="nasekáš cibuli" />
 		<text id="preparestep_spareribs_tomato" name="rozmixuješ rajčata" />
 		<text id="preparestep_steakkidneypie_flour" name="proseješ mouku" />
-		<text id="preparestep_steakkidneypie_kidney" name="nakrájíš ledvinky" />
+		<text id="preparestep_steakkidneypie_mincemeat" name="cut minced meat" />
 		<text id="preparestep_steakkidneypie_meat" name="nakrájíš maso" />
 		<text id="preparestep_steakkidneypie_onion" name="nasekáš cibuli" />
 		<text id="preparestep_steak_butter" name="přidáš máslo" />
@@ -1929,9 +1935,9 @@
 		<text id="preparestep_sushi_cucumber" name="nakrájíš okurku" />
 		<text id="preparestep_sushi_fish" name="nakrájíš rybu" />
 		<text id="preparestep_sushi_rice" name="uvaříš rýži" />
-		<text id="preparestep_toadinhole_flour" name="proseješ mouku" />
-		<text id="preparestep_toadinhole_onion" name="nasekáš cibuli" />
-		<text id="preparestep_toadinhole_sausages" name="spočítáš párky" />
+		<text id="preparestep_toadinahole_flour" name="proseješ mouku" />
+		<text id="preparestep_toadinahole_onion" name="nasekáš cibuli" />
+		<text id="preparestep_toadinahole_sausages" name="spočítáš párky" />
 		<text id="preparestep_toast_cheese" name="nastrouháš sýr" />
 		<text id="preparestep_toast_flour" name="proseješ mouku" />
 		<text id="preparestep_toast_pinapple" name="nakrájíš ananas" />
@@ -2316,6 +2322,20 @@
 		<text id="preparestep_strawberrycompote_strawberry" name="wash strawberries" />
 		<text id="preparestep_strawberrycompote_sugar" name="caramelize sugar" />
 		<text id="preparestep_elegantcake_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_taurustacos_flour" name="make shells" />
+		<text id="preparestep_taurustacos_mincemeat" name="fry minced meat" />
+		<text id="preparestep_taurustacos_ballpepper" name="chop bell peppers" />
+		<text id="preparestep_taurustacos_tomato" name="make sauce" />
+		<text id="preparestep_taurustacos_cheese" name="grate cheese" />
+		<text id="preparestep_deviledeggs_eggs" name="boil eggs" />
+		<text id="preparestep_deviledeggs_ballpepper" name="chop bell pepper" />
+		<text id="preparestep_deviledeggs_quark" name="make filling" />
+		<text id="preparestep_deviledeggs_oil" name="heat oil" />
+		<text id="preparestep_extravagantdeviledeggs_goldeneggs" name="boil golden eggs" />
+		<text id="preparestep_extravagantdeviledeggs_ballpepper" name="chop bell pepper finely" />
+		<text id="preparestep_extravagantdeviledeggs_quark" name="make fine filling" />
+		<text id="preparestep_extravagantdeviledeggs_orange" name="slice oranges" />
+		<text id="preparestep_extravagantdeviledeggs_oil" name="heat oil" />
 	</preparestep>
 	<preparestep_fancy>
 		<text id="preparestep_duckalcitrus_cinnamon" name="posypeš skořicí" />
@@ -2435,7 +2455,7 @@
 		<text id="preparestep_stuffedpeppers_parsley" name="nasekáš petrželku" />
 		<text id="preparestep_sundayfeast_rosemary" name="nasekáš rozmarýn" />
 		<text id="preparestep_sushi_horseradish" name="nastrouháš křen" />
-		<text id="preparestep_toadinhole_rosemary" name="nasekáš rozmarýn" />
+		<text id="preparestep_toadinahole_rosemary" name="nasekáš rozmarýn" />
 		<text id="preparestep_toast_chili" name="nakrájíš chilli" />
 		<text id="preparestep_tofuburger_chili" name="nasekáš chilli" />
 		<text id="preparestep_tomatosoup_basil" name="otrháš listy bazalky" />
@@ -2664,6 +2684,9 @@
 		<text id="preparestep_jellyfishjellypudding_eventspice" name="posypeš sezónním kořením" />
 		<text id="preparestep_strawberrycompote_vanilla" name="scrape out vanilla" />
 		<text id="preparestep_whitechocmousse_vanilla" name="vyškrábeš vanilku" />
+		<text id="preparestep_taurustacos_chili" name="chop chili" />
+		<text id="preparestep_deviledeggs_parsley" name="add parsley" />
+		<text id="preparestep_extravagantdeviledeggs_parsley" name="add parsley" />
 	</preparestep_fancy>
 	<recipe>
 		<text id="recipe_bananasplit" name="Banana split" />
@@ -2857,6 +2880,9 @@
 		<text id="recipe_jellyfishjellypudding" name="Pudink z medúzího želé" />
 		<text id="recipe_ggcoffee" name="GG káva" />
 		<text id="recipe_strawberrycompote" name="Strawberry Compote" />
+		<text id="recipe_taurustacos" name="Tauros Tacos" />
+		<text id="recipe_deviledeggs" name="Deviled Eggs" />
+		<text id="recipe_extravagantdeviledeggs" name="Extravagant Eggs" />
 	</recipe>
 	<recipes_fastfood>
 		<text id="recipe_smoothiemaker_greensmoothie" name="Zelené smoothie" />

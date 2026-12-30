@@ -427,8 +427,8 @@ Se você estocá-la, as porções existentes serão perdidas!" />
 		<text id="cookstep_sundayfeast2" name="Fritando carne" />
 		<text id="cookstep_sushi1" name="Recheando sushi" />
 		<text id="cookstep_sushi2" name="Enrolando" />
-		<text id="cookstep_toadinhole1" name="Misturar massa" />
-		<text id="cookstep_toadinhole2" name="Assando" />
+		<text id="cookstep_toadinahole1" name="Misturar massa" />
+		<text id="cookstep_toadinahole2" name="Assando" />
 		<text id="cookstep_toast1" name="Cobrindo torrada" />
 		<text id="cookstep_toast2" name="Fritando torrada" />
 		<text id="cookstep_tofuburger1" name="fritar hambúrguer de tofu" />
@@ -545,6 +545,12 @@ Se você estocá-la, as porções existentes serão perdidas!" />
 		<text id="cookstep_ggcoffee2" name="Preparando café" />
 		<text id="cookstep_strawberrycompote1" name="Aquecendo morangos" />
 		<text id="cookstep_strawberrycompote2" name="Deixando esfriar" />
+		<text id="cookstep_taurustacos1" name="Fritando carne" />
+		<text id="cookstep_taurustacos2" name="Temperando carne" />
+		<text id="cookstep_deviledeggs1" name="Aquecendo água" />
+		<text id="cookstep_deviledeggs2" name="Cozinhando ovos" />
+		<text id="cookstep_extravagantdeviledeggs1" name="Aquecendo água" />
+		<text id="cookstep_extravagantdeviledeggs2" name="Cozinhando ovos" />
 	</cookstep>
 	<coopmission>
 		<text id="coop_desc_long_1" name="Nós oferemos um curso de culinária para aperfeiçoar alguns pratos. Você gostaria de participar?" />
@@ -1922,7 +1928,7 @@ O mais novo e super rápido prato no seu livro de receitas!" />
 		<text id="preparestep_spareribs_onion" name="picar cebolas" />
 		<text id="preparestep_spareribs_tomato" name="triturar tomates" />
 		<text id="preparestep_steakkidneypie_flour" name="peneirar farinha" />
-		<text id="preparestep_steakkidneypie_kidney" name="cortar fígado" />
+		<text id="preparestep_steakkidneypie_mincemeat" name="cortar carne moída" />
 		<text id="preparestep_steakkidneypie_meat" name="cortar a carne" />
 		<text id="preparestep_steakkidneypie_onion" name="picar cebolas" />
 		<text id="preparestep_steak_butter" name="picar manteiga" />
@@ -1952,9 +1958,9 @@ O mais novo e super rápido prato no seu livro de receitas!" />
 		<text id="preparestep_sushi_cucumber" name="cortar pepino" />
 		<text id="preparestep_sushi_fish" name="cortar peixe" />
 		<text id="preparestep_sushi_rice" name="cozinhar arroz" />
-		<text id="preparestep_toadinhole_flour" name="peneirar farinha" />
-		<text id="preparestep_toadinhole_onion" name="picar cebolas" />
-		<text id="preparestep_toadinhole_sausages" name="contar salsichas" />
+		<text id="preparestep_toadinahole_flour" name="peneirar farinha" />
+		<text id="preparestep_toadinahole_onion" name="picar cebolas" />
+		<text id="preparestep_toadinahole_sausages" name="contar salsichas" />
 		<text id="preparestep_toast_cheese" name="ralar queijo" />
 		<text id="preparestep_toast_flour" name="peneirar farinha" />
 		<text id="preparestep_toast_pinapple" name="cortar abacaxi" />
@@ -2332,6 +2338,20 @@ O mais novo e super rápido prato no seu livro de receitas!" />
 		<text id="preparestep_ggcoffee_cinnamon" name="ralar canela" />
 		<text id="preparestep_strawberrycompote_strawberry" name="lavar morangos" />
 		<text id="preparestep_strawberrycompote_sugar" name="caramelizar açúcar" />
+		<text id="preparestep_taurustacos_flour" name="fazer casquinhas" />
+		<text id="preparestep_taurustacos_mincemeat" name="fritar carne moída" />
+		<text id="preparestep_taurustacos_ballpepper" name="picar pimentões" />
+		<text id="preparestep_taurustacos_tomato" name="fazer molho" />
+		<text id="preparestep_taurustacos_cheese" name="ralar queijo" />
+		<text id="preparestep_deviledeggs_eggs" name="cozinhar ovos" />
+		<text id="preparestep_deviledeggs_ballpepper" name="picar pimentão" />
+		<text id="preparestep_deviledeggs_quark" name="preparar recheio" />
+		<text id="preparestep_deviledeggs_oil" name="aquecer óleo" />
+		<text id="preparestep_extravagantdeviledeggs_goldeneggs" name="cozinhar ovos dourados" />
+		<text id="preparestep_extravagantdeviledeggs_ballpepper" name="picar pimentão finamente" />
+		<text id="preparestep_extravagantdeviledeggs_quark" name="preparar recheio refinado" />
+		<text id="preparestep_extravagantdeviledeggs_orange" name="fatiar laranjas" />
+		<text id="preparestep_extravagantdeviledeggs_oil" name="aquecer óleo" />
 	</preparestep>
 	<preparestep_fancy>
 		<text id="preparestep_duckalcitrus_cinnamon" name="moer canela" />
@@ -2450,7 +2470,7 @@ O mais novo e super rápido prato no seu livro de receitas!" />
 		<text id="preparestep_stuffedpeppers_parsley" name="picar salsinha" />
 		<text id="preparestep_sundayfeast_rosemary" name="picar alecrim" />
 		<text id="preparestep_sushi_horseradish" name="ralar raiz forte" />
-		<text id="preparestep_toadinhole_rosemary" name="picar alecrim" />
+		<text id="preparestep_toadinahole_rosemary" name="picar alecrim" />
 		<text id="preparestep_toast_chili" name="cortar chili" />
 		<text id="preparestep_tofuburger_chili" name="picar chili" />
 		<text id="preparestep_tomatosoup_basil" name="pegar folhas de manjericão" />
@@ -2679,6 +2699,9 @@ O mais novo e super rápido prato no seu livro de receitas!" />
 		<text id="preparestep_jellyfishjellypudding_vanilla" name="raspar baunilha" />
 		<text id="preparestep_jellyfishjellypudding_eventspice" name="espalhar tempero de evento" />
 		<text id="preparestep_strawberrycompote_vanilla" name="raspar baunilha" />
+		<text id="preparestep_taurustacos_chili" name="picar chili" />
+		<text id="preparestep_deviledeggs_parsley" name="adicionar salsinha" />
+		<text id="preparestep_extravagantdeviledeggs_parsley" name="adicionar salsinha" />
 	</preparestep_fancy>
 	<recipe>
 		<text id="recipe_bananasplit" name="Banana Split" />
@@ -2872,6 +2895,9 @@ O mais novo e super rápido prato no seu livro de receitas!" />
 		<text id="recipe_jellyfishjellypudding" name="Pudim c/ G. de Água Viva" />
 		<text id="recipe_ggcoffee" name="GG Café" />
 		<text id="recipe_strawberrycompote" name="Compota de Morango" />
+		<text id="recipe_taurustacos" name="Taco de Touro" />
+		<text id="recipe_deviledeggs" name="Ovos à Maquiavel" />
+		<text id="recipe_extravagantdeviledeggs" name="Ovos Extravagantes" />
 	</recipe>
 	<recipes_fastfood>
 		<text id="recipe_smoothiemaker_greensmoothie" name="Batida Verde" />

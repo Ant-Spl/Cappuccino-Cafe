@@ -423,8 +423,8 @@
 		<text id="cookstep_sundayfeast2" name="Fleisch braten" />
 		<text id="cookstep_sushi1" name="Zutaten verteilen" />
 		<text id="cookstep_sushi2" name="Aufrollen" />
-		<text id="cookstep_toadinhole1" name="Teig mischen" />
-		<text id="cookstep_toadinhole2" name="Backen" />
+		<text id="cookstep_toadinahole1" name="Teig mischen" />
+		<text id="cookstep_toadinahole2" name="Backen" />
 		<text id="cookstep_toast1" name="Toast belegen" />
 		<text id="cookstep_toast2" name="Toast braten" />
 		<text id="cookstep_tofuburger1" name="Tofuburger anbraten" />
@@ -543,6 +543,12 @@
 		<text id="cookstep_ggcoffee2" name="Brewing coffee" />
 		<text id="cookstep_strawberrycompote1" name="Heating strawberries" />
 		<text id="cookstep_strawberrycompote2" name="Letting it cool" />
+		<text id="cookstep_taurustacos1" name="Frying meat" />
+		<text id="cookstep_taurustacos2" name="Seasoning meat" />
+		<text id="cookstep_deviledeggs1" name="Heating water" />
+		<text id="cookstep_deviledeggs2" name="Boiling eggs" />
+		<text id="cookstep_extravagantdeviledeggs1" name="Heating water" />
+		<text id="cookstep_extravagantdeviledeggs2" name="Boiling eggs" />
 	</cookstep>
 	<coopmission>
 		<text id="coop_desc_long_1" name="Wir veranstalten einen Kochkurs, um einige Gerichte zu perfektionieren. Möchtest du mitmachen?" />
@@ -1900,7 +1906,7 @@
 		<text id="preparestep_spareribs_onion" name="Zwiebeln hacken" />
 		<text id="preparestep_spareribs_tomato" name="Tomaten pürieren" />
 		<text id="preparestep_steakkidneypie_flour" name="Mehl sieben" />
-		<text id="preparestep_steakkidneypie_kidney" name="Nieren zerteilen" />
+		<text id="preparestep_steakkidneypie_mincemeat" name="cut minced meat" />
 		<text id="preparestep_steakkidneypie_meat" name="Fleisch schneiden" />
 		<text id="preparestep_steakkidneypie_onion" name="Zwiebel hacken" />
 		<text id="preparestep_steak_butter" name="Butter flocken" />
@@ -1930,9 +1936,9 @@
 		<text id="preparestep_sushi_cucumber" name="Gurke schneiden" />
 		<text id="preparestep_sushi_fish" name="Fisch zerteilen" />
 		<text id="preparestep_sushi_rice" name="Reis kochen" />
-		<text id="preparestep_toadinhole_flour" name="Mehl sieben" />
-		<text id="preparestep_toadinhole_onion" name="Zwiebeln hacken" />
-		<text id="preparestep_toadinhole_sausages" name="Würstchen zählen" />
+		<text id="preparestep_toadinahole_flour" name="Mehl sieben" />
+		<text id="preparestep_toadinahole_onion" name="Zwiebeln hacken" />
+		<text id="preparestep_toadinahole_sausages" name="Würstchen zählen" />
 		<text id="preparestep_toast_cheese" name="Käse reiben" />
 		<text id="preparestep_toast_flour" name="Mehl sieben" />
 		<text id="preparestep_toast_pinapple" name="Ananas schneiden" />
@@ -2316,6 +2322,20 @@
 		<text id="preparestep_strawberrycompote_strawberry" name="wash strawberries" />
 		<text id="preparestep_strawberrycompote_sugar" name="caramelize sugar" />
 		<text id="preparestep_elegantcake_cookfest" name="schnelle Zutaten benutzen" />
+		<text id="preparestep_taurustacos_flour" name="make shells" />
+		<text id="preparestep_taurustacos_mincemeat" name="fry minced meat" />
+		<text id="preparestep_taurustacos_ballpepper" name="chop bell peppers" />
+		<text id="preparestep_taurustacos_tomato" name="make sauce" />
+		<text id="preparestep_taurustacos_cheese" name="grate cheese" />
+		<text id="preparestep_deviledeggs_eggs" name="boil eggs" />
+		<text id="preparestep_deviledeggs_ballpepper" name="chop bell pepper" />
+		<text id="preparestep_deviledeggs_quark" name="make filling" />
+		<text id="preparestep_deviledeggs_oil" name="heat oil" />
+		<text id="preparestep_extravagantdeviledeggs_goldeneggs" name="boil golden eggs" />
+		<text id="preparestep_extravagantdeviledeggs_ballpepper" name="chop bell pepper finely" />
+		<text id="preparestep_extravagantdeviledeggs_quark" name="make fine filling" />
+		<text id="preparestep_extravagantdeviledeggs_orange" name="slice oranges" />
+		<text id="preparestep_extravagantdeviledeggs_oil" name="heat oil" />
 	</preparestep>
 	<preparestep_fancy>
 		<text id="preparestep_duckalcitrus_cinnamon" name="Zimt aufstreuen" />
@@ -2435,7 +2455,7 @@
 		<text id="preparestep_stuffedpeppers_parsley" name="Petersilie hacken" />
 		<text id="preparestep_sundayfeast_rosemary" name="Rosmarin hacken" />
 		<text id="preparestep_sushi_horseradish" name="Meerrettich reiben" />
-		<text id="preparestep_toadinhole_rosemary" name="Rosmarin hacken" />
+		<text id="preparestep_toadinahole_rosemary" name="Rosmarin hacken" />
 		<text id="preparestep_toast_chili" name="Chili schneiden" />
 		<text id="preparestep_tofuburger_chili" name="Chili hacken" />
 		<text id="preparestep_tomatosoup_basil" name="Basilikumblätter abzupfen" />
@@ -2664,6 +2684,9 @@
 		<text id="preparestep_jellyfishjellypudding_eventspice" name="spread event spice" />
 		<text id="preparestep_strawberrycompote_vanilla" name="scrape out vanilla" />
 		<text id="preparestep_spookyfondue_eventspice" name="Event Gewürz erschreckend verteilen" />
+		<text id="preparestep_taurustacos_chili" name="chop chili" />
+		<text id="preparestep_deviledeggs_parsley" name="add parsley" />
+		<text id="preparestep_extravagantdeviledeggs_parsley" name="add parsley" />
 	</preparestep_fancy>
 	<recipe>
 		<text id="recipe_bananasplit" name="Bananensplit" />
@@ -2857,6 +2880,9 @@
 		<text id="recipe_jellyfishjellypudding" name="Jellyfish J. Pudding" />
 		<text id="recipe_ggcoffee" name="GG Coffee" />
 		<text id="recipe_strawberrycompote" name="Strawberry Compote" />
+		<text id="recipe_taurustacos" name="Tauros Tacos" />
+		<text id="recipe_deviledeggs" name="Deviled Eggs" />
+		<text id="recipe_extravagantdeviledeggs" name="Extravagant Eggs" />
 	</recipe>
 	<recipes_fastfood>
 		<text id="recipe_smoothiemaker_greensmoothie" name="Grüner Smoothie" />

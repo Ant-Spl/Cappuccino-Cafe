@@ -423,8 +423,8 @@
 		<text id="cookstep_sundayfeast2" name="Lihan ruskistaminen" />
 		<text id="cookstep_sushi1" name="Ainesosien lajittelu" />
 		<text id="cookstep_sushi2" name="Rullaaminen" />
-		<text id="cookstep_toadinhole1" name="Taikinan sekoitus" />
-		<text id="cookstep_toadinhole2" name="Leipominen" />
+		<text id="cookstep_toadinahole1" name="Taikinan sekoitus" />
+		<text id="cookstep_toadinahole2" name="Leipominen" />
 		<text id="cookstep_toast1" name="Voileivän täyttäminen" />
 		<text id="cookstep_toast2" name="Paahtoleivän paahtaminen" />
 		<text id="cookstep_tofuburger1" name="Tofuhampurilaisen paistaminen" />
@@ -543,6 +543,12 @@
 		<text id="cookstep_ggcoffee2" name="Brewing coffee" />
 		<text id="cookstep_strawberrycompote1" name="Heating strawberries" />
 		<text id="cookstep_strawberrycompote2" name="Letting it cool" />
+		<text id="cookstep_taurustacos1" name="Frying meat" />
+		<text id="cookstep_taurustacos2" name="Seasoning meat" />
+		<text id="cookstep_deviledeggs1" name="Heating water" />
+		<text id="cookstep_deviledeggs2" name="Boiling eggs" />
+		<text id="cookstep_extravagantdeviledeggs1" name="Heating water" />
+		<text id="cookstep_extravagantdeviledeggs2" name="Boiling eggs" />
 	</cookstep>
 	<coopmission>
 		<text id="coop_desc_long_1" name="Olemme aloittamassa kokkikerhoa parantaaksemme annoksiamme. Haluatko tulla mukaan?" />
@@ -1899,7 +1905,7 @@
 		<text id="preparestep_spareribs_onion" name="Pilko sipulit" />
 		<text id="preparestep_spareribs_tomato" name="Soseuta tomaatit" />
 		<text id="preparestep_steakkidneypie_flour" name="Siivilöi jauho" />
-		<text id="preparestep_steakkidneypie_kidney" name="Paloittele munuaiset" />
+		<text id="preparestep_steakkidneypie_mincemeat" name="cut minced meat" />
 		<text id="preparestep_steakkidneypie_meat" name="Leikkaa liha" />
 		<text id="preparestep_steakkidneypie_onion" name="Pilko sipulit" />
 		<text id="preparestep_steak_butter" name="Lisää voi" />
@@ -1929,9 +1935,9 @@
 		<text id="preparestep_sushi_cucumber" name="Leikkaa kurkku" />
 		<text id="preparestep_sushi_fish" name="Leikkaa kala" />
 		<text id="preparestep_sushi_rice" name="Keitä riisi" />
-		<text id="preparestep_toadinhole_flour" name="Siivilöi jauho" />
-		<text id="preparestep_toadinhole_onion" name="Pilko sipulit" />
-		<text id="preparestep_toadinhole_sausages" name="Laske makkarat" />
+		<text id="preparestep_toadinahole_flour" name="Siivilöi jauho" />
+		<text id="preparestep_toadinahole_onion" name="Pilko sipulit" />
+		<text id="preparestep_toadinahole_sausages" name="Laske makkarat" />
 		<text id="preparestep_toast_cheese" name="Raasta juusto" />
 		<text id="preparestep_toast_flour" name="Siivilöi jauho" />
 		<text id="preparestep_toast_pinapple" name="Leikkaa ananas" />
@@ -2316,6 +2322,20 @@
 		<text id="preparestep_strawberrycompote_strawberry" name="wash strawberries" />
 		<text id="preparestep_strawberrycompote_sugar" name="caramelize sugar" />
 		<text id="preparestep_elegantcake_cookfest" name="use fast ingredients" />
+		<text id="preparestep_taurustacos_flour" name="make shells" />
+		<text id="preparestep_taurustacos_mincemeat" name="fry minced meat" />
+		<text id="preparestep_taurustacos_ballpepper" name="chop bell peppers" />
+		<text id="preparestep_taurustacos_tomato" name="make sauce" />
+		<text id="preparestep_taurustacos_cheese" name="grate cheese" />
+		<text id="preparestep_deviledeggs_eggs" name="boil eggs" />
+		<text id="preparestep_deviledeggs_ballpepper" name="chop bell pepper" />
+		<text id="preparestep_deviledeggs_quark" name="make filling" />
+		<text id="preparestep_deviledeggs_oil" name="heat oil" />
+		<text id="preparestep_extravagantdeviledeggs_goldeneggs" name="boil golden eggs" />
+		<text id="preparestep_extravagantdeviledeggs_ballpepper" name="chop bell pepper finely" />
+		<text id="preparestep_extravagantdeviledeggs_quark" name="make fine filling" />
+		<text id="preparestep_extravagantdeviledeggs_orange" name="slice oranges" />
+		<text id="preparestep_extravagantdeviledeggs_oil" name="heat oil" />
 	</preparestep>
 	<preparestep_fancy>
 		<text id="preparestep_duckalcitrus_cinnamon" name="Sprinkle cinnamon" />
@@ -2435,7 +2455,7 @@
 		<text id="preparestep_stuffedpeppers_parsley" name="Silppua persilja" />
 		<text id="preparestep_sundayfeast_rosemary" name="Silppua rosmariini" />
 		<text id="preparestep_sushi_horseradish" name="Raasta piparjuuri" />
-		<text id="preparestep_toadinhole_rosemary" name="Silppua rosmariini" />
+		<text id="preparestep_toadinahole_rosemary" name="Silppua rosmariini" />
 		<text id="preparestep_toast_chili" name="Leikkaa chili" />
 		<text id="preparestep_tofuburger_chili" name="Pilko chili" />
 		<text id="preparestep_tomatosoup_basil" name="Silppua basilika" />
@@ -2664,6 +2684,9 @@
 		<text id="preparestep_jellyfishjellypudding_eventspice" name="spread event spice" />
 		<text id="preparestep_strawberrycompote_vanilla" name="scrape out vanilla" />
 		<text id="preparestep_whitechocmousse_vanilla" name="Raaputa siemenet vaniljatangon sisältä" />
+		<text id="preparestep_taurustacos_chili" name="chop chili" />
+		<text id="preparestep_deviledeggs_parsley" name="add parsley" />
+		<text id="preparestep_extravagantdeviledeggs_parsley" name="add parsley" />
 	</preparestep_fancy>
 	<recipe>
 		<text id="recipe_bananasplit" name="Bananasplit" />
@@ -2857,6 +2880,9 @@
 		<text id="recipe_jellyfishjellypudding" name="Jellyfish J. Pudding" />
 		<text id="recipe_ggcoffee" name="GG Coffee" />
 		<text id="recipe_strawberrycompote" name="Strawberry Compote" />
+		<text id="recipe_taurustacos" name="Tauros Tacos" />
+		<text id="recipe_deviledeggs" name="Deviled Eggs" />
+		<text id="recipe_extravagantdeviledeggs" name="Extravagant Eggs" />
 	</recipe>
 	<recipes_fastfood>
 		<text id="recipe_smoothiemaker_greensmoothie" name="Vihreä smoothie" />

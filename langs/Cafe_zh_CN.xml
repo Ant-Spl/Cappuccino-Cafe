@@ -428,8 +428,8 @@
 		<text id="cookstep_sundayfeast2" name="煎肉" />
 		<text id="cookstep_sushi1" name="撒配料" />
 		<text id="cookstep_sushi2" name="卷起" />
-		<text id="cookstep_toadinhole1" name="和面" />
-		<text id="cookstep_toadinhole2" name="烘烤" />
+		<text id="cookstep_toadinahole1" name="和面" />
+		<text id="cookstep_toadinahole2" name="烘烤" />
 		<text id="cookstep_toast1" name="吐司配料" />
 		<text id="cookstep_toast2" name="烤吐司" />
 		<text id="cookstep_tofuburger1" name="烤豆腐汉堡" />
@@ -546,6 +546,12 @@
 		<text id="cookstep_ggcoffee2" name="Brewing coffee" />
 		<text id="cookstep_strawberrycompote1" name="Heating strawberries" />
 		<text id="cookstep_strawberrycompote2" name="Letting it cool" />
+		<text id="cookstep_taurustacos1" name="Frying meat" />
+		<text id="cookstep_taurustacos2" name="Seasoning meat" />
+		<text id="cookstep_deviledeggs1" name="Heating water" />
+		<text id="cookstep_deviledeggs2" name="Boiling eggs" />
+		<text id="cookstep_extravagantdeviledeggs1" name="Heating water" />
+		<text id="cookstep_extravagantdeviledeggs2" name="Boiling eggs" />
 	</cookstep>
 	<coopmission>
 		<text id="coop_desc_long_1" name="我们正筹备开设一个厨师课程来让我们的菜式更加完美。您想来加入么？" />
@@ -1934,7 +1940,7 @@
 		<text id="preparestep_spareribs_onion" name="切洋葱" />
 		<text id="preparestep_spareribs_tomato" name="煮拌西红柿" />
 		<text id="preparestep_steakkidneypie_flour" name="筛面粉" />
-		<text id="preparestep_steakkidneypie_kidney" name="切腰花" />
+		<text id="preparestep_steakkidneypie_mincemeat" name="cut minced meat" />
 		<text id="preparestep_steakkidneypie_meat" name="切肉" />
 		<text id="preparestep_steakkidneypie_onion" name="切洋葱" />
 		<text id="preparestep_steak_butter" name="加黄油" />
@@ -1964,9 +1970,9 @@
 		<text id="preparestep_sushi_cucumber" name="切黄瓜" />
 		<text id="preparestep_sushi_fish" name="切鱼" />
 		<text id="preparestep_sushi_rice" name="煮饭" />
-		<text id="preparestep_toadinhole_flour" name="筛面粉" />
-		<text id="preparestep_toadinhole_onion" name="切洋葱" />
-		<text id="preparestep_toadinhole_sausages" name="数香肠" />
+		<text id="preparestep_toadinahole_flour" name="筛面粉" />
+		<text id="preparestep_toadinahole_onion" name="切洋葱" />
+		<text id="preparestep_toadinahole_sausages" name="数香肠" />
 		<text id="preparestep_toast_cheese" name="搓碎奶酪" />
 		<text id="preparestep_toast_flour" name="筛面粉" />
 		<text id="preparestep_toast_pinapple" name="切黄梨" />
@@ -2345,6 +2351,20 @@
 		<text id="preparestep_strawberrycompote_strawberry" name="wash strawberries" />
 		<text id="preparestep_strawberrycompote_sugar" name="caramelize sugar" />
 		<text id="preparestep_elegantcake_cookfest" name="use fast ingredients" />
+		<text id="preparestep_taurustacos_flour" name="make shells" />
+		<text id="preparestep_taurustacos_mincemeat" name="fry minced meat" />
+		<text id="preparestep_taurustacos_ballpepper" name="chop bell peppers" />
+		<text id="preparestep_taurustacos_tomato" name="make sauce" />
+		<text id="preparestep_taurustacos_cheese" name="grate cheese" />
+		<text id="preparestep_deviledeggs_eggs" name="boil eggs" />
+		<text id="preparestep_deviledeggs_ballpepper" name="chop bell pepper" />
+		<text id="preparestep_deviledeggs_quark" name="make filling" />
+		<text id="preparestep_deviledeggs_oil" name="heat oil" />
+		<text id="preparestep_extravagantdeviledeggs_goldeneggs" name="boil golden eggs" />
+		<text id="preparestep_extravagantdeviledeggs_ballpepper" name="chop bell pepper finely" />
+		<text id="preparestep_extravagantdeviledeggs_quark" name="make fine filling" />
+		<text id="preparestep_extravagantdeviledeggs_orange" name="slice oranges" />
+		<text id="preparestep_extravagantdeviledeggs_oil" name="heat oil" />
 	</preparestep>
 	<preparestep_fancy>
 		<text id="preparestep_duckalcitrus_cinnamon" name="Sprinkle cinnamon" />
@@ -2464,7 +2484,7 @@
 		<text id="preparestep_stuffedpeppers_parsley" name="剁西芹" />
 		<text id="preparestep_sundayfeast_rosemary" name="剁迷迭香" />
 		<text id="preparestep_sushi_horseradish" name="磨碎辣根沙司" />
-		<text id="preparestep_toadinhole_rosemary" name="剁迷迭香" />
+		<text id="preparestep_toadinahole_rosemary" name="剁迷迭香" />
 		<text id="preparestep_toast_chili" name="切红椒" />
 		<text id="preparestep_tofuburger_chili" name="切辣椒" />
 		<text id="preparestep_tomatosoup_basil" name="采罗勒叶" />
@@ -2693,6 +2713,9 @@
 		<text id="preparestep_jellyfishjellypudding_eventspice" name="spread event spice" />
 		<text id="preparestep_strawberrycompote_vanilla" name="scrape out vanilla" />
 		<text id="preparestep_whitechocmousse_vanilla" name="刮香草夹" />
+		<text id="preparestep_taurustacos_chili" name="chop chili" />
+		<text id="preparestep_deviledeggs_parsley" name="add parsley" />
+		<text id="preparestep_extravagantdeviledeggs_parsley" name="add parsley" />
 	</preparestep_fancy>
 	<recipe>
 		<text id="recipe_bananasplit" name="香蕉船" />
@@ -2886,6 +2909,9 @@
 		<text id="recipe_jellyfishjellypudding" name="Jellyfish J. Pudding" />
 		<text id="recipe_ggcoffee" name="GG Coffee" />
 		<text id="recipe_strawberrycompote" name="Strawberry Compote" />
+		<text id="recipe_taurustacos" name="Tauros Tacos" />
+		<text id="recipe_deviledeggs" name="Deviled Eggs" />
+		<text id="recipe_extravagantdeviledeggs" name="Extravagant Eggs" />
 	</recipe>
 	<recipes_fastfood>
 		<text id="recipe_smoothiemaker_greensmoothie" name="绿色 Smoothie" />
