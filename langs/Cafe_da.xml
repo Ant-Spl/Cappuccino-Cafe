@@ -2054,10 +2054,12 @@
 		<text id="preparestep_mexicansalad_cookfest" name="use fast ingredients" />
 		<text id="preparestep_ramen_cookfest" name="use fast ingredients" />
 		<text id="preparestep_birthdaycake_cookfest" name="use fast ingredients" />
+		<text id="preparestep_stuffedpeppers_cream" name="Rør fløden i" />
 		<text id="preparestep_stuffedpeppers_cookfest" name="use fast ingredients" />
 		<text id="preparestep_spanishomelette_cookfest" name="use fast ingredients" />
 		<text id="preparestep_vegetablesoup_cookfest" name="use fast ingredients" />
 		<text id="preparestep_duckalcitrus_cookfest" name="use fast ingredients" />
+		<text id="preparestep_scouse_peas" name="Kog ærter" />
 		<text id="preparestep_scouse_cookfest" name="use fast ingredients" />
 		<text id="preparestep_pinapjuice_cookfest" name="use fast ingredients" />
 		<text id="preparestep_pinksoup_cookfest" name="use fast ingredients" />
@@ -2076,6 +2078,7 @@
 		<text id="preparestep_gourmetcheesedish_cookfest" name="use fast ingredients" />
 		<text id="preparestep_bluecheesefondue_cookfest" name="use fast ingredients" />
 		<text id="preparestep_cookieplate_cookfest" name="use fast ingredients" />
+		<text id="preparestep_stewedrhubarb_strawberry" name="Skær jordbær i skiver" />
 		<text id="preparestep_stewedrhubarb_cookfest" name="use fast ingredients" />
 		<text id="preparestep_combomeal_cookfest" name="use fast ingredients" />
 		<text id="preparestep_onionsoup_cookfest" name="use fast ingredients" />
@@ -2085,6 +2088,7 @@
 		<text id="preparestep_chickennuggets_cookfest" name="use fast ingredients" />
 		<text id="preparestep_friedpotatoes_cookfest" name="use fast ingredients" />
 		<text id="preparestep_paodequeijo_cookfest" name="use fast ingredients" />
+		<text id="preparestep_macncheese_flour" name="Si mel" />
 		<text id="preparestep_macncheese_cookfest" name="use fast ingredients" />
 		<text id="preparestep_sausagepasta_cookfest" name="use fast ingredients" />
 		<text id="preparestep_whitechoccheesecake_cookfest" name="use fast ingredients" />

@@ -2058,10 +2058,12 @@
 		<text id="preparestep_mexicansalad_cookfest" name="utiliser les ingrédients express" />
 		<text id="preparestep_ramen_cookfest" name="utiliser les ingrédients express" />
 		<text id="preparestep_birthdaycake_cookfest" name="utiliser les ingrédients express" />
+		<text id="preparestep_stuffedpeppers_cream" name="Mélanger la crème" />
 		<text id="preparestep_stuffedpeppers_cookfest" name="utiliser les ingrédients express" />
 		<text id="preparestep_spanishomelette_cookfest" name="utiliser les ingrédients express" />
 		<text id="preparestep_vegetablesoup_cookfest" name="utiliser les ingrédients express" />
 		<text id="preparestep_duckalcitrus_cookfest" name="utiliser les ingrédients express" />
+		<text id="preparestep_scouse_peas" name="Cuire les petits pois" />
 		<text id="preparestep_scouse_cookfest" name="utiliser les ingrédients express" />
 		<text id="preparestep_pinapjuice_cookfest" name="utiliser les ingrédients express" />
 		<text id="preparestep_pinksoup_cookfest" name="utiliser les ingrédients express" />
@@ -2080,6 +2082,7 @@
 		<text id="preparestep_gourmetcheesedish_cookfest" name="utiliser les ingrédients express" />
 		<text id="preparestep_bluecheesefondue_cookfest" name="utiliser les ingrédients express" />
 		<text id="preparestep_cookieplate_cookfest" name="utiliser les ingrédients express" />
+		<text id="preparestep_stewedrhubarb_strawberry" name="Couper les fraises en tranches" />
 		<text id="preparestep_stewedrhubarb_cookfest" name="utiliser les ingrédients express" />
 		<text id="preparestep_combomeal_cookfest" name="utiliser les ingrédients express" />
 		<text id="preparestep_onionsoup_cookfest" name="utiliser les ingrédients express" />
@@ -2089,6 +2092,7 @@
 		<text id="preparestep_chickennuggets_cookfest" name="utiliser les ingrédients express" />
 		<text id="preparestep_friedpotatoes_cookfest" name="utiliser les ingrédients express" />
 		<text id="preparestep_paodequeijo_cookfest" name="utiliser les ingrédients express" />
+		<text id="preparestep_macncheese_flour" name="Tamiser la farine" />
 		<text id="preparestep_macncheese_cookfest" name="utiliser les ingrédients express" />
 		<text id="preparestep_sausagepasta_cookfest" name="utiliser les ingrédients express" />
 		<text id="preparestep_whitechoccheesecake_cookfest" name="utiliser les ingrédients express" />

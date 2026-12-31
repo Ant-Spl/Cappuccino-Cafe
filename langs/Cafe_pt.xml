@@ -2071,10 +2071,12 @@ O mais novo e super rápido prato no seu livro de receitas!" />
 		<text id="preparestep_mexicansalad_cookfest" name="usar ingredientes rápidos" />
 		<text id="preparestep_ramen_cookfest" name="usar ingredientes rápidos" />
 		<text id="preparestep_birthdaycake_cookfest" name="usar ingredientes rápidos" />
+		<text id="preparestep_stuffedpeppers_cream" name="mexer creme" />
 		<text id="preparestep_stuffedpeppers_cookfest" name="usar ingredientes rápidos" />
 		<text id="preparestep_spanishomelette_cookfest" name="usar ingredientes rápidos" />
 		<text id="preparestep_vegetablesoup_cookfest" name="usar ingredientes rápidos" />
 		<text id="preparestep_duckalcitrus_cookfest" name="usar ingredientes rápidos" />
+		<text id="preparestep_scouse_peas" name="cozinhar ervilhas" />
 		<text id="preparestep_scouse_cookfest" name="usar ingredientes rápidos" />
 		<text id="preparestep_pinapjuice_cookfest" name="usar ingredientes rápidos" />
 		<text id="preparestep_pinksoup_cookfest" name="usar ingredientes rápidos" />
@@ -2093,6 +2095,7 @@ O mais novo e super rápido prato no seu livro de receitas!" />
 		<text id="preparestep_gourmetcheesedish_cookfest" name="usar ingredientes rápidos" />
 		<text id="preparestep_bluecheesefondue_cookfest" name="usar ingredientes rápidos" />
 		<text id="preparestep_cookieplate_cookfest" name="usar ingredientes rápidos" />
+		<text id="preparestep_stewedrhubarb_strawberry" name="cortar morangos" />
 		<text id="preparestep_stewedrhubarb_cookfest" name="usar ingredientes rápidos" />
 		<text id="preparestep_combomeal_cookfest" name="usar ingredientes rápidos" />
 		<text id="preparestep_onionsoup_cookfest" name="usar ingredientes rápidos" />
@@ -2102,6 +2105,7 @@ O mais novo e super rápido prato no seu livro de receitas!" />
 		<text id="preparestep_chickennuggets_cookfest" name="usar ingredientes rápidos" />
 		<text id="preparestep_friedpotatoes_cookfest" name="usar ingredientes rápidos" />
 		<text id="preparestep_paodequeijo_cookfest" name="usar ingredientes rápidos" />
+		<text id="preparestep_macncheese_flour" name="peneirar farinha" />
 		<text id="preparestep_macncheese_cookfest" name="usar ingredientes rápidos" />
 		<text id="preparestep_sausagepasta_cookfest" name="usar ingredientes rápidos" />
 		<text id="preparestep_whitechoccheesecake_cookfest" name="usar ingredientes rápidos" />

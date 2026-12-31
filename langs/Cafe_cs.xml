@@ -2054,10 +2054,12 @@
 		<text id="preparestep_mexicansalad_cookfest" name="použiješ rychlé přísady" />
 		<text id="preparestep_ramen_cookfest" name="použiješ rychlé přísady" />
 		<text id="preparestep_birthdaycake_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_stuffedpeppers_cream" name="rozmícháš smetanu" />
 		<text id="preparestep_stuffedpeppers_cookfest" name="použiješ rychlé přísady" />
 		<text id="preparestep_spanishomelette_cookfest" name="použiješ rychlé přísady" />
 		<text id="preparestep_vegetablesoup_cookfest" name="použiješ rychlé přísady" />
 		<text id="preparestep_duckalcitrus_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_scouse_peas" name="uvaříš hrášek" />
 		<text id="preparestep_scouse_cookfest" name="použiješ rychlé přísady" />
 		<text id="preparestep_pinapjuice_cookfest" name="použiješ rychlé přísady" />
 		<text id="preparestep_pinksoup_cookfest" name="použiješ rychlé přísady" />
@@ -2076,6 +2078,7 @@
 		<text id="preparestep_gourmetcheesedish_cookfest" name="použiješ rychlé přísady" />
 		<text id="preparestep_bluecheesefondue_cookfest" name="použiješ rychlé přísady" />
 		<text id="preparestep_cookieplate_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_stewedrhubarb_strawberry" name="nakrájíš jahody" />
 		<text id="preparestep_stewedrhubarb_cookfest" name="použiješ rychlé přísady" />
 		<text id="preparestep_combomeal_cookfest" name="použiješ rychlé přísady" />
 		<text id="preparestep_onionsoup_cookfest" name="použiješ rychlé přísady" />
@@ -2085,6 +2088,7 @@
 		<text id="preparestep_chickennuggets_cookfest" name="použiješ rychlé přísady" />
 		<text id="preparestep_friedpotatoes_cookfest" name="použiješ rychlé přísady" />
 		<text id="preparestep_paodequeijo_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_macncheese_flour" name="proseješ mouku" />
 		<text id="preparestep_macncheese_cookfest" name="použiješ rychlé přísady" />
 		<text id="preparestep_sausagepasta_cookfest" name="použiješ rychlé přísady" />
 		<text id="preparestep_whitechoccheesecake_cookfest" name="použiješ rychlé přísady" />
