@@ -138,7 +138,7 @@
 		<text id="addgold" name="Mehr Gold" />
 		<text id="buy" name="Kaufen" />
 		<text id="cash" name="Cafédollar" />
-		<text id="comingsoon" name="*Coming Soon*" />
+		<text id="comingsoon" name="*Demnächst verfügbar*" />
 		<text id="day" name="Tag" />
 		<text id="days" name="Tage" />
 		<text id="friends" name="{0} Freunde" />
@@ -525,30 +525,30 @@
 		<text id="cookstep_leolavacake2" name="Kuchen backen" />
 		<text id="cookstep_chocolatemilkshake1" name="Zutaten vermischen" />
 		<text id="cookstep_chocolatemilkshake2" name="Shake kühlen" />
-		<text id="cookstep_beefstew1" name="Browning meat" />
-		<text id="cookstep_beefstew2" name="Stewing" />
-		<text id="cookstep_coconutmilkshake1" name="Blending ingredients" />
-		<text id="cookstep_coconutmilkshake2" name="Cooling shake" />
-		<text id="cookstep_strawberrymilkshake1" name="Blending ingredients" />
-		<text id="cookstep_strawberrymilkshake2" name="Cooling shake" />
-		<text id="cookstep_neapolitanmilkshake1" name="Blending ingredients" />
-		<text id="cookstep_neapolitanmilkshake2" name="Cooling shake" />
-		<text id="cookstep_bluemoonmilkshake1" name="Blending ingredients" />
-		<text id="cookstep_bluemoonmilkshake2" name="Cooling shake" />
-		<text id="cookstep_toastwithjelly1" name="spreading jelly" />
-		<text id="cookstep_toastwithjelly2" name="stacking toasts" />
-		<text id="cookstep_jellyfishjellypudding1" name="luring jellyfish" />
-		<text id="cookstep_jellyfishjellypudding2" name="spreading jelly" />
-		<text id="cookstep_ggcoffee1" name="Melting ingredients" />
-		<text id="cookstep_ggcoffee2" name="Brewing coffee" />
-		<text id="cookstep_strawberrycompote1" name="Heating strawberries" />
-		<text id="cookstep_strawberrycompote2" name="Letting it cool" />
-		<text id="cookstep_taurustacos1" name="Frying meat" />
-		<text id="cookstep_taurustacos2" name="Seasoning meat" />
-		<text id="cookstep_deviledeggs1" name="Heating water" />
-		<text id="cookstep_deviledeggs2" name="Boiling eggs" />
-		<text id="cookstep_extravagantdeviledeggs1" name="Heating water" />
-		<text id="cookstep_extravagantdeviledeggs2" name="Boiling eggs" />
+		<text id="cookstep_beefstew1" name="Fleisch anbraten" />
+		<text id="cookstep_beefstew2" name="Schmoren" />
+		<text id="cookstep_coconutmilkshake1" name="Zutaten vermischen" />
+		<text id="cookstep_coconutmilkshake2" name="Shake kühlen" />
+		<text id="cookstep_strawberrymilkshake1" name="Zutaten vermischen" />
+		<text id="cookstep_strawberrymilkshake2" name="Shake kühlen" />
+		<text id="cookstep_neapolitanmilkshake1" name="Zutaten vermischen" />
+		<text id="cookstep_neapolitanmilkshake2" name="Shake kühlen" />
+		<text id="cookstep_bluemoonmilkshake1" name="Zutaten vermischen" />
+		<text id="cookstep_bluemoonmilkshake2" name="Shake kühlen" />
+		<text id="cookstep_toastwithjelly1" name="Gelee verstreichen" />
+		<text id="cookstep_toastwithjelly2" name="Toasts stapeln" />
+		<text id="cookstep_jellyfishjellypudding1" name="Quallen anlocken" />
+		<text id="cookstep_jellyfishjellypudding2" name="Gelee verstreichen" />
+		<text id="cookstep_ggcoffee1" name="Zutaten schmelzen" />
+		<text id="cookstep_ggcoffee2" name="Kaffee aufbrühen" />
+		<text id="cookstep_strawberrycompote1" name="Erdbeeren erhitzen" />
+		<text id="cookstep_strawberrycompote2" name="Abkühlen lassen" />
+		<text id="cookstep_taurustacos1" name="Fleisch anbraten" />
+		<text id="cookstep_taurustacos2" name="Fleisch würzen" />
+		<text id="cookstep_deviledeggs1" name="Wasser erhitzen" />
+		<text id="cookstep_deviledeggs2" name="Eier kochen" />
+		<text id="cookstep_extravagantdeviledeggs1" name="Wasser erhitzen" />
+		<text id="cookstep_extravagantdeviledeggs2" name="Eier kochen" />
 	</cookstep>
 	<coopmission>
 		<text id="coop_desc_long_1" name="Wir veranstalten einen Kochkurs, um einige Gerichte zu perfektionieren. Möchtest du mitmachen?" />
@@ -592,11 +592,11 @@
 		<text id="coop_title_3" name="HANSEATISCHER ABEND" />
 		<text id="coop_title_4" name="GARTEN PARTY" />
 		<text id="coop_title_5" name="APRÉS SKI" />
-		<text id="coop_title_6" name="DINNER PARTY" />
+		<text id="coop_title_6" name="DINNERPARTY" />
 		<text id="coop_title_7" name="SCHULESSEN AUSGEFALLEN" />
 		<text id="coop_title_8" name="GEBURTSTAGS PARTY" />
 		<text id="coop_title_9" name="ITALIENISCHES BUFFET" />
-		<text id="coop_title_16" name="MORNING RUSH!" />
+		<text id="coop_title_16" name="MORGENANDRANG!" />
 		<text id="coop_desc_short_16" name="Starte den Tag richtig!" />
 		<text id="coop_desc_long_16" name="Koch cupcakekittycat8 veranstaltet ein großes Frühstück auf dem Marktplatz. Kannst du etwas bereitstellen, das serviert werden kann?" />
 		<text id="coop_title_17" name="MITTAGSDESSERTS" />
@@ -671,93 +671,93 @@
 		<text id="coop_title_41" name="BALATON PARTY" />
 		<text id="coop_desc_short_41" name="Lass uns am See essen!" />
 		<text id="coop_desc_long_41" name="Koch Flinsical veranstaltet ein gemütliches Treffen am Plattensee. Hilf mit, Essen und Erfrischungen für dieses malerische Event bereitzustellen!" />
-		<text id="coop_title_42" name="GRILL, FRY AND SLICE" />
-		<text id="coop_desc_short_42" name="Save the festival!" />
-		<text id="coop_desc_long_42" name="Chef EarthHunt3r was hired to work for a very important Food Festival. However, his kitchen equipment broke! Help him out and save the festival!" />
+		<text id="coop_title_42" name="GRILLEN, BRATEN, SCHNEIDEN!" />
+		<text id="coop_desc_short_42" name="Rette das Festival!" />
+		<text id="coop_desc_long_42" name="Chef EarthHunt3r wurde für ein sehr wichtiges Food-Festival engagiert. Doch seine Küchengeräte sind kaputtgegangen! Hilf ihm aus und rette das Festival!" />
 		<text id="coop_title_43" name="KUCHEN FÜR EINE DIVA!" />
 		<text id="coop_desc_short_43" name="Sie will alles!" />
 		<text id="coop_desc_long_43" name="Patixa ist in der Stadt und möchte die besten Kuchen der Stadt für ihre Spielzeugserie. Bring die Kuchen schnell und lass dich belohnen!" />
 		<text id="coop_title_44" name="ERSTER TAG IN DER KÜCHEN!" />
 		<text id="coop_desc_short_44" name="Lass uns Arbeiten!" />
 		<text id="coop_desc_long_44" name="Es ist Eröffnungstag und es ist mehr los als erwartet im Café. Glücklicherweiße brauchst du nicht viel Erfahrung um den Leuten zu geben was sie wollen. Schnapp dir deine Mitköche und zeig, dass die Geheimzutat Teamwork heißt!" />
-		<text id="coop_title_45" name="A PASSION FOR A FRUIT" />
-		<text id="coop_desc_short_45" name="It&apos;s the latest sensation!" />
-		<text id="coop_desc_long_45" name="It&apos;s said that passion fruit provides relaxation and can help you clear your mind. This information is trending and customers all over the neighborhood want to taste passion fruit dishes. Don&apos;t waste time and cash in this craze!" />
-		<text id="coop_title_46" name="CAKE IT EASY" />
-		<text id="coop_desc_short_46" name="Relax with cakes!" />
-		<text id="coop_desc_long_46" name="Chef EarthHunt3r wants to calm down a heated situation with delicious cakes. Help out!" />
-		<text id="coop_title_47" name="ARE YOU A CHICKEN?" />
-		<text id="coop_desc_short_47" name="Bawk bawk bawk!" />
-		<text id="coop_desc_long_47" name="Chef Monchi wants to know if you&apos;re brave enough to accept his challenge. Will you chicken out?" />
-		<text id="coop_title_48" name="COOKING ACADEMY" />
-		<text id="coop_desc_short_48" name="Let&apos;s graduate!" />
-		<text id="coop_desc_long_48" name="Chef EarthHunt3r wants to graduate and the Academy wants lots of dishes. Help him out and you can earn a degree too!" />
-		<text id="coop_title_49" name="PIZZA FOR EVERYBODY!" />
-		<text id="coop_desc_short_49" name="It&apos;s just the best!" />
-		<text id="coop_desc_long_49" name="Chef YunaStellaris wants to please everyone with various types of pizza. Can you master all types and help her out?" />
+		<text id="coop_title_45" name="PASSION FÜR DIE PASSIONSFRUCHT" />
+		<text id="coop_desc_short_45" name="Der neueste Trend!" />
+		<text id="coop_desc_long_45" name="Es heißt, Passionsfrucht sorgt für Entspannung und hilft, den Kopf frei zu bekommen. Diese Info macht gerade die Runde und Kunden aus der ganzen Nachbarschaft wollen Passionsfrucht-Gerichte probieren. Zögere nicht und profitiere von diesem Hype!" />
+		<text id="coop_title_46" name="KUCHEN LEICHT GEMACHT" />
+		<text id="coop_desc_short_46" name="Entspann dich mit Kuchen!" />
+		<text id="coop_desc_long_46" name="Chef EarthHunt3r will eine hitzige Situation mit leckeren Kuchen beruhigen. Hilf aus!" />
+		<text id="coop_title_47" name="BIST DU EIN HÜHNCHEN?" />
+		<text id="coop_desc_short_47" name="Gack gack gack!" />
+		<text id="coop_desc_long_47" name="Chef Monchi will wissen, ob du mutig genug bist, seine Herausforderung anzunehmen. Kneifst du?" />
+		<text id="coop_title_48" name="KOCHAKADEMIE" />
+		<text id="coop_desc_short_48" name="Lass uns den Abschluss machen!" />
+		<text id="coop_desc_long_48" name="Chef EarthHunt3r will seinen Abschluss machen und die Akademie verlangt eine Menge Gerichte. Hilf ihm aus, dann kannst auch du dir einen Abschluss verdienen!" />
+		<text id="coop_title_49" name="PIZZA FÜR ALLE!" />
+		<text id="coop_desc_short_49" name="Sie ist einfach die Beste!" />
+		<text id="coop_desc_long_49" name="Chef YunaStellaris will allen mit verschiedenen Pizzen eine Freude machen. Schaffst du alle Sorten und hilfst ihr aus?" />
 		<text id="coop_title_50" name="RUSH B" />
-		<text id="coop_desc_short_50" name="Run!" />
-		<text id="coop_desc_long_50" name="Chef YunaStellaris is promoting a massive run to a very specific location where an &quot;explosion&quot; of flavor awaits. Help out and show your skills." />
-		<text id="coop_title_51" name="DORM LIFE" />
-		<text id="coop_desc_short_51" name="Hang on!" />
-		<text id="coop_desc_long_51" name="Chef Khush wants everyone to experience the college dorm diet. Give it a try!" />
-		<text id="coop_title_52" name="INTERNATIONAL FEAST!" />
+		<text id="coop_desc_short_50" name="Lauf!" />
+		<text id="coop_desc_long_50" name="Chef YunaStellaris organisiert einen Massenlauf zu einem ganz bestimmten Ort, wo eine Geschmacks-„Explosion“ wartet. Hilf aus und zeig, was du kannst." />
+		<text id="coop_title_51" name="WOHNHEIMLEBEN" />
+		<text id="coop_desc_short_51" name="Durchhalten!" />
+		<text id="coop_desc_long_51" name="Chef Khush will, dass alle die Studentenwohnheim-Küche erleben. Probier es aus!" />
+		<text id="coop_title_52" name="INTERNATIONALES FESTMAL!" />
 		<text id="coop_desc_short_52" name="Hello, hola, olá!" />
-		<text id="coop_desc_long_52" name="Chef Doc is organizing a feast for various world representatives. Help out and earn something!" />
-		<text id="coop_title_53" name="FONDUE FRENZY" />
-		<text id="coop_desc_short_53" name="Variety is key!" />
-		<text id="coop_desc_long_53" name="Chef DRealize wants to promote fondues as the latest culinary trend. Don&apos;t waste time and make some!" />
+		<text id="coop_desc_long_52" name="Chef Doc organisiert ein Festmahl für Vertreter aus aller Welt. Hilf aus und verdien dir etwas dazu!" />
+		<text id="coop_title_53" name="FONDUE-FIEBER" />
+		<text id="coop_desc_short_53" name="Abwechslung ist alles!" />
+		<text id="coop_desc_long_53" name="Chef DRealize will Fondue als neuesten kulinarischen Trend etablieren. Zögere nicht und mach mit!" />
 		<text id="coop_title_54" name="1337" />
-		<text id="coop_desc_short_54" name="Feeling old yet?" />
-		<text id="coop_desc_long_54" name="Chef YunaStellaris fondly remembers the old Café days... Relive this memory together!" />
-		<text id="coop_title_55" name="IT&apos;S GETTING JUICY" />
-		<text id="coop_desc_short_55" name="Fill the glasses!" />
-		<text id="coop_desc_long_55" name="Chef Joey proposes this mission to you. Are you ready?" />
-		<text id="coop_title_56" name="IT&apos;S GETTING VERY JUICY!" />
-		<text id="coop_desc_short_56" name="Even more juice!" />
-		<text id="coop_desc_long_56" name="Chef YunaStellaris proposes this mission to you. Are you ready?" />
-		<text id="coop_title_57" name="A BUNNY&apos;S BUFFET!" />
-		<text id="coop_desc_short_57" name="Carrots, berries and greens!" />
-		<text id="coop_desc_long_57" name="Chef YunaStellaris proposes this mission to you. Are you ready?" />
-		<text id="coop_title_58" name="DOLLY&apos;S MEMORIES" />
-		<text id="coop_desc_short_58" name="A taste of the past!" />
-		<text id="coop_desc_long_58" name="Chef EarthHunt3r proposes this mission to you. Are you ready?" />
-		<text id="coop_title_59" name="NETFLIX &amp; FISH" />
-		<text id="coop_desc_short_59" name="Fish night is on!" />
-		<text id="coop_desc_long_59" name="Chef Mignon proposes this mission to you. Are you ready?" />
-		<text id="coop_title_60" name="WILD AND CRAZY" />
-		<text id="coop_desc_short_60" name="Are you feeling it now?" />
-		<text id="coop_desc_long_60" name="Chef Celeste proposes this mission to you. Are you ready?" />
-		<text id="coop_title_61" name="SWEET LIKE A STRAWBERRY 2!" />
-		<text id="coop_desc_short_61" name="The harvest got even better!" />
-		<text id="coop_desc_long_61" name="Last time, the strawberry harvest was excellent. Somehow, this year&apos;s crop is even bigger! Chefs Lily_007 and Nightfall need your help turning all those strawberries into delicious dishes." />
-		<text id="coop_title_62" name="HEAVY ROAST &amp; DESSERT" />
-		<text id="coop_desc_short_62" name="A feast worth the wait!" />
-		<text id="coop_desc_long_62" name="It’s a roast-a-thon! Bring on the crackling, pile up the chicken, and save room for something sweet." />
-		<text id="coop_title_63" name="SUNDAY BRUNCH BASH" />
-		<text id="coop_desc_short_63" name="Sunday crowd incoming!" />
-		<text id="coop_desc_long_63" name="Brunch is officially ON! The café is packed, the orders are flying in, and your team has one goal: feed the HUNGRY Sunday crowd!" />
-		<text id="coop_title_64" name="ULTIMATE DESSERT FESTIVAL" />
-		<text id="coop_desc_short_64" name="Save room for dessert!" />
-		<text id="coop_desc_long_64" name="Warning: Serious sweet tooth ahead! The café has been transformed into a dessert lover’s dream, and customers are coming in by the hundreds!" />
-		<text id="coop_title_65" name="VEGGIE WEEKEND" />
-		<text id="coop_desc_short_65" name="Fresh and vegetarian!" />
-		<text id="coop_desc_long_65" name="Fresh, Tasty, 100% Vegetarian. Lets get to work!" />
-		<text id="coop_title_66" name="OMELETTES TO THE MAX - LITE!" />
-		<text id="coop_desc_short_66" name="Not so many eggs, please!" />
-		<text id="coop_desc_long_66" name="Making Omelettes is fun! But, the constant egg-cracking can be tough for starters. Take a glimpse of the massive workload and see if you&apos;re up to the task." />
-		<text id="coop_title_67" name="CHRISTMAS IS HERE 2!" />
-		<text id="coop_desc_short_67" name="A bigger meal is needed!" />
-		<text id="coop_desc_long_67" name="Your family told everyone about your culinary skills. Now you have to deliver even more to show your abilities!" />
-		<text id="coop_title_68" name="BIKINI BOTTOM FEAST" />
-		<text id="coop_desc_short_68" name="I&apos;m ready! I&apos;m ready!" />
-		<text id="coop_desc_long_68" name="A famous chef from Bikini Bottom has a large demand of food for an upcoming feast. Use your culinary skills to help him out!" />
-		<text id="coop_title_69" name="WILD AND CRAZY 2!" />
-		<text id="coop_desc_short_69" name="Are you REALLY feeling it now?!" />
-		<text id="coop_desc_long_69" name="A certain crab from Bikini Bottom forgot how to have fun! Perhaps some iconic food will make him snap out of it!" />
-		<text id="coop_title_70" name="WHITE CHOC ENJOYERS!" />
-		<text id="coop_desc_short_70" name="For all the white chocolate connoisseurs!" />
-		<text id="coop_desc_long_70" name="Some people say white chocolate isn&apos;t chocolate! Prove them wrong today by showing its value!" />
+		<text id="coop_desc_short_54" name="Fühlst du dich schon alt?" />
+		<text id="coop_desc_long_54" name="Chef YunaStellaris erinnert sich gern an die alten Café-Zeiten... Erlebe diese Erinnerung gemeinsam noch einmal!" />
+		<text id="coop_title_55" name="ES WIRD SAFTIG" />
+		<text id="coop_desc_short_55" name="Gläser füllen!" />
+		<text id="coop_desc_long_55" name="Chef Joey schlägt dir diese Mission vor. Bist du bereit?" />
+		<text id="coop_title_56" name="ES WIRD RICHTIG SAFTIG!" />
+		<text id="coop_desc_short_56" name="Noch mehr Saft!" />
+		<text id="coop_desc_long_56" name="Chef YunaStellaris schlägt dir diese Mission vor. Bist du bereit?" />
+		<text id="coop_title_57" name="EIN HÄSCHEN-BUFFET!" />
+		<text id="coop_desc_short_57" name="Karotten, Beeren und Grünzeug!" />
+		<text id="coop_desc_long_57" name="Chef YunaStellaris schlägt dir diese Mission vor. Bist du bereit?" />
+		<text id="coop_title_58" name="DOLLYS ERINNERUNGEN" />
+		<text id="coop_desc_short_58" name="Ein Geschmack der Vergangenheit!" />
+		<text id="coop_desc_long_58" name="Chef EarthHunt3r schlägt dir diese Mission vor. Bist du bereit?" />
+		<text id="coop_title_59" name="NETFLIX &amp; FISCH" />
+		<text id="coop_desc_short_59" name="Fischabend ist angesagt!" />
+		<text id="coop_desc_long_59" name="Chef Mignon schlägt dir diese Mission vor. Bist du bereit?" />
+		<text id="coop_title_60" name="WILD UND VERRÜCKT" />
+		<text id="coop_desc_short_60" name="Spürst du es jetzt?" />
+		<text id="coop_desc_long_60" name="Chef Celeste schlägt dir diese Mission vor. Bist du bereit?" />
+		<text id="coop_title_61" name="SÜSS WIE EINE ERDBEERE 2!" />
+		<text id="coop_desc_short_61" name="Die Ernte ist noch besser geworden!" />
+		<text id="coop_desc_long_61" name="Letztes Mal war die Erdbeerernte hervorragend. Irgendwie ist die Ernte dieses Jahr noch größer! Die Chefs Lily_007 und Nightfall brauchen deine Hilfe, um all die Erdbeeren in köstliche Gerichte zu verwandeln." />
+		<text id="coop_title_62" name="FETTER BRATEN &amp; DESSERT" />
+		<text id="coop_desc_short_62" name="Ein Festmahl, das sich zu warten lohnt!" />
+		<text id="coop_desc_long_62" name="Es ist ein Braten-Marathon! Her mit der knusprigen Kruste, stapelt das Hähnchen und lasst Platz für etwas Süßes." />
+		<text id="coop_title_63" name="SONNTAGSBRUNCH-PARTY" />
+		<text id="coop_desc_short_63" name="Die Sonntagsmeute kommt!" />
+		<text id="coop_desc_long_63" name="Der Brunch ist offiziell eröffnet! Das Café ist voll, die Bestellungen fliegen nur so rein, und dein Team hat ein Ziel: die HUNGRIGE Sonntagsmeute satt zu bekommen!" />
+		<text id="coop_title_64" name="ULTIMATIVES DESSERT-FESTIVAL" />
+		<text id="coop_desc_short_64" name="Heb dir Platz für den Nachtisch auf!" />
+		<text id="coop_desc_long_64" name="Warnung: Schwere Naschkatzen voraus! Das Café hat sich in den Traum eines jeden Dessert-Liebhabers verwandelt, und die Kunden strömen zu Hunderten herein!" />
+		<text id="coop_title_65" name="VEGGIE-WOCHENENDE" />
+		<text id="coop_desc_short_65" name="Frisch und vegetarisch!" />
+		<text id="coop_desc_long_65" name="Frisch, lecker, 100 % vegetarisch. Los geht's!" />
+		<text id="coop_title_66" name="OMELETTS OHNE ENDE – LITE!" />
+		<text id="coop_desc_short_66" name="Bitte nicht so viele Eier!" />
+		<text id="coop_desc_long_66" name="Omeletts zu machen ist toll! Aber das ständige Eieraufschlagen kann für Anfänger hart sein. Wirf einen Blick auf die riesige Arbeitslast und sieh, ob du der Aufgabe gewachsen bist." />
+		<text id="coop_title_67" name="WEIHNACHTEN IST DA 2!" />
+		<text id="coop_desc_short_67" name="Ein größeres Festmahl muss her!" />
+		<text id="coop_desc_long_67" name="Deine Familie hat allen von deinen Kochkünsten erzählt. Jetzt musst du noch mehr liefern, um dein Können zu zeigen!" />
+		<text id="coop_title_68" name="BIKINI-BOTTOM-FESTMAL" />
+		<text id="coop_desc_short_68" name="Ich bin bereit! Ich bin bereit!" />
+		<text id="coop_desc_long_68" name="Ein berühmter Koch aus Bikini Bottom braucht eine große Menge Essen für ein bevorstehendes Festmahl. Setz deine Kochkünste ein und hilf ihm aus!" />
+		<text id="coop_title_69" name="WILD UND VERRÜCKT 2!" />
+		<text id="coop_desc_short_69" name="Spürst du es WIRKLICH jetzt?!" />
+		<text id="coop_desc_long_69" name="Ein gewisser Krebs aus Bikini Bottom hat verlernt, Spaß zu haben! Vielleicht bringt ihn ja ein ikonisches Essen zur Vernunft!" />
+		<text id="coop_title_70" name="WEISSE-SCHOKOLADE-GENIESSER!" />
+		<text id="coop_desc_short_70" name="Für alle Weiße-Schokolade-Kenner!" />
+		<text id="coop_desc_long_70" name="Manche Leute sagen, weiße Schokolade sei gar keine Schokolade! Beweis ihnen heute das Gegenteil und zeig ihren Wert!" />
 		<text id="coop_title_30" name="EINE MAUS IN DER KÜCHE!" />
 		<text id="coop_desc_short_30" name="Lass sie von niemanden sehen!" />
 		<text id="coop_desc_long_30" name="Eine Maus wurde in deinem Café gesehen und sie verlangt, dass ausgefallenes Essen serviert wird, oder sie wird dein Geschäft ruinieren! Wieso fühlt sich das so bekannt an?" />
@@ -770,7 +770,7 @@
 		<text id="dialogwin_avatarcreate_txt_avatar_title" name="Erstelle deinen Charakter" />
 		<text id="dialogwin_avatarcreate_woman" />
 		<text id="dialogwin_avatarnameselect_copy" name="Name ist vergeben. Namensvorschläge:" />
-		<text id="dialogwin_avatarnameselect_title" name="Oops!" />
+		<text id="dialogwin_avatarnameselect_title" name="Ups!" />
 		<text id="dialogwin_avatar_btn_random" name="Zufall" />
 		<text id="dialogwin_bonus_copy_achievement" name="Du hast die Stufe {0} dieser Auszeichnung erreicht! Herzlichen Glückwunsch!" />
 		<text id="dialogwin_bonus_copy_counter" name="Du kannst dir nun einen weiteren Tresen kaufen." />
@@ -834,17 +834,17 @@
 		<text id="dialogwin_coop_timeleft" name="Übrige Zeit:" />
 		<text id="dialogwin_coop_txt_noactive" name="Momentan gibt es keine aktiven Co-Ops.\nStarte doch einfach einen!" />
 		<text id="dialogwin_coop_txt_title" name="CO-OPS" />
-		<text id="dialogwin_coop_tab_progress" name="PROGRESS" />
+		<text id="dialogwin_coop_tab_progress" name="FORTSCHRITT" />
 		<text id="dialogwin_coop_tab_chat" name="CHAT" />
-		<text id="dialogwin_coop_owner" name="Co-op owner" />
-		<text id="dialogwin_coop_want_tooltip" name="Click to offer to cook this" />
-		<text id="dialogwin_coop_want_copy" name="How many will you cook? This only tells your co-op in the chat." />
-		<text id="coop_msg_0" name="{0} started this Co-Op." />
-		<text id="coop_msg_1" name="{0} joined the Co-Op." />
-		<text id="coop_msg_2" name="{0} left the Co-Op." />
-		<text id="coop_msg_3" name="{0} would like to cook {1} {2} times." />
-		<text id="coop_msg_4" name="{0} cooked {2}x {1}." />
-		<text id="coop_msg_5" name="{0} extended the Co-Op." />
+		<text id="dialogwin_coop_owner" name="Co-Op-Besitzer" />
+		<text id="dialogwin_coop_want_tooltip" name="Klicken, um anzubieten, das zu kochen" />
+		<text id="dialogwin_coop_want_copy" name="Wie viele wirst du kochen? Das wird deiner Co-Op nur im Chat mitgeteilt." />
+		<text id="coop_msg_0" name="{0} hat diese Co-Op gestartet." />
+		<text id="coop_msg_1" name="{0} ist der Co-Op beigetreten." />
+		<text id="coop_msg_2" name="{0} hat die Co-Op verlassen." />
+		<text id="coop_msg_3" name="{0} möchte {1} {2} Mal kochen." />
+		<text id="coop_msg_4" name="{0} hat {1} {2}x gekocht." />
+		<text id="coop_msg_5" name="{0} hat die Co-Op verlängert." />
 		<text id="dialogwin_decoshophelp_copy" name="Wenn du deine Möbel oder Dekorationen in diese Leiste und NICHT auf die Kasse ziehst, werden diese eingelagert.\nWenn du sie erneut in dein Café ziehst kostet dich dies kein Geld.\nDie Stückzahl des jeweiligen Gegenstandes siehst du an dem roten Sticker." />
 		<text id="dialogwin_decoshophelp_copy_1" name="Die Möbel und Dekorationen haben einen Luxuswert, der aufaddiert den Luxuswert deines Cafés bestimmt! Wie luxuriös ist dein Café?" />
 		<text id="dialogwin_decoshophelp_title" name="Möbel/Dekorationen einlagern?" />
@@ -1040,31 +1040,31 @@
 		<text id="dialogwin_coop_daily_remaining" name="{0}/{1} heute" />
 		<text id="dialogwin_coop_daily_loading" name="Laden..." />
 		<text id="dialogwin_coop_daily_tooltip" name="Eine Co-Op starten oder bei einer mitmachen braucht einen Punkt. Setzt sich täglich um 00:00 UTC zurück!" />
-		<text id="capp_undoexp_card" name="Go back to" />
-		<text id="capp_undoexp_free" name="Free" />
-		<text id="capp_undoexp_title" name="Go back to {0}?" />
-		<text id="capp_undoexp_copy_1" name="You&apos;ll revert your {0} expansion, with no refund. Getting it back costs {1} gold, or {2} cafedollars from level {3}." />
-		<text id="capp_undoexp_copy_2" name="Furniture, floors and walls that no longer fit go to your storage." />
-		<text id="capp_undoexp_copy_3" name="{0} presets won&apos;t load anymore until you buy this expansion again." />
-		<text id="capp_undoexp_blocked_title" name="Whoops!" />
-		<text id="capp_undoexp_blocked_door" name="Your door is in the part that would be removed! Move it first." />
-		<text id="capp_undoexp_blocked_busy" name="A stove, counter or the Frosty with food is in the part that would be removed! Move or empty it first." />
-		<text id="capp_undoexp_blocked_required" name="Your last stove, your last counter or a fridge you need is in the part that would be removed! Move it first." />
-		<text id="capp_undoexp_blocked_error" name="Something went wrong. Please try again or contact us." />
-		<text id="capp_item_artist_tooltip" name="Sprite by {0}, from our community!" />
-		<text id="capp_findcafe_ad" name="Help wanted!" />
+		<text id="capp_undoexp_card" name="Zurück zu" />
+		<text id="capp_undoexp_free" name="Kostenlos" />
+		<text id="capp_undoexp_title" name="Zurück zu {0}?" />
+		<text id="capp_undoexp_copy_1" name="Du machst deine Erweiterung {0} rückgängig – ohne Erstattung. Sie zurückzubekommen kostet {1} Gold oder {2} Cafédollar ab Level {3}." />
+		<text id="capp_undoexp_copy_2" name="Möbel, Böden und Wände, die nicht mehr passen, wandern in dein Lager." />
+		<text id="capp_undoexp_copy_3" name="{0} Vorlagen werden nicht mehr geladen, bis du diese Erweiterung erneut kaufst." />
+		<text id="capp_undoexp_blocked_title" name="Hoppla!" />
+		<text id="capp_undoexp_blocked_door" name="Deine Tür befindet sich in dem Teil, der entfernt würde! Verschieb sie zuerst." />
+		<text id="capp_undoexp_blocked_busy" name="Ein Herd, ein Tresen oder der Frosty mit Essen befindet sich in dem Teil, der entfernt würde! Verschiebe oder leere ihn zuerst." />
+		<text id="capp_undoexp_blocked_required" name="Dein letzter Herd, dein letzter Tresen oder ein benötigter Kühlschrank befindet sich in dem Teil, der entfernt würde! Verschieb ihn zuerst." />
+		<text id="capp_undoexp_blocked_error" name="Etwas ist schiefgelaufen. Bitte versuch es erneut oder kontaktiere uns." />
+		<text id="capp_item_artist_tooltip" name="Sprite von {0}, aus unserer Community!" />
+		<text id="capp_findcafe_ad" name="Aushilfe gesucht!" />
 		<text id="capp_findcafe_strip" name="Job" />
-		<text id="capp_findcafe_find" name="Find a café" />
-		<text id="capp_findcafe_searching" name="Looking for a café…" />
-		<text id="capp_findcafe_stop" name="Stop" />
-		<text id="capp_findcafe_found" name="Café found!" />
-		<text id="capp_findcafe_found_copy" name="needs a hand in the café!" />
-		<text id="capp_findcafe_go" name="Let&apos;s go! ({0})" />
-		<text id="capp_findcafe_no" name="Not now" />
-		<text id="capp_findcafe_own" name="Let notice board players work here without asking me" />
-		<text id="capp_findcafe_help" name="Nobody else is in the marketplace and you&apos;d like to work? We&apos;re hiring for cafés whose Chefs made them available, even while they&apos;re offline. Why not try it out? You can still request jobs in the marketplace as usual if you prefer!" />
-		<text id="capp_findcafe_none" name="No café found" />
-		<text id="capp_findcafe_none_copy" name="Nobody needs a hand right now. Try again in a bit!" />
+		<text id="capp_findcafe_find" name="Café finden" />
+		<text id="capp_findcafe_searching" name="Suche Café…" />
+		<text id="capp_findcafe_stop" name="Stopp" />
+		<text id="capp_findcafe_found" name="Café gefunden!" />
+		<text id="capp_findcafe_found_copy" name="braucht eine Hand im Café!" />
+		<text id="capp_findcafe_go" name="Los geht's! ({0})" />
+		<text id="capp_findcafe_no" name="Nicht jetzt" />
+		<text id="capp_findcafe_own" name="Spieler vom Schwarzen Brett dürfen hier ohne Rückfrage arbeiten" />
+		<text id="capp_findcafe_help" name="Niemand sonst ist auf dem Marktplatz und du möchtest arbeiten? Wir stellen für Cafés ein, deren Chefs sie verfügbar gemacht haben – auch wenn sie offline sind. Probier es doch mal aus! Du kannst wie gewohnt auch weiterhin im Marktplatz nach Jobs fragen, wenn dir das lieber ist!" />
+		<text id="capp_findcafe_none" name="Kein Café gefunden" />
+		<text id="capp_findcafe_none_copy" name="Gerade braucht niemand eine Hand. Versuch es gleich noch mal!" />
 	</dialogs>
 	<error_codes>
 		<text id="achievement_error" name="Auszeichnung" />
@@ -1125,7 +1125,7 @@
 		<text id="editstoreobj_removefail_stove" name="Der Herd muss leer sein." />
 		<text id="editstoreobj_removefail_title" name="Achtung!" />
 		<text id="edit_error" name="Achtung!" />
-		<text id="error" name="Error" />
+		<text id="error" name="Fehler" />
 		<text id="fullscreenerror_msg_copy" name="Vollbildmodus nicht möglich" />
 		<text id="fullscreenerror_msg_title" name="Vollbild:" />
 		<text id="gift_error" name="Geht nicht!" />
@@ -1168,7 +1168,7 @@
 		<text id="register_errorcode_13" name="Unter dieser E-Mail ist bereits ein Spieler angemeldet, Sorry." />
 		<text id="register_errorcode_14" name="Die E-Mail Adresse, die du eingegeben hast ist nicht korrekt." />
 		<text id="server_msg_10" name="Der Server wird neu gestartet. Gleich geht es weiter. Logge dich bitte aus." />
-		<text id="server_msg_title" name="Server Message:" />
+		<text id="server_msg_title" name="Server-Nachricht:" />
 		<text id="shopbuy_error" name="Kein Platz!" />
 		<text id="shopbuy_errorcode_40" name="Dein Kühlschrank ist bereits voll!" />
 		<text id="shopdelete_errorcode_41" name="Artikel nicht vorhanden" />
@@ -1359,7 +1359,7 @@
 		<text id="panelwin_deco_objectcount_nomore_fridge" name="Erstmal kannst du keine Kühlschränke mehr kaufen!" />
 		<text id="panelwin_deco_objectcount_nomore_stove" name="Erstmal kannst du keine Herde mehr kaufen!" />
 		<text id="panelwin_deco_objectcount_stove" name="Du musst Level {0} erreichen, um einen weiteren Herd kaufen zu können. Oder du ziehst einen alten Herd aus dem Café hier rein, um einen anderen kaufen zu können." />
-		<text id="panelwin_login_email" name="Username/ E-Mail" />
+		<text id="panelwin_login_email" name="Benutzername/ E-Mail" />
 		<text id="panelwin_login_login" name="LOGIN" />
 		<text id="panelwin_login_lostpassword" name="Passwort vergessen?" />
 		<text id="panelwin_login_password" name="Passwort" />
@@ -1379,7 +1379,7 @@
 		<text id="panelwin_social_welcome_marketplace" name="Willkommen! Klicke auf das Schwarze Brett, wenn du einen Job suchst!" />
 		<text id="panelwin_social_welcome_mycafe" name="Willkommen" />
 		<text id="panelwin_social_writeable" name="Nur registrierte Spieler ab Level 1 dürfen den Chat benutzen." />
-		<text id="capp_cooking_confirm_cancel" name="Cancel" />
+		<text id="capp_cooking_confirm_cancel" name="Abbrechen" />
 		<text id="capp_dekoshop_buy_multiple_copy" name="Direkt ins Inventar kaufen." />
 		<text id="capp_dekoshop_buy_multiple_title" name="Viele kaufen" />
 		<text id="capp_dekoshop_buy_multiple_tooltip" name="Viele ins Inventar kaufen" />
@@ -1392,32 +1392,32 @@
 		<text id="capp_instantcook_confirm_copy" name="{1} Gold ausgeben um “{0}” sofort fertig zu kochen?" />
 		<text id="capp_instantcook_confirm_title" name="Sofort kochen" />
 		<text id="capp_instantcook_confirm_tooltip" name="Jetzt sofort kochen" />
-		<text id="capp_wheelx10_confirm_title" name="Wheel of Fortune" />
-		<text id="capp_wheelx10_confirm_copy" name="Sure to spin the wheel 10 times?" />
-		<text id="capp_wheelx10_confirm_note" name="(This will only appear once per session, and it&apos;s meant to prevent misclicks.)" />
-		<text id="capp_wheelx10_confirm_button" name="Spin x10" />
-		<text id="capp_wheelx10_confirm_cancel" name="Cancel" />
-		<text id="capp_wheelx10_needgold" name="You need {0} gold to spin x10" />
-		<text id="capp_mastery_cooked" name="Cooked: {0}" />
-		<text id="capp_highscore_active" name="Active in the last 30 days" />
-		<text id="capp_profile_choose_achievement" name="Choose an achievement" />
-		<text id="capp_profile_close" name="Close" />
-		<text id="capp_profile_edit" name="Edit profile" />
-		<text id="capp_profile_error_save" name="This profile could not be saved." />
-		<text id="capp_profile_error_wait" name="Please wait a moment and try again." />
-		<text id="capp_profile_favourite_coop" name="Favourite co-op" />
-		<text id="capp_profile_favourite_dish" name="Favourite dish" />
-		<text id="capp_profile_featured_achievement" name="Featured achievement" />
-		<text id="capp_profile_no_achievements" name="You have not earned any achievements yet." />
-		<text id="capp_profile_none_chosen" name="None chosen yet" />
-		<text id="capp_profile_pick_achievement" name="Choose a featured achievement" />
-		<text id="capp_profile_pick_coop" name="Choose your favourite co-op" />
-		<text id="capp_profile_pick_dish" name="Choose your favourite dish" />
-		<text id="capp_profile_save" name="Save" />
-		<text id="capp_profile_show_mastery" name="Show mastery stars on my profile" />
-		<text id="capp_waiter_style" name="Change style" />
-		<text id="capp_waiter_style_copy" name="To change your worker&apos;s style, you&apos;ll need to visit Cappuccino&apos;s website. Would you like to continue?" />
-		<text id="capp_waiter_style_open" name="Go to the website" />
+		<text id="capp_wheelx10_confirm_title" name="Glücksrad" />
+		<text id="capp_wheelx10_confirm_copy" name="Willst du das Rad wirklich 10-mal drehen?" />
+		<text id="capp_wheelx10_confirm_note" name="(Dieser Hinweis erscheint nur einmal pro Sitzung und soll Fehlklicks vorbeugen.)" />
+		<text id="capp_wheelx10_confirm_button" name="10x drehen" />
+		<text id="capp_wheelx10_confirm_cancel" name="Abbrechen" />
+		<text id="capp_wheelx10_needgold" name="Du brauchst {0} Gold, um 10-mal zu drehen" />
+		<text id="capp_mastery_cooked" name="Gekocht: {0}" />
+		<text id="capp_highscore_active" name="In den letzten 30 Tagen aktiv" />
+		<text id="capp_profile_choose_achievement" name="Auszeichnung auswählen" />
+		<text id="capp_profile_close" name="Schließen" />
+		<text id="capp_profile_edit" name="Profil bearbeiten" />
+		<text id="capp_profile_error_save" name="Dieses Profil konnte nicht gespeichert werden." />
+		<text id="capp_profile_error_wait" name="Bitte warte einen Moment und versuch es erneut." />
+		<text id="capp_profile_favourite_coop" name="Lieblings-Co-Op" />
+		<text id="capp_profile_favourite_dish" name="Lieblingsgericht" />
+		<text id="capp_profile_featured_achievement" name="Hervorgehobene Auszeichnung" />
+		<text id="capp_profile_no_achievements" name="Du hast noch keine Auszeichnungen verdient." />
+		<text id="capp_profile_none_chosen" name="Noch keine ausgewählt" />
+		<text id="capp_profile_pick_achievement" name="Hervorgehobene Auszeichnung auswählen" />
+		<text id="capp_profile_pick_coop" name="Wähle deine Lieblings-Co-Op" />
+		<text id="capp_profile_pick_dish" name="Wähle dein Lieblingsgericht" />
+		<text id="capp_profile_save" name="Speichern" />
+		<text id="capp_profile_show_mastery" name="Sterne-Level im Profil anzeigen" />
+		<text id="capp_waiter_style" name="Stil ändern" />
+		<text id="capp_waiter_style_copy" name="Um den Stil deines Mitarbeiters zu ändern, musst du die Website von Cappuccino besuchen. Möchtest du fortfahren?" />
+		<text id="capp_waiter_style_open" name="Zur Website" />
 		<text id="panelwin_deco_sort_default" name="Sortieren: Default" />
 		<text id="panelwin_deco_sort_newest" name="Neuste Veröffentlichung" />
 		<text id="panelwin_deco_sort_cash_asc" name="Preis (Cash): niedrig nach hoch" />
@@ -1876,7 +1876,7 @@
 		<text id="preparestep_porkroastwithcrackling_onion" name="Zwiebeln hacken" />
 		<text id="preparestep_potatosalad_cucumber" name="Gurken aufschneiden" />
 		<text id="preparestep_potatosalad_oil" name="Öl aufschlagen" />
-		<text id="preparestep_pizza_sausages" name="Slice sausages" />
+		<text id="preparestep_pizza_sausages" name="Würstchen schneiden" />
 		<text id="preparestep_potatosalad_potato" name="Kartoffeln schälen" />
 		<text id="preparestep_redberrycompote_cherries" name="Kirschen putzen" />
 		<text id="preparestep_redberrycompote_rhubarb" name="Rhabarber putzen" />
@@ -1906,7 +1906,7 @@
 		<text id="preparestep_spareribs_onion" name="Zwiebeln hacken" />
 		<text id="preparestep_spareribs_tomato" name="Tomaten pürieren" />
 		<text id="preparestep_steakkidneypie_flour" name="Mehl sieben" />
-		<text id="preparestep_steakkidneypie_mincemeat" name="cut minced meat" />
+		<text id="preparestep_steakkidneypie_mincemeat" name="Hackfleisch schneiden" />
 		<text id="preparestep_steakkidneypie_meat" name="Fleisch schneiden" />
 		<text id="preparestep_steakkidneypie_onion" name="Zwiebel hacken" />
 		<text id="preparestep_steak_butter" name="Butter flocken" />
@@ -2082,6 +2082,7 @@
 		<text id="preparestep_superchocolatecake_chocolate" name="Viel Schokolade schmelzen" />
 		<text id="preparestep_superchocolatecake_sugar" name="Viel Zucker hinzufügen" />
 		<text id="preparestep_superchocolatecake_eggs" name="Viele Eier aufschlagen" />
+		<text id="preparestep_superchocolatecake_goldeneggs" name="goldene Eier aufschlagen" />
 		<text id="preparestep_superchocolatecake_milk" name="Viel Milch hinzufügen" />
 		<text id="preparestep_chickencurry_chicken" name="Huhn schneiden" />
 		<text id="preparestep_chickencurry_curryspice" name="Curry verteilen" />
@@ -2126,6 +2127,44 @@
 		<text id="preparestep_chocolatemilkshake_chocolate" name="Schokolade schmelzen" />
 		<text id="preparestep_chocolatemilkshake_milk" name="Milch hinzufügen" />
 		<text id="preparestep_chocolatemilkshake_cookies" name="Cookies zerkrümeln" />
+		<text id="preparestep_beefstew_meat" name="Fleisch schneiden" />
+		<text id="preparestep_beefstew_oil" name="Öl erhitzen" />
+		<text id="preparestep_beefstew_onion" name="Zwiebeln hacken" />
+		<text id="preparestep_coconutmilkshake_coconut" name="Kokosnüsse knacken" />
+		<text id="preparestep_coconutmilkshake_chocolate" name="Schokolade schmelzen" />
+		<text id="preparestep_coconutmilkshake_milk" name="Milch hinzufügen" />
+		<text id="preparestep_strawberrymilkshake_strawberry" name="Erdbeeren waschen" />
+		<text id="preparestep_strawberrymilkshake_milk" name="Milch hinzufügen" />
+		<text id="preparestep_strawberrymilkshake_sugar" name="Zucker hinzufügen" />
+		<text id="preparestep_neapolitanmilkshake_chocolate" name="Schokolade schmelzen" />
+		<text id="preparestep_neapolitanmilkshake_whitechocolat" name="weiße Schokolade schmelzen" />
+		<text id="preparestep_neapolitanmilkshake_strawberry" name="Erdbeeren waschen" />
+		<text id="preparestep_neapolitanmilkshake_milk" name="Milch hinzufügen" />
+		<text id="preparestep_bluemoonmilkshake_sugar" name="Zucker hinzufügen" />
+		<text id="preparestep_bluemoonmilkshake_milk" name="Milch hinzufügen" />
+		<text id="preparestep_toastwithjelly_flour" name="Mehl sieben" />
+		<text id="preparestep_toastwithjelly_strawberry" name="Quallen anlocken" />
+		<text id="preparestep_jellyfishjellypudding_milk" name="Milch erhitzen" />
+		<text id="preparestep_jellyfishjellypudding_sugar" name="Mischung süßen" />
+		<text id="preparestep_jellyfishjellypudding_cream" name="Sahne schlagen" />
+		<text id="preparestep_jellyfishjellypudding_cherries" name="Quallen anlocken" />
+		<text id="preparestep_ggcoffee_cinnamon" name="Zimt reiben" />
+		<text id="preparestep_strawberrycompote_strawberry" name="Erdbeeren waschen" />
+		<text id="preparestep_strawberrycompote_sugar" name="Zucker karamellisieren" />
+		<text id="preparestep_taurustacos_flour" name="Taco-Schalen formen" />
+		<text id="preparestep_taurustacos_mincemeat" name="Hackfleisch anbraten" />
+		<text id="preparestep_taurustacos_ballpepper" name="Paprika hacken" />
+		<text id="preparestep_taurustacos_tomato" name="Soße zubereiten" />
+		<text id="preparestep_taurustacos_cheese" name="Käse reiben" />
+		<text id="preparestep_deviledeggs_eggs" name="Eier kochen" />
+		<text id="preparestep_deviledeggs_ballpepper" name="Paprika hacken" />
+		<text id="preparestep_deviledeggs_quark" name="Füllung zubereiten" />
+		<text id="preparestep_deviledeggs_oil" name="Öl erhitzen" />
+		<text id="preparestep_extravagantdeviledeggs_goldeneggs" name="goldene Eier kochen" />
+		<text id="preparestep_extravagantdeviledeggs_ballpepper" name="Paprika fein hacken" />
+		<text id="preparestep_extravagantdeviledeggs_quark" name="feine Füllung zubereiten" />
+		<text id="preparestep_extravagantdeviledeggs_orange" name="Orangen schneiden" />
+		<text id="preparestep_extravagantdeviledeggs_oil" name="Öl erhitzen" />
 		<text id="preparestep_greensalad_cookfest" name="schnelle Zutaten benutzen" />
 		<text id="preparestep_omelette_cookfest" name="schnelle Zutaten benutzen" />
 		<text id="preparestep_tomatosoup_cookfest" name="schnelle Zutaten benutzen" />
@@ -2237,7 +2276,6 @@
 		<text id="preparestep_cherryjuice_cookfest" name="schnelle Zutaten benutzen" />
 		<text id="preparestep_cottagepotatoes_cookfest" name="schnelle Zutaten benutzen" />
 		<text id="preparestep_lechonkawali_cookfest" name="schnelle Zutaten benutzen" />
-		<text id="preparestep_superchocolatecake_goldeneggs" name="crack golden eggs" />
 		<text id="preparestep_fishandchips_cookfest" name="schnelle Zutaten benutzen" />
 		<text id="preparestep_veganplate_cookfest" name="schnelle Zutaten benutzen" />
 		<text id="preparestep_goulash_cookfest" name="schnelle Zutaten benutzen" />
@@ -2288,54 +2326,16 @@
 		<text id="preparestep_fourseasonspizza_cookfest" name="schnelle Zutaten benutzen" />
 		<text id="preparestep_leolavacake_cookfest" name="schnelle Zutaten benutzen" />
 		<text id="preparestep_chocolatemilkshake_cookfest" name="schnelle Zutaten benutzen" />
-		<text id="preparestep_beefstew_meat" name="cut meat" />
-		<text id="preparestep_beefstew_oil" name="heat up oil" />
-		<text id="preparestep_beefstew_onion" name="chop onions" />
-		<text id="preparestep_beefstew_cookfest" name="use fast ingredients" />
-		<text id="preparestep_gumbo_cookfest" name="use fast ingredients" />
-		<text id="preparestep_coconutmilkshake_coconut" name="crack coconuts" />
-		<text id="preparestep_coconutmilkshake_chocolate" name="melt chocolate" />
-		<text id="preparestep_coconutmilkshake_milk" name="add milk" />
-		<text id="preparestep_coconutmilkshake_cookfest" name="use fast ingredients" />
-		<text id="preparestep_strawberrymilkshake_strawberry" name="wash strawberries" />
-		<text id="preparestep_strawberrymilkshake_milk" name="add milk" />
-		<text id="preparestep_strawberrymilkshake_sugar" name="add sugar" />
-		<text id="preparestep_strawberrymilkshake_cookfest" name="use fast ingredients" />
-		<text id="preparestep_neapolitanmilkshake_chocolate" name="melt chocolate" />
-		<text id="preparestep_neapolitanmilkshake_whitechocolat" name="melt white chocolate" />
-		<text id="preparestep_neapolitanmilkshake_strawberry" name="wash strawberries" />
-		<text id="preparestep_neapolitanmilkshake_milk" name="add milk" />
-		<text id="preparestep_neapolitanmilkshake_cookfest" name="use fast ingredients" />
-		<text id="preparestep_bluemoonmilkshake_sugar" name="add sugar" />
-		<text id="preparestep_bluemoonmilkshake_milk" name="add milk" />
-		<text id="preparestep_bluemoonmilkshake_cookfest" name="use fast ingredients" />
-		<text id="preparestep_toastwithjelly_flour" name="sift flour" />
-		<text id="preparestep_toastwithjelly_strawberry" name="lure jellyfish" />
-		<text id="preparestep_toastwithjelly_cookfest" name="use fast ingredients" />
-		<text id="preparestep_jellyfishjellypudding_milk" name="heat milk" />
-		<text id="preparestep_jellyfishjellypudding_sugar" name="sweeten mixture" />
-		<text id="preparestep_jellyfishjellypudding_cream" name="whip cream" />
-		<text id="preparestep_jellyfishjellypudding_cherries" name="lure jellyfish" />
-		<text id="preparestep_jellyfishjellypudding_cookfest" name="use fast ingredients" />
-		<text id="preparestep_ggcoffee_cookfest" name="think about your hard work" />
-		<text id="preparestep_ggcoffee_cinnamon" name="grate cinnamon" />
-		<text id="preparestep_strawberrycompote_strawberry" name="wash strawberries" />
-		<text id="preparestep_strawberrycompote_sugar" name="caramelize sugar" />
+		<text id="preparestep_beefstew_cookfest" name="schnelle Zutaten benutzen" />
+		<text id="preparestep_gumbo_cookfest" name="schnelle Zutaten benutzen" />
+		<text id="preparestep_coconutmilkshake_cookfest" name="schnelle Zutaten benutzen" />
+		<text id="preparestep_strawberrymilkshake_cookfest" name="schnelle Zutaten benutzen" />
+		<text id="preparestep_neapolitanmilkshake_cookfest" name="schnelle Zutaten benutzen" />
+		<text id="preparestep_bluemoonmilkshake_cookfest" name="schnelle Zutaten benutzen" />
+		<text id="preparestep_toastwithjelly_cookfest" name="schnelle Zutaten benutzen" />
+		<text id="preparestep_jellyfishjellypudding_cookfest" name="schnelle Zutaten benutzen" />
+		<text id="preparestep_ggcoffee_cookfest" name="über deine harte Arbeit nachdenken" />
 		<text id="preparestep_elegantcake_cookfest" name="schnelle Zutaten benutzen" />
-		<text id="preparestep_taurustacos_flour" name="make shells" />
-		<text id="preparestep_taurustacos_mincemeat" name="fry minced meat" />
-		<text id="preparestep_taurustacos_ballpepper" name="chop bell peppers" />
-		<text id="preparestep_taurustacos_tomato" name="make sauce" />
-		<text id="preparestep_taurustacos_cheese" name="grate cheese" />
-		<text id="preparestep_deviledeggs_eggs" name="boil eggs" />
-		<text id="preparestep_deviledeggs_ballpepper" name="chop bell pepper" />
-		<text id="preparestep_deviledeggs_quark" name="make filling" />
-		<text id="preparestep_deviledeggs_oil" name="heat oil" />
-		<text id="preparestep_extravagantdeviledeggs_goldeneggs" name="boil golden eggs" />
-		<text id="preparestep_extravagantdeviledeggs_ballpepper" name="chop bell pepper finely" />
-		<text id="preparestep_extravagantdeviledeggs_quark" name="make fine filling" />
-		<text id="preparestep_extravagantdeviledeggs_orange" name="slice oranges" />
-		<text id="preparestep_extravagantdeviledeggs_oil" name="heat oil" />
 	</preparestep>
 	<preparestep_fancy>
 		<text id="preparestep_duckalcitrus_cinnamon" name="Zimt aufstreuen" />
@@ -2505,6 +2505,17 @@
 		<text id="preparestep_elegantcake_nutmeg" name="Muskatnuss hobeln" />
 		<text id="preparestep_leolavacake_chili" name="Chili fein schneiden" />
 		<text id="preparestep_chocolatemilkshake_vanilla" name="Vanilleextrakt hinzufügen" />
+		<text id="preparestep_beefstew_chili" name="Chili schneiden" />
+		<text id="preparestep_coconutmilkshake_vanilla" name="Vanilleextrakt hinzufügen" />
+		<text id="preparestep_strawberrymilkshake_vanilla" name="Vanilleextrakt hinzufügen" />
+		<text id="preparestep_neapolitanmilkshake_vanilla" name="Vanilleextrakt hinzufügen" />
+		<text id="preparestep_bluemoonmilkshake_vanilla" name="Vanilleextrakt hinzufügen" />
+		<text id="preparestep_toastwithjelly_vanilla" name="Vanille ausschaben" />
+		<text id="preparestep_jellyfishjellypudding_vanilla" name="Vanille ausschaben" />
+		<text id="preparestep_strawberrycompote_vanilla" name="Vanille ausschaben" />
+		<text id="preparestep_taurustacos_chili" name="Chili hacken" />
+		<text id="preparestep_deviledeggs_parsley" name="Petersilie hinzufügen" />
+		<text id="preparestep_extravagantdeviledeggs_parsley" name="Petersilie hinzufügen" />
 		<text id="preparestep_greensalad_eventspice" name="Event Gewürz verteilen" />
 		<text id="preparestep_omelette_eventspice" name="Event Gewürz verteilen" />
 		<text id="preparestep_tomatosoup_eventspice" name="Event Gewürz verteilen" />
@@ -2652,6 +2663,7 @@
 		<text id="preparestep_fourcheesepizza_eventspice" name="Event Gewürz verteilen" />
 		<text id="preparestep_superchocolatecake_eventspice" name="Event Gewürz verteilen" />
 		<text id="preparestep_chickencurry_eventspice" name="Event Gewürz verteilen" />
+		<text id="preparestep_spookyfondue_eventspice" name="Event Gewürz erschreckend verteilen" />
 		<text id="preparestep_sweetpizza_eventspice" name="Event Gewürz verteilen" />
 		<text id="preparestep_simplefruitsalad_eventspice" name="Event Gewürz verteilen" />
 		<text id="preparestep_fruitsalad_eventspice" name="Event Gewürz verteilen" />
@@ -2667,26 +2679,14 @@
 		<text id="preparestep_elegantcake_eventspice" name="Event Gewürz verteilen" />
 		<text id="preparestep_leolavacake_eventspice" name="Event Gewürz verteilen" />
 		<text id="preparestep_chocolatemilkshake_eventspice" name="Event Gewürz verteilen" />
-		<text id="preparestep_beefstew_chili" name="cut chili" />
-		<text id="preparestep_beefstew_eventspice" name="spread event spice" />
-		<text id="preparestep_gumbo_eventspice" name="spread event spice" />
-		<text id="preparestep_coconutmilkshake_vanilla" name="add vanilla extract" />
-		<text id="preparestep_coconutmilkshake_eventspice" name="spread event spice" />
-		<text id="preparestep_strawberrymilkshake_vanilla" name="add vanilla extract" />
-		<text id="preparestep_strawberrymilkshake_eventspice" name="spread event spice" />
-		<text id="preparestep_neapolitanmilkshake_vanilla" name="add vanilla extract" />
-		<text id="preparestep_neapolitanmilkshake_eventspice" name="spread event spice" />
-		<text id="preparestep_bluemoonmilkshake_vanilla" name="add vanilla extract" />
-		<text id="preparestep_bluemoonmilkshake_eventspice" name="spread event spice" />
-		<text id="preparestep_toastwithjelly_vanilla" name="scrape out vanilla" />
-		<text id="preparestep_toastwithjelly_eventspice" name="spread event spice" />
-		<text id="preparestep_jellyfishjellypudding_vanilla" name="scrape out vanilla" />
-		<text id="preparestep_jellyfishjellypudding_eventspice" name="spread event spice" />
-		<text id="preparestep_strawberrycompote_vanilla" name="scrape out vanilla" />
-		<text id="preparestep_spookyfondue_eventspice" name="Event Gewürz erschreckend verteilen" />
-		<text id="preparestep_taurustacos_chili" name="chop chili" />
-		<text id="preparestep_deviledeggs_parsley" name="add parsley" />
-		<text id="preparestep_extravagantdeviledeggs_parsley" name="add parsley" />
+		<text id="preparestep_beefstew_eventspice" name="Event Gewürz verteilen" />
+		<text id="preparestep_gumbo_eventspice" name="Event Gewürz verteilen" />
+		<text id="preparestep_coconutmilkshake_eventspice" name="Event Gewürz verteilen" />
+		<text id="preparestep_strawberrymilkshake_eventspice" name="Event Gewürz verteilen" />
+		<text id="preparestep_neapolitanmilkshake_eventspice" name="Event Gewürz verteilen" />
+		<text id="preparestep_bluemoonmilkshake_eventspice" name="Event Gewürz verteilen" />
+		<text id="preparestep_toastwithjelly_eventspice" name="Event Gewürz verteilen" />
+		<text id="preparestep_jellyfishjellypudding_eventspice" name="Event Gewürz verteilen" />
 	</preparestep_fancy>
 	<recipe>
 		<text id="recipe_bananasplit" name="Bananensplit" />
@@ -2872,17 +2872,17 @@
 		<text id="recipe_elegantcake" name="Eleganter Kuchen" />
 		<text id="recipe_leolavacake" name="Schoko-Chili Kuchen" />
 		<text id="recipe_chocolatemilkshake" name="Schokoladenmilchshake" />
-		<text id="recipe_coconutmilkshake" name="Coconut Milkshake" />
-		<text id="recipe_strawberrymilkshake" name="Strawberry Milkshake" />
-		<text id="recipe_neapolitanmilkshake" name="Neapolitan Milkshake" />
-		<text id="recipe_bluemoonmilkshake" name="Blue Moon Milkshake" />
-		<text id="recipe_toastwithjelly" name="Toast with J. Jelly" />
-		<text id="recipe_jellyfishjellypudding" name="Jellyfish J. Pudding" />
-		<text id="recipe_ggcoffee" name="GG Coffee" />
-		<text id="recipe_strawberrycompote" name="Strawberry Compote" />
-		<text id="recipe_taurustacos" name="Tauros Tacos" />
-		<text id="recipe_deviledeggs" name="Deviled Eggs" />
-		<text id="recipe_extravagantdeviledeggs" name="Extravagant Eggs" />
+		<text id="recipe_coconutmilkshake" name="Kokosmilchshake" />
+		<text id="recipe_strawberrymilkshake" name="Erdbeermilchshake" />
+		<text id="recipe_neapolitanmilkshake" name="Neapolitanischer Milchshake" />
+		<text id="recipe_bluemoonmilkshake" name="Blue-Moon-Milchshake" />
+		<text id="recipe_toastwithjelly" name="Toast mit Quallen-Gelee" />
+		<text id="recipe_jellyfishjellypudding" name="Quallen-Gelee-Pudding" />
+		<text id="recipe_ggcoffee" name="GG-Kaffee" />
+		<text id="recipe_strawberrycompote" name="Erdbeerkompott" />
+		<text id="recipe_taurustacos" name="Tauros-Tacos" />
+		<text id="recipe_deviledeggs" name="Gefüllte Eier" />
+		<text id="recipe_extravagantdeviledeggs" name="Extravagante Eier" />
 	</recipe>
 	<recipes_fastfood>
 		<text id="recipe_smoothiemaker_greensmoothie" name="Grüner Smoothie" />
@@ -3039,7 +3039,7 @@
 		<text id="tt_CafeOptionPanel_btn_faq" name="Fragen und Antworten" />
 		<text id="tt_CafeOptionPanel_btn_fullscreen" name="Vollbild" />
 		<text id="tt_CafeOptionPanel_btn_help" name="Hilfe" />
-		<text id="tt_CafeOptionPanel_btn_logout" name="Logout" />
+		<text id="tt_CafeOptionPanel_btn_logout" name="Abmelden" />
 		<text id="tt_CafeOptionPanel_btn_messages" name="Nachrichten" />
 		<text id="tt_CafeOptionPanel_btn_music" name="Musik an/aus" />
 		<text id="tt_CafeOptionPanel_btn_news" name="Forum" />
@@ -3244,10 +3244,10 @@
 			<text id="generic_login_banned" name="Dein Account wurde gesperrt! Bitte wende dich an den Support!" />
 			<text id="generic_login_banned_2" name="Dein Account wurde gesperrt!  Die Sperre läuft bis: {0}  Falls du Frage zu der Sperre hast, wende dich bitte an den Support." />
 			<text id="generic_login_banned_3" name="Dein Account wurde permanent gesperrt.  Falls du Frage zu der Sperre hast, wende dich bitte an den Support." />
-			<text id="generic_login_banned_permanent" name="permanent" />
+			<text id="generic_login_banned_permanent" name="dauerhaft" />
 			<text id="generic_login_facebook" name="Über Facebook anmelden" />
 			<text id="generic_login_login" name="LOGIN" />
-			<text id="generic_login_loginname" name="Username/ E-Mail" />
+			<text id="generic_login_loginname" name="Benutzername/ E-Mail" />
 			<text id="generic_login_lostpassword" name="Passwort vergessen?" />
 			<text id="generic_login_lostpassword_copy" name="Gib deine E-Mail Adresse ein und wir schicken dir dein Passwort zu." />
 			<text id="generic_login_lostpassword_title" name="Passwort vergessen" />
