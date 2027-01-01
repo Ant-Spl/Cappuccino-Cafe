@@ -1065,6 +1065,7 @@
 		<text id="capp_findcafe_help" name="Nobody else is in the marketplace and you&apos;d like to work? We&apos;re hiring for cafés whose Chefs made them available, even while they&apos;re offline. Why not try it out? You can still request jobs in the marketplace as usual if you prefer!" />
 		<text id="capp_findcafe_none" name="No café found" />
 		<text id="capp_findcafe_none_copy" name="Nobody needs a hand right now. Try again in a bit!" />
+		<text id="capp_mastery_paused" name="Během této týmové akce Cookfest jsou bonusy za mistrovství tohoto pokrmu pozastavené. Tvůj postup se přesto později započítá!" />
 	</dialogs>
 	<error_codes>
 		<text id="achievement_error" name="Vyznamenání" />
@@ -2032,252 +2033,252 @@
 		<text id="preparestep_gourmetcheesedish_cheese" name="nakrájíš sýr" />
 		<text id="preparestep_bluecheesefondue_cheese" name="rozpustíš sýr" />
 		<text id="preparestep_bluecheesefondue_garlic" name="prolisuješ česnek" />
-		<text id="preparestep_greensalad_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_omelette_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_tomatosoup_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_brigadeiro_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_chocmousse_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_spagetti_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_fruitpudding_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_easterdish_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_christmasturkey_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_hamburger_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_instantnoodles_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_tripleomelette_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_cheesedish_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_pizzasalad_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_mixedsalad_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_toast_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_chocolatewaffles_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_noodlesalad_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_brazilianpastel_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_mexicansalad_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_ramen_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_birthdaycake_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_greensalad_cookfest" name="použij ingredience události" />
+		<text id="preparestep_omelette_cookfest" name="použij ingredience události" />
+		<text id="preparestep_tomatosoup_cookfest" name="použij ingredience události" />
+		<text id="preparestep_brigadeiro_cookfest" name="použij ingredience události" />
+		<text id="preparestep_chocmousse_cookfest" name="použij ingredience události" />
+		<text id="preparestep_spagetti_cookfest" name="použij ingredience události" />
+		<text id="preparestep_fruitpudding_cookfest" name="použij ingredience události" />
+		<text id="preparestep_easterdish_cookfest" name="použij ingredience události" />
+		<text id="preparestep_christmasturkey_cookfest" name="použij ingredience události" />
+		<text id="preparestep_hamburger_cookfest" name="použij ingredience události" />
+		<text id="preparestep_instantnoodles_cookfest" name="použij ingredience události" />
+		<text id="preparestep_tripleomelette_cookfest" name="použij ingredience události" />
+		<text id="preparestep_cheesedish_cookfest" name="použij ingredience události" />
+		<text id="preparestep_pizzasalad_cookfest" name="použij ingredience události" />
+		<text id="preparestep_mixedsalad_cookfest" name="použij ingredience události" />
+		<text id="preparestep_toast_cookfest" name="použij ingredience události" />
+		<text id="preparestep_chocolatewaffles_cookfest" name="použij ingredience události" />
+		<text id="preparestep_noodlesalad_cookfest" name="použij ingredience události" />
+		<text id="preparestep_brazilianpastel_cookfest" name="použij ingredience události" />
+		<text id="preparestep_mexicansalad_cookfest" name="použij ingredience události" />
+		<text id="preparestep_ramen_cookfest" name="použij ingredience události" />
+		<text id="preparestep_birthdaycake_cookfest" name="použij ingredience události" />
 		<text id="preparestep_stuffedpeppers_cream" name="rozmícháš smetanu" />
-		<text id="preparestep_stuffedpeppers_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_spanishomelette_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_vegetablesoup_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_duckalcitrus_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_stuffedpeppers_cookfest" name="použij ingredience události" />
+		<text id="preparestep_spanishomelette_cookfest" name="použij ingredience události" />
+		<text id="preparestep_vegetablesoup_cookfest" name="použij ingredience události" />
+		<text id="preparestep_duckalcitrus_cookfest" name="použij ingredience události" />
 		<text id="preparestep_scouse_peas" name="uvaříš hrášek" />
-		<text id="preparestep_scouse_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_pinapjuice_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_pinksoup_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_potatosalad_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_cuzcuzcomovo_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_minestrone_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_applepie_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_croissant_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_vegetariansushi_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_passionfruitmousse_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_passionfruitfondue_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_passionfruitjuice_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_passionfruitcheesecake_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_pietray_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_meatstuffedpeppers_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_gourmetcheesedish_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_bluecheesefondue_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_cookieplate_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_scouse_cookfest" name="použij ingredience události" />
+		<text id="preparestep_pinapjuice_cookfest" name="použij ingredience události" />
+		<text id="preparestep_pinksoup_cookfest" name="použij ingredience události" />
+		<text id="preparestep_potatosalad_cookfest" name="použij ingredience události" />
+		<text id="preparestep_cuzcuzcomovo_cookfest" name="použij ingredience události" />
+		<text id="preparestep_minestrone_cookfest" name="použij ingredience události" />
+		<text id="preparestep_applepie_cookfest" name="použij ingredience události" />
+		<text id="preparestep_croissant_cookfest" name="použij ingredience události" />
+		<text id="preparestep_vegetariansushi_cookfest" name="použij ingredience události" />
+		<text id="preparestep_passionfruitmousse_cookfest" name="použij ingredience události" />
+		<text id="preparestep_passionfruitfondue_cookfest" name="použij ingredience události" />
+		<text id="preparestep_passionfruitjuice_cookfest" name="použij ingredience události" />
+		<text id="preparestep_passionfruitcheesecake_cookfest" name="použij ingredience události" />
+		<text id="preparestep_pietray_cookfest" name="použij ingredience události" />
+		<text id="preparestep_meatstuffedpeppers_cookfest" name="použij ingredience události" />
+		<text id="preparestep_gourmetcheesedish_cookfest" name="použij ingredience události" />
+		<text id="preparestep_bluecheesefondue_cookfest" name="použij ingredience události" />
+		<text id="preparestep_cookieplate_cookfest" name="použij ingredience události" />
 		<text id="preparestep_stewedrhubarb_strawberry" name="nakrájíš jahody" />
-		<text id="preparestep_stewedrhubarb_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_combomeal_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_onionsoup_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_cheesefondue_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_coxinha_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_nasigoreng_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_chickennuggets_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_friedpotatoes_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_paodequeijo_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_stewedrhubarb_cookfest" name="použij ingredience události" />
+		<text id="preparestep_combomeal_cookfest" name="použij ingredience události" />
+		<text id="preparestep_onionsoup_cookfest" name="použij ingredience události" />
+		<text id="preparestep_cheesefondue_cookfest" name="použij ingredience události" />
+		<text id="preparestep_coxinha_cookfest" name="použij ingredience události" />
+		<text id="preparestep_nasigoreng_cookfest" name="použij ingredience události" />
+		<text id="preparestep_chickennuggets_cookfest" name="použij ingredience události" />
+		<text id="preparestep_friedpotatoes_cookfest" name="použij ingredience události" />
+		<text id="preparestep_paodequeijo_cookfest" name="použij ingredience události" />
 		<text id="preparestep_macncheese_flour" name="proseješ mouku" />
-		<text id="preparestep_macncheese_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_sausagepasta_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_whitechoccheesecake_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_coconutcake_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_pizza_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_langos_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_englishbreakfast_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_chocochipcake_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_tofuburger_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_corncake_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_sausagesoup_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_lasagne_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_discodrinks_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_nasilemak_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_cherriecake_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_whitechocmousse_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_trendymeal_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_cheeseburger_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_feijoada_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_lavenderlemoncake_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_strawberrymousse_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_citrusjuice_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_jamspongepudding_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_ducktatters_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_malaichickennaan_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_chocolatefondue_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_baiaodedois_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_strawberrysalad_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_sushi_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_dorayaki_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_redberrycompote_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_butterchicken_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_chocolatecake_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_bakedalaska_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_tofusandwich_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_pizzatonno_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_carrotcake_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_borschtsch_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_strawberrycake_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_pridecupcakes_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_cakewithtoy_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_chickensoup_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_ratatouille_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_newyorkcheesecake_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_hotcherryricepudding_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_applejuice_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_francesinha_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_peasoup_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_tiramisu_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_rjuice_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_curry_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_veggiecurry_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_roastchicken_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_chickenbiryani_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_lemoncheesecake_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_cherryjuice_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_cottagepotatoes_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_lechonkawali_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_fishandchips_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_veganplate_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_goulash_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_strawberryjuice_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_strawberrycheesecake_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_porkroastwithcrackling_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_tofupizza_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_carrotjuice_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_hotcherrywaffles_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_zcordonbleu_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_sandwich_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_shakshuka_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_neapolitancake_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_potatosoup_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_chickenburger_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_fishnoodlesalad_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_cherrycompote_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_chiliconcarne_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_marblecake_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_pizzahawaii_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_chocolatecheesecake_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_macncheese_cookfest" name="použij ingredience události" />
+		<text id="preparestep_sausagepasta_cookfest" name="použij ingredience události" />
+		<text id="preparestep_whitechoccheesecake_cookfest" name="použij ingredience události" />
+		<text id="preparestep_coconutcake_cookfest" name="použij ingredience události" />
+		<text id="preparestep_pizza_cookfest" name="použij ingredience události" />
+		<text id="preparestep_langos_cookfest" name="použij ingredience události" />
+		<text id="preparestep_englishbreakfast_cookfest" name="použij ingredience události" />
+		<text id="preparestep_chocochipcake_cookfest" name="použij ingredience události" />
+		<text id="preparestep_tofuburger_cookfest" name="použij ingredience události" />
+		<text id="preparestep_corncake_cookfest" name="použij ingredience události" />
+		<text id="preparestep_sausagesoup_cookfest" name="použij ingredience události" />
+		<text id="preparestep_lasagne_cookfest" name="použij ingredience události" />
+		<text id="preparestep_discodrinks_cookfest" name="použij ingredience události" />
+		<text id="preparestep_nasilemak_cookfest" name="použij ingredience události" />
+		<text id="preparestep_cherriecake_cookfest" name="použij ingredience události" />
+		<text id="preparestep_whitechocmousse_cookfest" name="použij ingredience události" />
+		<text id="preparestep_trendymeal_cookfest" name="použij ingredience události" />
+		<text id="preparestep_cheeseburger_cookfest" name="použij ingredience události" />
+		<text id="preparestep_feijoada_cookfest" name="použij ingredience události" />
+		<text id="preparestep_lavenderlemoncake_cookfest" name="použij ingredience události" />
+		<text id="preparestep_strawberrymousse_cookfest" name="použij ingredience události" />
+		<text id="preparestep_citrusjuice_cookfest" name="použij ingredience události" />
+		<text id="preparestep_jamspongepudding_cookfest" name="použij ingredience události" />
+		<text id="preparestep_ducktatters_cookfest" name="použij ingredience události" />
+		<text id="preparestep_malaichickennaan_cookfest" name="použij ingredience události" />
+		<text id="preparestep_chocolatefondue_cookfest" name="použij ingredience události" />
+		<text id="preparestep_baiaodedois_cookfest" name="použij ingredience události" />
+		<text id="preparestep_strawberrysalad_cookfest" name="použij ingredience události" />
+		<text id="preparestep_sushi_cookfest" name="použij ingredience události" />
+		<text id="preparestep_dorayaki_cookfest" name="použij ingredience události" />
+		<text id="preparestep_redberrycompote_cookfest" name="použij ingredience události" />
+		<text id="preparestep_butterchicken_cookfest" name="použij ingredience události" />
+		<text id="preparestep_chocolatecake_cookfest" name="použij ingredience události" />
+		<text id="preparestep_bakedalaska_cookfest" name="použij ingredience události" />
+		<text id="preparestep_tofusandwich_cookfest" name="použij ingredience události" />
+		<text id="preparestep_pizzatonno_cookfest" name="použij ingredience události" />
+		<text id="preparestep_carrotcake_cookfest" name="použij ingredience události" />
+		<text id="preparestep_borschtsch_cookfest" name="použij ingredience události" />
+		<text id="preparestep_strawberrycake_cookfest" name="použij ingredience události" />
+		<text id="preparestep_pridecupcakes_cookfest" name="použij ingredience události" />
+		<text id="preparestep_cakewithtoy_cookfest" name="použij ingredience události" />
+		<text id="preparestep_chickensoup_cookfest" name="použij ingredience události" />
+		<text id="preparestep_ratatouille_cookfest" name="použij ingredience události" />
+		<text id="preparestep_newyorkcheesecake_cookfest" name="použij ingredience události" />
+		<text id="preparestep_hotcherryricepudding_cookfest" name="použij ingredience události" />
+		<text id="preparestep_applejuice_cookfest" name="použij ingredience události" />
+		<text id="preparestep_francesinha_cookfest" name="použij ingredience události" />
+		<text id="preparestep_peasoup_cookfest" name="použij ingredience události" />
+		<text id="preparestep_tiramisu_cookfest" name="použij ingredience události" />
+		<text id="preparestep_rjuice_cookfest" name="použij ingredience události" />
+		<text id="preparestep_curry_cookfest" name="použij ingredience události" />
+		<text id="preparestep_veggiecurry_cookfest" name="použij ingredience události" />
+		<text id="preparestep_roastchicken_cookfest" name="použij ingredience události" />
+		<text id="preparestep_chickenbiryani_cookfest" name="použij ingredience události" />
+		<text id="preparestep_lemoncheesecake_cookfest" name="použij ingredience události" />
+		<text id="preparestep_cherryjuice_cookfest" name="použij ingredience události" />
+		<text id="preparestep_cottagepotatoes_cookfest" name="použij ingredience události" />
+		<text id="preparestep_lechonkawali_cookfest" name="použij ingredience události" />
+		<text id="preparestep_fishandchips_cookfest" name="použij ingredience události" />
+		<text id="preparestep_veganplate_cookfest" name="použij ingredience události" />
+		<text id="preparestep_goulash_cookfest" name="použij ingredience události" />
+		<text id="preparestep_strawberryjuice_cookfest" name="použij ingredience události" />
+		<text id="preparestep_strawberrycheesecake_cookfest" name="použij ingredience události" />
+		<text id="preparestep_porkroastwithcrackling_cookfest" name="použij ingredience události" />
+		<text id="preparestep_tofupizza_cookfest" name="použij ingredience události" />
+		<text id="preparestep_carrotjuice_cookfest" name="použij ingredience události" />
+		<text id="preparestep_hotcherrywaffles_cookfest" name="použij ingredience události" />
+		<text id="preparestep_zcordonbleu_cookfest" name="použij ingredience události" />
+		<text id="preparestep_sandwich_cookfest" name="použij ingredience události" />
+		<text id="preparestep_shakshuka_cookfest" name="použij ingredience události" />
+		<text id="preparestep_neapolitancake_cookfest" name="použij ingredience události" />
+		<text id="preparestep_potatosoup_cookfest" name="použij ingredience události" />
+		<text id="preparestep_chickenburger_cookfest" name="použij ingredience události" />
+		<text id="preparestep_fishnoodlesalad_cookfest" name="použij ingredience události" />
+		<text id="preparestep_cherrycompote_cookfest" name="použij ingredience události" />
+		<text id="preparestep_chiliconcarne_cookfest" name="použij ingredience události" />
+		<text id="preparestep_marblecake_cookfest" name="použij ingredience události" />
+		<text id="preparestep_pizzahawaii_cookfest" name="použij ingredience události" />
+		<text id="preparestep_chocolatecheesecake_cookfest" name="použij ingredience události" />
 		<text id="preparestep_pumpkinpie_pumpkin" name="rozmačkáš dýni" />
 		<text id="preparestep_pumpkinpie_sugar" name="přidáš cukr" />
 		<text id="preparestep_pumpkinpie_eggs" name="rozbiješ vejce" />
 		<text id="preparestep_pumpkinpie_milk" name="přidáš mléko" />
 		<text id="preparestep_pumpkinpie_cream" name="vyšleháš smetanu" />
-		<text id="preparestep_pumpkinpie_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_pumpkinpie_cookfest" name="použij ingredience události" />
 		<text id="preparestep_pumpkincake_pumpkin" name="umyješ dýni" />
 		<text id="preparestep_pumpkincake_flour" name="proseješ mouku" />
 		<text id="preparestep_pumpkincake_sugar" name="zkaramelizuješ cukr" />
 		<text id="preparestep_pumpkincake_eggs" name="rozbiješ vejce" />
 		<text id="preparestep_pumpkincake_cream" name="připravíš polevu" />
-		<text id="preparestep_pumpkincake_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_pumpkincake_cookfest" name="použij ingredience události" />
 		<text id="preparestep_sugarglazeroastchicken_chicken" name="rozmrazíš kuře" />
 		<text id="preparestep_sugarglazeroastchicken_sugar" name="zkaramelizuješ cukr" />
 		<text id="preparestep_sugarglazeroastchicken_potato" name="oloupeš brambory" />
 		<text id="preparestep_sugarglazeroastchicken_onion" name="nakrájíš cibuli" />
 		<text id="preparestep_sugarglazeroastchicken_garlic" name="rozdrtíš česnek" />
-		<text id="preparestep_sugarglazeroastchicken_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_sugarglazeroastchicken_cookfest" name="použij ingredience události" />
 		<text id="preparestep_pumpkinsoup_pumpkin" name="rozmačkáš dýni" />
 		<text id="preparestep_pumpkinsoup_tomato" name="oloupeš rajčata" />
 		<text id="preparestep_pumpkinsoup_onion" name="nasekáš cibuli" />
 		<text id="preparestep_pumpkinsoup_cream" name="vyšleháš smetanu" />
-		<text id="preparestep_pumpkinsoup_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_pumpkinsoup_cookfest" name="použij ingredience události" />
 		<text id="preparestep_pumpkinfondue_pumpkin" name="rozmačkáš dýni" />
 		<text id="preparestep_pumpkinfondue_cheese" name="nakrájíš sýr" />
-		<text id="preparestep_pumpkinfondue_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_pumpkinfondue_cookfest" name="použij ingredience události" />
 		<text id="preparestep_krabbypatty_pinapple" name="připravíš masové placky" />
 		<text id="preparestep_krabbypatty_flour" name="upečeš housky" />
 		<text id="preparestep_krabbypatty_tomato" name="umyješ rajčata" />
 		<text id="preparestep_krabbypatty_cheese" name="naskládáš sýr" />
 		<text id="preparestep_krabbypatty_lettuce" name="umyješ salát" />
-		<text id="preparestep_krabbypatty_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_krabbypatty_cookfest" name="použij ingredience události" />
 		<text id="preparestep_pumpkinspicelatte_milk" name="ohřeješ mléko" />
 		<text id="preparestep_pumpkinspicelatte_pumpkin" name="rozmačkáš dýni" />
 		<text id="preparestep_pumpkinspicelatte_sugar" name="přidáš cukr" />
-		<text id="preparestep_pumpkinspicelatte_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_pumpkinspicelatte_cookfest" name="použij ingredience události" />
 		<text id="preparestep_spookymousse_milk" name="naliješ mléko" />
 		<text id="preparestep_spookymousse_whitechocolat" name="rozpustíš čokoládu" />
 		<text id="preparestep_spookymousse_sugar" name="přilákáš ducha" />
-		<text id="preparestep_spookymousse_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_spookymousse_cookfest" name="použij ingredience události" />
 		<text id="preparestep_fallchips_pumpkin" name="rozmačkáš dýni" />
 		<text id="preparestep_fallchips_potato" name="oloupeš brambory" />
 		<text id="preparestep_fallchips_oil" name="rozpálíš olej" />
-		<text id="preparestep_fallchips_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_fallchips_cookfest" name="použij ingredience události" />
 		<text id="preparestep_orangecompote_orange" name="nakrájíš pomeranče" />
 		<text id="preparestep_orangecompote_sugar" name="zkaramelizuješ cukr" />
-		<text id="preparestep_orangecompote_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_orangecompote_cookfest" name="použij ingredience události" />
 		<text id="preparestep_citruscompote_citrus" name="nakrájíš citrusy" />
 		<text id="preparestep_citruscompote_sugar" name="zkaramelizuješ cukr" />
-		<text id="preparestep_citruscompote_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_citruscompote_cookfest" name="použij ingredience události" />
 		<text id="preparestep_pierogi_potato" name="oloupeš brambory" />
 		<text id="preparestep_pierogi_flour" name="proseješ mouku" />
 		<text id="preparestep_pierogi_onion" name="nasekáš cibuli" />
 		<text id="preparestep_pierogi_meat" name="umeleš maso" />
-		<text id="preparestep_pierogi_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_pierogi_cookfest" name="použij ingredience události" />
 		<text id="preparestep_fourcheesepizza_flour" name="proseješ mouku" />
 		<text id="preparestep_fourcheesepizza_cheese" name="nakrájíš sýr" />
-		<text id="preparestep_fourcheesepizza_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_fourcheesepizza_cookfest" name="použij ingredience události" />
 		<text id="preparestep_superchocolatecake_flour" name="proseješ spoustu mouky" />
 		<text id="preparestep_superchocolatecake_chocolate" name="rozpustíš spoustu čokolády" />
 		<text id="preparestep_superchocolatecake_sugar" name="přidáš spoustu cukru" />
 		<text id="preparestep_superchocolatecake_goldeneggs" name="rozbiješ zlatá vejce" />
 		<text id="preparestep_superchocolatecake_eggs" name="rozbiješ desítky vajec" />
 		<text id="preparestep_superchocolatecake_milk" name="přidáš spoustu mléka" />
-		<text id="preparestep_superchocolatecake_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_superchocolatecake_cookfest" name="použij ingredience události" />
 		<text id="preparestep_chickencurry_chicken" name="nakrájíš kuře" />
 		<text id="preparestep_chickencurry_curryspice" name="posypeš kari" />
 		<text id="preparestep_chickencurry_tomato" name="nakrájíš rajčata" />
 		<text id="preparestep_chickencurry_onion" name="nasekáš cibuli" />
 		<text id="preparestep_chickencurry_rice" name="uvaříš rýži" />
-		<text id="preparestep_chickencurry_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_chickencurry_cookfest" name="použij ingredience události" />
 		<text id="preparestep_spookyfondue_cheese" name="nakrájíš sýr" />
 		<text id="preparestep_spookyfondue_cream" name="vyšleháš smetanu" />
 		<text id="preparestep_spookyfondue_citrus" name="připravíš zelené barvivo" />
-		<text id="preparestep_spookyfondue_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_spookyfondue_cookfest" name="použij ingredience události" />
 		<text id="preparestep_simplefruitsalad_banana" name="nakrájíš banány" />
 		<text id="preparestep_simplefruitsalad_apple" name="nakrájíš jablka na kostičky" />
 		<text id="preparestep_simplefruitsalad_cherries" name="vypeckuješ třešně" />
 		<text id="preparestep_simplefruitsalad_citrus" name="nakrájíš citrusy" />
-		<text id="preparestep_simplefruitsalad_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_fruitsalad_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_simplefruitsalad_cookfest" name="použij ingredience události" />
+		<text id="preparestep_fruitsalad_cookfest" name="použij ingredience události" />
 		<text id="preparestep_whitechocpizza_banana" name="nakrájíš banány" />
 		<text id="preparestep_whitechocpizza_cherries" name="vypeckuješ třešně" />
 		<text id="preparestep_whitechocpizza_flour" name="proseješ mouku" />
 		<text id="preparestep_whitechocpizza_whitechocolat" name="rozpustíš čokoládu" />
 		<text id="preparestep_whitechocpizza_strawberry" name="umyješ jahody" />
-		<text id="preparestep_whitechocpizza_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_whitechocpizza_cookfest" name="použij ingredience události" />
 		<text id="preparestep_icecream_milk" name="přidáš mléko" />
 		<text id="preparestep_icecream_cream" name="vyšleháš smetanu" />
 		<text id="preparestep_icecream_sugar" name="přidáš cukr" />
 		<text id="preparestep_icecream_chocolate" name="rozpustíš čokoládu" />
 		<text id="preparestep_icecream_cherries" name="umyješ třešně" />
-		<text id="preparestep_icecream_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_bananasplit_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_steak_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_ricepudding_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_maplepancakes_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_icecream_cookfest" name="použij ingredience události" />
+		<text id="preparestep_bananasplit_cookfest" name="použij ingredience události" />
+		<text id="preparestep_steak_cookfest" name="použij ingredience události" />
+		<text id="preparestep_ricepudding_cookfest" name="použij ingredience události" />
+		<text id="preparestep_maplepancakes_cookfest" name="použij ingredience události" />
 		<text id="preparestep_maplepancakes_maplesyrup" name="ochutnáš javorový sirup" />
 		<text id="preparestep_cookieswithmilk_milk" name="ohřeješ mléko" />
 		<text id="preparestep_cookieswithmilk_cookies" name="naskládáš sušenky" />
 		<text id="preparestep_cookieswithmilk_cookfest" name="použiješ kouzelné přísady" />
 		<text id="preparestep_bananasmoothie_banana" name="oloupeš banány" />
 		<text id="preparestep_bananasmoothie_milk" name="přidáš mléko" />
-		<text id="preparestep_bananasmoothie_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_bananasmoothie_cookfest" name="použij ingredience události" />
 		<text id="preparestep_fourseasonspizza_flour" name="připravíš těsto" />
 		<text id="preparestep_fourseasonspizza_cheese" name="nastrouháš sýr" />
 		<text id="preparestep_fourseasonspizza_pinapple" name="nakrájíš ananas" />
 		<text id="preparestep_fourseasonspizza_sausages" name="nakrájíš párky" />
 		<text id="preparestep_fourseasonspizza_tomato" name="nakrájíš rajčata" />
-		<text id="preparestep_fourseasonspizza_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_fourseasonspizza_cookfest" name="použij ingredience události" />
 		<text id="preparestep_elegantcake_goldeneggs" name="oddělíš žloutky od bílků" />
 		<text id="preparestep_elegantcake_flour" name="proseješ mouku" />
 		<text id="preparestep_elegantcake_milk" name="přidáš mléko" />
@@ -2287,45 +2288,45 @@
 		<text id="preparestep_leolavacake_chocolate" name="rozpustíš čokoládu" />
 		<text id="preparestep_leolavacake_milk" name="ohřeješ mléko" />
 		<text id="preparestep_leolavacake_sugar" name="zkaramelizuješ cukr" />
-		<text id="preparestep_leolavacake_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_leolavacake_cookfest" name="použij ingredience události" />
 		<text id="preparestep_chocolatemilkshake_chocolate" name="rozpustíš čokoládu" />
 		<text id="preparestep_chocolatemilkshake_milk" name="přidáš mléko" />
 		<text id="preparestep_chocolatemilkshake_cookies" name="rozdrobíš sušenky" />
-		<text id="preparestep_chocolatemilkshake_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_chocolatemilkshake_cookfest" name="použij ingredience události" />
 		<text id="preparestep_beefstew_meat" name="nakrájíš maso" />
 		<text id="preparestep_beefstew_oil" name="rozpálíš olej" />
 		<text id="preparestep_beefstew_onion" name="nasekáš cibuli" />
-		<text id="preparestep_beefstew_cookfest" name="použiješ rychlé přísady" />
-		<text id="preparestep_gumbo_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_beefstew_cookfest" name="použij ingredience události" />
+		<text id="preparestep_gumbo_cookfest" name="použij ingredience události" />
 		<text id="preparestep_coconutmilkshake_coconut" name="rozlouskneš kokosové ořechy" />
 		<text id="preparestep_coconutmilkshake_chocolate" name="rozpustíš čokoládu" />
 		<text id="preparestep_coconutmilkshake_milk" name="přidáš mléko" />
-		<text id="preparestep_coconutmilkshake_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_coconutmilkshake_cookfest" name="použij ingredience události" />
 		<text id="preparestep_strawberrymilkshake_strawberry" name="umyješ jahody" />
 		<text id="preparestep_strawberrymilkshake_milk" name="přidáš mléko" />
 		<text id="preparestep_strawberrymilkshake_sugar" name="přidáš cukr" />
-		<text id="preparestep_strawberrymilkshake_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_strawberrymilkshake_cookfest" name="použij ingredience události" />
 		<text id="preparestep_neapolitanmilkshake_chocolate" name="rozpustíš čokoládu" />
 		<text id="preparestep_neapolitanmilkshake_whitechocolat" name="rozpustíš bílou čokoládu" />
 		<text id="preparestep_neapolitanmilkshake_strawberry" name="umyješ jahody" />
 		<text id="preparestep_neapolitanmilkshake_milk" name="přidáš mléko" />
-		<text id="preparestep_neapolitanmilkshake_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_neapolitanmilkshake_cookfest" name="použij ingredience události" />
 		<text id="preparestep_bluemoonmilkshake_sugar" name="přidáš cukr" />
 		<text id="preparestep_bluemoonmilkshake_milk" name="přidáš mléko" />
-		<text id="preparestep_bluemoonmilkshake_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_bluemoonmilkshake_cookfest" name="použij ingredience události" />
 		<text id="preparestep_toastwithjelly_flour" name="proseješ mouku" />
 		<text id="preparestep_toastwithjelly_strawberry" name="přilákáš medúzy" />
-		<text id="preparestep_toastwithjelly_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_toastwithjelly_cookfest" name="použij ingredience události" />
 		<text id="preparestep_jellyfishjellypudding_milk" name="ohřeješ mléko" />
 		<text id="preparestep_jellyfishjellypudding_sugar" name="osladíš směs" />
 		<text id="preparestep_jellyfishjellypudding_cream" name="vyšleháš smetanu" />
 		<text id="preparestep_jellyfishjellypudding_cherries" name="přilákáš medúzy" />
-		<text id="preparestep_jellyfishjellypudding_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_jellyfishjellypudding_cookfest" name="použij ingredience události" />
 		<text id="preparestep_ggcoffee_cookfest" name="se zamyslíš nad svou tvrdou prací" />
 		<text id="preparestep_ggcoffee_cinnamon" name="nastrouháš skořici" />
 		<text id="preparestep_strawberrycompote_strawberry" name="wash strawberries" />
 		<text id="preparestep_strawberrycompote_sugar" name="caramelize sugar" />
-		<text id="preparestep_elegantcake_cookfest" name="použiješ rychlé přísady" />
+		<text id="preparestep_elegantcake_cookfest" name="použij ingredience události" />
 		<text id="preparestep_taurustacos_flour" name="make shells" />
 		<text id="preparestep_taurustacos_mincemeat" name="fry minced meat" />
 		<text id="preparestep_taurustacos_ballpepper" name="chop bell peppers" />

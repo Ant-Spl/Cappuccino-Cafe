@@ -1065,6 +1065,7 @@
 		<text id="capp_findcafe_help" name="Nobody else is in the marketplace and you&apos;d like to work? We&apos;re hiring for cafés whose Chefs made them available, even while they&apos;re offline. Why not try it out? You can still request jobs in the marketplace as usual if you prefer!" />
 		<text id="capp_findcafe_none" name="No café found" />
 		<text id="capp_findcafe_none_copy" name="Nobody needs a hand right now. Try again in a bit!" />
+		<text id="capp_mastery_paused" name="Las bonificaciones de maestría de este plato están pausadas durante este Cookfest por equipos. ¡Tu progreso seguirá contando más adelante!" />
 	</dialogs>
 	<error_codes>
 		<text id="achievement_error" name="Logro" />
@@ -2032,252 +2033,252 @@
 		<text id="preparestep_gourmetcheesedish_cheese" name="cortar el queso" />
 		<text id="preparestep_bluecheesefondue_cheese" name="derretir el queso" />
 		<text id="preparestep_bluecheesefondue_garlic" name="estrujar el ajo" />
-		<text id="preparestep_greensalad_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_omelette_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_tomatosoup_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_brigadeiro_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_chocmousse_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_spagetti_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_fruitpudding_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_easterdish_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_christmasturkey_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_hamburger_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_instantnoodles_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_tripleomelette_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_cheesedish_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_pizzasalad_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_mixedsalad_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_toast_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_chocolatewaffles_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_noodlesalad_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_brazilianpastel_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_mexicansalad_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_ramen_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_birthdaycake_cookfest" name="utilizar ingredientes rápidos" />
+		<text id="preparestep_greensalad_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_omelette_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_tomatosoup_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_brigadeiro_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_chocmousse_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_spagetti_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_fruitpudding_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_easterdish_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_christmasturkey_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_hamburger_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_instantnoodles_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_tripleomelette_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_cheesedish_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_pizzasalad_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_mixedsalad_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_toast_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_chocolatewaffles_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_noodlesalad_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_brazilianpastel_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_mexicansalad_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_ramen_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_birthdaycake_cookfest" name="utilizar ingredientes del evento" />
 		<text id="preparestep_stuffedpeppers_cream" name="mezclar crema" />
-		<text id="preparestep_stuffedpeppers_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_spanishomelette_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_vegetablesoup_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_duckalcitrus_cookfest" name="utilizar ingredientes rápidos" />
+		<text id="preparestep_stuffedpeppers_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_spanishomelette_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_vegetablesoup_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_duckalcitrus_cookfest" name="utilizar ingredientes del evento" />
 		<text id="preparestep_scouse_peas" name="hervir guisantes" />
-		<text id="preparestep_scouse_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_pinapjuice_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_pinksoup_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_potatosalad_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_cuzcuzcomovo_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_minestrone_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_applepie_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_croissant_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_vegetariansushi_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_passionfruitmousse_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_passionfruitfondue_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_passionfruitjuice_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_passionfruitcheesecake_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_pietray_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_meatstuffedpeppers_cookfest" name="use fast ingredients" />
-		<text id="preparestep_gourmetcheesedish_cookfest" name="use fast ingredients" />
-		<text id="preparestep_bluecheesefondue_cookfest" name="use fast ingredients" />
-		<text id="preparestep_cookieplate_cookfest" name="utilizar ingredientes rápidos" />
+		<text id="preparestep_scouse_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_pinapjuice_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_pinksoup_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_potatosalad_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_cuzcuzcomovo_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_minestrone_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_applepie_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_croissant_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_vegetariansushi_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_passionfruitmousse_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_passionfruitfondue_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_passionfruitjuice_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_passionfruitcheesecake_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_pietray_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_meatstuffedpeppers_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_gourmetcheesedish_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_bluecheesefondue_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_cookieplate_cookfest" name="utilizar ingredientes del evento" />
 		<text id="preparestep_stewedrhubarb_strawberry" name="cortar las fresas" />
-		<text id="preparestep_stewedrhubarb_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_combomeal_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_onionsoup_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_cheesefondue_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_coxinha_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_nasigoreng_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_chickennuggets_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_friedpotatoes_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_paodequeijo_cookfest" name="utilizar ingredientes rápidos" />
+		<text id="preparestep_stewedrhubarb_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_combomeal_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_onionsoup_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_cheesefondue_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_coxinha_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_nasigoreng_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_chickennuggets_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_friedpotatoes_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_paodequeijo_cookfest" name="utilizar ingredientes del evento" />
 		<text id="preparestep_macncheese_flour" name="colar harina" />
-		<text id="preparestep_macncheese_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_sausagepasta_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_whitechoccheesecake_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_coconutcake_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_pizza_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_langos_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_englishbreakfast_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_chocochipcake_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_tofuburger_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_corncake_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_sausagesoup_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_lasagne_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_discodrinks_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_nasilemak_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_cherriecake_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_whitechocmousse_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_trendymeal_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_cheeseburger_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_feijoada_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_lavenderlemoncake_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_strawberrymousse_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_citrusjuice_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_jamspongepudding_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_ducktatters_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_malaichickennaan_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_chocolatefondue_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_baiaodedois_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_strawberrysalad_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_sushi_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_dorayaki_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_redberrycompote_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_butterchicken_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_chocolatecake_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_bakedalaska_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_tofusandwich_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_pizzatonno_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_carrotcake_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_borschtsch_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_strawberrycake_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_pridecupcakes_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_cakewithtoy_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_chickensoup_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_ratatouille_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_newyorkcheesecake_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_hotcherryricepudding_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_applejuice_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_francesinha_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_peasoup_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_tiramisu_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_rjuice_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_curry_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_veggiecurry_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_roastchicken_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_chickenbiryani_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_lemoncheesecake_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_cherryjuice_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_cottagepotatoes_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_lechonkawali_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_fishandchips_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_veganplate_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_goulash_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_strawberryjuice_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_strawberrycheesecake_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_porkroastwithcrackling_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_tofupizza_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_carrotjuice_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_hotcherrywaffles_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_zcordonbleu_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_sandwich_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_shakshuka_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_neapolitancake_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_potatosoup_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_chickenburger_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_fishnoodlesalad_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_cherrycompote_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_chiliconcarne_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_marblecake_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_pizzahawaii_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_chocolatecheesecake_cookfest" name="utilizar ingredientes rápidos" />
+		<text id="preparestep_macncheese_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_sausagepasta_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_whitechoccheesecake_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_coconutcake_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_pizza_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_langos_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_englishbreakfast_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_chocochipcake_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_tofuburger_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_corncake_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_sausagesoup_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_lasagne_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_discodrinks_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_nasilemak_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_cherriecake_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_whitechocmousse_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_trendymeal_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_cheeseburger_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_feijoada_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_lavenderlemoncake_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_strawberrymousse_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_citrusjuice_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_jamspongepudding_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_ducktatters_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_malaichickennaan_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_chocolatefondue_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_baiaodedois_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_strawberrysalad_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_sushi_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_dorayaki_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_redberrycompote_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_butterchicken_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_chocolatecake_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_bakedalaska_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_tofusandwich_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_pizzatonno_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_carrotcake_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_borschtsch_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_strawberrycake_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_pridecupcakes_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_cakewithtoy_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_chickensoup_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_ratatouille_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_newyorkcheesecake_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_hotcherryricepudding_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_applejuice_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_francesinha_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_peasoup_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_tiramisu_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_rjuice_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_curry_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_veggiecurry_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_roastchicken_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_chickenbiryani_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_lemoncheesecake_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_cherryjuice_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_cottagepotatoes_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_lechonkawali_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_fishandchips_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_veganplate_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_goulash_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_strawberryjuice_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_strawberrycheesecake_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_porkroastwithcrackling_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_tofupizza_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_carrotjuice_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_hotcherrywaffles_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_zcordonbleu_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_sandwich_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_shakshuka_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_neapolitancake_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_potatosoup_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_chickenburger_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_fishnoodlesalad_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_cherrycompote_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_chiliconcarne_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_marblecake_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_pizzahawaii_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_chocolatecheesecake_cookfest" name="utilizar ingredientes del evento" />
 		<text id="preparestep_pumpkinpie_pumpkin" name="hacer puré de calabaza" />
 		<text id="preparestep_pumpkinpie_sugar" name="añadir azúcar" />
 		<text id="preparestep_pumpkinpie_eggs" name="romper huevos" />
 		<text id="preparestep_pumpkinpie_milk" name="añadir leche" />
 		<text id="preparestep_pumpkinpie_cream" name="batir la nata" />
-		<text id="preparestep_pumpkinpie_cookfest" name="utilizar ingredientes rápidos" />
+		<text id="preparestep_pumpkinpie_cookfest" name="utilizar ingredientes del evento" />
 		<text id="preparestep_pumpkincake_pumpkin" name="lavar la calabaza" />
 		<text id="preparestep_pumpkincake_flour" name="tamizar la harina" />
 		<text id="preparestep_pumpkincake_sugar" name="caramelizar el azúcar" />
 		<text id="preparestep_pumpkincake_eggs" name="romper huevos" />
 		<text id="preparestep_pumpkincake_cream" name="hacer glaseado" />
-		<text id="preparestep_pumpkincake_cookfest" name="utilizar ingredientes rápidos" />
+		<text id="preparestep_pumpkincake_cookfest" name="utilizar ingredientes del evento" />
 		<text id="preparestep_sugarglazeroastchicken_chicken" name="descongelar el pollo" />
 		<text id="preparestep_sugarglazeroastchicken_sugar" name="caramelizar el azúcar" />
 		<text id="preparestep_sugarglazeroastchicken_potato" name="pelar patatas" />
 		<text id="preparestep_sugarglazeroastchicken_onion" name="cortar cebollas" />
 		<text id="preparestep_sugarglazeroastchicken_garlic" name="triturar ajos" />
-		<text id="preparestep_sugarglazeroastchicken_cookfest" name="utilizar ingredientes rápidos" />
+		<text id="preparestep_sugarglazeroastchicken_cookfest" name="utilizar ingredientes del evento" />
 		<text id="preparestep_pumpkinsoup_pumpkin" name="hacer puré de calabaza" />
 		<text id="preparestep_pumpkinsoup_tomato" name="pelar tomates" />
 		<text id="preparestep_pumpkinsoup_onion" name="picar cebollas" />
 		<text id="preparestep_pumpkinsoup_cream" name="batir la nata" />
-		<text id="preparestep_pumpkinsoup_cookfest" name="utilizar ingredientes rápidos" />
+		<text id="preparestep_pumpkinsoup_cookfest" name="utilizar ingredientes del evento" />
 		<text id="preparestep_pumpkinfondue_pumpkin" name="hacer puré de calabaza" />
 		<text id="preparestep_pumpkinfondue_cheese" name="cortar el queso" />
-		<text id="preparestep_pumpkinfondue_cookfest" name="utilizar ingredientes rápidos" />
+		<text id="preparestep_pumpkinfondue_cookfest" name="utilizar ingredientes del evento" />
 		<text id="preparestep_krabbypatty_pinapple" name="hacer hamburguesa" />
 		<text id="preparestep_krabbypatty_flour" name="hacer el pan" />
 		<text id="preparestep_krabbypatty_tomato" name="lavar tomates" />
 		<text id="preparestep_krabbypatty_cheese" name="organizar el queso" />
 		<text id="preparestep_krabbypatty_lettuce" name="lavar la lechuga" />
-		<text id="preparestep_krabbypatty_cookfest" name="utilizar ingredientes rápidos" />
+		<text id="preparestep_krabbypatty_cookfest" name="utilizar ingredientes del evento" />
 		<text id="preparestep_pumpkinspicelatte_milk" name="calentar la leche" />
 		<text id="preparestep_pumpkinspicelatte_pumpkin" name="hacer puré de calabaza" />
 		<text id="preparestep_pumpkinspicelatte_sugar" name="añadir azúcar" />
-		<text id="preparestep_pumpkinspicelatte_cookfest" name="utilizar ingredientes rápidos" />
+		<text id="preparestep_pumpkinspicelatte_cookfest" name="utilizar ingredientes del evento" />
 		<text id="preparestep_spookymousse_milk" name="verter la leche" />
 		<text id="preparestep_spookymousse_whitechocolat" name="derretir el chocolate" />
 		<text id="preparestep_spookymousse_sugar" name="atraer un fantasma" />
-		<text id="preparestep_spookymousse_cookfest" name="utilizar ingredientes rápidos" />
+		<text id="preparestep_spookymousse_cookfest" name="utilizar ingredientes del evento" />
 		<text id="preparestep_fallchips_pumpkin" name="hacer puré de calabazas" />
 		<text id="preparestep_fallchips_potato" name="pelar patatas" />
 		<text id="preparestep_fallchips_oil" name="calentar el aceite" />
-		<text id="preparestep_fallchips_cookfest" name="utilizar ingredientes rápidos" />
+		<text id="preparestep_fallchips_cookfest" name="utilizar ingredientes del evento" />
 		<text id="preparestep_orangecompote_orange" name="cortar naranjas" />
 		<text id="preparestep_orangecompote_sugar" name="caramelizar el azúcar" />
-		<text id="preparestep_orangecompote_cookfest" name="utilizar ingredientes rápidos" />
+		<text id="preparestep_orangecompote_cookfest" name="utilizar ingredientes del evento" />
 		<text id="preparestep_citruscompote_citrus" name="cortar los cítricos" />
 		<text id="preparestep_citruscompote_sugar" name="caramelizar el azúcar" />
-		<text id="preparestep_citruscompote_cookfest" name="utilizar ingredientes rápidos" />
+		<text id="preparestep_citruscompote_cookfest" name="utilizar ingredientes del evento" />
 		<text id="preparestep_pierogi_potato" name="pelar patatas" />
 		<text id="preparestep_pierogi_flour" name="tamizar la harina" />
 		<text id="preparestep_pierogi_onion" name="cortar la cebolla" />
 		<text id="preparestep_pierogi_meat" name="picar la carne" />
-		<text id="preparestep_pierogi_cookfest" name="utilizar ingredientes rápidos" />
+		<text id="preparestep_pierogi_cookfest" name="utilizar ingredientes del evento" />
 		<text id="preparestep_fourcheesepizza_flour" name="tamizar la harina" />
 		<text id="preparestep_fourcheesepizza_cheese" name="cortar el queso" />
-		<text id="preparestep_fourcheesepizza_cookfest" name="utilizar ingredientes rápidos" />
+		<text id="preparestep_fourcheesepizza_cookfest" name="utilizar ingredientes del evento" />
 		<text id="preparestep_superchocolatecake_flour" name="tamizar mucha harina" />
 		<text id="preparestep_superchocolatecake_chocolate" name="derretir mucho chocolate" />
 		<text id="preparestep_superchocolatecake_sugar" name="añadir mucho azúcar" />
 		<text id="preparestep_superchocolatecake_goldeneggs" name="crack golden eggs" />
 		<text id="preparestep_superchocolatecake_eggs" name="romper decenas de huevos" />
 		<text id="preparestep_superchocolatecake_milk" name="añadir mucha leche" />
-		<text id="preparestep_superchocolatecake_cookfest" name="utilizar ingredientes rápidos" />
+		<text id="preparestep_superchocolatecake_cookfest" name="utilizar ingredientes del evento" />
 		<text id="preparestep_chickencurry_chicken" name="cortar el pollo" />
 		<text id="preparestep_chickencurry_curryspice" name="espolvorear curry" />
 		<text id="preparestep_chickencurry_tomato" name="cortar los tomates" />
 		<text id="preparestep_chickencurry_onion" name="cortar las cebollas" />
 		<text id="preparestep_chickencurry_rice" name="cocinar el arroz" />
-		<text id="preparestep_chickencurry_cookfest" name="utilizar ingredientes rápidos" />
+		<text id="preparestep_chickencurry_cookfest" name="utilizar ingredientes del evento" />
 		<text id="preparestep_spookyfondue_cheese" name="cortar queso" />
 		<text id="preparestep_spookyfondue_cream" name="batir la crema" />
 		<text id="preparestep_spookyfondue_citrus" name="preparar el tinte verde" />
-		<text id="preparestep_spookyfondue_cookfest" name="utilizar ingredientes rápidos" />
+		<text id="preparestep_spookyfondue_cookfest" name="utilizar ingredientes del evento" />
 		<text id="preparestep_simplefruitsalad_banana" name="cortar los plátanos" />
 		<text id="preparestep_simplefruitsalad_apple" name="trocear las manzanas" />
 		<text id="preparestep_simplefruitsalad_cherries" name="deshuesar las cerezas" />
 		<text id="preparestep_simplefruitsalad_citrus" name="cortar los cítricos" />
-		<text id="preparestep_simplefruitsalad_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_fruitsalad_cookfest" name="utilizar ingredientes rápidos" />
+		<text id="preparestep_simplefruitsalad_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_fruitsalad_cookfest" name="utilizar ingredientes del evento" />
 		<text id="preparestep_whitechocpizza_banana" name="cortar los plátanos" />
 		<text id="preparestep_whitechocpizza_cherries" name="deshuesar las cerezas" />
 		<text id="preparestep_whitechocpizza_flour" name="tamizar la harina" />
 		<text id="preparestep_whitechocpizza_whitechocolat" name="derretir el chocolate" />
 		<text id="preparestep_whitechocpizza_strawberry" name="lavar las fresas" />
-		<text id="preparestep_whitechocpizza_cookfest" name="utilizar ingredientes rápidos" />
+		<text id="preparestep_whitechocpizza_cookfest" name="utilizar ingredientes del evento" />
 		<text id="preparestep_icecream_milk" name="añadir leche" />
 		<text id="preparestep_icecream_cream" name="batir la nata" />
 		<text id="preparestep_icecream_sugar" name="añadir azúcar" />
 		<text id="preparestep_icecream_chocolate" name="derretir chocolate" />
 		<text id="preparestep_icecream_cherries" name="lavar cerezas" />
-		<text id="preparestep_icecream_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_bananasplit_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_steak_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_ricepudding_cookfest" name="utilizar ingredientes rápidos" />
-		<text id="preparestep_maplepancakes_cookfest" name="utilizar ingredientes rápidos" />
+		<text id="preparestep_icecream_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_bananasplit_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_steak_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_ricepudding_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_maplepancakes_cookfest" name="utilizar ingredientes del evento" />
 		<text id="preparestep_maplepancakes_maplesyrup" name="probar sirope de arce" />
 		<text id="preparestep_cookieswithmilk_milk" name="calentar la leche" />
 		<text id="preparestep_cookieswithmilk_cookies" name="organizar galletas" />
 		<text id="preparestep_cookieswithmilk_cookfest" name="utilizar ingredientes rápidos" />
 		<text id="preparestep_bananasmoothie_banana" name="pelar los plátanos" />
 		<text id="preparestep_bananasmoothie_milk" name="añadir la leche" />
-		<text id="preparestep_bananasmoothie_cookfest" name="utilizar ingredientes rápidos" />
+		<text id="preparestep_bananasmoothie_cookfest" name="utilizar ingredientes del evento" />
 		<text id="preparestep_fourseasonspizza_flour" name="hacer la masa" />
 		<text id="preparestep_fourseasonspizza_cheese" name="gratinar el queso" />
 		<text id="preparestep_fourseasonspizza_pinapple" name="cortar la piña" />
 		<text id="preparestep_fourseasonspizza_sausages" name="trocear las salchichas" />
 		<text id="preparestep_fourseasonspizza_tomato" name="cortar los tomates" />
-		<text id="preparestep_fourseasonspizza_cookfest" name="utilizar ingredientes rápidos" />
+		<text id="preparestep_fourseasonspizza_cookfest" name="utilizar ingredientes del evento" />
 		<text id="preparestep_elegantcake_goldeneggs" name="separar los huevos" />
 		<text id="preparestep_elegantcake_flour" name="tamizar la harina" />
 		<text id="preparestep_elegantcake_milk" name="añadir la leche" />
@@ -2287,45 +2288,45 @@
 		<text id="preparestep_leolavacake_chocolate" name="melt chocolate" />
 		<text id="preparestep_leolavacake_milk" name="heat milk" />
 		<text id="preparestep_leolavacake_sugar" name="caramelize sugar" />
-		<text id="preparestep_leolavacake_cookfest" name="use fast ingredients" />
+		<text id="preparestep_leolavacake_cookfest" name="utilizar ingredientes del evento" />
 		<text id="preparestep_chocolatemilkshake_chocolate" name="melt chocolate" />
 		<text id="preparestep_chocolatemilkshake_milk" name="add milk" />
 		<text id="preparestep_chocolatemilkshake_cookies" name="crumble cookies" />
-		<text id="preparestep_chocolatemilkshake_cookfest" name="use fast ingredients" />
+		<text id="preparestep_chocolatemilkshake_cookfest" name="utilizar ingredientes del evento" />
 		<text id="preparestep_beefstew_meat" name="cut meat" />
 		<text id="preparestep_beefstew_oil" name="heat up oil" />
 		<text id="preparestep_beefstew_onion" name="chop onions" />
-		<text id="preparestep_beefstew_cookfest" name="use fast ingredients" />
-		<text id="preparestep_gumbo_cookfest" name="use fast ingredients" />
+		<text id="preparestep_beefstew_cookfest" name="utilizar ingredientes del evento" />
+		<text id="preparestep_gumbo_cookfest" name="utilizar ingredientes del evento" />
 		<text id="preparestep_coconutmilkshake_coconut" name="crack coconuts" />
 		<text id="preparestep_coconutmilkshake_chocolate" name="melt chocolate" />
 		<text id="preparestep_coconutmilkshake_milk" name="add milk" />
-		<text id="preparestep_coconutmilkshake_cookfest" name="use fast ingredients" />
+		<text id="preparestep_coconutmilkshake_cookfest" name="utilizar ingredientes del evento" />
 		<text id="preparestep_strawberrymilkshake_strawberry" name="wash strawberries" />
 		<text id="preparestep_strawberrymilkshake_milk" name="add milk" />
 		<text id="preparestep_strawberrymilkshake_sugar" name="add sugar" />
-		<text id="preparestep_strawberrymilkshake_cookfest" name="use fast ingredients" />
+		<text id="preparestep_strawberrymilkshake_cookfest" name="utilizar ingredientes del evento" />
 		<text id="preparestep_neapolitanmilkshake_chocolate" name="melt chocolate" />
 		<text id="preparestep_neapolitanmilkshake_whitechocolat" name="melt white chocolate" />
 		<text id="preparestep_neapolitanmilkshake_strawberry" name="wash strawberries" />
 		<text id="preparestep_neapolitanmilkshake_milk" name="add milk" />
-		<text id="preparestep_neapolitanmilkshake_cookfest" name="use fast ingredients" />
+		<text id="preparestep_neapolitanmilkshake_cookfest" name="utilizar ingredientes del evento" />
 		<text id="preparestep_bluemoonmilkshake_sugar" name="add sugar" />
 		<text id="preparestep_bluemoonmilkshake_milk" name="add milk" />
-		<text id="preparestep_bluemoonmilkshake_cookfest" name="use fast ingredients" />
+		<text id="preparestep_bluemoonmilkshake_cookfest" name="utilizar ingredientes del evento" />
 		<text id="preparestep_toastwithjelly_flour" name="sift flour" />
 		<text id="preparestep_toastwithjelly_strawberry" name="lure jellyfish" />
-		<text id="preparestep_toastwithjelly_cookfest" name="use fast ingredients" />
+		<text id="preparestep_toastwithjelly_cookfest" name="utilizar ingredientes del evento" />
 		<text id="preparestep_jellyfishjellypudding_milk" name="heat milk" />
 		<text id="preparestep_jellyfishjellypudding_sugar" name="sweeten mixture" />
 		<text id="preparestep_jellyfishjellypudding_cream" name="whip cream" />
 		<text id="preparestep_jellyfishjellypudding_cherries" name="lure jellyfish" />
-		<text id="preparestep_jellyfishjellypudding_cookfest" name="use fast ingredients" />
+		<text id="preparestep_jellyfishjellypudding_cookfest" name="utilizar ingredientes del evento" />
 		<text id="preparestep_ggcoffee_cookfest" name="think about your hard work" />
 		<text id="preparestep_ggcoffee_cinnamon" name="grate cinnamon" />
 		<text id="preparestep_strawberrycompote_strawberry" name="wash strawberries" />
 		<text id="preparestep_strawberrycompote_sugar" name="caramelize sugar" />
-		<text id="preparestep_elegantcake_cookfest" name="utilizar ingredientes rápidos" />
+		<text id="preparestep_elegantcake_cookfest" name="utilizar ingredientes del evento" />
 		<text id="preparestep_taurustacos_flour" name="make shells" />
 		<text id="preparestep_taurustacos_mincemeat" name="fry minced meat" />
 		<text id="preparestep_taurustacos_ballpepper" name="chop bell peppers" />
