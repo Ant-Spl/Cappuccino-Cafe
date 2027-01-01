@@ -1062,7 +1062,7 @@
 		<text id="capp_findcafe_help" name="Nobody else is in the marketplace and you&apos;d like to work? We&apos;re hiring for cafés whose Chefs made them available, even while they&apos;re offline. Why not try it out? You can still request jobs in the marketplace as usual if you prefer!" />
 		<text id="capp_findcafe_none" name="No café found" />
 		<text id="capp_findcafe_none_copy" name="Nobody needs a hand right now. Try again in a bit!" />
-		<text id="capp_mastery_paused" name="Bu yemek için ustalık bonusları bu Takım Cookfest'i boyunca duraklatıldı. İlerlemen daha sonra yine sayılacak!" />
+		<text id="capp_mastery_paused" name="Bu yemek için ustalık bonusları bu Takım Cookfest&apos;i boyunca duraklatıldı. İlerlemen daha sonra yine sayılacak!" />
 	</dialogs>
 	<error_codes>
 		<text id="achievement_error" name="Ödül" />
