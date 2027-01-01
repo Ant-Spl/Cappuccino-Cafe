@@ -742,7 +742,7 @@
 		<text id="coop_desc_long_64" name="Warnung: Schwere Naschkatzen voraus! Das Café hat sich in den Traum eines jeden Dessert-Liebhabers verwandelt, und die Kunden strömen zu Hunderten herein!" />
 		<text id="coop_title_65" name="VEGGIE-WOCHENENDE" />
 		<text id="coop_desc_short_65" name="Frisch und vegetarisch!" />
-		<text id="coop_desc_long_65" name="Frisch, lecker, 100 % vegetarisch. Los geht's!" />
+		<text id="coop_desc_long_65" name="Frisch, lecker, 100 % vegetarisch. Los geht&apos;s!" />
 		<text id="coop_title_66" name="OMELETTS OHNE ENDE – LITE!" />
 		<text id="coop_desc_short_66" name="Bitte nicht so viele Eier!" />
 		<text id="coop_desc_long_66" name="Omeletts zu machen ist toll! Aber das ständige Eieraufschlagen kann für Anfänger hart sein. Wirf einen Blick auf die riesige Arbeitslast und sieh, ob du der Aufgabe gewachsen bist." />
@@ -1059,7 +1059,7 @@
 		<text id="capp_findcafe_stop" name="Stopp" />
 		<text id="capp_findcafe_found" name="Café gefunden!" />
 		<text id="capp_findcafe_found_copy" name="braucht eine Hand im Café!" />
-		<text id="capp_findcafe_go" name="Los geht's! ({0})" />
+		<text id="capp_findcafe_go" name="Los geht&apos;s! ({0})" />
 		<text id="capp_findcafe_no" name="Nicht jetzt" />
 		<text id="capp_findcafe_own" name="Spieler vom Schwarzen Brett dürfen hier ohne Rückfrage arbeiten" />
 		<text id="capp_findcafe_help" name="Niemand sonst ist auf dem Marktplatz und du möchtest arbeiten? Wir stellen für Cafés ein, deren Chefs sie verfügbar gemacht haben – auch wenn sie offline sind. Probier es doch mal aus! Du kannst wie gewohnt auch weiterhin im Marktplatz nach Jobs fragen, wenn dir das lieber ist!" />
