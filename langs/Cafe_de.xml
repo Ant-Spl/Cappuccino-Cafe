@@ -549,6 +549,14 @@
 		<text id="cookstep_deviledeggs2" name="Eier kochen" />
 		<text id="cookstep_extravagantdeviledeggs1" name="Wasser erhitzen" />
 		<text id="cookstep_extravagantdeviledeggs2" name="Eier kochen" />
+		<text id="cookstep_minipizzas1" name="Heating sauce" />
+		<text id="cookstep_minipizzas2" name="Baking" />
+		<text id="cookstep_pineapplecompote1" name="Melting fruit" />
+		<text id="cookstep_pineapplecompote2" name="Stewing" />
+		<text id="cookstep_poutine1" name="Frying potatoes" />
+		<text id="cookstep_poutine2" name="Frying more potatoes" />
+		<text id="cookstep_beefwellington1" name="Preparing meat" />
+		<text id="cookstep_beefwellington2" name="Baking" />
 	</cookstep>
 	<coopmission>
 		<text id="coop_desc_long_1" name="Wir veranstalten einen Kochkurs, um einige Gerichte zu perfektionieren. Möchtest du mitmachen?" />
@@ -2342,6 +2350,29 @@
 		<text id="preparestep_toastwithjelly_cookfest" name="Event-Zutaten verwenden" />
 		<text id="preparestep_jellyfishjellypudding_cookfest" name="Event-Zutaten verwenden" />
 		<text id="preparestep_ggcoffee_cookfest" name="über deine harte Arbeit nachdenken" />
+		<text id="preparestep_minipizzas_flour" name="sift flour" />
+		<text id="preparestep_minipizzas_tomato" name="chop tomatoes" />
+		<text id="preparestep_minipizzas_cheese" name="grate cheese" />
+		<text id="preparestep_minipizzas_sausages" name="slice sausages" />
+		<text id="preparestep_minipizzas_oil" name="heat oil" />
+		<text id="preparestep_minipizzas_basil" name="chop basil" />
+		<text id="preparestep_minipizzas_eventspice" name="use event ingredients" />
+		<text id="preparestep_pineapplecompote_pinapple" name="slice pineapple" />
+		<text id="preparestep_pineapplecompote_sugar" name="measure sugar" />
+		<text id="preparestep_pineapplecompote_vanilla" name="scrape vanilla" />
+		<text id="preparestep_pineapplecompote_eventspice" name="use event ingredients" />
+		<text id="preparestep_poutine_cheese" name="grate cheese" />
+		<text id="preparestep_poutine_meat" name="prepare meat" />
+		<text id="preparestep_poutine_potato" name="fry potatoes" />
+		<text id="preparestep_poutine_rosemary" name="sprinkle rosemary" />
+		<text id="preparestep_poutine_eventspice" name="use event ingredients" />
+		<text id="preparestep_beefwellington_meat" name="prepare meat" />
+		<text id="preparestep_beefwellington_potato" name="slice potatoes" />
+		<text id="preparestep_beefwellington_bacon" name="chop bacon" />
+		<text id="preparestep_beefwellington_flour" name="sift flour" />
+		<text id="preparestep_beefwellington_goldeneggs" name="crack golden egg" />
+		<text id="preparestep_beefwellington_rosemary" name="add rosemary" />
+		<text id="preparestep_beefwellington_eventspice" name="use event ingredients" />
 		<text id="preparestep_elegantcake_cookfest" name="Event-Zutaten verwenden" />
 	</preparestep>
 	<preparestep_fancy>
@@ -2890,6 +2921,10 @@
 		<text id="recipe_taurustacos" name="Tauros-Tacos" />
 		<text id="recipe_deviledeggs" name="Gefüllte Eier" />
 		<text id="recipe_extravagantdeviledeggs" name="Extravagante Eier" />
+		<text id="recipe_minipizzas" name="Piccolinis" />
+		<text id="recipe_pineapplecompote" name="Pineapple Compote" />
+		<text id="recipe_poutine" name="Poutine" />
+		<text id="recipe_beefwellington" name="Beef Wellington" />
 	</recipe>
 	<recipes_fastfood>
 		<text id="recipe_smoothiemaker_greensmoothie" name="Grüner Smoothie" />
