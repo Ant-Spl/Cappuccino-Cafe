@@ -551,6 +551,14 @@ Se você estocá-la, as porções existentes serão perdidas!" />
 		<text id="cookstep_deviledeggs2" name="Cozinhando ovos" />
 		<text id="cookstep_extravagantdeviledeggs1" name="Aquecendo água" />
 		<text id="cookstep_extravagantdeviledeggs2" name="Cozinhando ovos" />
+		<text id="cookstep_minipizzas1" name="Aquecendo molho" />
+		<text id="cookstep_minipizzas2" name="Assando" />
+		<text id="cookstep_pineapplecompote1" name="Derretendo frutas" />
+		<text id="cookstep_pineapplecompote2" name="Cozinhando em fogo baixo" />
+		<text id="cookstep_poutine1" name="Fritando batatas" />
+		<text id="cookstep_poutine2" name="Fritando mais batatas" />
+		<text id="cookstep_beefwellington1" name="Preparando carne" />
+		<text id="cookstep_beefwellington2" name="Assando" />
 	</cookstep>
 	<coopmission>
 		<text id="coop_desc_long_1" name="Nós oferemos um curso de culinária para aperfeiçoar alguns pratos. Você gostaria de participar?" />
@@ -1077,6 +1085,8 @@ Você já pode encontrar seu prêmio no seu modo decoração!" />
 		<text id="capp_findcafe_none" name="Nenhum trabalho encontrado" />
 		<text id="capp_findcafe_none_copy" name="Ninguém precisa de ajuda agora. Tente novamente mais tarde!" />
 		<text id="capp_mastery_paused" name="As estrelas não têm efeito nesse prato durante esta Cookfest de Times. Seu progresso ainda vai contar, mas só depois!" />
+		<text id="capp_coop_party_title" name="Quantos chefs?" />
+		<text id="capp_coop_party_note" name="Não é possível mudar isso depois." />
 	</dialogs>
 	<error_codes>
 		<text id="achievement_error" name="Premiação" />
@@ -2357,6 +2367,29 @@ O mais novo e super rápido prato no seu livro de receitas!" />
 		<text id="preparestep_extravagantdeviledeggs_quark" name="preparar recheio refinado" />
 		<text id="preparestep_extravagantdeviledeggs_orange" name="fatiar laranjas" />
 		<text id="preparestep_extravagantdeviledeggs_oil" name="aquecer óleo" />
+		<text id="preparestep_minipizzas_flour" name="peneirar farinha" />
+		<text id="preparestep_minipizzas_tomato" name="cortar tomates" />
+		<text id="preparestep_minipizzas_cheese" name="ralar queijo" />
+		<text id="preparestep_minipizzas_sausages" name="fatiar salsichas" />
+		<text id="preparestep_minipizzas_oil" name="aquecer óleo" />
+		<text id="preparestep_minipizzas_basil" name="picar manjericão" />
+		<text id="preparestep_minipizzas_eventspice" name="usar ingredientes do evento" />
+		<text id="preparestep_pineapplecompote_pinapple" name="cortar abacaxi" />
+		<text id="preparestep_pineapplecompote_sugar" name="medir açúcar" />
+		<text id="preparestep_pineapplecompote_vanilla" name="raspar baunilha" />
+		<text id="preparestep_pineapplecompote_eventspice" name="usar ingredientes do evento" />
+		<text id="preparestep_poutine_cheese" name="ralar queijo" />
+		<text id="preparestep_poutine_meat" name="preparar carne" />
+		<text id="preparestep_poutine_potato" name="fritar batatas" />
+		<text id="preparestep_poutine_rosemary" name="adicionar alecrim" />
+		<text id="preparestep_poutine_eventspice" name="usar ingredientes do evento" />
+		<text id="preparestep_beefwellington_meat" name="preparar carne" />
+		<text id="preparestep_beefwellington_potato" name="cortar batatas" />
+		<text id="preparestep_beefwellington_bacon" name="picar bacon" />
+		<text id="preparestep_beefwellington_flour" name="peneirar farinha" />
+		<text id="preparestep_beefwellington_goldeneggs" name="quebrar ovo dourado" />
+		<text id="preparestep_beefwellington_rosemary" name="adicionar alecrim" />
+		<text id="preparestep_beefwellington_eventspice" name="usar ingredientes do evento" />
 	</preparestep>
 	<preparestep_fancy>
 		<text id="preparestep_duckalcitrus_cinnamon" name="moer canela" />
@@ -2903,6 +2936,10 @@ O mais novo e super rápido prato no seu livro de receitas!" />
 		<text id="recipe_taurustacos" name="Taco de Touro" />
 		<text id="recipe_deviledeggs" name="Ovos à Maquiavel" />
 		<text id="recipe_extravagantdeviledeggs" name="Ovos Extravagantes" />
+		<text id="recipe_minipizzas" name="Mini Pizzas" />
+		<text id="recipe_pineapplecompote" name="Compota de Abacaxi" />
+		<text id="recipe_poutine" name="Batatas Poutine" />
+		<text id="recipe_beefwellington" name="Bife Wellington" />
 	</recipe>
 	<recipes_fastfood>
 		<text id="recipe_smoothiemaker_greensmoothie" name="Batida Verde" />

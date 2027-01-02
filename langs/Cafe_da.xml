@@ -1066,6 +1066,8 @@
 		<text id="capp_findcafe_none" name="No café found" />
 		<text id="capp_findcafe_none_copy" name="Nobody needs a hand right now. Try again in a bit!" />
 		<text id="capp_mastery_paused" name="Mesterbonusserne for denne ret er sat på pause under denne hold-Cookfest. Dine fremskridt tæller stadig med senere!" />
+		<text id="capp_coop_party_title" name="Hvor mange kokke?" />
+		<text id="capp_coop_party_note" name="Du kan ikke ændre dette senere." />
 	</dialogs>
 	<error_codes>
 		<text id="achievement_error" name="Udmærkelse" />

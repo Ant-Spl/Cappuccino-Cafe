@@ -1066,6 +1066,8 @@
 		<text id="capp_findcafe_none" name="No café found" />
 		<text id="capp_findcafe_none_copy" name="Nobody needs a hand right now. Try again in a bit!" />
 		<text id="capp_mastery_paused" name="Během této týmové akce Cookfest jsou bonusy za mistrovství tohoto pokrmu pozastavené. Tvůj postup se přesto později započítá!" />
+		<text id="capp_coop_party_title" name="Kolik kuchařů?" />
+		<text id="capp_coop_party_note" name="Později to už nebude možné změnit." />
 	</dialogs>
 	<error_codes>
 		<text id="achievement_error" name="Vyznamenání" />

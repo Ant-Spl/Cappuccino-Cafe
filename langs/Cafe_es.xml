@@ -1066,6 +1066,8 @@
 		<text id="capp_findcafe_none" name="No café found" />
 		<text id="capp_findcafe_none_copy" name="Nobody needs a hand right now. Try again in a bit!" />
 		<text id="capp_mastery_paused" name="Las bonificaciones de maestría de este plato están pausadas durante este Cookfest por equipos. ¡Tu progreso seguirá contando más adelante!" />
+		<text id="capp_coop_party_title" name="¿Cuántos chefs?" />
+		<text id="capp_coop_party_note" name="No podrás cambiarlo después." />
 	</dialogs>
 	<error_codes>
 		<text id="achievement_error" name="Logro" />

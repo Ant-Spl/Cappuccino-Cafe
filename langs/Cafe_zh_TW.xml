@@ -1073,6 +1073,8 @@
 		<text id="capp_findcafe_none" name="No café found" />
 		<text id="capp_findcafe_none_copy" name="Nobody needs a hand right now. Try again in a bit!" />
 		<text id="capp_mastery_paused" name="在本次團隊 Cookfest 期間，這道料理的精通加成將暫停生效。你的進度之後仍會計入！" />
+		<text id="capp_coop_party_title" name="需要幾位廚師？" />
+		<text id="capp_coop_party_note" name="之後無法更改。" />
 	</dialogs>
 	<error_codes>
 		<text id="achievement_error" name="成就" />

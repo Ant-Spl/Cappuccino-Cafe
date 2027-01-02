@@ -1066,6 +1066,8 @@
 		<text id="capp_findcafe_none" name="No café found" />
 		<text id="capp_findcafe_none_copy" name="Nobody needs a hand right now. Try again in a bit!" />
 		<text id="capp_mastery_paused" name="Ennél az ételnél a mesteri bónuszok szünetelnek a csapatos Cookfest alatt. A haladásodat később is beszámítjuk!" />
+		<text id="capp_coop_party_title" name="Hány szakács?" />
+		<text id="capp_coop_party_note" name="Ezt később nem módosíthatod." />
 	</dialogs>
 	<error_codes>
 		<text id="achievement_error" name="Kitüntetés" />

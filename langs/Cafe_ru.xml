@@ -1066,6 +1066,8 @@
 		<text id="capp_findcafe_none" name="No café found" />
 		<text id="capp_findcafe_none_copy" name="Nobody needs a hand right now. Try again in a bit!" />
 		<text id="capp_mastery_paused" name="Бонусы мастерства для этого блюда временно отключены во время командного Cookfest. Твой прогресс будет учтён позже!" />
+		<text id="capp_coop_party_title" name="Сколько поваров?" />
+		<text id="capp_coop_party_note" name="Позже изменить это будет нельзя." />
 	</dialogs>
 	<error_codes>
 		<text id="achievement_error" name="Достижение" />

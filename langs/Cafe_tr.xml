@@ -1063,6 +1063,8 @@
 		<text id="capp_findcafe_none" name="No café found" />
 		<text id="capp_findcafe_none_copy" name="Nobody needs a hand right now. Try again in a bit!" />
 		<text id="capp_mastery_paused" name="Bu yemek için ustalık bonusları bu Takım Cookfest&apos;i boyunca duraklatıldı. İlerlemen daha sonra yine sayılacak!" />
+		<text id="capp_coop_party_title" name="Kaç aşçı?" />
+		<text id="capp_coop_party_note" name="Bunu daha sonra değiştiremezsin." />
 	</dialogs>
 	<error_codes>
 		<text id="achievement_error" name="Ödül" />

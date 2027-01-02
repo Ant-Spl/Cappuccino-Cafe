@@ -1066,6 +1066,8 @@
 		<text id="capp_findcafe_none" name="No café found" />
 		<text id="capp_findcafe_none_copy" name="Nobody needs a hand right now. Try again in a bit!" />
 		<text id="capp_mastery_paused" name="De meesterschapsbonussen voor dit gerecht zijn tijdens deze Team Cookfest tijdelijk uitgeschakeld. Je voortgang telt later alsnog mee!" />
+		<text id="capp_coop_party_title" name="Hoeveel koks?" />
+		<text id="capp_coop_party_note" name="Je kunt dit later niet meer wijzigen." />
 	</dialogs>
 	<error_codes>
 		<text id="achievement_error" name="Prestatie" />

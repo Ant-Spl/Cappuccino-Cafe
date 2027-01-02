@@ -1066,6 +1066,8 @@
 		<text id="capp_findcafe_none" name="No café found" />
 		<text id="capp_findcafe_none_copy" name="Nobody needs a hand right now. Try again in a bit!" />
 		<text id="capp_mastery_paused" name="이번 팀 Cookfest 동안 이 요리의 마스터리 보너스가 일시 중지됩니다. 진행도는 나중에 반영됩니다!" />
+		<text id="capp_coop_party_title" name="셰프는 몇 명인가요?" />
+		<text id="capp_coop_party_note" name="나중에 변경할 수 없습니다." />
 	</dialogs>
 	<error_codes>
 		<text id="achievement_error" name="성과" />

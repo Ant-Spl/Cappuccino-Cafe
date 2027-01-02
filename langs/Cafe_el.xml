@@ -1097,6 +1097,8 @@
 		<text id="capp_findcafe_none" name="No café found" />
 		<text id="capp_findcafe_none_copy" name="Nobody needs a hand right now. Try again in a bit!" />
 		<text id="capp_mastery_paused" name="Τα μπόνους δεξιοτεχνίας για αυτό το πιάτο αναστέλλονται κατά τη διάρκεια αυτού του ομαδικού Cookfest. Η πρόοδός σου θα μετρήσει αργότερα!" />
+		<text id="capp_coop_party_title" name="Πόσοι σεφ;" />
+		<text id="capp_coop_party_note" name="Δεν μπορείς να το αλλάξεις αργότερα." />
 	</dialogs>
 	<error_codes>
 		<text id="achievement_error" name="Επίτευγμα" />
